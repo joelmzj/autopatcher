@@ -1,12 +1,12 @@
 {
   "Linkedin": {
     "first_failed_at": "2026-11-27T21:59:54Z",
-    "last_attempt_at": "2026-11-28T11:15:19Z",
-    "attempts": 3
+    "last_attempt_at": "2026-11-28T19:26:26Z",
+    "attempts": 4
   },
   "Deezer": {
     "first_failed_at": "2026-11-27T22:00:46Z",
-    "last_attempt_at": "2026-11-28T11:16:14Z",
-    "attempts": 3
+    "last_attempt_at": "2026-11-28T19:27:21Z",
+    "attempts": 4
   }
 }
