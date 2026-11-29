@@ -4,11 +4,11 @@
      Repo:    https://gitlab.com/johninnld/nl-morphe-patches
      Pkg:     deezer.android.app
      Canal:   stable  |  Brand: johninnld  |  Arch: arm64-v8a
-     Inicio:  2026-11-29T01:00:47Z
+     Inicio:  2026-11-29T08:23:41Z
 ═══════════════════════════════════════════════════════════════
 
 === Parcheo: Deezer ===
-Fecha: 2026-11-29T01:00:50Z
+Fecha: 2026-11-29T08:23:43Z
 APK version: 9.0.27.3
 Patches version: v1.108.1
 Patches source: https://gitlab.com/johninnld/nl-morphe-patches
@@ -41,8 +41,8 @@ INFO: Applying 13 patches...
 INFO: Deleting existing temporary files directory
 INFO: Decoding the manifest
 INFO: Decoding resources on request, 4762 files can be decoded
-INFO: Building instruction indexes for 52547 classes...
 INFO: Executing patches
+INFO: Building instruction indexes for 52547 classes...
 ERROR: Failed: Allow any Android Auto host
 ERROR: Failed: Android Auto API 9 media surface
 ERROR: Failed: Disable tracking
@@ -70,13 +70,13 @@ INFO: Processing aapt macros
 INFO: Generating new resource IDs
 INFO: Writing resource APK
 INFO: Reusing 4643 unchanged archive entries, rebuilding 2 entries, dropping 30 entries, leaving out 2 replaced entries
-INFO: Resource APK scan: 100ms write: 500ms
+INFO: Resource APK scan: 200ms write: 500ms
 INFO: Signing APK
 INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Deezer-v9.0.27.3-johninnld-v1.108.1-arm64-v8a.apk
-INFO: Patching took 4.5 seconds
+INFO: Patching took 5.1 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Deezer  (1m2s)
+  ❌ FALLÓ: Deezer  (1m7s)
      Revisa logs/Deezer.log para detalles
 ═══════════════════════════════════════════════════════════════
 
