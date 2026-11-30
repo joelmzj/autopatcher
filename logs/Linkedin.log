@@ -4,11 +4,11 @@
      Repo:    amfakh/fakh-patches
      Pkg:     com.linkedin.android
      Canal:   stable  |  Brand: amfakh  |  Arch: arm64-v8a
-     Inicio:  2026-11-30T18:00:44Z
+     Inicio:  2026-11-30T23:07:42Z
 ═══════════════════════════════════════════════════════════════
 
 === Parcheo: Linkedin ===
-Fecha: 2026-11-30T18:00:47Z
+Fecha: 2026-11-30T23:07:45Z
 APK version: 4.1.1278
 Patches version: v2.21.0
 Patches source: amfakh/fakh-patches
@@ -20,12 +20,115 @@ Build mode: apk
 Force patch: true
 Inclusive patches: true
 Single-app bundle: false
-Patches hash: f2925f71684b6a86bf022613f0ca32a2ac55ade6ae2e2ef38abbfde363594159
+Patches hash: 95d5a16a2ffbe75b6ffaa1bcd173079c80f875a48f2d8e07e5a955236b859038
 DL URL: —
 
 
+--- Argumentos de parches (0) ---
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/amfakh/fakh-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v2.21.0 @ https://github.com/amfakh/fakh-patches/releases/download/v2.21.0/patches-2.21.0.mpp
+INFO: Latest stable via patches-bundle.json: v2.21.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.21.0__patches-2.21.0.mpp (4249136 bytes)
+INFO: Resolved patches (v2.21.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.21.0__patches-2.21.0.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.linkedin.android v4.1.1278...
+INFO: Applying 53 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+INFO: Building instruction indexes for 74713 classes...
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 22574 files can be decoded
+INFO: Applied: Always show navigation bar
+INFO: Applied: Anonymous profile viewing
+INFO: Applied: Auto-scroll videos
+INFO: Applied: Block device fingerprinting
+INFO: Applied: Copy text
+INFO: Applied: Dark app icon
+INFO: Applied: Disable analytics
+INFO: Applied: Disable double-tap like
+INFO: Applied: Disable screenshot share sheet
+INFO: Applied: Download media
+INFO: Applied: Expand lnkd.in links
+INFO: Applied: Expand posts
+INFO: Applied: Ghost mode
+INFO: Applied: Glass navigation bar
+INFO: Applied: GmsCore support
+INFO: Applied: Hide "Recommended for you"
+INFO: Applied: Hide "Show translation"
+INFO: Applied: Hide Follow and Connect
+INFO: Applied: Hide Premium upsells
+INFO: Applied: Hide ads
+INFO: Applied: Hide celebration posts
+INFO: Applied: Hide connection degree
+INFO: Applied: Hide engagement counts
+INFO: Applied: Hide gaps and dividers
+INFO: Applied: Hide job posts
+INFO: Applied: Hide network activity
+INFO: Applied: Hide notification badges
+INFO: Applied: Hide promoted jobs
+INFO: Applied: Hide puzzle games
+INFO: Applied: Hide sponsored messages
+INFO: Applied: Hide suggested posts
+INFO: Applied: Hide tab labels
+INFO: Applied: Hide the "New posts" button
+INFO: Applied: Hide top bar buttons
+INFO: Applied: Hide video posts
+INFO: Applied: Keep feed on reopen
+INFO: Applied: Mark as read when you reply
+INFO: Applied: Material You
+INFO: Applied: Material icons in the navigation bar
+INFO: Applied: More tab
+INFO: Applied: Most recent comments first
+INFO: Applied: Muted authors
+INFO: Applied: Muted words
+INFO: Applied: Navigation bar
+INFO: Applied: Open links directly
+INFO: Applied: Pitch black
+INFO: Applied: Puzzle games shortcut
+INFO: Applied: Sanitize share links
+INFO: Applied: Show More tab items in profile menu
+INFO: Applied: Show exact post time
+INFO: Applied: Show video time
+INFO: Applied: Swipe between tabs
+INFO: Applied: Tap to hide controls in viewers
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 446 unchanged extension classes to 1 DEX files
+INFO: Changed 315 of 75169 classes to mutable
+INFO: Writing 315 new classes to new DEX files
+INFO: Processing 315 classes (single threaded mode)
+INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1796080072437/patcher/patched/newDex
+INFO: Stripped 305 modified classes from 7 original DEX files
+INFO: Carried the baseline profile over to 9 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 33 lib files
+INFO: Decoded 3993 of 22574 files on request
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 4153 of 4153 values in 7 files, 39 resource files and 0 configurations of patches for com.linkedin.android
+INFO: Reusing 22381 unchanged archive entries, rebuilding 41 entries, dropping 33 entries, leaving out 9 replaced entries
+INFO: Resource APK scan: 600ms write: 1.4s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Linkedin-v4.1.1278-amfakh-v2.21.0-arm64-v8a.apk
+INFO: Patching took 14.6 seconds
+
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Linkedin  (19s)
-     Revisa logs/Linkedin.log para detalles
+  ✅ ÉXITO: Linkedin  (28s)
+     APK:      Linkedin-v4.1.1278-amfakh-v2.21.0-arm64-v8a.apk
+     APK ver:  4.1.1278
+     Parches:  v2.21.0
+     Hash:     95d5a16a2ffbe75b6ffaa1bcd173079c...
 ═══════════════════════════════════════════════════════════════
 
+
+--- Fin del parcheo ---
+APK final: build/Linkedin-v4.1.1278-amfakh-v2.21.0-arm64-v8a.apk
+Fecha de fin: 2026-11-30T23:08:09Z
