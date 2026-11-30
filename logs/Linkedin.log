@@ -4,11 +4,11 @@
      Repo:    amfakh/fakh-patches
      Pkg:     com.linkedin.android
      Canal:   stable  |  Brand: amfakh  |  Arch: arm64-v8a
-     Inicio:  2026-11-29T23:35:54Z
+     Inicio:  2026-11-30T05:25:05Z
 ═══════════════════════════════════════════════════════════════
 
 === Parcheo: Linkedin ===
-Fecha: 2026-11-29T23:35:57Z
+Fecha: 2026-11-30T05:25:08Z
 APK version: 4.1.1278
 Patches version: v2.20.1
 Patches source: amfakh/fakh-patches
@@ -25,7 +25,7 @@ DL URL: —
 
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Linkedin  (17s)
+  ❌ FALLÓ: Linkedin  (16s)
      Revisa logs/Linkedin.log para detalles
 ═══════════════════════════════════════════════════════════════
 
