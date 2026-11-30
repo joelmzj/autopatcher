@@ -337,6 +337,7 @@ for table_name in $(toml_get_table_names); do
 		app_args[patches_list_in_release]=$(toml_get "$t" "patches-list-in-release") || app_args[patches_list_in_release]="false"
 		app_args[single_app_bundle]=$(toml_get "$t" "single-app-bundle") || app_args[single_app_bundle]="false"
 		app_args[dlurl]=$(toml_get "$t" "dlurl") || app_args[dlurl]=""
+		app_args[apkmirror_prefer_specific]=$(toml_get "$t" "apkmirror-prefer-specific") || app_args[apkmirror_prefer_specific]="false"
 
 		patch_repo=$(toml_get "$t" "patches-source") || abort "Falta la clave 'patches-source' en la sección '$table_name' del config.toml"
 		parse_patches_source "$patch_repo"
@@ -616,7 +617,7 @@ for table_name in $(toml_get_table_names); do
 				# 🔧 KISS: pasar `tv_version` como pista. dl_apkmirror decide:
 				#   - tv_version=true  → busca universal primero, fallback a $arch
 				#   - tv_version=false → busca $arch directamente (universal siempre matchea)
-				if ! dl_apkmirror "${app_args[apkmirror_dlurl]}" "$target_apk_ver" "$raw_apk" "${app_args[arch]}" "" false "$version_codes_whitelist" "${app_args[tv_version]}"; then
+				if ! dl_apkmirror "${app_args[apkmirror_dlurl]}" "$target_apk_ver" "$raw_apk" "${app_args[arch]}" "" false "$version_codes_whitelist" "${app_args[tv_version]}" "${app_args[apkmirror_prefer_specific]}"; then
 					if [ -n "${app_args[telegram_download_url]:-}" ]; then
 						wpr "Fallo en APKMirror. Usando fallback directo desde Telegram..."
 						if ! curl -L -f -s -S --retry 3 --retry-delay 5 -A "$TELEGRAM_UA" -o "$raw_apk" "${app_args[telegram_download_url]}"; then

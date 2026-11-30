@@ -445,20 +445,20 @@ get_apkmirror_resp() {
 }
 
 dl_apkmirror() {
-    # 🔧 KISS: firma simplificada. `tv_version` es solo una pista:
-    #   - true  → intenta universal primero ("arm64-v8a + armeabi-v7a"), fallback a $arch
-    #   - false → busca $arch directamente (universal siempre matchea por _arch_pasa)
+    # 🔧 KISS: firma simplificada.
+    #   - tv_version:      "true" → intenta universal primero, fallback a $arch
+    #   - prefer_specific: "true" → invierte prioridad (no-universal primero,
+    #                              universal como último recurso). Útil para Deezer,
+    #                              cuyos parches fallan si el APK contiene armeabi-v7a.
     # `arch` es SIEMPRE la del config.toml y se usa para: nombre APK, strip_libs,
     # module_builder, versions_log.json, y fallback de búsqueda.
-    local url=$1 version=${2// /-} output=$3 arch=$4 dpi=$5 is_bundle=false get_latest_ver=${6:-false} version_code=${7:-} tv_version=${8:-false}
+    local url=$1 version=${2// /-} output=$3 arch=$4 dpi=$5 is_bundle=false get_latest_ver=${6:-false} version_code=${7:-} tv_version=${8:-false} prefer_specific=${9:-false}
 
     if [ "$arch" = "arm-v7a" ]; then arch="armeabi-v7a"; fi
     local clean_version="${version//[^0-9.]/}"
     local search_version="${version//./-}"
 
     # 🔧 KISS: cadena "fake" para TV, solo como pista de búsqueda.
-    # Se pasa a apkmirror_search.py como arch primaria, que con "+" solo
-    # aceptará variantes "universal". El fallback es $arch (config).
     local primary_search_arch="$arch"
     if [ "$tv_version" = "true" ]; then
         primary_search_arch="arm64-v8a + armeabi-v7a"
@@ -471,8 +471,6 @@ dl_apkmirror() {
 
     # ------------------------------------------------------------------
     # Detectar si la URL del config apunta directamente a un release
-    # (formato: .../app-name-version-release/). Si sí, saltarse el lookup
-    # y usar esa URL como release_url directamente.
     # ------------------------------------------------------------------
     local release_url=""
     if [[ "$url" =~ -release/?$ ]]; then
@@ -482,7 +480,7 @@ dl_apkmirror() {
 
     if [ -z "$release_url" ]; then
         # --------------------------------------------------------------
-        # Paso 0a: HTML de la página base de la app (la del config.toml)
+        # Paso 0a: HTML de la página base de la app
         # --------------------------------------------------------------
         pr "Obteniendo página base de la app: $url"
         local base_html
@@ -554,10 +552,6 @@ dl_apkmirror() {
             page=$((page + 1))
         done
 
-        # --------------------------------------------------------------
-        # Si llegamos aquí, la versión no estaba en las 15 páginas.
-        # Fallback eliminado para evitar falsos positivos.
-        # --------------------------------------------------------------
         if [ -z "$release_url" ]; then
             epr "No se encontró la versión '$clean_version' en las páginas de APKMirror"
             return 1
@@ -576,18 +570,15 @@ dl_apkmirror() {
         return 1
     }
 
-    pr "Buscando variante (arch='$primary_search_arch', fallback='$arch')..."
+    pr "Buscando variante (arch='$primary_search_arch', fallback='$arch', prefer_specific='$prefer_specific')..."
     local variant_output
     local real_arch=""
-    
-    # 🔧 KISS: pasa primary_search_arch como primaria (universal-only si TV)
-    # y $arch como fallback (config arch). apkmirror_search.py ya maneja bien
-    # el caso de "+" → solo universal, fallback → arch específica.
+
     if [ -n "$version_code" ]; then
         pr "  Con whitelist de versionCodes: $version_code"
-        variant_output=$(echo "$release_html" | python3 "$search_py" variant "$primary_search_arch" "$version_code" "$arch" 2>"$log_stderr")
+        variant_output=$(echo "$release_html" | python3 "$search_py" variant "$primary_search_arch" "$version_code" "$arch" "$prefer_specific" 2>"$log_stderr")
     else
-        variant_output=$(echo "$release_html" | python3 "$search_py" variant "$primary_search_arch" "" "$arch" 2>"$log_stderr")
+        variant_output=$(echo "$release_html" | python3 "$search_py" variant "$primary_search_arch" "" "$arch" "$prefer_specific" 2>"$log_stderr")
     fi
     
     if [ -s "$log_stderr" ]; then
@@ -755,7 +746,7 @@ dl_apkmirror() {
 # RESOLUCIÓN INTELIGENTE DE VERSIONES DESDE EL BUNDLE DE PARCHES
 # ==============================================================================
 # ==============================================================================
-# FALLBACK: Obtener la última versión desde APKMirror (útil para parches con version=null)
+# FALLBACK: Obtener la última versión desde APKMirror
 # ==============================================================================
 get_latest_apkmirror_version() {
     local url="${1:-}"
@@ -863,9 +854,7 @@ for patch in patches:
     compat_pkgs   = patch.get('compatiblePackages') or {}
     compatibility = patch.get('compatibility') or []
 
-    # Prioridad 1: compatibility[] (filtra por packageName dentro del generador)
     targets = list(_iter_targets_from_compatibility(compatibility))
-    # Prioridad 2: si compatibility no aportó nada para este paquete, usar compatiblePackages
     if not targets:
         targets = list(_iter_targets_from_compatible_packages(compat_pkgs))
 
@@ -888,7 +877,6 @@ if not stable_versions and not exp_versions:
 if mode == 'experimental':
     pool = exp_versions or stable_versions
 else:
-    # auto / stable / cualquier otro → prefiere estable
     pool = stable_versions or exp_versions
 
 print(max(pool, key=_version_key))

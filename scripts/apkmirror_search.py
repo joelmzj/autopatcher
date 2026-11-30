@@ -47,15 +47,26 @@ def _extract_version(clean: str) -> str:
     # 1. Buscar si hay paréntesis al final (ej. "(8.8.8)")
     m_paren = re.search(r'\(([^)]+)\)\s*$', clean)
     if m_paren:
-        return m_paren.group(1).strip()
-    
-    # 2. Si no hay paréntesis, buscar el primer número con formato de versión
-    m2 = re.search(r'(\d+\.\d+.*)$', clean)
-    if m2:
-        return m2.group(1).strip()
-    
-    # 3. Fallback: última palabra
-    return clean.split()[-1]
+        ver = m_paren.group(1).strip()
+    else:
+        # 2. Si no hay paréntesis, buscar el primer número con formato de versión
+        m2 = re.search(r'(\d+\.\d+.*)$', clean)
+        if m2:
+            ver = m2.group(1).strip()
+        else:
+            # 3. Fallback: última palabra
+            ver = clean.split()[-1]
+
+    # 🔧 FIX: strip channel suffix de APKMirror ("4.1.1278 beta" -> "4.1.1278").
+    # Solo strippea cuando el sufijo va SEPARADO POR ESPACIO (canal APKMirror).
+    # NO afecta a versiones como "2.0.3-rc0" (sufijo pegado con guion, parte
+    # legítima de la versión).
+    ver = re.sub(
+        r'\s+(beta|alpha|dev|secondary|release|rc)\s*$',
+        '', ver, flags=re.IGNORECASE
+    ).strip()
+
+    return ver
 
 
 # ---------------------------------------------------------------------------
@@ -117,17 +128,40 @@ def _arch_pasa(variant_arch: str, target_arch: str) -> bool:
 # Selección de la mejor variante
 # ---------------------------------------------------------------------------
 
-def _elegir_mejor(candidatos: list, use_vc_priority: bool = False):
+def _elegir_mejor(candidatos: list, use_vc_priority: bool = False, prefer_specific: bool = False):
+    """
+    Elige la mejor variante entre las candidatas.
+
+    prefer_specific=False (default):
+        Prioriza universal. Orden: APK-universal > BUNDLE-universal > APK > BUNDLE.
+        Comportamiento histórico del pipeline.
+
+    prefer_specific=True:
+        Prioriza arquitecturas específicas (no-universal). Orden: APK-no-univ
+        > BUNDLE-no-univ > APK-univ > BUNDLE-univ. Universal queda como último
+        recurso. Útil para apps como Deezer, cuyos parches fallan si el APK
+        contiene armeabi-v7a (el universal la incluye).
+    """
     if not candidatos:
         return None
 
-    grupo = [c for c in candidatos if c["tipo"] == "APK"      and _es_universal(c)]
-    if not grupo:
-        grupo = [c for c in candidatos if c["tipo"] == "BUNDLE" and _es_universal(c)]
-    if not grupo:
-        grupo = [c for c in candidatos if c["tipo"] == "APK"]
-    if not grupo:
-        grupo = [c for c in candidatos if c["tipo"] == "BUNDLE"]
+    if prefer_specific:
+        grupo = [c for c in candidatos if c["tipo"] == "APK"      and not _es_universal(c)]
+        if not grupo:
+            grupo = [c for c in candidatos if c["tipo"] == "BUNDLE" and not _es_universal(c)]
+        if not grupo:
+            grupo = [c for c in candidatos if c["tipo"] == "APK"      and _es_universal(c)]
+        if not grupo:
+            grupo = [c for c in candidatos if c["tipo"] == "BUNDLE" and _es_universal(c)]
+    else:
+        grupo = [c for c in candidatos if c["tipo"] == "APK"      and _es_universal(c)]
+        if not grupo:
+            grupo = [c for c in candidatos if c["tipo"] == "BUNDLE" and _es_universal(c)]
+        if not grupo:
+            grupo = [c for c in candidatos if c["tipo"] == "APK"]
+        if not grupo:
+            grupo = [c for c in candidatos if c["tipo"] == "BUNDLE"]
+
     if not grupo:
         return None
 
@@ -168,6 +202,9 @@ def cmd_variant():
 
     fallback_arch = sys.argv[4] if len(sys.argv) > 4 else ""
 
+    # 🔧 prefer_specific: "true"/"false" (default "false" = comportamiento actual)
+    prefer_specific = (sys.argv[5] if len(sys.argv) > 5 else "").strip().lower() == "true"
+
     html = sys.stdin.read()
     if not html:
         print("ERROR: HTML vacío en stdin", file=sys.stderr)
@@ -188,6 +225,9 @@ def cmd_variant():
             f"vc={v['vc']:12} {v['url']}",
             file=sys.stderr,
         )
+
+    if prefer_specific:
+        print("INFO: prefer_specific=true (priorizando variantes no-universal)", file=sys.stderr)
 
     pasan = [v for v in variantes if _arch_pasa(v["arch"], arch)]
 
@@ -212,7 +252,7 @@ def cmd_variant():
         print(f"ERROR: ninguna variante sirve para arch='{arch}' ni fallback='{fallback_arch}'", file=sys.stderr)
         sys.exit(1)
 
-    mejor = _elegir_mejor(pasan, use_vc_priority=bool(priority_vcs))
+    mejor = _elegir_mejor(pasan, use_vc_priority=bool(priority_vcs), prefer_specific=prefer_specific)
     if not mejor:
         print("ERROR: no se pudo elegir variante", file=sys.stderr)
         sys.exit(1)
