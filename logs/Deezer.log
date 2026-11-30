@@ -4,11 +4,11 @@
      Repo:    https://gitlab.com/johninnld/nl-morphe-patches
      Pkg:     deezer.android.app
      Canal:   stable  |  Brand: johninnld  |  Arch: arm64-v8a
-     Inicio:  2026-11-30T05:25:21Z
+     Inicio:  2026-11-30T18:01:03Z
 ═══════════════════════════════════════════════════════════════
 
 === Parcheo: Deezer ===
-Fecha: 2026-11-30T05:25:24Z
+Fecha: 2026-11-30T18:01:06Z
 APK version: 9.0.27.3
 Patches version: v1.108.1
 Patches source: https://gitlab.com/johninnld/nl-morphe-patches
@@ -57,7 +57,7 @@ ERROR: Failed: Remove premium upsell UI
 ERROR: Failed: Remove subscription paywalls
 ERROR: Failed: Search and sort playlists
 INFO: Rebuilding APK...
-INFO: Compiling patched dex files (mode: STRIP_FAST)
+INFO: Compiling patched dex files
 INFO: Changed 0 of 52547 classes to mutable
 INFO: Stripped 0 modified classes from 0 original DEX files
 INFO: Carried the baseline profile over to 6 DEX files
@@ -70,13 +70,13 @@ INFO: Processing aapt macros
 INFO: Generating new resource IDs
 INFO: Writing resource APK
 INFO: Reusing 4643 unchanged archive entries, rebuilding 2 entries, dropping 30 entries, leaving out 2 replaced entries
-INFO: Resource APK scan: 100ms write: 500ms
+INFO: Resource APK scan: 200ms write: 500ms
 INFO: Signing APK
 INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Deezer-v9.0.27.3-johninnld-v1.108.1-arm64-v8a.apk
-INFO: Patching took 3.5 seconds
+INFO: Patching took 4.4 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Deezer  (1m27s)
+  ❌ FALLÓ: Deezer  (1m4s)
      Revisa logs/Deezer.log para detalles
 ═══════════════════════════════════════════════════════════════
 
