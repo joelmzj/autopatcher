@@ -498,7 +498,7 @@ build-mode = "apk"
 version = "auto"
 force-patch = true
 enable-patches = []
-exclude-patches = []
+exclude-patches = ["Material You", "Material icons in the navigation bar"]
 apkmirror-dlurl = "https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/"
 
 [Deezer]
