@@ -80,15 +80,15 @@
   "YouTubeMusic-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.5.0-dev.7",
+    "patches_version": "v2.5.0-dev.8",
     "patches_hash": "",
     "apk_version": "9.30.53",
     "final_pkg_name": "app.morphe.android.apps.youtube.music",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTubeMusic-Morphe-v9.30.53-Morphe-v2.5.0-dev.7-arm64-v8a.apk",
+    "stable_file": "YouTubeMusic-Morphe-v9.30.53-Morphe-v2.5.0-dev.8-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-30T17:58:38Z"
+    "timestamp": "2026-12-02T06:24:38Z"
   },
   "YouTubeMusic-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -340,15 +340,15 @@
   "Linkedin": {
     "patches_source": "amfakh/fakh-patches",
     "channel": "stable",
-    "patches_version": "v2.22.0",
-    "patches_hash": "088b211253b8d5ce4294d754ff28dfbb7d7955a6c04bf16ad74f493afdfccb9d",
-    "apk_version": "4.1.1278",
+    "patches_version": "v2.23.0",
+    "patches_hash": "cd2765bddb0cf6524a8a92d7c490654eae415be6cacf8ae32c109d163bcd7370",
+    "apk_version": "4.1.1280",
     "final_pkg_name": "com.linkedin.android",
     "brand": "amfakh",
     "arch": "arm64-v8a",
-    "stable_file": "Linkedin-v4.1.1278-amfakh-v2.22.0-arm64-v8a.apk",
+    "stable_file": "Linkedin-v4.1.1280-amfakh-v2.23.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-01T21:05:13Z"
+    "timestamp": "2026-12-02T06:26:18Z"
   },
   "Deezer": {
     "patches_source": "https://gitlab.com/johninnld/nl-morphe-patches",
