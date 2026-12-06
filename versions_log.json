@@ -67,28 +67,28 @@
   "TikTok": {
     "patches_source": "SysAdminDoc/hushfeed",
     "channel": "stable",
-    "patches_version": "v0.86.0",
+    "patches_version": "v0.87.0",
     "patches_hash": "",
-    "apk_version": "48.0.4",
+    "apk_version": "48.1.3",
     "final_pkg_name": "com.zhiliaoapp.musically",
     "brand": "HushFeed",
     "arch": "arm64-v8a",
-    "stable_file": "TikTok-v48.0.4-HushFeed-v0.86.0-arm64-v8a.apk",
+    "stable_file": "TikTok-v48.1.3-HushFeed-v0.87.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-30T05:24:07Z"
+    "timestamp": "2026-12-06T11:17:11Z"
   },
   "YouTubeMusic-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.6.0-dev.1",
+    "patches_version": "v2.6.0-dev.2",
     "patches_hash": "",
     "apk_version": "9.35.54",
     "final_pkg_name": "app.morphe.android.apps.youtube.music",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTubeMusic-Morphe-v9.35.54-Morphe-v2.6.0-dev.1-arm64-v8a.apk",
+    "stable_file": "YouTubeMusic-Morphe-v9.35.54-Morphe-v2.6.0-dev.2-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-05T13:09:08Z"
+    "timestamp": "2026-12-06T11:19:36Z"
   },
   "YouTubeMusic-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -106,15 +106,15 @@
   "YouTube-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.6.0-dev.1",
+    "patches_version": "v2.6.0-dev.2",
     "patches_hash": "",
     "apk_version": "21.35.448",
     "final_pkg_name": "app.morphe.android.youtube",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTube-Morphe-v21.35.448-Morphe-v2.6.0-dev.1-arm64-v8a.apk",
+    "stable_file": "YouTube-Morphe-v21.35.448-Morphe-v2.6.0-dev.2-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-05T13:11:52Z"
+    "timestamp": "2026-12-06T11:22:29Z"
   },
   "YouTube-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -132,15 +132,15 @@
   "YouTube-Tablet-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.6.0-dev.1",
+    "patches_version": "v2.6.0-dev.2",
     "patches_hash": "",
     "apk_version": "20.26.46",
     "final_pkg_name": "app.morphe.android.youtube",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.6.0-dev.1-arm64-v8a.apk",
+    "stable_file": "YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.6.0-dev.2-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-05T13:14:05Z"
+    "timestamp": "2026-12-06T11:24:48Z"
   },
   "YouTube-Tablet-anddea": {
     "patches_source": "anddea/revanced-patches",
