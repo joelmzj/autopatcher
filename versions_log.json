@@ -2,41 +2,41 @@
   "Instagram": {
     "patches_source": "SysAdminDoc/HushGram",
     "channel": "stable",
-    "patches_version": "v0.0.23",
+    "patches_version": "v0.0.24",
     "patches_hash": "",
     "apk_version": "457.0.0.55.73",
     "final_pkg_name": "com.instagram.android",
     "brand": "HushGram",
     "arch": "arm64-v8a",
-    "stable_file": "Instagram-v457.0.0.55.73-HushGram-v0.0.23-arm64-v8a.apk",
+    "stable_file": "Instagram-v457.0.0.55.73-HushGram-v0.0.24-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-30T17:56:22Z"
+    "timestamp": "2026-12-06T19:47:49Z"
   },
   "Telegram": {
     "patches_source": "SysAdminDoc/HushTelegram",
     "channel": "stable",
-    "patches_version": "v0.0.27",
+    "patches_version": "v0.0.28",
     "patches_hash": "",
-    "apk_version": "13.3.1",
+    "apk_version": "13.4.4",
     "final_pkg_name": "org.telegram.messenger.web",
     "brand": "HushTelegram",
     "arch": "arm64-v8a",
-    "stable_file": "Telegram-v13.3.1-HushTelegram-v0.0.27-arm64-v8a.apk",
+    "stable_file": "Telegram-v13.4.4-HushTelegram-v0.0.28-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-25T15:16:11Z"
+    "timestamp": "2026-12-06T19:50:33Z"
   },
   "Pinterest": {
     "patches_source": "SysAdminDoc/HushPinterest",
     "channel": "stable",
-    "patches_version": "v0.0.15",
+    "patches_version": "v0.0.16",
     "patches_hash": "",
-    "apk_version": "14.45.0",
+    "apk_version": "14.46.0",
     "final_pkg_name": "com.pinterest",
     "brand": "HushPinterest",
     "arch": "arm64-v8a",
-    "stable_file": "Pinterest-v14.45.0-HushPinterest-v0.0.15-arm64-v8a.apk",
+    "stable_file": "Pinterest-v14.46.0-HushPinterest-v0.0.16-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-26T06:07:04Z"
+    "timestamp": "2026-12-06T19:53:03Z"
   },
   "Messenger": {
     "patches_source": "SysAdminDoc/HushMessenger",
@@ -54,15 +54,15 @@
   "Facebook": {
     "patches_source": "SysAdminDoc/Hushfacebook",
     "channel": "stable",
-    "patches_version": "v0.26.0",
+    "patches_version": "v0.27.0",
     "patches_hash": "",
-    "apk_version": "588.0.0.42.55",
+    "apk_version": "589.0.0.103.55",
     "final_pkg_name": "com.facebook.katana",
     "brand": "HushFacebook",
     "arch": "arm64-v8a",
-    "stable_file": "Facebook-v588.0.0.42.55-HushFacebook-v0.26.0-arm64-v8a.apk",
+    "stable_file": "Facebook-v589.0.0.103.55-HushFacebook-v0.27.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-30T05:23:22Z"
+    "timestamp": "2026-12-06T19:56:22Z"
   },
   "TikTok": {
     "patches_source": "SysAdminDoc/hushfeed",
@@ -340,15 +340,15 @@
   "Linkedin": {
     "patches_source": "amfakh/fakh-patches",
     "channel": "stable",
-    "patches_version": "v2.25.0",
-    "patches_hash": "45b896290116d1ff9e14d7cfe11717ff6d595b92541a64b40f2db534895d567b",
-    "apk_version": "4.1.1280",
+    "patches_version": "v2.26.0",
+    "patches_hash": "e42ac3617cd9a8f42c3888bbdfeb234e1cc597dac5789eedeaadb77b1320d0c0",
+    "apk_version": "4.1.1281",
     "final_pkg_name": "com.linkedin.android",
     "brand": "amfakh",
     "arch": "arm64-v8a",
-    "stable_file": "Linkedin-v4.1.1280-amfakh-v2.25.0-arm64-v8a.apk",
+    "stable_file": "Linkedin-v4.1.1281-amfakh-v2.26.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-04T15:50:53Z"
+    "timestamp": "2026-12-06T19:59:57Z"
   },
   "Deezer": {
     "patches_source": "https://gitlab.com/johninnld/nl-morphe-patches",
