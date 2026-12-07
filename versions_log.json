@@ -362,5 +362,18 @@
     "stable_file": "Deezer-v9.0.27.3-johninnld-v1.108.1-arm64-v8a.apk",
     "stable_zip": null,
     "timestamp": "2026-11-30T23:09:09Z"
+  },
+  "Quackify": {
+    "patches_source": "tomi38/quackify-morphe-patches",
+    "channel": "stable",
+    "patches_version": "v1.1.0",
+    "patches_hash": "0febcf0d5dcc629cc4219f42e56e5117dbd93683b12c32681acafafbe334ad3b",
+    "apk_version": "0.13.26.11.29-b92-4155414",
+    "final_pkg_name": "com.quackify.app",
+    "brand": "Quackify",
+    "arch": "arm64-v8a",
+    "stable_file": "Quackify-v0.13.26.11.29-b92-4155414-Quackify-v1.1.0-arm64-v8a.apk",
+    "stable_zip": null,
+    "timestamp": "2026-12-07T18:26:33Z"
   }
 }
