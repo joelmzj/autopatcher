@@ -243,6 +243,7 @@ dl_from_release_page() {
     local url="$1"
     local output="$2"
     local arch="${3:-arm64-v8a}"
+        local asset_pattern="${4:-}"
 
     mkdir -p "$(dirname "$output")"
 
@@ -296,25 +297,27 @@ dl_from_release_page() {
     local asset_url
     case "$host" in
         github)
-            asset_url=$(echo "$release_json" | jq -r --arg re "$arch_regex" '
+            asset_url=$(echo "$release_json" | jq -r --arg re "$arch_regex" --arg pat "$asset_pattern" '
                 [.assets[]? | select(.name | endswith(".apk"))
-                 | {url: .browser_download_url, prio: (
-                     if (.name | ascii_downcase | test($re)) then 0
-                     elif (.name | ascii_downcase | contains("universal")) then 1
-                     else 2 end
-                 )}]
+                | select(if $pat != "" then (.name | contains($pat)) else true end)
+                | {url: .browser_download_url, prio: (
+                    if (.name | ascii_downcase | test($re)) then 0
+                    elif (.name | ascii_downcase | contains("universal")) then 1
+                    else 2 end
+                )}]
                 | sort_by(.prio)
                 | .[0].url // empty
             ')
             ;;
         gitlab)
-            asset_url=$(echo "$release_json" | jq -r --arg re "$arch_regex" '
+            asset_url=$(echo "$release_json" | jq -r --arg re "$arch_regex" --arg pat "$asset_pattern" '
                 [.assets.links[]? | select(.name | endswith(".apk"))
-                 | {url: .direct_asset_url, prio: (
-                     if (.name | ascii_downcase | test($re)) then 0
-                     elif (.name | ascii_downcase | contains("universal")) then 1
-                     else 2 end
-                 )}]
+                | select(if $pat != "" then (.name | contains($pat)) else true end)
+                | {url: .direct_asset_url, prio: (
+                    if (.name | ascii_downcase | test($re)) then 0
+                    elif (.name | ascii_downcase | contains("universal")) then 1
+                    else 2 end
+                )}]
                 | sort_by(.prio)
                 | .[0].url // empty
             ')
