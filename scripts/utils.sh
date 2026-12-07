@@ -781,6 +781,42 @@ get_latest_apkmirror_version() {
     echo "$latest_ver"
 }
 
+# ==============================================================================
+# FALLBACK: Obtener versión del tag del último release (GitHub/GitLab)
+# ------------------------------------------------------------------------------
+# Usado cuando el JSON de parches no trae versión (version: null) y no hay
+# apkmirror-dlurl, pero sí dlurl (ej. Quackify desde GitHub Releases).
+# Devuelve el tag sin la 'v' inicial: "v0.13.26.11.29" → "0.13.26.11.29"
+# ==============================================================================
+get_latest_release_version() {
+    local url="${1:-}"
+    if [ -z "$url" ]; then return 1; fi
+
+    local host path
+    if [[ "$url" =~ ^https://github\.com/([^/]+)/([^/]+)/releases/?$ ]]; then
+        host="github"
+        path="${BASH_REMATCH[1]}/${BASH_REMATCH[2]}"
+    elif [[ "$url" =~ ^https://gitlab\.com/(.+?)/-/releases/?$ ]]; then
+        host="gitlab"
+        path="${BASH_REMATCH[1]}"
+    else
+        return 1
+    fi
+
+    local list_url resp release_json
+    list_url=$(source_release_list_url "$host" "$path") || return 1
+    resp=$(source_release_req "$host" "$list_url" -) || return 1
+    release_json=$(source_release_pick_from_list "$host" stable <<<"$resp")
+
+    local tag
+    tag=$(echo "$release_json" | jq -r '.tag_name // empty')
+    if [ -z "$tag" ] || [ "$tag" = "null" ]; then
+        return 1
+    fi
+
+    echo "${tag#v}"
+}
+
 resolve_target_version_from_bundle() {
     local json_source="$1"
     local pkg_name="$2"
