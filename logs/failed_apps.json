@@ -1,7 +1,7 @@
 {
-  "Quackify-Spotify": {
-    "first_failed_at": "2026-12-07T17:13:45Z",
-    "last_attempt_at": "2026-12-07T17:13:45Z",
+  "Quackify": {
+    "first_failed_at": "2026-12-07T18:00:00Z",
+    "last_attempt_at": "2026-12-07T18:00:00Z",
     "attempts": 1
   }
 }
