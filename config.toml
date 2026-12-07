@@ -517,3 +517,18 @@ force-patch = true
 enable-patches = []
 exclude-patches = []
 apkmirror-dlurl = "https://www.apkmirror.com/apk/deezer-music-player/deezer-music-podcast-player/"
+
+[Quackify]
+enabled = true
+pkg-name = "com.quackify.app"
+app-name = "Quackify"
+patches-source = "tomi38/quackify-morphe-patches"
+brand = "Quackify"
+arch = "arm64-v8a"
+channel = "stable"
+build-mode = "apk"
+version = "auto"
+force-patch = true
+enable-patches = []
+exclude-patches = []
+dlurl = "https://github.com/23fpsz/Quackify/releases"
