@@ -80,15 +80,15 @@
   "YouTubeMusic-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.6.0-dev.6",
+    "patches_version": "v2.6.0-dev.7",
     "patches_hash": "",
     "apk_version": "9.35.54",
     "final_pkg_name": "app.morphe.android.apps.youtube.music",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTubeMusic-Morphe-v9.35.54-Morphe-v2.6.0-dev.6-arm64-v8a.apk",
+    "stable_file": "YouTubeMusic-Morphe-v9.35.54-Morphe-v2.6.0-dev.7-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-08T22:55:14Z"
+    "timestamp": "2026-12-09T22:59:16Z"
   },
   "YouTubeMusic-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -106,15 +106,15 @@
   "YouTube-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.6.0-dev.6",
+    "patches_version": "v2.6.0-dev.7",
     "patches_hash": "",
     "apk_version": "21.35.448",
     "final_pkg_name": "app.morphe.android.youtube",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTube-Morphe-v21.35.448-Morphe-v2.6.0-dev.6-arm64-v8a.apk",
+    "stable_file": "YouTube-Morphe-v21.35.448-Morphe-v2.6.0-dev.7-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-08T22:58:26Z"
+    "timestamp": "2026-12-09T22:59:54Z"
   },
   "YouTube-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -132,15 +132,15 @@
   "YouTube-Tablet-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.6.0-dev.6",
+    "patches_version": "v2.6.0-dev.7",
     "patches_hash": "",
     "apk_version": "20.26.46",
     "final_pkg_name": "app.morphe.android.youtube",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.6.0-dev.6-arm64-v8a.apk",
+    "stable_file": "YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.6.0-dev.7-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-08T23:00:41Z"
+    "timestamp": "2026-12-09T23:00:25Z"
   },
   "YouTube-Tablet-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -340,15 +340,15 @@
   "Linkedin": {
     "patches_source": "amfakh/fakh-patches",
     "channel": "stable",
-    "patches_version": "v2.26.0",
-    "patches_hash": "e42ac3617cd9a8f42c3888bbdfeb234e1cc597dac5789eedeaadb77b1320d0c0",
-    "apk_version": "4.1.1281",
+    "patches_version": "v2.28.0",
+    "patches_hash": "d23b887b1dbb2080d14e45dfd009f10d2064aac9fbedc179215ba8a0c1053cad",
+    "apk_version": "4.1.1282.1",
     "final_pkg_name": "com.linkedin.android",
     "brand": "amfakh",
     "arch": "arm64-v8a",
-    "stable_file": "Linkedin-v4.1.1281-amfakh-v2.26.0-arm64-v8a.apk",
+    "stable_file": "Linkedin-v4.1.1282.1-amfakh-v2.28.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-06T19:59:57Z"
+    "timestamp": "2026-12-09T23:02:17Z"
   },
   "Deezer": {
     "patches_source": "https://gitlab.com/johninnld/nl-morphe-patches",
