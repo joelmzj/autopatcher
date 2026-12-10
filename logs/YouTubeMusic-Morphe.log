@@ -4,13 +4,13 @@
      Repo:    MorpheApp/morphe-patches
      Pkg:     com.google.android.apps.youtube.music
      Canal:   dev  |  Brand: Morphe  |  Arch: arm64-v8a
-     Inicio:  2026-12-09T22:58:46Z
+     Inicio:  2026-12-10T11:03:33Z
 ═══════════════════════════════════════════════════════════════
 
 === Parcheo: YouTubeMusic-Morphe ===
-Fecha: 2026-12-09T22:58:53Z
+Fecha: 2026-12-10T11:03:42Z
 APK version: 9.35.54
-Patches version: v2.6.0-dev.7
+Patches version: v2.6.0-dev.9
 Patches source: MorpheApp/morphe-patches
 Channel: dev
 Brand: Morphe
@@ -33,10 +33,10 @@ DL URL: —
 
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/MorpheApp/morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v2.6.0-dev.7 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.6.0-dev.7/patches-2.6.0-dev.7.mpp
-INFO: Latest dev via patches-bundle.json: v2.6.0-dev.7
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.6.0-dev.7__patches-2.6.0-dev.7.mpp (22422112 bytes)
-INFO: Resolved patches (v2.6.0-dev.7) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.6.0-dev.7__patches-2.6.0-dev.7.mpp
+INFO: GitHub: bundle (dev) → v2.6.0-dev.9 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.6.0-dev.9/patches-2.6.0-dev.9.mpp
+INFO: Latest dev via patches-bundle.json: v2.6.0-dev.9
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.6.0-dev.9__patches-2.6.0-dev.9.mpp (22557936 bytes)
+INFO: Resolved patches (v2.6.0-dev.9) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.6.0-dev.9__patches-2.6.0-dev.9.mpp
 INFO: Initializing patcher...
 INFO: Loading patches from 1 bundle(s)...
 INFO: Filtering patches for com.google.android.apps.youtube.music v9.35.54...
@@ -57,6 +57,7 @@ INFO: Applied: Android Auto
 INFO: Applied: Android Auto third-party apps
 INFO: Applied: Animated artwork
 INFO: Applied: App refresh rate
+INFO: Applied: Casting
 INFO: Applied: Change header
 INFO: Applied: Change miniplayer color
 INFO: Applied: Change start page
@@ -114,7 +115,6 @@ INFO: Applied: Settings menu filter
 INFO: Applied: Skip silence
 INFO: Applied: Smart downloads
 INFO: Applied: Smart loudness control
-INFO: Applied: Sonos Cast
 INFO: Applied: SoundProof
 INFO: Applied: SponsorBlock
 INFO: Applied: Spoof app version
@@ -124,12 +124,12 @@ INFO: Applied: Video effects
 INFO: Applied: Third-party lyrics
 INFO: Rebuilding APK...
 INFO: Compiling patched dex files
-INFO: Copied 9076 unchanged extension classes to 4 DEX files
-INFO: Changed 479 of 46373 classes to mutable
-INFO: Writing 479 new classes to new DEX files
-INFO: Processing 479 classes (single threaded mode)
-INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1796857144009/patcher/patched/newDex
-INFO: Stripped 431 modified classes from 4 original DEX files
+INFO: Copied 9277 unchanged extension classes to 4 DEX files
+INFO: Changed 477 of 46573 classes to mutable
+INFO: Writing 477 new classes to new DEX files
+INFO: Processing 477 classes (single threaded mode)
+INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1796900633141/patcher/patched/newDex
+INFO: Stripped 430 modified classes from 4 original DEX files
 INFO: Carried the baseline profile over to 4 DEX files
 INFO: Compiling modified resources
 INFO: Stripping libs (keeping architectures arm64-v8a)
@@ -140,22 +140,22 @@ INFO: Post-processing package name change
 INFO: Processing aapt macros
 INFO: Generating new resource IDs
 INFO: Writing resource APK
-INFO: Encoded 2554 of 2554 values in 83 files, 153 resource files and 271 configurations of patches for com.google.android.apps.youtube.music
+INFO: Encoded 2544 of 2544 values in 83 files, 153 resource files and 271 configurations of patches for com.google.android.apps.youtube.music
 INFO: Reusing 5070 unchanged archive entries, rebuilding 155 entries, dropping 0 entries, leaving out 6 replaced entries
-INFO: Resource APK scan: 400ms write: 700ms
+INFO: Resource APK scan: 400ms write: 600ms
 INFO: Signing APK
-INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/YouTubeMusic-Morphe-v9.35.54-Morphe-v2.6.0-dev.7-arm64-v8a.apk
-INFO: Patching took 11.2 seconds
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/YouTubeMusic-Morphe-v9.35.54-Morphe-v2.6.0-dev.9-arm64-v8a.apk
+INFO: Patching took 10.8 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ✅ ÉXITO: YouTubeMusic-Morphe  (30s)
-     APK:      YouTubeMusic-Morphe-v9.35.54-Morphe-v2.6.0-dev.7-arm64-v8a.apk
+  ✅ ÉXITO: YouTubeMusic-Morphe  (32s)
+     APK:      YouTubeMusic-Morphe-v9.35.54-Morphe-v2.6.0-dev.9-arm64-v8a.apk
      APK ver:  9.35.54
-     Parches:  v2.6.0-dev.7
+     Parches:  v2.6.0-dev.9
      Hash:     ...
 ═══════════════════════════════════════════════════════════════
 
 
 --- Fin del parcheo ---
-APK final: build/YouTubeMusic-Morphe-v9.35.54-Morphe-v2.6.0-dev.7-arm64-v8a.apk
-Fecha de fin: 2026-12-09T22:59:16Z
+APK final: build/YouTubeMusic-Morphe-v9.35.54-Morphe-v2.6.0-dev.9-arm64-v8a.apk
+Fecha de fin: 2026-12-10T11:04:05Z
