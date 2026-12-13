@@ -15,15 +15,15 @@
   "Telegram": {
     "patches_source": "SysAdminDoc/HushTelegram",
     "channel": "stable",
-    "patches_version": "v0.0.28",
+    "patches_version": "v0.0.29",
     "patches_hash": "",
-    "apk_version": "13.4.4",
+    "apk_version": "13.4.6",
     "final_pkg_name": "org.telegram.messenger.web",
     "brand": "HushTelegram",
     "arch": "arm64-v8a",
-    "stable_file": "Telegram-v13.4.4-HushTelegram-v0.0.28-arm64-v8a.apk",
+    "stable_file": "Telegram-v13.4.6-HushTelegram-v0.0.29-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-06T19:50:33Z"
+    "timestamp": "2026-12-13T05:01:28Z"
   },
   "Pinterest": {
     "patches_source": "SysAdminDoc/HushPinterest",
@@ -67,15 +67,15 @@
   "TikTok": {
     "patches_source": "SysAdminDoc/hushfeed",
     "channel": "stable",
-    "patches_version": "v0.87.0",
+    "patches_version": "v0.88.0",
     "patches_hash": "",
-    "apk_version": "48.1.3",
+    "apk_version": "48.2.1",
     "final_pkg_name": "com.zhiliaoapp.musically",
     "brand": "HushFeed",
     "arch": "arm64-v8a",
-    "stable_file": "TikTok-v48.1.3-HushFeed-v0.87.0-arm64-v8a.apk",
+    "stable_file": "TikTok-v48.2.1-HushFeed-v0.88.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-06T11:17:11Z"
+    "timestamp": "2026-12-13T05:02:13Z"
   },
   "YouTubeMusic-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
@@ -314,15 +314,15 @@
   "Pluto-TV": {
     "patches_source": "semicoloncolonel/tv-morphe-patches",
     "channel": "dev",
-    "patches_version": "v1.3.0-dev.19",
-    "patches_hash": "0d3a9994d85b259d988d590287298c7a883d39d3bd3f4bc7cb9c311e6abad673",
+    "patches_version": "v1.3.0-dev.20",
+    "patches_hash": "1587c4fc6cff51ff623c64b4906239cc6b4254c6bb2c78693a3a25fc6bc9799b",
     "apk_version": "17.4.0",
     "final_pkg_name": "tv.pluto.android",
     "brand": "semicoloncolonel",
     "arch": "armeabi-v7a",
-    "stable_file": "Pluto-TV-v17.4.0-semicoloncolonel-v1.3.0-dev.19-armeabi-v7a.apk",
+    "stable_file": "Pluto-TV-v17.4.0-semicoloncolonel-v1.3.0-dev.20-armeabi-v7a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-12T12:07:26Z"
+    "timestamp": "2026-12-13T05:03:33Z"
   },
   "Tubi-Phone": {
     "patches_source": "semicoloncolonel/mobile-morphe-patches",

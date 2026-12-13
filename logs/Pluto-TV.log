@@ -4,13 +4,13 @@
      Repo:    semicoloncolonel/tv-morphe-patches
      Pkg:     tv.pluto.android
      Canal:   dev  |  Brand: semicoloncolonel  |  Arch: armeabi-v7a
-     Inicio:  2026-12-12T12:07:05Z
+     Inicio:  2026-12-13T05:03:16Z
 ═══════════════════════════════════════════════════════════════
 
 === Parcheo: Pluto-TV ===
-Fecha: 2026-12-12T12:07:09Z
+Fecha: 2026-12-13T05:03:19Z
 APK version: 17.4.0
-Patches version: v1.3.0-dev.19
+Patches version: v1.3.0-dev.20
 Patches source: semicoloncolonel/tv-morphe-patches
 Channel: dev
 Brand: semicoloncolonel
@@ -20,27 +20,27 @@ Build mode: apk
 Force patch: true
 Inclusive patches: true
 Single-app bundle: false
-Patches hash: 0d3a9994d85b259d988d590287298c7a883d39d3bd3f4bc7cb9c311e6abad673
+Patches hash: 1587c4fc6cff51ff623c64b4906239cc6b4254c6bb2c78693a3a25fc6bc9799b
 DL URL: —
 
 
---- Argumentos de parches (3) ---
+--- Argumentos de parches (2) ---
   -e=Block analytics & tracking
   -e=Disable auto-updates
-  -e=Hide device identifiers
 
 --- Salida de Morphe CLI (APK principal) ---
 
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/semicoloncolonel/tv-morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.3.0-dev.19 @ https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.3.0-dev.19/patches-1.3.0-dev.19.mpp
-INFO: Latest dev via patches-bundle.json: v1.3.0-dev.19
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.19__patches-1.3.0-dev.19.mpp (1362783 bytes)
-INFO: Resolved patches (v1.3.0-dev.19) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.19__patches-1.3.0-dev.19.mpp
+INFO: GitHub: bundle (dev) → v1.3.0-dev.20 @ https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.3.0-dev.20/patches-1.3.0-dev.20.mpp
+INFO: Latest dev via patches-bundle.json: v1.3.0-dev.20
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.20__patches-1.3.0-dev.20.mpp (1358783 bytes)
+INFO: Resolved patches (v1.3.0-dev.20) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.20__patches-1.3.0-dev.20.mpp
 INFO: Initializing patcher...
 INFO: Loading patches from 1 bundle(s)...
 INFO: Filtering patches for tv.pluto.android v17.4.0...
-INFO: Applying 7 patches...
+INFO: Skipping disabled: Hide device identifiers (default)
+INFO: Applying 6 patches...
 INFO: Deleting existing temporary files directory
 INFO: Decoding the manifest
 INFO: Decoding resources on request, 1389 files can be decoded
@@ -48,7 +48,6 @@ INFO: Executing patches
 INFO: Building instruction indexes for 26064 classes...
 INFO: Applied: Block analytics & tracking
 INFO: Applied: Disable auto-updates
-INFO: Applied: Hide device identifiers
 INFO: Applied: Hide rating prompt
 INFO: Applied: Mask live ad breaks
 INFO: Applied: Skip ads
@@ -56,11 +55,11 @@ INFO: Applied: Skip launch video
 INFO: Rebuilding APK...
 INFO: Compiling patched dex files
 INFO: Copied 59 unchanged extension classes to 1 DEX files
-INFO: Changed 55 of 26123 classes to mutable
-INFO: Writing 55 new classes to new DEX files
-INFO: Processing 55 classes (single threaded mode)
-INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797077241285/patcher/patched/newDex
-INFO: Stripped 55 modified and 0 removed classes from 3 original DEX files
+INFO: Changed 46 of 26123 classes to mutable
+INFO: Writing 46 new classes to new DEX files
+INFO: Processing 46 classes (single threaded mode)
+INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797138209699/patcher/patched/newDex
+INFO: Stripped 46 modified and 0 removed classes from 3 original DEX files
 INFO: Carried the baseline profile over to 4 DEX files
 INFO: Compiling modified resources
 INFO: Stripping libs (keeping architectures armeabi-v7a)
@@ -71,20 +70,20 @@ INFO: Processing aapt macros
 INFO: Generating new resource IDs
 INFO: Writing resource APK
 INFO: Reusing 1234 unchanged archive entries, rebuilding 2 entries, dropping 4 entries, leaving out 5 replaced entries
-INFO: Resource APK scan: 100ms write: 300ms
+INFO: Resource APK scan: 100ms write: 200ms
 INFO: Signing APK
-INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Pluto-TV-v17.4.0-semicoloncolonel-v1.3.0-dev.19-armeabi-v7a.apk
-INFO: Patching took 4.6 seconds
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Pluto-TV-v17.4.0-semicoloncolonel-v1.3.0-dev.20-armeabi-v7a.apk
+INFO: Patching took 3.3 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ✅ ÉXITO: Pluto-TV  (21s)
-     APK:      Pluto-TV-v17.4.0-semicoloncolonel-v1.3.0-dev.19-armeabi-v7a.apk
+  ✅ ÉXITO: Pluto-TV  (17s)
+     APK:      Pluto-TV-v17.4.0-semicoloncolonel-v1.3.0-dev.20-armeabi-v7a.apk
      APK ver:  17.4.0
-     Parches:  v1.3.0-dev.19
-     Hash:     0d3a9994d85b259d988d590287298c7a...
+     Parches:  v1.3.0-dev.20
+     Hash:     1587c4fc6cff51ff623c64b4906239cc...
 ═══════════════════════════════════════════════════════════════
 
 
 --- Fin del parcheo ---
-APK final: build/Pluto-TV-v17.4.0-semicoloncolonel-v1.3.0-dev.19-armeabi-v7a.apk
-Fecha de fin: 2026-12-12T12:07:26Z
+APK final: build/Pluto-TV-v17.4.0-semicoloncolonel-v1.3.0-dev.20-armeabi-v7a.apk
+Fecha de fin: 2026-12-13T05:03:33Z
