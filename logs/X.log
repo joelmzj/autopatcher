@@ -1,9 +1,562 @@
 
 ═══════════════════════════════════════════════════════════════
   🚀 PROCESANDO: X
-     Repo:    crimera/piko-newx
+     Repo:    crimera/piko
      Pkg:     com.twitter.android
      Canal:   stable  |  Brand: piko-newx  |  Arch: arm64-v8a
-     Inicio:  2026-12-14T08:54:37Z
+     Inicio:  2026-12-14T15:48:09Z
+═══════════════════════════════════════════════════════════════
+
+=== Parcheo: X ===
+Fecha: 2026-12-14T15:48:13Z
+APK version: 12.48.1-prod.01
+Patches version: v3.12.0
+Patches source: crimera/piko
+Channel: stable
+Brand: piko-newx
+Arch: arm64-v8a
+TV version: false
+Build mode: apk
+Force patch: true
+Inclusive patches: true
+Single-app bundle: true
+Patches hash: 
+DL URL: —
+
+
+--- Argumentos de parches (8) ---
+  -d=NewX: Clone
+  -d=NewX: Restore Twitter branding
+  -e=NewX: Browse tweet object
+  -e=NewX: Server error logging
+  -e=NewX: Hide post dividers
+  -e=Bring back twitter
+  -e=Dynamic color
+  -e=Export all activities
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/crimera/piko/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v3.12.0 @ https://github.com/crimera/piko/releases/download/v3.12.0/patches-3.12.0.mpp
+INFO: Latest stable via patches-bundle.json: v3.12.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/crimera-piko/v3.12.0__patches-3.12.0.mpp (12686631 bytes)
+INFO: Resolved patches (v3.12.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/crimera-piko/v3.12.0__patches-3.12.0.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.twitter.android v12.48.1-prod.01...
+INFO: Skipping disabled: NewX: Restore Twitter branding
+INFO: Skipping disabled: NewX: Clone
+INFO: Applying 128 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+ERROR: Failed: Add ability to copy media link
+ERROR: Failed: Block redirecting to X Lite
+ERROR: Failed: Block update screen
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 6305 files can be decoded
+ERROR: Failed: Bring back twitter
+ERROR: Failed: Change app icon
+ERROR: Failed: Clear tracking params
+ERROR: Failed: Control video auto scroll
+ERROR: Failed: Custom download folder
+ERROR: Failed: Custom emoji font
+ERROR: Failed: Custom font
+ERROR: Failed: Custom share menu
+ERROR: Failed: Custom sharing domain
+ERROR: Failed: Customise post font size
+ERROR: Failed: Customize Inline action Bar items
+ERROR: Failed: Customize Navigation Bar items
+ERROR: Failed: Customize default reply sorting
+ERROR: Failed: Customize explore tabs
+ERROR: Failed: Customize notification tabs
+ERROR: Failed: Customize profile tabs
+ERROR: Failed: Customize search suggestions
+ERROR: Failed: Customize search tab items
+ERROR: Failed: Customize side bar items
+ERROR: Failed: Customize timeline top bar
+ERROR: Failed: Delete from database
+INFO: Building instruction indexes for 153874 classes...
+ERROR: Failed: Disable auto timeline scroll on launch
+ERROR: Failed: Disable chirp font
+ERROR: Failed: Download patch
+ERROR: Failed: Dynamic color
+ERROR: Failed: Enable PiP mode automatically
+ERROR: Failed: Enable Undo Posts
+ERROR: Failed: Enable debug menu for posts
+ERROR: Failed: Enable force HD videos
+INFO: Applied: Export all activities
+ERROR: Failed: Fix 20 photos support
+ERROR: Failed: Force enable translate
+ERROR: Failed: Handle custom twitter links
+ERROR: Failed: Hide Banner
+ERROR: Failed: Hide Community Notes
+ERROR: Failed: Hide FAB
+ERROR: Failed: Hide FAB Menu Buttons
+ERROR: Failed: Hide Live Threads
+ERROR: Failed: Hide Recommended Users
+ERROR: Failed: Hide badges from navigation bar icons
+ERROR: Failed: Hide bookmark icon in timeline
+ERROR: Failed: Hide community badges
+ERROR: Failed: Hide followed by context
+ERROR: Failed: Hide hidden replies
+ERROR: Failed: Hide immersive player
+ERROR: Failed: Hide nudge button
+ERROR: Failed: Hide post metrics
+ERROR: Failed: Hide promote button
+ERROR: Failed: Hide recommendation items
+ERROR: Failed: Hook feature flag
+ERROR: Failed: Import/Export login token
+ERROR: Failed: Legacy share links
+ERROR: Failed: Log server response
+ERROR: Failed: More information on profile
+ERROR: Failed: Native downloader
+ERROR: Failed: Native reader mode
+ERROR: Failed: Native translator
+INFO: Applied: NewX: Browse tweet object
+INFO: Applied: NewX: Client-side bookmark folders
+INFO: Applied: NewX: Crash logs
+INFO: Applied: NewX: Custom font
+INFO: Applied: NewX: Custom sharing domain
+INFO: Applied: NewX: Customize drawer items
+INFO: Applied: NewX: Customize inline actions
+INFO: Applied: NewX: Customize media menu items
+INFO: Applied: NewX: Customize navigation bar
+INFO: Applied: NewX: Customize post menu items
+INFO: Applied: NewX: Customize profile tabs
+INFO: Applied: NewX: Customize timeline tabs
+INFO: Applied: NewX: Disable automatic timeline refresh
+INFO: Applied: NewX: Disable blur effects
+INFO: Applied: NewX: Disable video player scrolling
+INFO: Applied: NewX: Enable quality-of-life feature flags
+INFO: Applied: NewX: Feature switch overrides
+INFO: Applied: NewX: Filter For You by topic
+INFO: Applied: NewX: Filter posts by keyword
+INFO: Applied: NewX: Gallery profile Photos tab
+INFO: Applied: NewX: Hide AI-generated posts
+INFO: Applied: NewX: Hide Discover more
+INFO: Applied: NewX: Hide Spaces bar
+INFO: Applied: NewX: Hide Videos for you
+INFO: Applied: NewX: Hide compose button
+INFO: Applied: NewX: Hide new posts pill
+INFO: Applied: NewX: Hide post author actions
+INFO: Applied: NewX: Hide post dividers
+INFO: Applied: NewX: Hide post reply bar
+INFO: Applied: NewX: Hide posts by verified account type
+INFO: Applied: NewX: Hide premium upsell
+INFO: Applied: NewX: Hide timeline tabs bar
+INFO: Applied: NewX: Hide who to follow
+INFO: Applied: NewX: Inline download button
+INFO: Applied: NewX: Open canonical URLs
+INFO: Applied: NewX: Permanent share links
+INFO: Applied: NewX: Redirect downloads to chosen folder
+INFO: Applied: NewX: Remove ads
+INFO: Applied: NewX: Remove share tracking parameters
+INFO: Applied: NewX: Restore pinned home tab
+INFO: Applied: NewX: Restore timeline position
+INFO: Applied: NewX: Server error logging
+INFO: Applied: NewX: Set default media tab
+INFO: Applied: NewX: Set default profile post sorting
+INFO: Applied: NewX: Set default reply sorting
+INFO: Applied: NewX: Show poll results
+INFO: Applied: NewX: Show sensitive media
+INFO: Applied: NewX: Theme
+INFO: Applied: NewX: Translator
+INFO: Applied: NewX: Unlock color customization
+INFO: Applied: NewX: Unlock downloads
+ERROR: Failed: No shortened URL
+ERROR: Failed: Pause search suggestions
+ERROR: Failed: Remove Ads
+ERROR: Failed: Remove premium upsell
+ERROR: Failed: Remove search suggestions
+ERROR: Failed: Remove view count
+ERROR: Failed: Restore legacy follower lists
+ERROR: Failed: Round off numbers
+ERROR: Failed: Selectable Text
+ERROR: Failed: Share Tweet as Image
+ERROR: Failed: Show changelogs
+ERROR: Failed: Show poll results
+ERROR: Failed: Show post source label
+ERROR: Failed: Show sensitive media
+ERROR: Failed: Spoof client version
+ERROR: Failed: Support external downloader
+INFO: Applied: Disable Play Store updates
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 4929 unchanged extension classes to 4 DEX files
+INFO: Changed 1690 of 158823 classes to mutable
+INFO: Writing 1690 new classes to new DEX files
+INFO: Processing 1690 classes in parallel (4 threads)
+INFO: Wrote 4 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797263350320/patcher/patched/newDex
+INFO: Stripped 1670 modified and 0 removed classes from 15 original DEX files
+INFO: Carried the baseline profile over to 17 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 0 lib files
+INFO: Decoded 40 of 6305 files on request
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+WARN: Encoding the changed resources into the resource table failed, rebuilding the table: com.reandroid.arsc.coder.xml.XmlEncodeException: at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797263350320/patcher/apk/resources/package_1/res/values-night-v31/colors.xml [line = 25]
+Resource not found for: '@color/material_dynamic_primary30', frameworks size=1 [android-37]: <color name="twitter_blue_opacity_30">@color/material_dynamic_primary30</color>
+INFO: Unescaping strings
+INFO: Patching took 18.9 seconds
+ERROR: Patching aborted: Rebuilding APK failed: at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797263350320/patcher/apk/resources/package_1/res/values-night-v31/colors.xml [line = 25]
+Resource not found for: '@color/material_dynamic_primary30', frameworks size=1 [android-37]: <color name="twitter_blue_opacity_30">@color/material_dynamic_primary30</color>
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Add ability to copy media link" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: 
+
+#####################################
+
+Do not select the old X patches for NewX.
+
+Only version 12.19.1-release.0 is compatible with "Old patches". Version 12.48.1-prod.01 is a NewX.
+
+Please deselect all "Old patches". Select only "NewX:" patches.
+
+Morphe Manager remembers the selection of old patches. Reset to default from "Selections" (🔖) > "Recommended patches".
+
+#####################################
+
+	at app.crimera.patches.twitter.misc.settings.CheckCompatibilityPatchKt.checkCompatibilityPatch$lambda$0$0(CheckCompatibilityPatch.kt:21)
+	at app.morphe.patcher.patch.ContextFreeBlock.invoke(Patch.kt:1006)
+	at app.morphe.patcher.patch.ContextFreeBlock.invoke(Patch.kt:1005)
+	at app.morphe.patcher.patch.Patch.execute(Patch.kt:160)
+	at app.morphe.patcher.patch.Patch.execute$morphe_patcher(Patch.kt:151)
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Block redirecting to X Lite" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Block update screen" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797263350320/patcher/apk/resources/package_1/res/layout/ocf_twitter_logo.xml (No such file or directory)
+Caused by: java.io.FileNotFoundException: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797263350320/patcher/apk/resources/package_1/res/layout/ocf_twitter_logo.xml (No such file or directory)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:213)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:152)
+	at app.morphe.patcher.util.Document.<init>(Document.kt:26)
+	at app.morphe.patcher.patch.ResourcePatchContext.document(ResourcePatchContext.kt:92)
+	at app.morphe.patcher.patch.PatchFunctionsKt.document(PatchFunctions.kt:388)
+	at app.crimera.patches.twitter.misc.bringbacktwitter.BringBackTwitterPatchKt.bringBackTwitterPatch$lambda$0$0(BringBackTwitterPatch.kt:104)
+	at app.morphe.patcher.patch.ContextFreeBlock.invoke(Patch.kt:1006)
+	at app.morphe.patcher.patch.ContextFreeBlock.invoke(Patch.kt:1005)
+	at app.morphe.patcher.patch.Patch.execute(Patch.kt:160)
+	at app.morphe.patcher.patch.Patch.execute$morphe_patcher(Patch.kt:151)
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Change app icon" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Clear tracking params" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Control video auto scroll" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Custom download folder" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Custom emoji font" depends on "CustomiseFontHook.customFontHook", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "CustomiseFontHook.customFontHook" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Custom font" depends on "CustomiseFontHook.customFontHook", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "CustomiseFontHook.customFontHook" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Custom share menu" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Custom sharing domain" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Customise post font size" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Customize Inline action Bar items" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Customize Navigation Bar items" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Customize default reply sorting" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Customize explore tabs" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Customize notification tabs" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Customize profile tabs" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Customize search suggestions" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Customize search tab items" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Customize side bar items" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Customize timeline top bar" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Delete from database" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Disable auto timeline scroll on launch" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Disable chirp font" depends on "Hook feature flag", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "Hook feature flag" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Download patch" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: Style PaletteDim not found
+	at app.crimera.patches.twitter.misc.dynamiccolor.DynamicColorPatchKt.overrideStyle(DynamicColorPatch.kt:234)
+	at app.crimera.patches.twitter.misc.dynamiccolor.DynamicColorPatchKt.dynamicColorPatch$lambda$0$0(DynamicColorPatch.kt:168)
+	at app.morphe.patcher.patch.ContextFreeBlock.invoke(Patch.kt:1006)
+	at app.morphe.patcher.patch.ContextFreeBlock.invoke(Patch.kt:1005)
+	at app.morphe.patcher.patch.Patch.execute(Patch.kt:160)
+	at app.morphe.patcher.patch.Patch.execute$morphe_patcher(Patch.kt:151)
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Enable PiP mode automatically" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Enable Undo Posts" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Enable debug menu for posts" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Enable force HD videos" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Fix 20 photos support" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Force enable translate" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Handle custom twitter links" depends on "HandleCustomDeepLinksPatch.handleCustomDeepLinksPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: Failed to match the fingerprint: app.crimera.patches.twitter.link.customDeeplinks.UrlInterpreterActivityCreateFingerprint@108c3b90
+	at app.morphe.patcher.Fingerprint.patchException(Fingerprint.kt:2369)
+	at app.morphe.patcher.Fingerprint.match(Fingerprint.kt:2412)
+	at app.morphe.patcher.Fingerprint.getMethod(Fingerprint.kt:2628)
+	at app.crimera.patches.twitter.link.customDeeplinks.HandleCustomDeepLinksPatchKt.handleCustomDeepLinksPatch$lambda$0$0(HandleCustomDeepLinksPatch.kt:20)
+	at app.morphe.patcher.patch.ContextFreeBlock.invoke(Patch.kt:1006)
+	at app.morphe.patcher.patch.ContextFreeBlock.invoke(Patch.kt:1005)
+	at app.morphe.patcher.patch.Patch.execute(Patch.kt:160)
+	at app.morphe.patcher.patch.Patch.execute$morphe_patcher(Patch.kt:151)
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide Banner" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide Community Notes" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide FAB" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide FAB Menu Buttons" depends on "Hook feature flag", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "Hook feature flag" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide Live Threads" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide Recommended Users" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide badges from navigation bar icons" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide bookmark icon in timeline" depends on "Hook feature flag", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "Hook feature flag" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide community badges" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide followed by context" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide hidden replies" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide immersive player" depends on "Hook feature flag", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "Hook feature flag" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide nudge button" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide post metrics" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide promote button" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hide recommendation items" depends on "TimelineEntryHookPatch.timelineEntryHookPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: Failed to match the fingerprint: app.crimera.patches.twitter.ads.timelineEntryHook.TimelineEntryHookFingerprint@7f6df96d
+	at app.morphe.patcher.Fingerprint.patchException(Fingerprint.kt:2369)
+	at app.morphe.patcher.Fingerprint.match(Fingerprint.kt:2412)
+	at app.morphe.patcher.Fingerprint.getMethod(Fingerprint.kt:2628)
+	at app.crimera.patches.twitter.ads.timelineEntryHook.TimelineEntryHookPatchKt.timelineEntryHookPatch$lambda$0$0(TimelineEntryHookPatch.kt:33)
+	at app.morphe.patcher.patch.ContextFreeBlock.invoke(Patch.kt:1006)
+	at app.morphe.patcher.patch.ContextFreeBlock.invoke(Patch.kt:1005)
+	at app.morphe.patcher.patch.Patch.execute(Patch.kt:160)
+	at app.morphe.patcher.patch.Patch.execute$morphe_patcher(Patch.kt:151)
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Hook feature flag" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Import/Export login token" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Legacy share links" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Log server response" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "More information on profile" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Native downloader" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Native reader mode" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Native translator" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "No shortened URL" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Pause search suggestions" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Remove Ads" depends on "TimelineEntryHookPatch.timelineEntryHookPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'TimelineEntryHookPatch.timelineEntryHookPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Remove premium upsell" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Remove search suggestions" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Remove view count" depends on "Hook feature flag", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "Hook feature flag" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Restore legacy follower lists" depends on "Hook feature flag", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "Hook feature flag" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Round off numbers" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Selectable Text" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Share Tweet as Image" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Show changelogs" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Show poll results" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Show post source label" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Show sensitive media" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Spoof client version" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+ERROR: app.morphe.patcher.patch.PatchException: The patch "Support external downloader" depends on "SettingsPatch.settingsPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch "SettingsPatch.settingsPatch" depends on "CheckCompatibilityPatch.checkCompatibilityPatch", which raised an exception
+Caused by: app.morphe.patcher.patch.PatchException: The patch 'CheckCompatibilityPatch.checkCompatibilityPatch' failed previously
+
+
+═══════════════════════════════════════════════════════════════
+  ❌ FALLÓ: X  (1m20s)
+     Revisa logs/X.log para detalles
 ═══════════════════════════════════════════════════════════════
 

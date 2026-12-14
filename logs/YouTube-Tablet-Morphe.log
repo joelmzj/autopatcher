@@ -4,13 +4,13 @@
      Repo:    MorpheApp/morphe-patches
      Pkg:     com.google.android.youtube
      Canal:   dev  |  Brand: Morphe  |  Arch: arm64-v8a
-     Inicio:  2026-12-14T08:53:59Z
+     Inicio:  2026-12-14T15:47:38Z
 ═══════════════════════════════════════════════════════════════
 
 === Parcheo: YouTube-Tablet-Morphe ===
-Fecha: 2026-12-14T08:54:03Z
+Fecha: 2026-12-14T15:47:41Z
 APK version: 20.26.46
-Patches version: v2.6.0-dev.15
+Patches version: v2.6.1-dev.1
 Patches source: MorpheApp/morphe-patches
 Channel: dev
 Brand: Morphe
@@ -33,10 +33,10 @@ DL URL: —
 
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/MorpheApp/morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v2.6.0-dev.15 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.6.0-dev.15/patches-2.6.0-dev.15.mpp
-INFO: Latest dev via patches-bundle.json: v2.6.0-dev.15
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.6.0-dev.15__patches-2.6.0-dev.15.mpp (22522966 bytes)
-INFO: Resolved patches (v2.6.0-dev.15) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.6.0-dev.15__patches-2.6.0-dev.15.mpp
+INFO: GitHub: bundle (dev) → v2.6.1-dev.1 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.6.1-dev.1/patches-2.6.1-dev.1.mpp
+INFO: Latest dev via patches-bundle.json: v2.6.1-dev.1
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.6.1-dev.1__patches-2.6.1-dev.1.mpp (22606531 bytes)
+INFO: Resolved patches (v2.6.1-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.6.1-dev.1__patches-2.6.1-dev.1.mpp
 INFO: Initializing patcher...
 INFO: Loading patches from 1 bundle(s)...
 INFO: Filtering patches for com.google.android.youtube v20.26.46...
@@ -204,12 +204,12 @@ INFO: Applied: Enable debugging
 INFO: Applied: Android Auto parked app mode
 INFO: Rebuilding APK...
 INFO: Compiling patched dex files
-INFO: Copied 11946 unchanged extension classes to 4 DEX files
-INFO: Changed 1206 of 58715 classes to mutable
-INFO: Writing 1206 new classes to new DEX files
-INFO: Processing 1206 classes in parallel (4 threads)
-INFO: Wrote 4 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797238451115/patcher/patched/newDex
-INFO: Stripped 1045 modified and 0 removed classes from 6 original DEX files
+INFO: Copied 12015 unchanged extension classes to 4 DEX files
+INFO: Changed 1213 of 58784 classes to mutable
+INFO: Writing 1213 new classes to new DEX files
+INFO: Processing 1213 classes in parallel (4 threads)
+INFO: Wrote 4 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797263267521/patcher/patched/newDex
+INFO: Stripped 1052 modified and 0 removed classes from 6 original DEX files
 INFO: Carried the baseline profile over to 10 DEX files
 INFO: Compiling modified resources
 INFO: Stripping libs (keeping architectures arm64-v8a)
@@ -220,22 +220,22 @@ INFO: Post-processing package name change
 INFO: Processing aapt macros
 INFO: Generating new resource IDs
 INFO: Writing resource APK
-INFO: Encoded 4014 of 4014 values in 89 files, 1222 resource files and 541 configurations of patches for com.google.android.youtube
+INFO: Encoded 4017 of 4017 values in 89 files, 1222 resource files and 541 configurations of patches for com.google.android.youtube
 INFO: Reusing 12960 unchanged archive entries, rebuilding 1224 entries, dropping 81 entries, leaving out 8 replaced entries
-INFO: Resource APK scan: 700ms write: 1.5s
+INFO: Resource APK scan: 500ms write: 1.4s
 INFO: Signing APK
-INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.6.0-dev.15-arm64-v8a.apk
-INFO: Patching took 13.8 seconds
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.6.1-dev.1-arm64-v8a.apk
+INFO: Patching took 12.0 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ✅ ÉXITO: YouTube-Tablet-Morphe  (28s)
-     APK:      YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.6.0-dev.15-arm64-v8a.apk
+  ✅ ÉXITO: YouTube-Tablet-Morphe  (23s)
+     APK:      YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.6.1-dev.1-arm64-v8a.apk
      APK ver:  20.26.46
-     Parches:  v2.6.0-dev.15
+     Parches:  v2.6.1-dev.1
      Hash:     ...
 ═══════════════════════════════════════════════════════════════
 
 
 --- Fin del parcheo ---
-APK final: build/YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.6.0-dev.15-arm64-v8a.apk
-Fecha de fin: 2026-12-14T08:54:27Z
+APK final: build/YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.6.1-dev.1-arm64-v8a.apk
+Fecha de fin: 2026-12-14T15:48:01Z

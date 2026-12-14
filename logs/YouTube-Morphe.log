@@ -4,13 +4,13 @@
      Repo:    MorpheApp/morphe-patches
      Pkg:     com.google.android.youtube
      Canal:   dev  |  Brand: Morphe  |  Arch: arm64-v8a
-     Inicio:  2026-12-14T08:53:24Z
+     Inicio:  2026-12-14T15:47:06Z
 ═══════════════════════════════════════════════════════════════
 
 === Parcheo: YouTube-Morphe ===
-Fecha: 2026-12-14T08:53:28Z
+Fecha: 2026-12-14T15:47:10Z
 APK version: 21.35.448
-Patches version: v2.6.0-dev.15
+Patches version: v2.6.1-dev.1
 Patches source: MorpheApp/morphe-patches
 Channel: dev
 Brand: Morphe
@@ -32,10 +32,10 @@ DL URL: —
 
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/MorpheApp/morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v2.6.0-dev.15 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.6.0-dev.15/patches-2.6.0-dev.15.mpp
-INFO: Latest dev via patches-bundle.json: v2.6.0-dev.15
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.6.0-dev.15__patches-2.6.0-dev.15.mpp (22522966 bytes)
-INFO: Resolved patches (v2.6.0-dev.15) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.6.0-dev.15__patches-2.6.0-dev.15.mpp
+INFO: GitHub: bundle (dev) → v2.6.1-dev.1 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.6.1-dev.1/patches-2.6.1-dev.1.mpp
+INFO: Latest dev via patches-bundle.json: v2.6.1-dev.1
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.6.1-dev.1__patches-2.6.1-dev.1.mpp (22606531 bytes)
+INFO: Resolved patches (v2.6.1-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.6.1-dev.1__patches-2.6.1-dev.1.mpp
 INFO: Initializing patcher...
 INFO: Loading patches from 1 bundle(s)...
 INFO: Filtering patches for com.google.android.youtube v21.35.448...
@@ -194,12 +194,12 @@ INFO: Applied: Enable debugging
 INFO: Applied: Android Auto parked app mode
 INFO: Rebuilding APK...
 INFO: Compiling patched dex files
-INFO: Copied 11935 unchanged extension classes to 4 DEX files
-INFO: Changed 1535 of 66884 classes to mutable
-INFO: Writing 1535 new classes to new DEX files
-INFO: Processing 1535 classes in parallel (4 threads)
-INFO: Wrote 4 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797238418202/patcher/patched/newDex
-INFO: Stripped 1363 modified and 0 removed classes from 7 original DEX files
+INFO: Copied 12004 unchanged extension classes to 4 DEX files
+INFO: Changed 1547 of 66953 classes to mutable
+INFO: Writing 1547 new classes to new DEX files
+INFO: Processing 1547 classes in parallel (4 threads)
+INFO: Wrote 4 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797263241505/patcher/patched/newDex
+INFO: Stripped 1375 modified and 0 removed classes from 7 original DEX files
 INFO: Carried the baseline profile over to 12 DEX files
 INFO: Compiling modified resources
 INFO: Stripping libs (keeping architectures arm64-v8a)
@@ -210,22 +210,22 @@ INFO: Post-processing package name change
 INFO: Processing aapt macros
 INFO: Generating new resource IDs
 INFO: Writing resource APK
-INFO: Encoded 4029 of 4029 values in 87 files, 1309 resource files and 541 configurations of patches for com.google.android.youtube
+INFO: Encoded 4032 of 4032 values in 87 files, 1309 resource files and 541 configurations of patches for com.google.android.youtube
 INFO: Reusing 16670 unchanged archive entries, rebuilding 1311 entries, dropping 111 entries, leaving out 9 replaced entries
-INFO: Resource APK scan: 700ms write: 2.4s
+INFO: Resource APK scan: 500ms write: 2.1s
 INFO: Signing APK
-INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/YouTube-Morphe-v21.35.448-Morphe-v2.6.0-dev.15-arm64-v8a.apk
-INFO: Patching took 17.6 seconds
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/YouTube-Morphe-v21.35.448-Morphe-v2.6.1-dev.1-arm64-v8a.apk
+INFO: Patching took 14.1 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ✅ ÉXITO: YouTube-Morphe  (34s)
-     APK:      YouTube-Morphe-v21.35.448-Morphe-v2.6.0-dev.15-arm64-v8a.apk
+  ✅ ÉXITO: YouTube-Morphe  (31s)
+     APK:      YouTube-Morphe-v21.35.448-Morphe-v2.6.1-dev.1-arm64-v8a.apk
      APK ver:  21.35.448
-     Parches:  v2.6.0-dev.15
+     Parches:  v2.6.1-dev.1
      Hash:     ...
 ═══════════════════════════════════════════════════════════════
 
 
 --- Fin del parcheo ---
-APK final: build/YouTube-Morphe-v21.35.448-Morphe-v2.6.0-dev.15-arm64-v8a.apk
-Fecha de fin: 2026-12-14T08:53:58Z
+APK final: build/YouTube-Morphe-v21.35.448-Morphe-v2.6.1-dev.1-arm64-v8a.apk
+Fecha de fin: 2026-12-14T15:47:37Z
