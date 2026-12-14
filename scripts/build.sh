@@ -337,6 +337,7 @@ for table_name in $(toml_get_table_names); do
 		app_args[patches_list_in_release]=$(toml_get "$t" "patches-list-in-release") || app_args[patches_list_in_release]="false"
 		app_args[single_app_bundle]=$(toml_get "$t" "single-app-bundle") || app_args[single_app_bundle]="false"
 		app_args[dlurl]=$(toml_get "$t" "dlurl") || app_args[dlurl]=""
+		app_args[asset_pattern]=$(toml_get "$t" "asset-pattern") || app_args[asset_pattern]=""
 		app_args[apkmirror_prefer_specific]=$(toml_get "$t" "apkmirror-prefer-specific") || app_args[apkmirror_prefer_specific]="false"
 
 		patch_repo=$(toml_get "$t" "patches-source") || abort "Falta la clave 'patches-source' en la sección '$table_name' del config.toml"
@@ -475,7 +476,7 @@ for table_name in $(toml_get_table_names); do
 				target_apk_ver="$resolved_ver"
 				pr "Versión resuelta exitosamente desde patches-list.json: $target_apk_ver"
 			else
-				# Fallback: si el JSON no tiene versión (ej. version=null), buscar la última en APKMirror
+				# Fallback 1: si hay apkmirror-dlurl, buscar en APKMirror
 				if [ -n "${app_args[apkmirror_dlurl]:-}" ]; then
 					pr "No hay versión fija en el JSON. Consultando la versión más reciente en APKMirror..."
 					resolved_ver=$(get_latest_apkmirror_version "${app_args[apkmirror_dlurl]}")
@@ -485,8 +486,18 @@ for table_name in $(toml_get_table_names); do
 					else
 						abort "No se pudo resolver la versión desde APKMirror para $table_name."
 					fi
+				# 🔧 Fallback 2: si hay dlurl (GitHub/GitLab Releases), extraer versión del tag
+				elif [ -n "${app_args[dlurl]:-}" ]; then
+					pr "No hay versión en el JSON. Extrayendo versión del último release..."
+					resolved_ver=$(get_latest_release_version "${app_args[dlurl]}")
+					if [ -n "$resolved_ver" ]; then
+						target_apk_ver="$resolved_ver"
+						pr "Versión resuelta desde release: $target_apk_ver"
+					else
+						abort "No se pudo resolver la versión desde el release para $table_name."
+					fi
 				else
-					abort "No se pudo resolver la versión para $table_name (JSON sin versión y sin apkmirror-dlurl)."
+					abort "No se pudo resolver la versión para $table_name (JSON sin versión y sin fallback de descarga)."
 				fi
 			fi
 		fi
@@ -605,7 +616,7 @@ for table_name in $(toml_get_table_names); do
 
 			if [ -n "${app_args[dlurl]:-}" ]; then
 				pr "Descargando APK desde dlurl: ${app_args[dlurl]}"
-				if ! dl_from_release_page "${app_args[dlurl]}" "$raw_apk" "${app_args[arch]}"; then
+				if ! dl_from_release_page "${app_args[dlurl]}" "$raw_apk" "${app_args[arch]}" "${app_args[asset_pattern]}"; then
 					wpr "Falló la descarga desde ${app_args[dlurl]}"
 					exit 1
 				fi
@@ -613,7 +624,6 @@ for table_name in $(toml_get_table_names); do
 				downloaded_via_fallback=true
 			elif [ -n "${app_args[apkmirror_dlurl]:-}" ]; then
 				pr "Descargando versión $target_apk_ver para $table_name desde APKMirror..."
-
 				# 🔧 KISS: pasar `tv_version` como pista. dl_apkmirror decide:
 				#   - tv_version=true  → busca universal primero, fallback a $arch
 				#   - tv_version=false → busca $arch directamente (universal siempre matchea)

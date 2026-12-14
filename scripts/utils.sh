@@ -243,6 +243,7 @@ dl_from_release_page() {
     local url="$1"
     local output="$2"
     local arch="${3:-arm64-v8a}"
+        local asset_pattern="${4:-}"
 
     mkdir -p "$(dirname "$output")"
 
@@ -296,25 +297,27 @@ dl_from_release_page() {
     local asset_url
     case "$host" in
         github)
-            asset_url=$(echo "$release_json" | jq -r --arg re "$arch_regex" '
+            asset_url=$(echo "$release_json" | jq -r --arg re "$arch_regex" --arg pat "$asset_pattern" '
                 [.assets[]? | select(.name | endswith(".apk"))
-                 | {url: .browser_download_url, prio: (
-                     if (.name | ascii_downcase | test($re)) then 0
-                     elif (.name | ascii_downcase | contains("universal")) then 1
-                     else 2 end
-                 )}]
+                | select(if $pat != "" then (.name | contains($pat)) else true end)
+                | {url: .browser_download_url, prio: (
+                    if (.name | ascii_downcase | test($re)) then 0
+                    elif (.name | ascii_downcase | contains("universal")) then 1
+                    else 2 end
+                )}]
                 | sort_by(.prio)
                 | .[0].url // empty
             ')
             ;;
         gitlab)
-            asset_url=$(echo "$release_json" | jq -r --arg re "$arch_regex" '
+            asset_url=$(echo "$release_json" | jq -r --arg re "$arch_regex" --arg pat "$asset_pattern" '
                 [.assets.links[]? | select(.name | endswith(".apk"))
-                 | {url: .direct_asset_url, prio: (
-                     if (.name | ascii_downcase | test($re)) then 0
-                     elif (.name | ascii_downcase | contains("universal")) then 1
-                     else 2 end
-                 )}]
+                | select(if $pat != "" then (.name | contains($pat)) else true end)
+                | {url: .direct_asset_url, prio: (
+                    if (.name | ascii_downcase | test($re)) then 0
+                    elif (.name | ascii_downcase | contains("universal")) then 1
+                    else 2 end
+                )}]
                 | sort_by(.prio)
                 | .[0].url // empty
             ')
@@ -776,6 +779,42 @@ get_latest_apkmirror_version() {
     latest_ver=$(echo "$uploads_html" | python3 "$search_py" list true 2>/dev/null | head -n 1 | cut -f 1)
 
     echo "$latest_ver"
+}
+
+# ==============================================================================
+# FALLBACK: Obtener versión del tag del último release (GitHub/GitLab)
+# ------------------------------------------------------------------------------
+# Usado cuando el JSON de parches no trae versión (version: null) y no hay
+# apkmirror-dlurl, pero sí dlurl (ej. Quackify desde GitHub Releases).
+# Devuelve el tag sin la 'v' inicial: "v0.13.26.11.29" → "0.13.26.11.29"
+# ==============================================================================
+get_latest_release_version() {
+    local url="${1:-}"
+    if [ -z "$url" ]; then return 1; fi
+
+    local host path
+    if [[ "$url" =~ ^https://github\.com/([^/]+)/([^/]+)/releases/?$ ]]; then
+        host="github"
+        path="${BASH_REMATCH[1]}/${BASH_REMATCH[2]}"
+    elif [[ "$url" =~ ^https://gitlab\.com/(.+?)/-/releases/?$ ]]; then
+        host="gitlab"
+        path="${BASH_REMATCH[1]}"
+    else
+        return 1
+    fi
+
+    local list_url resp release_json
+    list_url=$(source_release_list_url "$host" "$path") || return 1
+    resp=$(source_release_req "$host" "$list_url" -) || return 1
+    release_json=$(source_release_pick_from_list "$host" stable <<<"$resp")
+
+    local tag
+    tag=$(echo "$release_json" | jq -r '.tag_name // empty')
+    if [ -z "$tag" ] || [ "$tag" = "null" ]; then
+        return 1
+    fi
+
+    echo "${tag#v}"
 }
 
 resolve_target_version_from_bundle() {

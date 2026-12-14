@@ -2,41 +2,41 @@
   "Instagram": {
     "patches_source": "SysAdminDoc/HushGram",
     "channel": "stable",
-    "patches_version": "v0.0.23",
+    "patches_version": "v0.0.24",
     "patches_hash": "",
     "apk_version": "457.0.0.55.73",
     "final_pkg_name": "com.instagram.android",
     "brand": "HushGram",
     "arch": "arm64-v8a",
-    "stable_file": "Instagram-v457.0.0.55.73-HushGram-v0.0.23-arm64-v8a.apk",
+    "stable_file": "Instagram-v457.0.0.55.73-HushGram-v0.0.24-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-30T17:56:22Z"
+    "timestamp": "2026-12-06T19:47:49Z"
   },
   "Telegram": {
     "patches_source": "SysAdminDoc/HushTelegram",
     "channel": "stable",
-    "patches_version": "v0.0.27",
+    "patches_version": "v0.0.29",
     "patches_hash": "",
-    "apk_version": "13.3.1",
+    "apk_version": "13.4.6",
     "final_pkg_name": "org.telegram.messenger.web",
     "brand": "HushTelegram",
     "arch": "arm64-v8a",
-    "stable_file": "Telegram-v13.3.1-HushTelegram-v0.0.27-arm64-v8a.apk",
+    "stable_file": "Telegram-v13.4.6-HushTelegram-v0.0.29-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-25T15:16:11Z"
+    "timestamp": "2026-12-13T05:01:28Z"
   },
   "Pinterest": {
     "patches_source": "SysAdminDoc/HushPinterest",
     "channel": "stable",
-    "patches_version": "v0.0.15",
+    "patches_version": "v0.0.17",
     "patches_hash": "",
-    "apk_version": "14.45.0",
+    "apk_version": "14.47.0",
     "final_pkg_name": "com.pinterest",
     "brand": "HushPinterest",
     "arch": "arm64-v8a",
-    "stable_file": "Pinterest-v14.45.0-HushPinterest-v0.0.15-arm64-v8a.apk",
+    "stable_file": "Pinterest-v14.47.0-HushPinterest-v0.0.17-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-26T06:07:04Z"
+    "timestamp": "2026-12-13T19:47:39Z"
   },
   "Messenger": {
     "patches_source": "SysAdminDoc/HushMessenger",
@@ -54,41 +54,41 @@
   "Facebook": {
     "patches_source": "SysAdminDoc/Hushfacebook",
     "channel": "stable",
-    "patches_version": "v0.26.0",
+    "patches_version": "v0.28.0",
     "patches_hash": "",
-    "apk_version": "588.0.0.42.55",
+    "apk_version": "589.0.0.103.55",
     "final_pkg_name": "com.facebook.katana",
     "brand": "HushFacebook",
     "arch": "arm64-v8a",
-    "stable_file": "Facebook-v588.0.0.42.55-HushFacebook-v0.26.0-arm64-v8a.apk",
+    "stable_file": "Facebook-v589.0.0.103.55-HushFacebook-v0.28.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-30T05:23:22Z"
+    "timestamp": "2026-12-13T19:50:58Z"
   },
   "TikTok": {
     "patches_source": "SysAdminDoc/hushfeed",
     "channel": "stable",
-    "patches_version": "v0.86.0",
+    "patches_version": "v0.88.0",
     "patches_hash": "",
-    "apk_version": "48.0.4",
+    "apk_version": "48.2.1",
     "final_pkg_name": "com.zhiliaoapp.musically",
     "brand": "HushFeed",
     "arch": "arm64-v8a",
-    "stable_file": "TikTok-v48.0.4-HushFeed-v0.86.0-arm64-v8a.apk",
+    "stable_file": "TikTok-v48.2.1-HushFeed-v0.88.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-30T05:24:07Z"
+    "timestamp": "2026-12-13T05:02:13Z"
   },
   "YouTubeMusic-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.5.0-dev.7",
+    "patches_version": "v2.6.0-dev.15",
     "patches_hash": "",
-    "apk_version": "9.30.53",
+    "apk_version": "9.35.54",
     "final_pkg_name": "app.morphe.android.apps.youtube.music",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTubeMusic-Morphe-v9.30.53-Morphe-v2.5.0-dev.7-arm64-v8a.apk",
+    "stable_file": "YouTubeMusic-Morphe-v9.35.54-Morphe-v2.6.0-dev.15-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-30T17:58:38Z"
+    "timestamp": "2026-12-14T08:53:23Z"
   },
   "YouTubeMusic-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -106,15 +106,15 @@
   "YouTube-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.5.0-dev.7",
+    "patches_version": "v2.6.0-dev.15",
     "patches_hash": "",
-    "apk_version": "21.30.216",
+    "apk_version": "21.35.448",
     "final_pkg_name": "app.morphe.android.youtube",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTube-Morphe-v21.30.216-Morphe-v2.5.0-dev.7-arm64-v8a.apk",
+    "stable_file": "YouTube-Morphe-v21.35.448-Morphe-v2.6.0-dev.15-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-30T17:59:10Z"
+    "timestamp": "2026-12-14T08:53:58Z"
   },
   "YouTube-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -132,15 +132,15 @@
   "YouTube-Tablet-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.5.0-dev.7",
+    "patches_version": "v2.6.0-dev.15",
     "patches_hash": "",
     "apk_version": "20.26.46",
     "final_pkg_name": "app.morphe.android.youtube",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.5.0-dev.7-arm64-v8a.apk",
+    "stable_file": "YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.6.0-dev.15-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-30T17:59:37Z"
+    "timestamp": "2026-12-14T08:54:27Z"
   },
   "YouTube-Tablet-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -314,27 +314,66 @@
   "Pluto-TV": {
     "patches_source": "semicoloncolonel/tv-morphe-patches",
     "channel": "dev",
-    "patches_version": "v1.3.0-dev.1",
-    "patches_hash": "8e15218abbb2bb115da56c51ad752a1e701ff9591f334185f077d74f3d52de68",
+    "patches_version": "v1.3.0-dev.22",
+    "patches_hash": "33920984ab8d83e5e961b7fbd1e6285ff855033d39016b77ee07c9fd7117f0d8",
     "apk_version": "17.4.0",
     "final_pkg_name": "tv.pluto.android",
     "brand": "semicoloncolonel",
     "arch": "armeabi-v7a",
-    "stable_file": "Pluto-TV-v17.4.0-semicoloncolonel-v1.3.0-dev.1-armeabi-v7a.apk",
+    "stable_file": "Pluto-TV-v17.4.0-semicoloncolonel-v1.3.0-dev.22-armeabi-v7a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-28T02:29:02Z"
+    "timestamp": "2026-12-14T08:56:00Z"
   },
   "Tubi-Phone": {
     "patches_source": "semicoloncolonel/mobile-morphe-patches",
     "channel": "dev",
-    "patches_version": "v1.2.0-dev.46",
+    "patches_version": "v1.3.0-dev.21",
     "patches_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "apk_version": "10.46.1",
+    "apk_version": "10.48.0",
     "final_pkg_name": "com.tubitv",
     "brand": "semicoloncolonel",
     "arch": "arm64-v8a",
-    "stable_file": "Tubi-Phone-v10.46.1-semicoloncolonel-v1.2.0-dev.46-arm64-v8a.apk",
+    "stable_file": "Tubi-Phone-v10.48.0-semicoloncolonel-v1.3.0-dev.21-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-27T21:59:33Z"
+    "timestamp": "2026-12-01T21:04:42Z"
+  },
+  "Linkedin": {
+    "patches_source": "amfakh/fakh-patches",
+    "channel": "stable",
+    "patches_version": "v2.30.0",
+    "patches_hash": "83a76419daed8bc72348e02360f01864f382144bfe8e8812ce33a12e60235595",
+    "apk_version": "4.1.1283",
+    "final_pkg_name": "com.linkedin.android",
+    "brand": "amfakh",
+    "arch": "arm64-v8a",
+    "stable_file": "Linkedin-v4.1.1283-amfakh-v2.30.0-arm64-v8a.apk",
+    "stable_zip": null,
+    "timestamp": "2026-12-13T19:54:12Z"
+  },
+  "Deezer": {
+    "patches_source": "https://gitlab.com/johninnld/nl-morphe-patches",
+    "channel": "stable",
+    "patches_version": "v1.108.1",
+    "patches_hash": "6bc60d09795d99f6eaf5307cc10b1251cc52aa5f4203f132571fe0a82dbc209e",
+    "apk_version": "9.0.27.3",
+    "final_pkg_name": "deezer.android.app",
+    "brand": "johninnld",
+    "arch": "arm64-v8a",
+    "stable_file": "Deezer-v9.0.27.3-johninnld-v1.108.1-arm64-v8a.apk",
+    "stable_zip": null,
+    "timestamp": "2026-11-30T23:09:09Z"
+  },
+  "Quackify": {
+    "patches_source": "tomi38/quackify-morphe-patches",
+    "channel": "stable",
+    "patches_version": "v1.1.0",
+    "patches_hash": "0febcf0d5dcc629cc4219f42e56e5117dbd93683b12c32681acafafbe334ad3b",
+    "apk_version": "0.13.26.11.29-b92-4155414",
+    "final_pkg_name": "com.quackify.app",
+    "brand": "Quackify",
+    "arch": "arm64-v8a",
+    "stable_file": "Quackify-v0.13.26.11.29-b92-4155414-Quackify-v1.1.0-arm64-v8a.apk",
+    "stable_zip": null,
+    "timestamp": "2026-12-07T18:26:33Z"
   }
 }
