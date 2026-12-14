@@ -84,19 +84,87 @@ jobs:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 120
-    services:
-      cf_solver:
-        # 🔧 FIX A1: pin del digest (antes `:latest` → regresiones silenciosas)
-        # NOTA: la imagen ya trae su propio healthcheck interno. No añadir
-        # uno personalizado con `curl` porque la imagen NO lo tiene instalado.
-        image: ghcr.io/sarperavci/cloudflarebypassforscraping@sha256:9897d17b9fe5471f0f04c8d11c4ec4b147ff444cc0ee61e2b1788a743be9e718
-        ports:
-          - 8000:8000
+    # 🔧 FIX SOLVER: sección `services:` eliminada. El contenedor del solver
+    # ahora se arranca en un step manual (más abajo) para poder leer el
+    # digest desde `.github/solver-image.txt` y auto-actualizarlo.
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
+
+      # ============================================================
+      # 🔧 FIX SOLVER: arrancar contenedor del solver leyendo el digest
+      # desde .github/solver-image.txt (versionado en el repo)
+      # ============================================================
+      - name: Start solver container
+        run: |
+          IMAGE=$(cat .github/solver-image.txt | tr -d '\n')
+          echo "[i] Solver image: $IMAGE"
+
+          docker run -d \
+            --name cf_solver \
+            -p 8000:8000 \
+            "$IMAGE"
+
+          # Esperar a healthy (máx 60s)
+          for i in $(seq 1 30); do
+            STATUS=$(docker inspect --format='{{.State.Health.Status}}' cf_solver 2>/dev/null || echo "unknown")
+            if [ "$STATUS" = "healthy" ]; then
+              echo "✅ Solver healthy en ${i}*2s"
+              exit 0
+            fi
+            echo "  esperando... ($STATUS)"
+            sleep 2
+          done
+
+          # Fallback: si el healthcheck no reporta healthy pero el puerto responde
+          echo "  healthcheck no reporta healthy, probando puerto directamente..."
+          if timeout 2 bash -c 'cat < /dev/null > /dev/tcp/localhost/8000' 2>/dev/null; then
+            echo "✅ Puerto 8000 responde (healthcheck puede estar lento)"
+            exit 0
+          fi
+
+          echo "::error:: Solver no respondió en 60s"
+          docker logs cf_solver
+          exit 1
+
+      # ============================================================
+      # 🔧 FIX SOLVER: auto-actualización del digest. Consulta :latest en
+      # GHCR; si hay versión más nueva, actualiza solver-image.txt y commitea.
+      # El beneficio es para el PRÓXIMO run (el contenedor actual ya arrancó).
+      # continue-on-error para que un fallo de red/GHCR no rompa el run.
+      # ============================================================
+      - name: Update solver image if newer available
+        continue-on-error: true
+        run: |
+          CURRENT=$(cat .github/solver-image.txt | tr -d '\n')
+
+          if ! docker pull ghcr.io/sarperavci/cloudflarebypassforscraping:latest 2>/dev/null; then
+            echo "[i] No se pudo consultar :latest (red/GHCR). Omitiendo auto-update."
+            exit 0
+          fi
+
+          NEW_DIGEST=$(docker inspect --format='{{index .RepoDigests 0}}' \
+            ghcr.io/sarperavci/cloudflarebypassforscraping:latest | cut -d'@' -f2)
+          NEW_IMAGE="ghcr.io/sarperavci/cloudflarebypassforscraping@${NEW_DIGEST}"
+
+          if [ "$CURRENT" = "$NEW_IMAGE" ]; then
+            echo "[i] Solver ya está al día: $CURRENT"
+            exit 0
+          fi
+
+          echo "[i] Actualización disponible:"
+          echo "    actual: $CURRENT"
+          echo "    nuevo:  $NEW_IMAGE"
+          echo "$NEW_IMAGE" > .github/solver-image.txt
+
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add .github/solver-image.txt
+          git commit -m "chore: update solver image digest [skip ci]"
+          git pull --rebase origin main || true
+          git push || true
 
       - name: Setup Java
         uses: actions/setup-java@v5
@@ -309,7 +377,7 @@ jobs:
           } > "changelogs/${vc}.md"
 
           git add stable/ dev/ changelogs/ README.md 2>/dev/null || true
-          
+
           if ! git diff --staged --quiet; then
             git commit -m "chore: publish module update.json [skip ci]"
             git reset --hard HEAD
@@ -333,7 +401,7 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           python3 scripts/generate_obtainium_links.py
-          
+
           python3 - <<'PY'
           from pathlib import Path
           readme = Path("README.md")
@@ -341,21 +409,21 @@ jobs:
           marker_start = "<!-- OBTAINIUM_LINKS_START -->"
           marker_end = "<!-- OBTAINIUM_LINKS_END -->"
           content = readme.read_text(encoding="utf-8") if readme.exists() else ""
-          
+
           if marker_start in content and marker_end in content:
               pre, rest = content.split(marker_start, 1)
               _, post = rest.split(marker_end, 1)
               content = pre + marker_start + "\n" + links + "\n" + marker_end + post
           else:
               content += "\n\n" + marker_start + "\n" + links + "\n" + marker_end
-              
+
           readme.write_text(content, encoding="utf-8")
           PY
-          
+
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add README.md OBTAINIUM_LINKS.md
-          
+
           if ! git diff --staged --quiet; then
             git commit -m "docs: update Obtainium links [skip ci]"
             git reset --hard HEAD
@@ -365,3 +433,10 @@ jobs:
           else
             echo "[i] Sin cambios en los enlaces de Obtainium"
           fi
+
+      # ============================================================
+      # 🔧 FIX SOLVER: cleanup del contenedor (siempre, incluso en fallo)
+      # ============================================================
+      - name: Stop solver container
+        if: always()
+        run: docker stop cf_solver || true
