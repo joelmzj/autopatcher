@@ -4,11 +4,1337 @@
      Repo:    SysAdminDoc/HushMessenger
      Pkg:     com.facebook.orca
      Canal:   stable  |  Brand: HushMessenger  |  Arch: arm64-v8a
-     Inicio:  2026-12-14T15:45:55Z
+     Inicio:  2026-12-14T17:22:51Z
 ═══════════════════════════════════════════════════════════════
 
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/SysAdminDoc/HushMessenger/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v0.33.0 @ https://github.com/SysAdminDoc/HushMessenger/releases/download/v0.33.0/patches-0.33.0.mpp
+INFO: Latest stable via patches-bundle.json: v0.33.0
+INFO: GitHub: downloading patches-0.33.0.mpp from https://github.com/SysAdminDoc/HushMessenger/releases/download/v0.33.0/patches-0.33.0.mpp
+INFO: GitHub: wrote 3841030 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushMessenger/v0.33.0__patches-0.33.0.mpp
+INFO: Resolved patches (v0.33.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushMessenger/v0.33.0__patches-0.33.0.mpp
+INFO: Index: 0
+Name: Clone install under another package name
+Description: Installs a second copy of Messenger beside the first, with its own app name. Push notifications may not reach the copy. Pick it in Morphe Manager's Expert mode. Works as soon as you patch it in, with no switch.
+Enabled: false
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 1
+Name: Install beside Meta apps
+Description: Lets your patched Messenger install next to Facebook and other Meta apps. Without it, the apps can clash over shared permissions and the install can stop at a blank screen. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 2
+Name: Keep a renamed copy working
+Description: Keeps a copy of Messenger working when another patch gives it a new package name. Without it the copy stops at its loading screen, and its attachments and muted chats go to the Messenger it was copied from. HushMessenger's own Clone install already does this for the copies it makes. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 3
+Name: Restore screens on re-signed builds
+Description: Patching and signing Messenger yourself can break some of its screens. This makes Messenger's signature check pass again, including for a Facebook you patched with the same key, and lets Threads and Instagram video links open in a Threads or Instagram you patched yourself. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 4
+Name: Fix videos in chat heads
+Description: Draws videos in a chat head like the rest of the chat instead of on a separate layer, which some phones showed as a black box that stayed on screen after the chat head closed. On the Huawei and Honor phones where that layer also leaves a box behind in the chat itself, every video is drawn this way.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 5
+Name: Keep chat pop-ups
+Description: Messenger can turn off message pop-ups for good when it expects a chat head to show. This stops that and brings them back on a phone where it already happened, unless you lowered them yourself in Android's settings or picked Chat heads under Allow chat bubbles.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 6
+Name: Material You theme
+Description: Colors Messenger's dark mode with your wallpaper colors on Android 12 and newer, and a fixed blue on Android 11. Turn on dark mode in Messenger first. Light mode keeps its colors unless you turn on Light mode accent. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 7
+Name: Hide People You May Know
+Description: Hides suggested people in chats, search and stories, and on the People and Notifications tabs, so you only see people you know. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 8
+Name: Hide friend request cards
+Description: Hides friend request cards in your chat list so they stop taking up room. It doesn't accept or decline anyone. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 9
+Name: Hide joined community chats
+Description: Hides the community chats you joined from your main chat list. Search and community folders still show them. Messages and unread counts don't change. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 10
+Name: Hide growth prompts
+Description: Hides prompts to add more people, the tip sheets in notes (like Make my notes public), the Share your own story card after someone else's stories, and the Turn on active status line at the top of a chat. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 11
+Name: Hide inbox promotions
+Description: Hides promotion banners in your chat list. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 12
+Name: Hide stories and notes
+Description: Hides the row of stories and notes above your chats, and the story rings around profile pictures. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 13
+Name: Hide the Instants button
+Description: Hides the + button that slides in at the right edge of your chat list and the one under your chat heads. Both open Instants. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 14
+Name: Hide inbox tabs
+Description: Hides the All, Unread and Groups tabs above your chats. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 15
+Name: Typing in your chat list
+Description: Writes typing over a chat's last message in your list while the other person types, instead of only showing it once you're in the chat. Messenger carries this already and Meta's server keeps it off. Restart Messenger to see it start. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 16
+Name: Keep the search bar
+Description: Brings back the search bar at the top of your chat list when Messenger has swapped it for a search icon. Restart Messenger after changing it. If Messenger never gave you the icon, nothing changes. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 17
+Name: Write longer notes
+Description: Type more than 60 characters in a note. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 18
+Name: Hide Mark as read
+Description: Hides Mark as read in the menu you get when you press and hold a chat in your chat list, so you can't mark a chat read by accident. Mark as unread stays. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 19
+Name: Preview chats on long press
+Description: Pressing and holding a chat opens Messenger's own preview of it, with the chat's menu underneath, so you can peek at a chat without opening it. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 20
+Name: Bigger chat preview
+Description: Gives the chat more room in the preview you get when you press and hold a chat, and lets you scroll back through it there. The menu under it keeps a set height and scrolls when it has more items. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 21
+Name: Keep taps in the chat preview
+Description: A tap on the chat in the preview you get when you press and hold a chat no longer opens it. Your taps go to the chat itself, so its arrow down to the newest message works, and Open chat at the top of the menu under it opens the chat. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 22
+Name: Pin more chats
+Description: Lets you pin chats past Messenger's limit and puts Pin back on chats that don't offer it. Pins past the limit stay on this phone, so they won't show on your other devices. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 23
+Name: Hide chosen chats
+Description: Adds Hide from chat list to the menu you get when you press and hold a chat. A hidden chat stays off your chat list when new messages come in, and search still finds it. Hiding stays on this phone, and you can unhide chats in HushMessenger settings. It doesn't stop notifications, so mute the chat in Messenger for that. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 24
+Name: Scheduled messages
+Description: Adds Schedule a message to the menu you get when you press and hold a chat. Write the message and pick a day and time, and HushMessenger sends it from this phone then, through Messenger's own notification reply, so encrypted chats work too. The phone has to be on, and you can see or cancel what's waiting in HushMessenger settings. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 25
+Name: Special contacts
+Description: Adds Track this person to the menu you get when you press and hold a chat with one person. HushMessenger then keeps a history of when they come online, go offline, type to you and change their name, from what Messenger already shows you. The history stays on this phone, and you can read it in HushMessenger settings. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 26
+Name: Hide chat menu items
+Description: Hides the items you pick from the menu you get when you press and hold a chat in your chat list. Press and hold any chat once, and that menu's items show up under this switch for you to pick. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 27
+Name: Hide profile menu items
+Description: Hides the items you pick from the menu you get when you tap someone's picture beside their message in a chat. Tap one picture once, and that menu's items show up under this switch for you to pick. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 28
+Name: Show Remove contact
+Description: Adds Remove contact back to the menu for people you aren't friends with. It takes them out of your Messenger contacts without blocking them. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 29
+Name: Hide Customize
+Description: Takes the Customize button off the details page you get by tapping a chat's name, in group chats and in chats with one person. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 30
+Name: Select all chats
+Description: Adds a Select all button next to Delete, Archive and Hide when you pick chats with Select chats. It picks every chat your list has loaded, and once they're all picked it reads Unselect all. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 31
+Name: Hide Facebook shortcuts
+Description: Hides Facebook buttons, profile and sharing shortcuts, and the Also from Meta and Subscriptions sections in the Menu tab. Handy if you only use Messenger. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 32
+Name: Hide Meta AI
+Description: Hides the Meta AI floating button, toolbar button, tab and menu entries, AI in search and in @ suggestions, and the offer to summarize a chat's unread messages. Restart Messenger to see the tab go. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 33
+Name: Hide Chat Moments
+Description: Hides Chat Moments in the menu. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 34
+Name: Hide Reels badge
+Description: Hides the Reels notification badge. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 35
+Name: Hide People tab
+Description: Hides the People tab in the bar at the bottom. Restart Messenger to see the tab go. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 36
+Name: Show People tab
+Description: Puts the People tab back in the bar at the bottom, right after Chats, on accounts where Messenger took it away. Restart Messenger to see the tab. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 37
+Name: Show settings tab
+Description: Puts Messenger's own settings tab at the end of the bar at the bottom, with your picture on it, so your account settings are one tap away. Restart Messenger to see the tab. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 38
+Name: Show Instants tab
+Description: Puts Instants in the middle of the bar at the bottom, where Messenger has it on some accounts. Turn on Hide the Instants button too to take the + out of Chats. Restart Messenger to see the tab. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 39
+Name: Show Menu tab
+Description: Puts Messenger's own Menu tab in the bar at the bottom on accounts that get the side menu instead. Restart Messenger to see the tab. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 40
+Name: Hide Notifications tab
+Description: Hides the Notifications tab in the bar at the bottom. Restart Messenger to see the tab go. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 41
+Name: Hide Stories tab
+Description: Hides the Stories tab in the bar at the bottom. Restart Messenger to see the tab go. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 42
+Name: Hide tab labels
+Description: Takes the words off the tabs at the bottom and leaves the icons on their own. Screen readers still name every tab. Restart Messenger to see the change. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 43
+Name: Your own tab icons
+Description: Swaps the icons in the bar at the bottom for plain outlined ones, and lets you put your own picture on any tab. Restart Messenger to see the change. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 44
+Name: Hide tab badges
+Description: Hides the red dots and counts on the tabs at the bottom and on the Facebook button at the top. Turn on Keep for any you still want. Restart Messenger to see the change. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 45
+Name: Hide the tab bar while scrolling
+Description: Slides the tab bar at the bottom out of the way as you scroll down your chats and brings it back when you scroll up. Restart Messenger to see the change. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 46
+Name: Floating tab bar
+Description: Switches the tab bar at the bottom to the floating style Messenger is trying out, which sits over your chats instead of below them. Messenger may keep its usual bar on some screens. Restart Messenger to see the change. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 47
+Name: Swipe between tabs
+Description: Swipe sideways on your chats to move to the next tab in the bar at the bottom, instead of reaching down for its button. Hidden tabs are skipped, and a list that scrolls sideways keeps the swipe. Restart Messenger after you turn it on. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 48
+Name: See-through tab bar
+Description: Lets your chats show through the floating tab bar at the bottom, as much as you pick in HushMessenger's settings. The tab you're on and the icons stay as they are. Needs Floating tab bar, or Messenger's own floating bar. Restart Messenger to see the change. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 49
+Name: Hold stories at the end
+Description: Keeps a story on screen when it ends instead of moving on to the next one, so you go on with a tap or a swipe. Photos and videos both wait, and the last story stays open until you close it. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 50
+Name: Hide AI sticker tools
+Description: Hides the Generate and Generate AI sticker buttons, the AI sticker tab and AI sticker suggestions. Custom and music stickers in the Generate menu go with it. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 51
+Name: Hide avatar stickers
+Description: Hides the avatar tab in the sticker keyboard. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 52
+Name: Restore old emoji drawer
+Description: Turns off Meta's redesigned emoji keyboard, so you keep the earlier layout. Restart Messenger after changing it. If Meta never gave you the redesign, nothing changes. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 53
+Name: Keep emoji search on emoji
+Description: Typing while the emoji keyboard is open no longer jumps to sticker search. The keyboard stays on emoji. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 54
+Name: Hide chat promotions
+Description: Hides promotion banners inside conversations. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 55
+Name: Hide ad banners in business chats
+Description: In a chat you started from a business's ad, hides the banner that shows that ad. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 56
+Name: Hide business reply suggestions
+Description: Hides suggested replies in conversations with businesses. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 57
+Name: Hide business typing suggestions
+Description: Hides business suggestions that pop up as you type. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 58
+Name: Hide event prompts
+Description: Hides event promotion prompts inside chats. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 59
+Name: Hide typing indicator
+Description: Stops Messenger from showing others when you're typing, even in end-to-end encrypted chats. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 60
+Name: Open web links externally
+Description: Opens web links (http and https) in your default browser instead of inside Messenger. Other link types work as before. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 61
+Name: Play video links in the chat
+Description: Plays a shared YouTube, TikTok, Instagram or Facebook video in a window over the chat instead of sending you to the app or the browser. The video comes from the site's own player, so nothing is downloaded and the window keeps no cookies. Shortened links (youtu.be aside), Facebook stories and anything that isn't a video page open the way they always did. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 62
+Name: Allow chat bubbles
+Description: Lets you pick Stock, Chat heads or Android bubbles for floating chats. Needs Android 11 or newer. Chat heads also needs Messenger's own Chat heads switch, and Android bubbles need Messenger's bubbles allowed in Android's notification settings. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 63
+Name: Use system emoji
+Description: Shows emoji in your phone's own style instead of Messenger's. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 64
+Name: Send photos at original quality
+Description: With HD on, sends a JPEG photo at its full size instead of Messenger's smaller copy, so it stays sharp. Location is still removed. Photos over 20 MB are still made smaller. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 65
+Name: Send videos without re-encoding
+Description: Sends a video as the original file instead of a recompressed copy, when Messenger allows it. Videos over 25 MB, edited videos and some formats are still compressed. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 66
+Name: Fix videos that won't send
+Description: Messenger stops two kinds of video with "Unable to send". One is a video whose only sound is xHE-AAC, which Facebook and Instagram now use. The other is a Samsung screen recording whose recorder tag Messenger's media check rejects. Whether you share one into Messenger from another app or pick it in a chat, the sound is converted to regular AAC, or the tag is dropped, so it sends. The picture isn't touched. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 67
+Name: Ignore the swipe up for disappearing messages
+Description: Swiping up at the bottom of a chat no longer turns on disappearing messages, so a scroll can't set the timer by accident. You can still change it in the chat's settings. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 68
+Name: Customize message actions
+Description: Lets you choose the order of the actions you get by holding a message, and hide the ones you don't use, separately for messages you sent and messages you got. The first ones show in the row under the message and the rest under More. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 69
+Name: Unsend several messages
+Description: Adds a Pick more button to the Unsend dialog you get by holding a message you sent. It lists your messages the chat has loaded, with Select all, and unsends the ones you pick one after another, the same way Unsend does for one. Scroll up in the chat first to reach older ones. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 70
+Name: Put your words above the photo
+Description: Type something, attach a photo or video, and your words go out first, as their own message above it, instead of underneath. Mentions still work. With nothing typed, nothing changes. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 71
+Name: Hide the recent photo card
+Description: Stops the card above the message box that offers to send the screenshot, photo or video you just took. You can still send it from the gallery. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 72
+Name: Save voice messages you play
+Description: Each voice message you play is also saved to Recordings/Messenger (Music/Messenger on Android 10 and 11), so your file manager and other players can open it. Playing it again doesn't save another copy. Needs Android 10 or newer. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 73
+Name: Save button for voice messages
+Description: Adds Save voice message to the menu you get by holding a voice message, for saving just that one. It goes in the same folder as Save voice messages you play, and that switch can stay off. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 74
+Name: Hide Your story when sharing
+Description: When you share a photo, video or link into Messenger from another app, your phone's share menu no longer offers Messenger's Your story, so it goes straight to Chats. The Send to list drops Your story too, so a tap on Add can't post it by mistake. Your chats and groups are still there. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 75
+Name: Keep a message log
+Description: Saves each message when its notification arrives, so you can still read it if it's unsent, and marks the ones that were. Works in end-to-end encrypted chats too. Stays on your phone. A clock next to the new message button in Chats can open the log too, and so can a row in the menu you get when you press and hold a chat, which opens just that chat's messages. Log chats that don't notify, under it, adds muted and restricted chats without notifying you. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 76
+Name: Auto reply
+Description: Answers messages with replies you write in HushMessenger settings, when they have words you pick or any message at all. Replies go out through Messenger's own notification reply, encrypted chats too, once every five minutes per chat or as often as you pick, every message included. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 77
+Name: Quiet incoming calls
+Description: Calls still come in, but Messenger doesn't ring, vibrate or pop the call up over your screen. The call waits in the notification shade with Answer and Decline. A call you miss still shows in the chat. Only chosen chats keeps this to the chats you pick, and every other call rings. If the Facebook app is on your phone, it can still ring for the same call. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 78
+Name: Quiet mode
+Description: A break from Messenger. Pick 15 minutes, an hour, two hours, eight hours or until you end it yourself, and nothing from Messenger makes a sound or vibrates for that long. Messages and calls still arrive and wait in the notification shade, so nothing goes missing. Every night, under it, does the same between two times you pick. Anyone on your Special contacts list still comes through. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 79
+Name: Android Auto messages
+Description: Lets Android Auto read your Messenger messages out loud and send the replies you speak, through its own messaging screen. Android Auto only shows apps installed from the Play Store. Unknown sources in its developer settings opens that up on a desktop head unit, and a real car can still leave Messenger out. Playing a message aloud marks the chat read and shows Seen, even with Hide read receipts on. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 80
+Name: Search saved messages
+Description: Adds a button to a chat's search results that searches the messages saved on this phone, for old chats Messenger's own search finds nothing in. It works in chats that aren't end-to-end encrypted, and it can only find what the phone has loaded. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 81
+Name: Jump to the first message or a date
+Description: Long press a chat's name at the top of the chat to jump to its first message or to a day you pick. An arrow at the bottom left of a chat goes to its first message, and a long press on the arrow asks for a day. Tapping one of the dates between the messages opens the same day picker on that day. Messenger loads a chat a page at a time, so it scrolls back with a count on screen until it gets there, and Cancel stops it. It can only go as far back as Messenger can load. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 82
+Name: Allow landscape
+Description: Lets Messenger turn sideways with your phone, for a wider keyboard and bigger photos and videos. It follows your phone's auto-rotate setting. Calls, the camera, payments and a few other screens stay upright. Restart Messenger after you change it. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 83
+Name: Chat bar buttons in the + menu
+Description: Move the camera, gallery and mic buttons into the + menu. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 84
+Name: Record calls
+Description: Adds a Record button over Messenger during a call. The call goes into one sound file in Recordings/Messenger Calls on your phone (Music/Messenger Calls on Android 10 and 11). While it's on, calls use Android's regular audio path instead of Messenger's own, and Messenger needs a restart after you change it. Messenger doesn't tell the other people, and recording laws differ from place to place, so get everyone's OK first. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 85
+Name: Live captions on calls
+Description: Shows what the other people say during a call as captions over Messenger. Your phone makes them itself, and it can translate them into your language and read them aloud. It needs Android 13 or newer with speech recognition on the phone. While it's on, calls use Android's regular audio path instead of Messenger's own, and Messenger needs a restart after you change it. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 86
+Name: Hide call buttons
+Description: Takes the audio and video call buttons out of a chat's top bar, business chats and the New message screen, so you can't tap one by accident. Calls still ring, and you can still join one that's going. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 87
+Name: Hide Add friend
+Description: Takes the Add friend button out of the top bar of a chat with someone you aren't friends with. You can still add them from the chat's details page. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 88
+Name: Ask before a call
+Description: Tapping an audio or video call button asks first, so a stray tap doesn't ring anyone. That covers a chat's top bar, the menu on someone's picture, business chats and the New message screen. Call starts it, Cancel doesn't. Calls coming in aren't affected. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 89
+Name: Hide games in calls
+Description: Takes the games out of video calls, so nobody starts one by accident. They leave the call's menu and the list of things you can share in a call. Your next call picks up the change. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 90
+Name: Use the phone's camera app
+Description: The camera button in a chat opens your phone's own camera app. The photo then opens in Messenger's editor, ready to send. Its Ask photo or video option records videos too. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 91
+Name: Open your gallery app
+Description: The gallery button in a chat opens your phone's own gallery app. One photo or video opens in Messenger's editor for that chat, ready to send. Pick several and Messenger's Send to sheet opens with all of them and that chat at the top. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 92
+Name: Put gallery picks in the chat
+Description: With Open your gallery app on, what you pick goes into the chat's message box the way Messenger's own gallery puts it there, instead of the editor or the Send to sheet. Nothing goes out until you tap Send. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 93
+Name: Paste a photo into the chat
+Description: A photo you paste into a chat goes into the chat's message box the way a pick from your gallery does, instead of going out on its own. Nothing is sent until you tap Send, so you can add a caption or change your mind. Pasted text and the keyboard's GIFs work as they did. Open the chat again after turning this on. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 94
+Name: Send Instants from your gallery
+Description: Tapping the shutter in Instants opens your phone's gallery app instead of taking a photo. The photo you pick goes out as the Instant, cut to the camera's shape. Back out of the gallery and nothing is sent. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 95
+Name: Offer View once in every chat
+Description: Messenger's gallery shows the View once toggle in some chats only, so a group never gets it. This offers it everywhere the gallery opens. Whether the other side's Messenger treats it as View once is still up to Meta. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 96
+Name: Stop analytics uploads
+Description: Stops the background services Messenger uses to upload usage statistics. It still records them on your phone, and they can upload after you turn this off. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 97
+Name: Stop ad attribution uploads
+Description: Stops the job that reads your phone's advertising ID and sends it to Meta with your ad tracking setting. The ID itself doesn't change. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 98
+Name: Stop inbox and ad link logging
+Description: Stops two reports Messenger logs. One says which part of your chat list was on screen, which Messenger files under inbox ads. The other says which ad brought you in when a link from an ad opens a chat. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 99
+Name: Stop attention time logging
+Description: Stops the report Messenger files when you leave a screen, which says how long you looked at each thing on it, in what order, and how often you came back. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 100
+Name: Stop live connection logging
+Description: Drops the health reports and push logging Messenger sends over its live connection (MQTT). Messenger sends most of its traffic another way, so there's often little for it to drop. Messages, calls and active status keep working. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 101
+Name: Stop nearby scans
+Description: Stops Messenger from reading the list of Wi-Fi networks around you, and hides the name and hardware address of the one you're connected to, the way Android does when Messenger can't see your location. Also stops the timer it can run while it's open to check your location and scan for Wi-Fi networks and Bluetooth devices. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 102
+Name: Stop app list and device ID sharing
+Description: Stops Messenger from going through the apps on your phone to find other Meta apps, and from asking them for the device ID Meta uses to link the apps on one phone. Messenger keeps the ID it already has. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 103
+Name: Allow screenshots
+Description: Lets you screenshot protected chat media, such as view-once photos and Quicksnap, and stops screenshot notices. It doesn't add replay or saving. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 104
+Name: Block screenshots in chats
+Description: Stops a screenshot or a screen recording of a chat you have open, on this phone, and leaves the chat out of the app switcher's preview. Android refuses the screenshot itself, so it works in every chat and not only the disappearing ones. A chat that was already open needs opening again. The person you're chatting with still has their own phone to screenshot on. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 105
+Name: Skip passkey sign-in
+Description: Signing in no longer offers a passkey from this phone, so Facebook falls back to approving the login from another device you're signed in on, the way it does for an account with no passkey. A patched Messenger can't pass Facebook's passkey check, and that's what leaves some logins going round the browser check again and again. While it's on, Messenger can't use a passkey for its encrypted backups either, so leave it off unless a login is stuck. Turn it on in HushMessenger settings > Controls. A long press on Messenger's home screen icon opens those settings when the login won't let you through. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 106
+Name: Show the 40-character code option
+Description: Bring back the 40-character recovery code row in Message storage. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 107
+Name: Show turn off and delete for secure storage
+Description: Bring back Turn off secure storage, and Delete secure storage once it's off, in Message storage. Messenger asks before either one changes anything. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 108
+Name: Hide read receipts
+Description: Opening a chat no longer tells people you read their message, and the chat stays unread on this phone. Marking it read yourself, replying in it or reacting to a message marks it read and shows Seen, like Messenger does. Group chats aren't tested. Hide Delivered, under it, also holds back the Delivered tick in ordinary chats. Messenger's own Read receipts setting under Privacy & safety marks chats read without showing Seen. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 109
+Name: Mark chats read on this phone
+Description: Clears the unread look of a chat you've opened while Hide read receipts is on, so the chat list stops showing it bold with a count. Nothing goes to Messenger, so the other person still isn't told you read it. A new message in the chat brings the unread look back. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 110
+Name: Mark as read stays on this phone
+Description: Messenger's Mark as read on a chat in your list tells the other person you read their message. With this on it clears the unread look on this phone only and nothing goes to Messenger. A new message in the chat brings the unread look back. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 111
+Name: Mark as read button
+Description: Puts Messenger's Mark as read icon in a chat's top bar while Hide read receipts is on. Opening the chat still sends nothing, and a tap on the icon sends Seen and marks the chat read. When the bar is full it takes the place of the chat details button (tapping the chat's name opens the same page), or of another button that isn't for calls when a chat doesn't have one, so the call buttons stay put. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 112
+Name: Keep unsent messages
+Description: Keeps messages on screen after someone unsends them, marked [unsent]. In end-to-end encrypted chats it keeps the words Messenger already showed you, in the chat or a notification, until Messenger restarts. Group chats aren't tested. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 113
+Name: Hide messages with your words
+Description: Hides messages that have words you choose, which you type below separated by commas. A message that arrives with one of them shows as [hidden] in the chat instead of its words, and no notification goes up for it. Nothing is sent back and nothing is deleted, so the message is still there for whoever sent it, and the messages you send go out as they always did. The chat list's last line still shows Messenger's own preview of the message. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 114
+Name: Appear offline
+Description: Stops Messenger from telling people you're active, while you keep seeing who else is. Messenger's own Active status setting stays on, so the green dots in your chat list and the People tab work as they always did, and only what Messenger reports about you changes. It takes effect the next time Messenger goes to the background or comes back, so restarting it makes the change land right away. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 115
+Name: Hide pictures on the Blocked list
+Description: Hides people's profile pictures on the list of people you've blocked, under Privacy and safety. Their names and Unblock stay. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 116
+Name: Notify for restricted chats
+Description: Chats with people you've restricted notify you like your other chats. A chat you've muted stays quiet. Restricted people still can't see when you're active or when you've read their messages. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 117
+Name: Sound in the open chat
+Description: Plays Messenger's in-app message sound when a message comes into the chat you have open. Messenger already does that for likes and stickers. A silent phone or Messenger's own In-app sounds switch still keeps it quiet. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 118
+Name: Your own chat sounds
+Description: Plays sound files you pick instead of Messenger's send, sent and in-app message sounds, and you can change them any time without patching again. Messenger still decides when each one plays. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 119
+Name: Square profile pictures
+Description: Shows profile pictures as squares instead of circles, or as rounded squares with Round the corners on. Restart Messenger after changing it. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 120
+Name: Thin story rings
+Description: Draws the colored ring around a profile picture with a story thinner, at a width you pick in HushMessenger settings, so it takes less room. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 121
+Name: Hide Suggested in search
+Description: Hides the suggested people at the top of search before you type anything. People still come up when you search for them. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 122
+Name: Hide recent reels in search
+Description: Hides the reels you watched lately from search before you type anything. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 123
+Name: Hide people you don't know in search
+Description: Hides the people you aren't friends with when you type in search, so you don't message a stranger by mistake. Your friends and groups still come up. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 124
+Name: Ask before messaging people you don't know
+Description: Holds the first Send in a chat with someone you aren't friends with and asks you to tap Send again. A second tap within 5 seconds sends it as a message request. Groups, pages and chats where they've written to you send right away. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 125
+Name: Block Meta AI chats
+Description: Stops chats with Meta AI and other AI bots from opening, from search, a link or your chat list. A group with an AI in it still opens. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 126
+Name: Hide Create story
+Description: Takes the Create story tile off the start of the row of stories and notes above your chats. Your own story and note sit on that tile, so they go with it. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 127
+Name: Show pinned messages
+Description: Shows a bar under the chat's name with its newest pinned message, in end-to-end encrypted chats. Tap it to jump to the message. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 128
+Name: Your own home header
+Description: Puts words or a picture of your own at the top of the chat list in place of Messenger's wordmark. Type the words or pick the picture in HushMessenger settings. With neither, the wordmark stays. It can also center the header and color the wordmark or the words. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 129
+Name: Hide the new message button
+Description: Takes the new message button off the top of your chat list. You can still start a chat by searching for someone. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 130
+Name: Use your own font
+Description: Shows Messenger's text in your phone's font instead of Meta's, or in a .ttf or .otf file you pick in HushMessenger settings. Emoji don't change. Restart Messenger after changing it. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 131
+Name: Blur behind menus
+Description: Blurs the screen behind the menu you get when you press and hold a chat or a message, and behind Messenger's other pop-up menus and sheets, like on an iPhone. Needs Android 12 or newer. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 132
+Name: Invisible buttons
+Description: Makes buttons you pick invisible or partly see-through while they keep their place, their size and what they do, so a tap still lands. Works on the chat list, inside chats and in menus, HushMessenger's own buttons included. Good for a button you keep hitting by mistake or one you'd rather not look at. Pick them in HushMessenger settings, where every button Messenger has shown you is listed by the name a screen reader says for it. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 133
+Name: Translucent chat bars
+Description: The chat's top bar and message box go see-through, with the messages scrolling under them and showing through blurred, the way the bars on an iPhone do it. Needs Android 12 or newer. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 134
+Name: Screen refresh rate
+Description: Pick the refresh rate Messenger asks your screen for. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 135
+Name: Smaller stories row
+Description: Draws the row of stories and notes above your chats smaller, by the size you pick in HushMessenger's settings, so more of it fits across the screen. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 136
+Name: View stories anonymously
+Description: Opens other people's stories without adding you to their viewer list. Messenger still marks them as seen on your side. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 137
+Name: Save any story
+Description: Adds Save to the More options menu on other people's stories, so you can keep their photo or video on your phone. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 138
+Name: Slide chats in and out
+Description: Slides a chat in from the side when you open it and back out when you go back. Chat heads and bubbles keep their own animations. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 139
+Name: Bold and italic text
+Description: Adds Bold and Italic to the menu that shows when you select words you typed. They're special Unicode letters, so they show on any phone, but screen readers may read them oddly. Starts off. Turn it on in HushMessenger settings > Controls.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 140
+Name: Open settings from menu
+Description: Adds a HushMessenger entry to Messenger's Menu tab and side menu, and makes a long press on the Messenger logo at the top of Chats or on the Menu tab's title open these settings too. Works as soon as you patch it in. The settings App tab can turn off each way in, as long as one stays on.
+Enabled: true
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 141
+Name: Custom launcher icon
+Description: Makes Messenger's home screen icon white on black or black on white. Pick it and its style in Morphe Manager's Expert mode. Works as soon as you patch it in, with no switch.
+Enabled: false
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 142
+Name: Custom new-message sound
+Description: Replaces Messenger's new-message sound with an .ogg, .mp3, .m4a or .wav file (1 MB or less) that you choose. Pick it in Morphe Manager's Expert mode. Works as soon as you patch it in, with no switch.
+Enabled: false
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 143
+Name: Custom chat sounds
+Description: Replaces the sounds Messenger plays as you send a message, once it has gone through, and for a new message while Messenger is open, each with an .ogg, .mp3, .m4a or .wav file (1 MB or less) that you choose. Pick them in Morphe Manager's Expert mode. Works as soon as you patch it in, with no switch.
+Enabled: false
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 144
+Name: GmsCore support
+Description: Gets Messenger's push notifications through microG-RE instead of Google Play services. It also gives microG-RE the signature of Meta's own Messenger for the Google services that check one. Only for phones with microG-RE installed, since Messenger stops asking Google Play services. Install microG-RE before you open the patched app. Pick it in Morphe Manager's Expert mode. Works as soon as you patch it in, with no switch.
+Enabled: false
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+Index: 145
+Name: Spoof package version
+Description: Gives Messenger a high version number so the Play Store stops offering Meta's updates. Messenger may report it to Meta. Going back means uninstalling first, which erases its data. Pick it in Expert mode. Works as soon as you patch it in, with no switch.
+Enabled: false
+Compatible packages:
+	Package name: com.facebook.orca
+	Compatible versions:
+		590.0.0.61.199
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
+
 === Parcheo: Messenger ===
-Fecha: 2026-12-14T15:46:01Z
+Fecha: 2026-12-14T17:22:54Z
 APK version: 590.0.0.61.199
 Patches version: v0.33.0
 Patches source: SysAdminDoc/HushMessenger
@@ -19,189 +1345,229 @@ TV version: false
 Build mode: apk
 Force patch: false
 Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
 Single-app bundle: true
 Patches hash: 
 DL URL: —
 
 
---- Argumentos de parches (6) ---
-  -d=Clone install under another package name
-  -d=Custom new-message sound
-  -e=Custom launcher icon
-  -e=Custom chat sounds
-  -e=GmsCore support
-  -e=Spoof package version
+=== FIX B fallback (raw patches-list.json) ===
+Resultado: OK
+Archivo: temp/Messenger/raw_patches_list.json
+Whitelist obtenida: 348023504,348023523,348023594,348023597
+=== Fin FIX B ===
 
---- Salida de Morphe CLI (APK principal) ---
 
-INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
-INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/SysAdminDoc/HushMessenger/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v0.33.0 @ https://github.com/SysAdminDoc/HushMessenger/releases/download/v0.33.0/patches-0.33.0.mpp
-INFO: Latest stable via patches-bundle.json: v0.33.0
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushMessenger/v0.33.0__patches-0.33.0.mpp (3841030 bytes)
-INFO: Resolved patches (v0.33.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushMessenger/v0.33.0__patches-0.33.0.mpp
-INFO: Initializing patcher...
-INFO: Loading patches from 1 bundle(s)...
-INFO: Filtering patches for com.facebook.orca v590.0.0.61.199...
-INFO: Skipping disabled: Clone install under another package name
-INFO: Skipping disabled: Custom new-message sound
-INFO: Applying 144 patches...
-INFO: Deleting existing temporary files directory
-INFO: Executing patches
-ERROR: Failed: Allow chat bubbles
-ERROR: Failed: Allow landscape
-ERROR: Failed: Allow screenshots
-ERROR: Failed: Android Auto messages
-ERROR: Failed: Appear offline
-ERROR: Failed: Ask before a call
-ERROR: Failed: Ask before messaging people you don't know
-ERROR: Failed: Auto reply
-ERROR: Failed: Bigger chat preview
-ERROR: Failed: Block Meta AI chats
-ERROR: Failed: Block screenshots in chats
-ERROR: Failed: Blur behind menus
-ERROR: Failed: Bold and italic text
-ERROR: Failed: Chat bar buttons in the + menu
-ERROR: Failed: Custom chat sounds
-ERROR: Failed: Custom launcher icon
-ERROR: Failed: Customize message actions
-ERROR: Failed: Fix videos in chat heads
-ERROR: Failed: Fix videos that won't send
-ERROR: Failed: Floating tab bar
-ERROR: Failed: GmsCore support
-ERROR: Failed: Hide AI sticker tools
-ERROR: Failed: Hide Add friend
-ERROR: Failed: Hide Chat Moments
-ERROR: Failed: Hide Create story
-ERROR: Failed: Hide Customize
-ERROR: Failed: Hide Facebook shortcuts
-ERROR: Failed: Hide Mark as read
-ERROR: Failed: Hide Meta AI
-ERROR: Failed: Hide Notifications tab
-ERROR: Failed: Hide People You May Know
-ERROR: Failed: Hide People tab
-ERROR: Failed: Hide Reels badge
-ERROR: Failed: Hide Stories tab
-ERROR: Failed: Hide Suggested in search
-ERROR: Failed: Hide Your story when sharing
-ERROR: Failed: Hide ad banners in business chats
-ERROR: Failed: Hide avatar stickers
-ERROR: Failed: Hide business reply suggestions
-ERROR: Failed: Hide business typing suggestions
-ERROR: Failed: Hide call buttons
-ERROR: Failed: Hide chat menu items
-ERROR: Failed: Hide chat promotions
-ERROR: Failed: Hide chosen chats
-ERROR: Failed: Hide event prompts
-ERROR: Failed: Hide friend request cards
-ERROR: Failed: Hide games in calls
-ERROR: Failed: Hide growth prompts
-ERROR: Failed: Hide inbox promotions
-ERROR: Failed: Hide inbox tabs
-ERROR: Failed: Hide joined community chats
-ERROR: Failed: Hide messages with your words
-ERROR: Failed: Hide people you don't know in search
-ERROR: Failed: Hide pictures on the Blocked list
-ERROR: Failed: Hide profile menu items
-ERROR: Failed: Hide read receipts
-ERROR: Failed: Hide recent reels in search
-ERROR: Failed: Hide stories and notes
-ERROR: Failed: Hide tab badges
-ERROR: Failed: Hide tab labels
-ERROR: Failed: Hide the Instants button
-ERROR: Failed: Hide the new message button
-ERROR: Failed: Hide the recent photo card
-ERROR: Failed: Hide the tab bar while scrolling
-ERROR: Failed: Hide typing indicator
-ERROR: Failed: Hold stories at the end
-ERROR: Failed: Ignore the swipe up for disappearing messages
-ERROR: Failed: Install beside Meta apps
-ERROR: Failed: Invisible buttons
-ERROR: Failed: Jump to the first message or a date
-ERROR: Failed: Keep a message log
-ERROR: Failed: Keep a renamed copy working
-ERROR: Failed: Keep chat pop-ups
-ERROR: Failed: Keep emoji search on emoji
-ERROR: Failed: Keep taps in the chat preview
-ERROR: Failed: Keep the search bar
-ERROR: Failed: Keep unsent messages
-ERROR: Failed: Live captions on calls
-ERROR: Failed: Mark as read button
-ERROR: Failed: Mark as read stays on this phone
-ERROR: Failed: Mark chats read on this phone
-ERROR: Failed: Material You theme
-ERROR: Failed: Notify for restricted chats
-ERROR: Failed: Offer View once in every chat
-ERROR: Failed: Open settings from menu
-ERROR: Failed: Open web links externally
-ERROR: Failed: Open your gallery app
-ERROR: Failed: Paste a photo into the chat
-ERROR: Failed: Pin more chats
-ERROR: Failed: Play video links in the chat
-ERROR: Failed: Preview chats on long press
-ERROR: Failed: Put gallery picks in the chat
-ERROR: Failed: Put your words above the photo
-ERROR: Failed: Quiet incoming calls
-ERROR: Failed: Quiet mode
-ERROR: Failed: Record calls
-ERROR: Failed: Restore old emoji drawer
-ERROR: Failed: Restore screens on re-signed builds
-ERROR: Failed: Save any story
-ERROR: Failed: Save button for voice messages
-ERROR: Failed: Save voice messages you play
-ERROR: Failed: Scheduled messages
-ERROR: Failed: Screen refresh rate
-ERROR: Failed: Search saved messages
-ERROR: Failed: See-through tab bar
-ERROR: Failed: Select all chats
-ERROR: Failed: Send Instants from your gallery
-ERROR: Failed: Send photos at original quality
-ERROR: Failed: Send videos without re-encoding
-ERROR: Failed: Show Instants tab
-ERROR: Failed: Show Menu tab
-ERROR: Failed: Show People tab
-ERROR: Failed: Show Remove contact
-ERROR: Failed: Show pinned messages
-ERROR: Failed: Show settings tab
-ERROR: Failed: Show the 40-character code option
-ERROR: Failed: Show turn off and delete for secure storage
-ERROR: Failed: Skip passkey sign-in
-ERROR: Failed: Slide chats in and out
-ERROR: Failed: Smaller stories row
-ERROR: Failed: Sound in the open chat
-ERROR: Failed: Special contacts
-ERROR: Failed: Spoof package version
-ERROR: Failed: Square profile pictures
-ERROR: Failed: Stop ad attribution uploads
-ERROR: Failed: Stop analytics uploads
-ERROR: Failed: Stop app list and device ID sharing
-ERROR: Failed: Stop attention time logging
-ERROR: Failed: Stop inbox and ad link logging
-ERROR: Failed: Stop live connection logging
-ERROR: Failed: Stop nearby scans
-ERROR: Failed: Swipe between tabs
-ERROR: Failed: Thin story rings
-ERROR: Failed: Translucent chat bars
-ERROR: Failed: Typing in your chat list
-ERROR: Failed: Unsend several messages
-ERROR: Failed: Use system emoji
-ERROR: Failed: Use the phone's camera app
-ERROR: Failed: Use your own font
-ERROR: Failed: View stories anonymously
-ERROR: Failed: Write longer notes
-ERROR: Failed: Your own chat sounds
-ERROR: Failed: Your own home header
-ERROR: Failed: Your own tab icons
-INFO: Rebuilding APK...
-INFO: Compiling patched dex files
-INFO: Stripping libs (keeping architectures arm64-v8a)
-INFO: Stripped 0 lib files
-INFO: Signing APK
-INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Messenger-v590.0.0.61.199-HushMessenger-v0.33.0-arm64-v8a.apk
-INFO: Patching took 2.2 seconds
+=== dl_apkmirror (stdout+stderr combinados) ===
 
-═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Messenger  (48s)
-     Revisa logs/Messenger.log para detalles
-═══════════════════════════════════════════════════════════════
+[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/facebook-2/messenger[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=messenger
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=messenger[0m
+[0;32m[+]   → Buscando en página 1: https://www.apkmirror.com/uploads/?appcategory=messenger[0m
+DEBUG: HTML de uploads = 404557 bytes
+DEBUG: content tras filtro primary = 359460 bytes
+DEBUG: 241 anchors totales
+DEBUG: versiones únicas = 65
+DEBUG   591.0.0.12.94	https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-591-0-0-12-94-release/
+DEBUG   590.0.0.61.199	https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/
+DEBUG   589.0.0.118.98	https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-589-0-0-118-98-release/
+DEBUG   590.0.0.42.199	https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-42-199-release/
+DEBUG   591.0.0.0.1	https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-591-0-0-0-1-release/
+[0;32m[+]   → Encontrada en página 1[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+]   Con whitelist de versionCodes: 348023504,348023523,348023594,348023597[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 26 variantes encontradas
+  - APK    arch=armeabi-v7a            dpi=360-480dpi     splits= 0 vc=348023501    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-8-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=nodpi          splits= 0 vc=348023503    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-16-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=120-160dpi     splits= 5 vc=348023504    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-3-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=360-480dpi     splits= 5 vc=348023507    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-17-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=nodpi          splits= 0 vc=348023519    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-6-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=120-160dpi     splits= 1 vc=348023520    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-18-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=360-480dpi     splits= 1 vc=348023523    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-2-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=560-640dpi     splits= 0 vc=348023524    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-9-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=360-480dpi     splits= 0 vc=348023540    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-13-android-apk-download/
+  - APK    arch=armeabi-v7a            dpi=360-480dpi     splits= 0 vc=348023570    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-21-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=nodpi          splits= 0 vc=348023572    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-20-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=213-240dpi     splits= 0 vc=348023574    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-15-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=280-320dpi     splits= 0 vc=348023575    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-19-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=360-480dpi     splits= 1 vc=348023576    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-11-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=nodpi          splits= 1 vc=348023581    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-22-android-apk-download/
+  - APK    arch=armeabi-v7a            dpi=360-480dpi     splits= 0 vc=348023591    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-5-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=nodpi          splits= 0 vc=348023593    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-7-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=120-160dpi     splits= 0 vc=348023594    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-4-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=213-240dpi     splits= 0 vc=348023595    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-14-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=280-320dpi     splits= 0 vc=348023596    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-12-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=360-480dpi     splits= 0 vc=348023597    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=560-640dpi     splits= 0 vc=348023598    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-10-android-apk-download/
+  - APK    arch=armeabi-v7a            dpi=nodpi          splits= 0 vc=348023603    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-23-android-apk-download/
+  - APK    arch=armeabi-v7a            dpi=120-160dpi     splits= 6 vc=348109934    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-24-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=nodpi          splits= 6 vc=348109939    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-25-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=560-640dpi     splits= 0 vc=348109944    https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-26-android-apk-download/
+INFO: 4 variantes con vc permitido
+INFO: elegida APK arch=arm64-v8a dpi=360-480dpi splits=0 vc=348023597
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-android-apk-download/download/?key=6a43885d8fca17aa5b18e1514ab68ae8af94b008&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-android-apk-download/download/?key=6a43885d8fca17aa5b18e1514ab68ae8af94b008&forcebaseapk=true[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17826079&key=592bb857f9a6f5c885fa002900909eb52e245edb&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17826079&key=592bb857f9a6f5c885fa002900909eb52e245edb&forcebaseapk=true[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;33m[!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...[0m
+::warning::utils.sh [!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...
 
+[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17826079&k...[0m
+[0;32m[+]   [descarga] ciclo 2/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;33m[!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...[0m
+::warning::utils.sh [!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...
+
+[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17826079&k...[0m
+[0;32m[+]   [descarga] ciclo 3/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
