@@ -1,7 +1,12 @@
 {
   "Messenger": {
     "first_failed_at": "2026-12-13T19:48:27Z",
-    "last_attempt_at": "2026-12-14T08:52:56Z",
-    "attempts": 2
+    "last_attempt_at": "2026-12-14T15:46:43Z",
+    "attempts": 3
+  },
+  "X": {
+    "first_failed_at": "2026-12-14T15:49:29Z",
+    "last_attempt_at": "2026-12-14T15:49:29Z",
+    "attempts": 1
   }
 }

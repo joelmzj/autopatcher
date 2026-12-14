@@ -4,11 +4,11 @@
      Repo:    SysAdminDoc/HushMessenger
      Pkg:     com.facebook.orca
      Canal:   stable  |  Brand: HushMessenger  |  Arch: arm64-v8a
-     Inicio:  2026-12-14T08:52:06Z
+     Inicio:  2026-12-14T15:45:55Z
 ═══════════════════════════════════════════════════════════════
 
 === Parcheo: Messenger ===
-Fecha: 2026-12-14T08:52:11Z
+Fecha: 2026-12-14T15:46:01Z
 APK version: 590.0.0.61.199
 Patches version: v0.33.0
 Patches source: SysAdminDoc/HushMessenger
@@ -198,10 +198,10 @@ INFO: Stripping libs (keeping architectures arm64-v8a)
 INFO: Stripped 0 lib files
 INFO: Signing APK
 INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Messenger-v590.0.0.61.199-HushMessenger-v0.33.0-arm64-v8a.apk
-INFO: Patching took 2.1 seconds
+INFO: Patching took 2.2 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Messenger  (50s)
+  ❌ FALLÓ: Messenger  (48s)
      Revisa logs/Messenger.log para detalles
 ═══════════════════════════════════════════════════════════════
 
