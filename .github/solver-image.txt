@@ -1,1 +1,1 @@
-ghcr.io/sarperavci/cloudflarebypassforscraping@sha256:d79372328c28e0bb0ee459934370b0ea80dcc98f7a2762bcef6bc2763b863728
+ghcr.io/sarperavci/cloudflarebypassforscraping@sha256:ced0642fa548e0fcb2b8afce0d38c72542716f6bd02c46151f323caf1ad1a5cd

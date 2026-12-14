@@ -4,6 +4,424 @@
      Repo:    semicoloncolonel/tv-morphe-patches
      Pkg:     tv.pluto.android
      Canal:   dev  |  Brand: semicoloncolonel  |  Arch: armeabi-v7a
-     Inicio:  2026-12-14T15:50:26Z
+     Inicio:  2026-12-14T18:34:54Z
 ═══════════════════════════════════════════════════════════════
+
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/semicoloncolonel/tv-morphe-patches/dev/patches-bundle.json
+INFO: GitHub: bundle (dev) → v1.3.0-dev.22 @ https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.3.0-dev.22/patches-1.3.0-dev.22.mpp
+INFO: Latest dev via patches-bundle.json: v1.3.0-dev.22
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.22__patches-1.3.0-dev.22.mpp (1360833 bytes)
+INFO: Resolved patches (v1.3.0-dev.22) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.22__patches-1.3.0-dev.22.mpp
+INFO: Index: 76
+Name: Mask live ad breaks
+Description: Covers live ad breaks with a "We'll be right back!" screen and mutes them.
+Enabled: true
+Compatible packages:
+	Package name: tv.pluto.android
+	Form factor: TV
+	Compatible versions:
+		17.4.0
+		17.3.0
+
+Index: 77
+Name: Skip ads
+Description: Removes the ads, ad markers, and pause ads from on-demand videos.
+Enabled: true
+Compatible packages:
+	Package name: tv.pluto.android
+	Form factor: TV
+	Compatible versions:
+		17.4.0
+		17.3.0
+
+Index: 78
+Name: Skip launch video
+Description: Opens the app with the static logo instead of the branded intro video.
+Enabled: true
+Compatible packages:
+	Package name: tv.pluto.android
+	Form factor: TV
+	Compatible versions:
+		17.4.0
+		17.3.0
+
+Index: 79
+Name: Block analytics & tracking
+Description: Stops the app's analytics, ad measurement, and marketing services.
+Enabled: false
+Compatible packages:
+	Package name: tv.pluto.android
+	Form factor: TV
+	Compatible versions:
+		17.4.0
+		17.3.0
+
+Index: 85
+Name: Disable auto-updates
+Description: Stops the Play Store from replacing the patched app with the official version.
+Enabled: false
+Compatible packages:
+	Package name: com.tubitv
+	Form factor: TV
+	Compatible versions:
+		10.44.5001
+		10.46.5000
+		10.48.5000
+		10.49.5000
+	Version codes:
+		10.44.5001: ARM64_V8A=1067, ARMEABI_V7A=1067, X86_64=1067, X86=1067
+		10.46.5000: ARM64_V8A=1069, ARMEABI_V7A=1069, X86_64=1069, X86=1069
+		10.48.5000: ARM64_V8A=1073, ARMEABI_V7A=1073, X86_64=1073, X86=1073
+		10.49.5000: ARM64_V8A=1077, ARMEABI_V7A=1077, X86_64=1077, X86=1077
+	Package name: com.disney.disneyplus
+	Form factor: TV
+	Compatible versions:
+		26.20.0+rc3-2026.11.02
+		26.21.0+rc3-2026.11.17
+		26.22.0+rc3-2026.12.02
+	Version codes:
+		26.21.0+rc3-2026.11.17: ARM64_V8A=1794879420, ARMEABI_V7A=1794879420, X86_64=1794879420, X86=1794879420
+		26.22.0+rc3-2026.12.02: ARM64_V8A=1796250390, ARMEABI_V7A=1796250390, X86_64=1796250390, X86=1796250390
+	Package name: tv.pluto.android
+	Form factor: TV
+	Compatible versions:
+		17.4.0
+		17.3.0
+	Package name: com.wbd.hbomax
+	Form factor: TV
+	Compatible versions:
+		22.0.0.36
+		22.1.0.82
+		22.2.0.77
+	Version codes:
+		22.0.0.36: ARM64_V8A=1842000036, ARMEABI_V7A=1842000036, X86_64=1842000036, X86=1842000036
+		22.1.0.82: ARM64_V8A=1842010082, ARMEABI_V7A=1842010082, X86_64=1842010082, X86=1842010082
+		22.2.0.77: ARM64_V8A=1842020077, ARMEABI_V7A=1842020077, X86_64=1842020077, X86=1842020077
+	Package name: com.wbd.stream
+	Form factor: TV
+	Compatible versions:
+		22.0.0.36
+		22.1.0.82
+		22.2.0.77
+	Version codes:
+		22.0.0.36: ARM64_V8A=1842000036, ARMEABI_V7A=1842000036, X86_64=1842000036, X86=1842000036
+		22.1.0.82: ARM64_V8A=1842010082, ARMEABI_V7A=1842010082, X86_64=1842010082, X86=1842010082
+		22.2.0.77: ARM64_V8A=1842020077, ARMEABI_V7A=1842020077, X86_64=1842020077, X86=1842020077
+	Package name: com.peacocktv.peacockandroid
+	Form factor: TV
+	Compatible versions:
+		7.11.200
+		7.10.200
+	Version codes:
+		7.11.200: ARM64_V8A=230711200, ARMEABI_V7A=230711200, X86_64=230711200, X86=230711200
+	Package name: com.epix.epix.now
+	Form factor: TV
+	Compatible versions:
+		241.0.2026241001
+	Package name: com.fox.foxone
+	Form factor: TV
+	Compatible versions:
+		1.20.0
+		1.21.0
+		1.22.0
+	Version codes:
+		1.21.0: ARM64_V8A=520261111, ARMEABI_V7A=520261111, X86_64=520261111, X86=520261111
+		1.22.0: ARM64_V8A=520261120, ARMEABI_V7A=520261120, X86_64=520261120, X86=520261120
+	Package name: com.bydeluxe.d3.android.program.starz
+	Form factor: TV
+	Compatible versions:
+		6.12.1
+		6.12.2
+		6.12.3
+		6.12.0
+	Version codes:
+		6.12.1: ARM64_V8A=9511, ARMEABI_V7A=9511, X86_64=9511, X86=9511
+		6.12.2: ARM64_V8A=9512, ARMEABI_V7A=9512, X86_64=9512, X86=9512
+		6.12.3: ARM64_V8A=9516, ARMEABI_V7A=9516, X86_64=9516, X86=9516
+	Package name: com.pbs.video
+	Form factor: TV
+	Compatible versions:
+		5.27.0
+	Package name: com.espn.score_center
+	Form factor: TV
+	Compatible versions:
+		6.13.2
+		6.14.0
+	Version codes:
+		6.14.0: ARM64_V8A=1109834, ARMEABI_V7A=1109834, X86_64=1109834, X86=1109834
+	Package name: com.gotv.nflgamecenter.us.lite
+	Form factor: TV
+	Compatible versions:
+		18.27.0
+		18.28.0
+		18.29.0
+	Version codes:
+		18.28.0: ARM64_V8A=101397113, ARMEABI_V7A=101397113, X86_64=101397113, X86=101397113
+		18.29.0: ARM64_V8A=101397380, ARMEABI_V7A=101397380, X86_64=101397380, X86=101397380
+	Package name: com.nbaimd.gametime.nba2011
+	Form factor: TV
+	Compatible versions:
+		1.2.0.20261103221954
+		1.4.0.20261113201204
+		1.5.0.20261130160807
+		1.1.0.20261026155843
+	Version codes:
+		1.2.0.20261103221954: ARM64_V8A=6161027, ARMEABI_V7A=6161027, X86_64=6161027, X86=6161027
+		1.4.0.20261113201204: ARM64_V8A=6163020, ARMEABI_V7A=6163020, X86_64=6163020, X86=6163020
+		1.5.0.20261130160807: ARM64_V8A=6164020, ARMEABI_V7A=6164020, X86_64=6164020, X86=6164020
+	Package name: com.justwatch.justwatch
+	Form factor: TV
+	Compatible versions:
+		26.43.8
+		26.44.5
+		26.45.4
+		26.48.2
+		26.48.9
+	Version codes:
+		26.43.8: ARMEABI_V7A=12643008, ARM64_V8A=2643008
+		26.45.4: ARM64_V8A=2645004, ARMEABI_V7A=2645004, X86_64=2645004, X86=2645004
+		26.48.2: ARM64_V8A=2648002, ARMEABI_V7A=2648002, X86_64=2648002, X86=2648002
+		26.48.9: ARM64_V8A=2648009, ARMEABI_V7A=2648009, X86_64=2648009, X86=2648009
+	Package name: com.bamnetworks.mobile.android.gameday.atbat
+	Form factor: TV
+	Compatible versions:
+		26.21.0.76
+		26.22.0.23
+	Version codes:
+		26.22.0.23: ARM64_V8A=1750000286, ARMEABI_V7A=1750000286, X86_64=1750000286, X86=1750000286
+	Package name: com.nexstar.newsnation
+	Form factor: TV
+	Compatible versions:
+		4.94
+		4.71
+	Version codes:
+		4.94: ARM64_V8A=8335, ARMEABI_V7A=8335, X86_64=8335, X86=8335
+		4.71: ARM64_V8A=8294, ARMEABI_V7A=8294, X86_64=8294, X86=8294
+	Package name: com.moviesanywhere.goo
+	Form factor: TV
+	Compatible versions:
+		1.33.0-tv
+	Version codes:
+		1.33.0-tv: ARM64_V8A=46063572, ARMEABI_V7A=46063572, X86_64=46063572, X86=46063572
+	Package name: air.com.vudu.air.DownloaderTablet
+	Form factor: TV
+	Compatible versions:
+		10.20.a016
+		10.21.a012
+	Version codes:
+		10.20.a016: ARM64_V8A=179219068, ARMEABI_V7A=179219068, X86_64=179219068, X86=179219068
+		10.21.a012: ARM64_V8A=179632798, ARMEABI_V7A=179632798, X86_64=179632798, X86=179632798
+	Package name: com.cnbc.client
+	Form factor: TV
+	Compatible versions:
+		7.10.0
+	Version codes:
+		7.10.0: ARM64_V8A=15050, ARMEABI_V7A=15050, X86_64=15050, X86=15050
+	Package name: com.zumobi.msnbc
+	Form factor: TV
+	Compatible versions:
+		7.9.1
+	Version codes:
+		7.9.1: ARM64_V8A=1720220050, ARMEABI_V7A=1720220050, X86_64=1720220050, X86=1720220050
+	Package name: com.nbcnews.msnbc.mobile
+	Form factor: TV
+	Compatible versions:
+		7.10.2
+	Version codes:
+		7.10.2: ARM64_V8A=220050, ARMEABI_V7A=220050, X86_64=220050, X86=220050
+	Package name: com.abc.abcnews
+	Form factor: TV
+	Compatible versions:
+		11.12.0
+		11.13.0
+	Version codes:
+		11.12.0: ARM64_V8A=53550563, ARMEABI_V7A=53550563, X86_64=53550563, X86=53550563
+		11.13.0: ARM64_V8A=53550569, ARMEABI_V7A=53550569, X86_64=53550569, X86=53550569
+	Package name: com.cbsnews.ott
+	Form factor: TV
+	Compatible versions:
+		8.6.0-1792693002
+	Version codes:
+		8.6.0-1792693002: ARM64_V8A=100002032, ARMEABI_V7A=100002032, X86_64=100002032, X86=100002032
+	Package name: com.cnn.mobile.android.tv
+	Form factor: TV
+	Compatible versions:
+		26.10.1
+	Version codes:
+		26.10.1: ARM64_V8A=10894, ARMEABI_V7A=10894, X86_64=10894, X86=10894
+	Package name: com.fox.fts.android
+	Form factor: TV
+	Compatible versions:
+		2.18.1
+		2.19.1
+		2.19.2
+		2.19.3
+	Version codes:
+		2.18.1: ARM64_V8A=202610272, ARMEABI_V7A=202610272, X86_64=202610272, X86=202610272
+		2.19.1: ARM64_V8A=202611202, ARMEABI_V7A=202611202, X86_64=202611202, X86=202611202
+		2.19.2: ARM64_V8A=202612031, ARMEABI_V7A=202612031, X86_64=202612031, X86=202612031
+		2.19.3: ARM64_V8A=202612081, ARMEABI_V7A=202612081, X86_64=202612081, X86=202612081
+	Package name: com.foxnews.android
+	Form factor: TV
+	Compatible versions:
+		5.6.0
+	Version codes:
+		5.6.0: ARM64_V8A=2026101618, ARMEABI_V7A=2026101618, X86_64=2026101618, X86=2026101618
+	Package name: com.amcplus.amcandroidtv
+	Form factor: TV
+	Compatible versions:
+		2.1.0
+	Version codes:
+		2.1.0: ARM64_V8A=200001206, ARMEABI_V7A=200001206, X86_64=200001206, X86=200001206
+
+Index: 86
+Name: Hide rating prompt
+Description: Stops Google Play's rate-this-app sheet.
+Enabled: true
+Compatible packages:
+	Package name: com.tubitv
+	Form factor: TV
+	Compatible versions:
+		10.44.5001
+		10.46.5000
+		10.48.5000
+		10.49.5000
+	Version codes:
+		10.44.5001: ARM64_V8A=1067, ARMEABI_V7A=1067, X86_64=1067, X86=1067
+		10.46.5000: ARM64_V8A=1069, ARMEABI_V7A=1069, X86_64=1069, X86=1069
+		10.48.5000: ARM64_V8A=1073, ARMEABI_V7A=1073, X86_64=1073, X86=1073
+		10.49.5000: ARM64_V8A=1077, ARMEABI_V7A=1077, X86_64=1077, X86=1077
+	Package name: com.disney.disneyplus
+	Form factor: TV
+	Compatible versions:
+		26.20.0+rc3-2026.11.02
+		26.21.0+rc3-2026.11.17
+		26.22.0+rc3-2026.12.02
+	Version codes:
+		26.21.0+rc3-2026.11.17: ARM64_V8A=1794879420, ARMEABI_V7A=1794879420, X86_64=1794879420, X86=1794879420
+		26.22.0+rc3-2026.12.02: ARM64_V8A=1796250390, ARMEABI_V7A=1796250390, X86_64=1796250390, X86=1796250390
+	Package name: tv.pluto.android
+	Form factor: TV
+	Compatible versions:
+		17.4.0
+		17.3.0
+	Package name: com.wbd.hbomax
+	Form factor: TV
+	Compatible versions:
+		22.0.0.36
+		22.1.0.82
+		22.2.0.77
+	Version codes:
+		22.0.0.36: ARM64_V8A=1842000036, ARMEABI_V7A=1842000036, X86_64=1842000036, X86=1842000036
+		22.1.0.82: ARM64_V8A=1842010082, ARMEABI_V7A=1842010082, X86_64=1842010082, X86=1842010082
+		22.2.0.77: ARM64_V8A=1842020077, ARMEABI_V7A=1842020077, X86_64=1842020077, X86=1842020077
+	Package name: com.wbd.stream
+	Form factor: TV
+	Compatible versions:
+		22.0.0.36
+		22.1.0.82
+		22.2.0.77
+	Version codes:
+		22.0.0.36: ARM64_V8A=1842000036, ARMEABI_V7A=1842000036, X86_64=1842000036, X86=1842000036
+		22.1.0.82: ARM64_V8A=1842010082, ARMEABI_V7A=1842010082, X86_64=1842010082, X86=1842010082
+		22.2.0.77: ARM64_V8A=1842020077, ARMEABI_V7A=1842020077, X86_64=1842020077, X86=1842020077
+	Package name: com.peacocktv.peacockandroid
+	Form factor: TV
+	Compatible versions:
+		7.11.200
+		7.10.200
+	Version codes:
+		7.11.200: ARM64_V8A=230711200, ARMEABI_V7A=230711200, X86_64=230711200, X86=230711200
+	Package name: com.epix.epix.now
+	Form factor: TV
+	Compatible versions:
+		241.0.2026241001
+	Package name: com.fox.foxone
+	Form factor: TV
+	Compatible versions:
+		1.20.0
+		1.21.0
+		1.22.0
+	Version codes:
+		1.21.0: ARM64_V8A=520261111, ARMEABI_V7A=520261111, X86_64=520261111, X86=520261111
+		1.22.0: ARM64_V8A=520261120, ARMEABI_V7A=520261120, X86_64=520261120, X86=520261120
+	Package name: com.bydeluxe.d3.android.program.starz
+	Form factor: TV
+	Compatible versions:
+		6.12.1
+		6.12.2
+		6.12.3
+		6.12.0
+	Version codes:
+		6.12.1: ARM64_V8A=9511, ARMEABI_V7A=9511, X86_64=9511, X86=9511
+		6.12.2: ARM64_V8A=9512, ARMEABI_V7A=9512, X86_64=9512, X86=9512
+		6.12.3: ARM64_V8A=9516, ARMEABI_V7A=9516, X86_64=9516, X86=9516
+	Package name: com.pbs.video
+	Form factor: TV
+	Compatible versions:
+		5.27.0
+	Package name: com.plexapp.android
+	Form factor: TV
+	Compatible versions:
+		2026.22.0
+		2026.23.0
+		2026.24.0
+	Package name: com.justwatch.justwatch
+	Form factor: TV
+	Compatible versions:
+		26.43.8
+		26.44.5
+		26.45.4
+		26.48.2
+		26.48.9
+	Version codes:
+		26.43.8: ARMEABI_V7A=12643008, ARM64_V8A=2643008
+		26.45.4: ARM64_V8A=2645004, ARMEABI_V7A=2645004, X86_64=2645004, X86=2645004
+		26.48.2: ARM64_V8A=2648002, ARMEABI_V7A=2648002, X86_64=2648002, X86=2648002
+		26.48.9: ARM64_V8A=2648009, ARMEABI_V7A=2648009, X86_64=2648009, X86=2648009
+	Package name: com.espn.score_center
+	Form factor: TV
+	Compatible versions:
+		6.13.2
+		6.14.0
+	Version codes:
+		6.14.0: ARM64_V8A=1109834, ARMEABI_V7A=1109834, X86_64=1109834, X86=1109834
+	Package name: com.gotv.nflgamecenter.us.lite
+	Form factor: TV
+	Compatible versions:
+		18.27.0
+		18.28.0
+		18.29.0
+	Version codes:
+		18.28.0: ARM64_V8A=101397113, ARMEABI_V7A=101397113, X86_64=101397113, X86=101397113
+		18.29.0: ARM64_V8A=101397380, ARMEABI_V7A=101397380, X86_64=101397380, X86=101397380
+	Package name: com.nbaimd.gametime.nba2011
+	Form factor: TV
+	Compatible versions:
+		1.2.0.20261103221954
+		1.4.0.20261113201204
+		1.5.0.20261130160807
+		1.1.0.20261026155843
+	Version codes:
+		1.2.0.20261103221954: ARM64_V8A=6161027, ARMEABI_V7A=6161027, X86_64=6161027, X86=6161027
+		1.4.0.20261113201204: ARM64_V8A=6163020, ARMEABI_V7A=6163020, X86_64=6163020, X86=6163020
+		1.5.0.20261130160807: ARM64_V8A=6164020, ARMEABI_V7A=6164020, X86_64=6164020, X86=6164020
+	Package name: com.bamnetworks.mobile.android.gameday.atbat
+	Form factor: TV
+	Compatible versions:
+		26.21.0.76
+		26.22.0.23
+	Version codes:
+		26.22.0.23: ARM64_V8A=1750000286, ARMEABI_V7A=1750000286, X86_64=1750000286, X86=1750000286
+
+Index: 88
+Name: Hide device identifiers
+Description: Hides details about your device from the app. Choose which ones in the patch options. Works on any app.
+Enabled: false
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
 

@@ -4,6 +4,160 @@
      Repo:    https://gitlab.com/johninnld/nl-morphe-patches
      Pkg:     deezer.android.app
      Canal:   stable  |  Brand: johninnld  |  Arch: arm64-v8a
-     Inicio:  2026-12-14T15:50:33Z
+     Inicio:  2026-12-14T18:35:03Z
 ═══════════════════════════════════════════════════════════════
+
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitLab: fetching patches-bundle.json from https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/patches-bundle.json
+INFO: GitLab: bundle (main) → v1.108.1 @ https://gitlab.com/johninnld/nl-morphe-patches/-/releases/v1.108.1/downloads/patches-1.108.1.mpp
+INFO: Latest stable via patches-bundle.json: v1.108.1
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/johninnld-nl-morphe-patches/v1.108.1__patches-1.108.1.mpp (52165183 bytes)
+INFO: Resolved patches (v1.108.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/johninnld-nl-morphe-patches/v1.108.1__patches-1.108.1.mpp
+INFO: Index: 97
+Name: Android Auto API 9 media surface
+Description: Adds Deezer's templated car browser and player for compatible Android Auto hosts. Uses the negotiated car API level, enabling API 9 styling only on API 9 hosts. All compatible custom hosts are allowed; Deezer's real session and queue stay authoritative.
+Enabled: true
+Compatible packages:
+	Package name: deezer.android.app
+	Compatible versions:
+		9.0.27.3
+	Version codes:
+		9.0.27.3: ARM64_V8A=9002703
+
+Index: 98
+Name: Allow any Android Auto host
+Description: Lets Deezer's native and templated car surfaces accept any compatible Android Auto host, including DriveDeck, Gearslip and hosts outside Deezer's package/signature allow-list. Home, Library, Recently played and Explore stay browsable and Deezer's own Up next queue is used. Account, catalogue and playback services are unchanged.
+Enabled: true
+Compatible packages:
+	Package name: deezer.android.app
+	Compatible versions:
+		9.0.27.3
+	Version codes:
+		9.0.27.3: ARM64_V8A=9002703
+
+Index: 99
+Name: Disable tracking
+Description: Disables the inventoried Deezer analytics and attribution collectors: Adjust initialization and events, Segment event delivery and its Braze destination, the Firebase Analytics/Crashlytics/Performance/Sessions collectors, Facebook automatic app events and advertising IDs. Sign-in, catalogue, playback and functional notifications are retained.
+Enabled: true
+Compatible packages:
+	Package name: deezer.android.app
+	Compatible versions:
+		9.0.27.3
+	Version codes:
+		9.0.27.3: ARM64_V8A=9002703
+
+Index: 100
+Name: Enable full streaming
+Description: Keeps full-track playback enabled for the signed-in account: removes the preview and device-limit blocks, keeps offline/radio rights, disables the streaming time limit and leaves unlicensed catalogue entries playable through Deezer's own media service. Account, catalogue and playback transport are unchanged.
+Enabled: true
+Compatible packages:
+	Package name: deezer.android.app
+	Compatible versions:
+		9.0.27.3
+	Version codes:
+		9.0.27.3: ARM64_V8A=9002703
+
+Index: 101
+Name: Enable lyrics
+Description: Opens Deezer's native lyrics view from the legacy and modern players instead of the Premium offer. Keeps native lyrics first and uses matching LRCLIB lyrics when native data is missing. Availability follows usable native or fallback data; LRCLIB metadata lookups use no account credentials.
+Enabled: true
+Compatible packages:
+	Package name: deezer.android.app
+	Compatible versions:
+		9.0.27.3
+	Version codes:
+		9.0.27.3: ARM64_V8A=9002703
+
+Index: 102
+Name: Google sign-in through microG-RE
+Description: Google account chooser and sign-in routing through installed microG-RE. Uses Deezer's original OAuth identity through microG compatibility metadata. Google SDK availability checks still apply. Resolves interactive consent from foreground sign-in using Deezer's standard package name. Does not change email, Facebook or Apple sign-in.
+Enabled: true
+Compatible packages:
+	Package name: deezer.android.app
+	Compatible versions:
+		9.0.27.3
+	Version codes:
+		9.0.27.3: ARM64_V8A=9002703
+
+Index: 103
+Name: Enable offline downloads
+Description: Enables Deezer's native album, playlist and Favorite tracks downloads using the offline rights enabled by full streaming. Removes the contextual download upgrade offer. Downloaded media, library registration and offline playback remain native.
+Enabled: true
+Compatible packages:
+	Package name: deezer.android.app
+	Compatible versions:
+		9.0.27.3
+	Version codes:
+		9.0.27.3: ARM64_V8A=9002703
+
+Index: 104
+Name: Player queue shortcuts
+Description: Adds Add to queue and Play next candidates to the full player menu. Deezer's native resolver decides visibility using the account, track and queue state, and retains its normal confirmation and insertion paths. Grants no additional rights.
+Enabled: true
+Compatible packages:
+	Package name: deezer.android.app
+	Compatible versions:
+		9.0.27.3
+	Version codes:
+		9.0.27.3: ARM64_V8A=9002703
+
+Index: 105
+Name: Search and sort playlists
+Description: Shows native playlist header search and the Sort menu action for playlist management. Keeps Deezer's search, display-order preferences, ownership checks and chart exclusion. Account, content access and playback permissions are unchanged.
+Enabled: true
+Compatible packages:
+	Package name: deezer.android.app
+	Compatible versions:
+		9.0.27.3
+	Version codes:
+		9.0.27.3: ARM64_V8A=9002703
+
+Index: 106
+Name: Enable queue item selection
+Description: Publishes provider-owned occurrence handles for ordinary media-session Up next selection. Retires changed queues and preserves Deezer's native account checks, queue order and selection dispatch. Grants no playback rights.
+Enabled: true
+Compatible packages:
+	Package name: deezer.android.app
+	Compatible versions:
+		9.0.27.3
+	Version codes:
+		9.0.27.3: ARM64_V8A=9002703
+
+Index: 107
+Name: Remove advertising
+Description: Removes display, audio, preroll and video advertising using Deezer's existing no-ad paths and playback continuation.
+Enabled: true
+Compatible packages:
+	Package name: deezer.android.app
+	Compatible versions:
+		9.0.27.3
+	Version codes:
+		9.0.27.3: ARM64_V8A=9002703
+
+Index: 108
+Name: Remove subscription paywalls
+Description: Stops the startup plans page from blocking the app by treating the account as not waiting for payment and skipping the no-freemium startup redirect, stops the Premium tab and the startup Premium surface from blocking the app, redirecting the startup Premium activity to Home, and closes the artist paywall, trial-start and offer-dialog activities after their normal lifecycle starts. Account, sign-in and catalogue services are unchanged.
+Enabled: true
+Compatible packages:
+	Package name: deezer.android.app
+	Compatible versions:
+		9.0.27.3
+	Version codes:
+		9.0.27.3: ARM64_V8A=9002703
+
+Index: 109
+Name: Remove premium upsell UI
+Description: Removes the Premium navigation item, profile promotion, Settings conversion banner and Plan management row, the Downloaded music subscription banner and Listen without ads menu entries, and displays the free plan as Deezer Premium. Account and playback transport are unchanged.
+Enabled: true
+Compatible packages:
+	Package name: deezer.android.app
+	Compatible versions:
+		9.0.27.3
+	Version codes:
+		9.0.27.3: ARM64_V8A=9002703
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
 
