@@ -375,5 +375,18 @@
     "stable_file": "Quackify-v0.13.26.11.29-b92-4155414-Quackify-v1.1.0-arm64-v8a.apk",
     "stable_zip": null,
     "timestamp": "2026-12-07T18:26:33Z"
+  },
+  "Spotify": {
+    "patches_source": "k4z3x0r/kazexor-patches",
+    "channel": "stable",
+    "patches_version": "v1.147.1",
+    "patches_hash": "b16626d4cc14d2c33bf0077c78a6f3a3430dfd577de649c1d1d1e35e4a41ae4c",
+    "apk_version": "9.2.8.2987",
+    "final_pkg_name": "com.spotify.music",
+    "brand": "k4z3x0r",
+    "arch": "arm64-v8a",
+    "stable_file": "Spotify-v9.2.8.2987-k4z3x0r-v1.147.1-arm64-v8a.apk",
+    "stable_zip": null,
+    "timestamp": "2026-12-14T20:43:28Z"
   }
 }
