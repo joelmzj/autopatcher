@@ -4,6 +4,152 @@
      Repo:    rushiranpise/morphe-patches
      Pkg:     com.google.android.apps.photos
      Canal:   stable  |  Brand: rushiranpise  |  Arch: arm64-v8a
-     Inicio:  2026-12-14T15:49:29Z
+     Inicio:  2026-12-14T18:33:50Z
 ═══════════════════════════════════════════════════════════════
+
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/rushiranpise/morphe-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v1.23.1 @ https://github.com/rushiranpise/morphe-patches/releases/download/v1.23.1/patches-1.23.1.mpp
+INFO: Latest stable via patches-bundle.json: v1.23.1
+INFO: GitHub: downloading patches-1.23.1.mpp from https://github.com/rushiranpise/morphe-patches/releases/download/v1.23.1/patches-1.23.1.mpp
+INFO: GitHub: wrote 3156350 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.23.1__patches-1.23.1.mpp
+INFO: Resolved patches (v1.23.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.23.1__patches-1.23.1.mpp
+INFO: Index: 91
+Name: AMOLED dark theme
+Description: Makes Google Photos dark surfaces true black.
+Enabled: false
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		7.98.0.1001971222
+	Version codes:
+		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+
+Index: 92
+Name: Change package name
+Description: Installs Google Photos beside the system Photos app by changing package, permissions, providers, and app name.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		7.98.0.1001971222
+	Version codes:
+		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+
+Index: 93
+Name: Custom branding
+Description: Adds an option to replace the Google Photos launcher icon.
+Enabled: false
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		7.98.0.1001971222
+	Version codes:
+		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+
+Index: 94
+Name: Enable DCIM folders backup control
+Description: Allows controlling Camera and other DCIM folder backup individually.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		7.98.0.1001971222
+	Version codes:
+		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+
+Index: 95
+Name: Fix DCIM folder classification
+Description: Prevents non-Camera DCIM folders from being grouped as Camera.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		7.98.0.1001971222
+	Version codes:
+		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+
+Index: 96
+Name: GmsCore support
+Description: Adds MicroG/GmsCore support metadata for Google Photos.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		7.98.0.1001971222
+	Version codes:
+		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+
+Index: 97
+Name: Spoof features
+Description: Spoofs selectable Pixel Photos build and feature flags.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		7.98.0.1001971222
+	Version codes:
+		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+
+Index: 205
+Name: Disable PairIP license check
+Description: Disables PairIP license verification, VM checks, and repeated background checks.
+Enabled: false
+
+Index: 206
+Name: Provide Original app certificate
+Description: Automatically reads the signing certificate from the APK you are patching — no original app installed or file provided needed. Only fill the options below if you are patching an APK that was already re-signed (e.g. a previously patched build): in that case point to the original APK file, or enter the certificate manually.
+Enabled: false
+
+Index: 207
+Name: Spoof Widevine / DRM level
+Description: Reports Widevine L1 (hardware DRM) to apps that check DRM level locally.
+
+Useful for apps that refuse to play HD/4K content on L3 devices or after re-signing.
+
+Does not bypass server-side DRM - Netflix, Disney+ and similar are not affected.
+Enabled: false
+
+Index: 208
+Name: Fix Firebase after re-signing
+Description: Fixes Firebase services (push notifications, Remote Config, Firebase Auth) that break after Morphe re-signs the app with a different certificate.
+
+Apply with Original app certificate patch — no other config needed.
+Enabled: false
+
+Index: 209
+Name: GmsCore support (MicroG)
+Description: Routes Google Play Services calls through MicroG instead of real GPS.
+
+Works for: Google apps (YouTube, Maps, News, Photos) and third-party apps using classic Google Sign-In (Android 13 and below).
+
+Does not work for: Android 14+ Credential Manager sign-in (most modern third-party apps), Play Integrity / SafetyNet checks, or apps with custom auth.
+
+Requires MicroG RE installed. Apply with Original app certificate patch.
+Enabled: false
+
+Index: 210
+Name: Spoof install source
+Description: Makes the app think it was installed from a specific store (default: Google Play).
+
+Useful when an app blocks features or shows errors because it detects it was not installed from the Play Store.
+
+Only affects what the app itself sees - does not change the real system install record.
+Enabled: false
+
+Index: 211
+Name: Spoof app signature
+Description: Makes the app think its signing certificate is unchanged after Morphe re-signs it.
+
+Useful when an app crashes or shows a tamper warning because it checks its own certificate.
+
+Does not bypass Play Integrity / SafetyNet hardware attestation.
+
+Apply with Original app certificate patch.
+Enabled: false
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
 

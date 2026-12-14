@@ -4,6 +4,60 @@
      Repo:    ajstrick81/morphe-androidtv-patches
      Pkg:     com.univision.prendetv
      Canal:   stable  |  Brand: ajstrick81  |  Arch: armeabi-v7a
-     Inicio:  2026-12-14T15:49:43Z
+     Inicio:  2026-12-14T18:34:04Z
 ═══════════════════════════════════════════════════════════════
+
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/ajstrick81/morphe-androidtv-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v1.69.0 @ https://github.com/ajstrick81/morphe-androidtv-patches/releases/download/v1.69.0/patches-1.69.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.69.0
+INFO: GitHub: downloading patches-1.69.0.mpp from https://github.com/ajstrick81/morphe-androidtv-patches/releases/download/v1.69.0/patches-1.69.0.mpp
+INFO: GitHub: wrote 81231967 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/ajstrick81-morphe-androidtv-patches/v1.69.0__patches-1.69.0.mpp
+INFO: Resolved patches (v1.69.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/ajstrick81-morphe-androidtv-patches/v1.69.0__patches-1.69.0.mpp
+INFO: Index: 58
+Name: Skip ads
+Description: Suppresses ViX ad delivery by emptying the LuraPlayer ad-break schedule — both the client-side VMAP breaks (third-party ads) and the first-party house / cross-promo breaks — so no ad-periods are inserted into the timeline, by removing the ad periods the server stitches into on-demand stream manifests, and by preventing the Innovid SSAI ad overlay from mounting.
+Enabled: true
+Compatible packages:
+	Package name: com.univision.prendetv
+	Form factor: TV
+	Compatible versions:
+		4.46.0_tv
+		4.47.2_tv
+		4.50.1_tv
+		4.51.0_tv
+		4.52.0_tv
+
+Index: 59
+Name: Log player URLs (debug)
+Description: Research aid, off by default: writes every URL the media player and the LuraPlayer SDK open to the device's local logcat (tag VIXURL). Nothing is sent anywhere.
+Enabled: false
+Compatible packages:
+	Package name: com.univision.prendetv
+	Form factor: TV
+	Compatible versions:
+		4.46.0_tv
+		4.47.2_tv
+		4.50.1_tv
+		4.51.0_tv
+		4.52.0_tv
+
+Index: 60
+Name: Override certificate pinning
+Description: Allows HTTPS traffic inspection tools like AdGuard Premium to intercept app connections. Enables ViX live (Lura SSAI) ad suppression when used alongside AdGuard Premium. Security trade-off: the app will also trust ANY user-installed CA; turn it off if you don't use an HTTPS-filtering proxy.
+Enabled: true
+Compatible packages:
+	Package name: com.univision.prendetv
+	Form factor: TV
+	Compatible versions:
+		4.46.0_tv
+		4.47.2_tv
+		4.50.1_tv
+		4.51.0_tv
+		4.52.0_tv
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
 

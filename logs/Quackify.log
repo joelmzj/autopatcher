@@ -4,6 +4,27 @@
      Repo:    tomi38/quackify-morphe-patches
      Pkg:     com.quackify.app
      Canal:   stable  |  Brand: Quackify  |  Arch: arm64-v8a
-     Inicio:  2026-12-14T15:50:36Z
+     Inicio:  2026-12-14T18:35:08Z
 ═══════════════════════════════════════════════════════════════
+
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/tomi38/quackify-morphe-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v1.1.0 @ https://github.com/tomi38/quackify-morphe-patches/releases/download/v1.1.0/patches-1.1.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.1.0
+INFO: GitHub: downloading patches-1.1.0.mpp from https://github.com/tomi38/quackify-morphe-patches/releases/download/v1.1.0/patches-1.1.0.mpp
+INFO: GitHub: wrote 97650 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/tomi38-quackify-morphe-patches/v1.1.0__patches-1.1.0.mpp
+INFO: Resolved patches (v1.1.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/tomi38-quackify-morphe-patches/v1.1.0__patches-1.1.0.mpp
+INFO: Index: 0
+Name: Spotify branding
+Description: Renames Quackify to Spotify and replaces the launcher (both icon choices, plus the Android 13+ themed icon), splash, widget and notification icons with the Spotify mark.
+Enabled: true
+Compatible packages:
+	Package name: com.quackify.app
+	Package name: com.spotify.music
+	Package name: com.apple.android.music
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
 

@@ -4,7 +4,7 @@
      Repo:    SysAdminDoc/HushMessenger
      Pkg:     com.facebook.orca
      Canal:   stable  |  Brand: HushMessenger  |  Arch: arm64-v8a
-     Inicio:  2026-12-14T17:22:51Z
+     Inicio:  2026-12-14T18:29:42Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -1334,7 +1334,7 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: Messenger ===
-Fecha: 2026-12-14T17:22:54Z
+Fecha: 2026-12-14T18:29:48Z
 APK version: 590.0.0.61.199
 Patches version: v0.33.0
 Patches source: SysAdminDoc/HushMessenger
@@ -1366,10 +1366,10 @@ Whitelist obtenida: 348023504,348023523,348023594,348023597
 INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=messenger
 [0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=messenger[0m
 [0;32m[+]   → Buscando en página 1: https://www.apkmirror.com/uploads/?appcategory=messenger[0m
-DEBUG: HTML de uploads = 404557 bytes
-DEBUG: content tras filtro primary = 359460 bytes
-DEBUG: 241 anchors totales
-DEBUG: versiones únicas = 65
+DEBUG: HTML de uploads = 402391 bytes
+DEBUG: content tras filtro primary = 357294 bytes
+DEBUG: 239 anchors totales
+DEBUG: versiones únicas = 64
 DEBUG   591.0.0.12.94	https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-591-0-0-12-94-release/
 DEBUG   590.0.0.61.199	https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/
 DEBUG   589.0.0.118.98	https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-589-0-0-118-98-release/
@@ -1413,161 +1413,264 @@ INFO: elegida APK arch=arm64-v8a dpi=360-480dpi splits=0 vc=348023597
 [0;32m[+] --- fin diagnóstico ---[0m
 [0;32m[+] Variante elegida: https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-android-apk-download/[0m
 [0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-android-apk-download/download/?key=6a43885d8fca17aa5b18e1514ab68ae8af94b008&forcebaseapk=true
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-android-apk-download/download/?key=6a43885d8fca17aa5b18e1514ab68ae8af94b008&forcebaseapk=true[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-android-apk-download/download/?key=47ec17cb6438aa2ae0022b5bb33ce55d1d726bf8&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/facebook-2/messenger/facebook-messenger-590-0-0-61-199-release/facebook-messenger-590-0-0-61-199-android-apk-download/download/?key=47ec17cb6438aa2ae0022b5bb33ce55d1d726bf8&forcebaseapk=true[0m
 [0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17826079&key=592bb857f9a6f5c885fa002900909eb52e245edb&forcebaseapk=true
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17826079&key=592bb857f9a6f5c885fa002900909eb52e245edb&forcebaseapk=true[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17826079&key=6862eafa0d2801c9b1e034c60d0b7969168eef8d&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17826079&key=6862eafa0d2801c9b1e034c60d0b7969168eef8d&forcebaseapk=true[0m
 [0;32m[+] Descargando APK final...[0m
 [0;32m[+]   [descarga] ciclo 1/3[0m
 curl: (22) The requested URL returned error: 403
 [0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
 [cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...[0m
-::warning::utils.sh [!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...
+[cf_get] chrome → descarga OK (103975840 bytes)
+[0;32m[+] APK descargada y verificada: temp/Messenger/raw.apk[0m
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17826079&k...[0m
-[0;32m[+]   [descarga] ciclo 2/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...[0m
-::warning::utils.sh [!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...
+=== Fin dl_apkmirror ===
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17826079&k...[0m
-[0;32m[+]   [descarga] ciclo 3/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 590.0.0.61.199
+Candidatos (tras filtro): 6
+  - Clone install under another package name
+  - Custom launcher icon
+  - Custom new-message sound
+  - Custom chat sounds
+  - GmsCore support
+  - Spoof package version
+=== Fin filtro ===
+
+
+--- Argumentos de parches (6) ---
+  -d=Clone install under another package name
+  -d=Custom new-message sound
+  -e=Custom launcher icon
+  -e=Custom chat sounds
+  -e=GmsCore support
+  -e=Spoof package version
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/SysAdminDoc/HushMessenger/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v0.33.0 @ https://github.com/SysAdminDoc/HushMessenger/releases/download/v0.33.0/patches-0.33.0.mpp
+INFO: Latest stable via patches-bundle.json: v0.33.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushMessenger/v0.33.0__patches-0.33.0.mpp (3841030 bytes)
+INFO: Resolved patches (v0.33.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushMessenger/v0.33.0__patches-0.33.0.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.facebook.orca v590.0.0.61.199...
+INFO: Skipping disabled: Clone install under another package name
+INFO: Skipping disabled: Custom new-message sound
+INFO: Applying 144 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 10743 files can be decoded
+INFO: Building instruction indexes for 181721 classes...
+Dec 14, 2026 6:30:39 PM app.hushmessenger.patches.controls.PatchProgressKt patchStage
+INFO: HushMessenger: Read Messenger bytecode started
+Dec 14, 2026 6:30:39 PM app.hushmessenger.patches.controls.PatchProgressKt patchStage
+INFO: HushMessenger: Read Messenger bytecode completed (110 ms)
+Dec 14, 2026 6:30:39 PM app.hushmessenger.patches.controls.PatchProgressKt patchStage
+INFO: HushMessenger: Find community routes started
+Dec 14, 2026 6:30:44 PM app.hushmessenger.patches.controls.PatchProgressKt patchStage
+INFO: HushMessenger: Find community routes completed (5472 ms)
+Dec 14, 2026 6:30:44 PM app.hushmessenger.patches.controls.PatchProgressKt patchStage
+INFO: HushMessenger: Find runtime controls started
+WARN: MessengerControlsPatch.settingsExtension has been running for 30s
+Dec 14, 2026 6:31:09 PM app.hushmessenger.patches.controls.PatchProgressKt patchStage
+INFO: HushMessenger: Find nearby scans started
+Dec 14, 2026 6:31:09 PM app.hushmessenger.patches.controls.PatchProgressKt patchStage
+INFO: HushMessenger: Find nearby scans completed (19 ms)
+Dec 14, 2026 6:31:09 PM app.hushmessenger.patches.controls.PatchProgressKt patchStage
+INFO: HushMessenger: Find Wi-Fi identity reads started
+Dec 14, 2026 6:31:09 PM app.hushmessenger.patches.controls.PatchProgressKt patchStage
+INFO: HushMessenger: Find Wi-Fi identity reads completed (0 ms)
+Dec 14, 2026 6:31:28 PM app.hushmessenger.patches.controls.PatchProgressKt patchStage
+INFO: HushMessenger: Find runtime controls completed (43618 ms)
+Dec 14, 2026 6:31:31 PM app.hushmessenger.patches.controls.ScreenHostsKt followShortcutWrites
+INFO: Launcher shortcuts: 9 of Messenger's writes keep the pair on top
+INFO: Applied: Allow chat bubbles
+INFO: Applied: Allow landscape
+INFO: Applied: Allow screenshots
+INFO: Applied: Android Auto messages
+INFO: Applied: Appear offline
+INFO: Applied: Ask before a call
+INFO: Applied: Ask before messaging people you don't know
+INFO: Applied: Auto reply
+INFO: Applied: Bigger chat preview
+INFO: Applied: Block Meta AI chats
+INFO: Applied: Block screenshots in chats
+INFO: Applied: Blur behind menus
+INFO: Applied: Bold and italic text
+INFO: Applied: Chat bar buttons in the + menu
+INFO: Applied: Custom chat sounds
+INFO: Applied: Custom launcher icon
+INFO: Applied: Customize message actions
+INFO: Applied: Fix videos in chat heads
+INFO: Applied: Fix videos that won't send
+INFO: Applied: Floating tab bar
+INFO: Applied: GmsCore support
+INFO: Applied: Hide AI sticker tools
+INFO: Applied: Hide Add friend
+INFO: Applied: Hide Chat Moments
+INFO: Applied: Hide Create story
+INFO: Applied: Hide Customize
+INFO: Applied: Hide Facebook shortcuts
+INFO: Applied: Hide Mark as read
+INFO: Applied: Hide Meta AI
+INFO: Applied: Hide Notifications tab
+INFO: Applied: Hide People You May Know
+INFO: Applied: Hide People tab
+INFO: Applied: Hide Reels badge
+INFO: Applied: Hide Stories tab
+INFO: Applied: Hide Suggested in search
+INFO: Applied: Hide Your story when sharing
+INFO: Applied: Hide ad banners in business chats
+INFO: Applied: Hide avatar stickers
+INFO: Applied: Hide business reply suggestions
+INFO: Applied: Hide business typing suggestions
+INFO: Applied: Hide call buttons
+INFO: Applied: Hide chat menu items
+INFO: Applied: Hide chat promotions
+INFO: Applied: Hide chosen chats
+INFO: Applied: Hide event prompts
+INFO: Applied: Hide friend request cards
+INFO: Applied: Hide games in calls
+INFO: Applied: Hide growth prompts
+INFO: Applied: Hide inbox promotions
+INFO: Applied: Hide inbox tabs
+INFO: Applied: Hide joined community chats
+INFO: Applied: Hide messages with your words
+INFO: Applied: Hide people you don't know in search
+INFO: Applied: Hide pictures on the Blocked list
+INFO: Applied: Hide profile menu items
+INFO: Applied: Hide read receipts
+INFO: Applied: Hide recent reels in search
+INFO: Applied: Hide stories and notes
+INFO: Applied: Hide tab badges
+INFO: Applied: Hide tab labels
+INFO: Applied: Hide the Instants button
+INFO: Applied: Hide the new message button
+INFO: Applied: Hide the recent photo card
+INFO: Applied: Hide the tab bar while scrolling
+INFO: Applied: Hide typing indicator
+INFO: Applied: Hold stories at the end
+INFO: Applied: Ignore the swipe up for disappearing messages
+INFO: Applied: Install beside Meta apps
+INFO: Applied: Invisible buttons
+INFO: Applied: Jump to the first message or a date
+INFO: Applied: Keep a message log
+INFO: Applied: Keep chat pop-ups
+INFO: Applied: Keep emoji search on emoji
+INFO: Applied: Keep taps in the chat preview
+INFO: Applied: Keep the search bar
+INFO: Applied: Keep unsent messages
+INFO: Applied: Live captions on calls
+INFO: Applied: Mark as read button
+INFO: Applied: Mark as read stays on this phone
+INFO: Applied: Mark chats read on this phone
+Dec 14, 2026 6:31:42 PM app.hushmessenger.patches.controls.MaterialYouPatchKt materialYouPatch$lambda$0$0
+INFO: Material You: 365 classes, 70 surfaces, 616 colour calls
+INFO: Applied: Material You theme
+INFO: Applied: Notify for restricted chats
+INFO: Applied: Offer View once in every chat
+INFO: Applied: Open settings from menu
+INFO: Applied: Open web links externally
+INFO: Applied: Open your gallery app
+INFO: Applied: Paste a photo into the chat
+INFO: Applied: Pin more chats
+INFO: Applied: Play video links in the chat
+INFO: Applied: Preview chats on long press
+INFO: Applied: Put gallery picks in the chat
+INFO: Applied: Put your words above the photo
+INFO: Applied: Quiet incoming calls
+INFO: Applied: Quiet mode
+INFO: Applied: Record calls
+INFO: Applied: Restore old emoji drawer
+INFO: Applied: Restore screens on re-signed builds
+INFO: Applied: Save any story
+INFO: Applied: Save button for voice messages
+INFO: Applied: Save voice messages you play
+INFO: Applied: Scheduled messages
+INFO: Applied: Screen refresh rate
+INFO: Applied: Search saved messages
+INFO: Applied: See-through tab bar
+INFO: Applied: Select all chats
+INFO: Applied: Send Instants from your gallery
+INFO: Applied: Send photos at original quality
+INFO: Applied: Send videos without re-encoding
+INFO: Applied: Show Instants tab
+INFO: Applied: Show Menu tab
+INFO: Applied: Show People tab
+INFO: Applied: Show Remove contact
+INFO: Applied: Show pinned messages
+INFO: Applied: Show settings tab
+INFO: Applied: Show the 40-character code option
+INFO: Applied: Show turn off and delete for secure storage
+INFO: Applied: Skip passkey sign-in
+INFO: Applied: Slide chats in and out
+INFO: Applied: Smaller stories row
+INFO: Applied: Sound in the open chat
+INFO: Applied: Special contacts
+INFO: Applied: Spoof package version
+INFO: Applied: Square profile pictures
+INFO: Applied: Stop ad attribution uploads
+INFO: Applied: Stop analytics uploads
+INFO: Applied: Stop app list and device ID sharing
+INFO: Applied: Stop attention time logging
+INFO: Applied: Stop inbox and ad link logging
+INFO: Applied: Stop live connection logging
+INFO: Applied: Stop nearby scans
+INFO: Applied: Swipe between tabs
+INFO: Applied: Thin story rings
+INFO: Applied: Translucent chat bars
+INFO: Applied: Typing in your chat list
+INFO: Applied: Unsend several messages
+INFO: Applied: Use system emoji
+INFO: Applied: Use the phone's camera app
+INFO: Applied: Use your own font
+INFO: Applied: View stories anonymously
+INFO: Applied: Write longer notes
+INFO: Applied: Your own chat sounds
+INFO: Applied: Your own home header
+INFO: Applied: Your own tab icons
+INFO: Applied: Keep a renamed copy working
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 677 unchanged extension classes to 1 DEX files
+INFO: Changed 792 of 182407 classes to mutable
+INFO: Writing 792 new classes to new DEX files
+INFO: Processing 792 classes in parallel (4 threads)
+INFO: Wrote 3 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797273036691/patcher/patched/newDex
+INFO: Stripped 783 modified and 0 removed classes from 18 original DEX files
+INFO: Carried the baseline profile over to 21 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 0 lib files
+INFO: Decoded 5 of 10743 files on request
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 12 of 1336 values in 3 files, 8 resource files and 0 configurations of patches for com.facebook.orca
+INFO: Reusing 10513 unchanged archive entries, rebuilding 10 entries, dropping 0 entries, leaving out 20 replaced entries
+INFO: Resource APK scan: 200ms write: 1s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Messenger-v590.0.0.61.199-HushMessenger-v0.33.0-arm64-v8a.apk
+INFO: Patching took 81.0 seconds
+
+═══════════════════════════════════════════════════════════════
+  ✅ ÉXITO: Messenger  (2m17s)
+     APK:      Messenger-v590.0.0.61.199-HushMessenger-v0.33.0-arm64-v8a.apk
+     APK ver:  590.0.0.61.199
+     Parches:  v0.33.0
+     Hash:     ...
+═══════════════════════════════════════════════════════════════
+
+
+--- Fin del parcheo ---
+APK final: build/Messenger-v590.0.0.61.199-HushMessenger-v0.33.0-arm64-v8a.apk
+Fecha de fin: 2026-12-14T18:31:59Z

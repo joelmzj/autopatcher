@@ -4,6 +4,42 @@
      Repo:    https://gitlab.com/johninnld/nl-morphe-patches
      Pkg:     com.spocky.projengmenu
      Canal:   stable  |  Brand: johninnld  |  Arch: armeabi-v7a
-     Inicio:  2026-12-14T15:49:34Z
+     Inicio:  2026-12-14T18:33:56Z
 ═══════════════════════════════════════════════════════════════
+
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitLab: fetching patches-bundle.json from https://gitlab.com/johninnld/nl-morphe-patches/-/raw/main/patches-bundle.json
+INFO: GitLab: bundle (main) → v1.108.1 @ https://gitlab.com/johninnld/nl-morphe-patches/-/releases/v1.108.1/downloads/patches-1.108.1.mpp
+INFO: Latest stable via patches-bundle.json: v1.108.1
+INFO: GitLab: downloading patches-1.108.1.mpp from https://gitlab.com/johninnld/nl-morphe-patches/-/releases/v1.108.1/downloads/patches-1.108.1.mpp
+INFO: GitLab: wrote 52165183 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/johninnld-nl-morphe-patches/v1.108.1__patches-1.108.1.mpp
+INFO: Resolved patches (v1.108.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/johninnld-nl-morphe-patches/v1.108.1__patches-1.108.1.mpp
+INFO: Index: 290
+Name: Disable tracking
+Description: Disables analytics and crash reporting.
+Enabled: true
+Compatible packages:
+	Package name: com.spocky.projengmenu
+	Form factor: TV
+	Compatible versions:
+		4.73
+	Version codes:
+		4.73: ARM64_V8A=98, ARMEABI_V7A=98, X86_64=98, X86=98
+
+Index: 291
+Name: Unlock Premium
+Description: Unlocks premium features by bypassing the native check and keeping the app's premium feature gates unlocked.
+Enabled: true
+Compatible packages:
+	Package name: com.spocky.projengmenu
+	Form factor: TV
+	Compatible versions:
+		4.73
+	Version codes:
+		4.73: ARM64_V8A=98, ARMEABI_V7A=98, X86_64=98, X86=98
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
 
