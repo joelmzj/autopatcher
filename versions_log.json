@@ -80,15 +80,15 @@
   "YouTubeMusic-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.6.0-dev.13",
+    "patches_version": "v2.6.0-dev.15",
     "patches_hash": "",
     "apk_version": "9.35.54",
     "final_pkg_name": "app.morphe.android.apps.youtube.music",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTubeMusic-Morphe-v9.35.54-Morphe-v2.6.0-dev.13-arm64-v8a.apk",
+    "stable_file": "YouTubeMusic-Morphe-v9.35.54-Morphe-v2.6.0-dev.15-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-13T19:51:25Z"
+    "timestamp": "2026-12-14T08:53:23Z"
   },
   "YouTubeMusic-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -106,15 +106,15 @@
   "YouTube-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.6.0-dev.13",
+    "patches_version": "v2.6.0-dev.15",
     "patches_hash": "",
     "apk_version": "21.35.448",
     "final_pkg_name": "app.morphe.android.youtube",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTube-Morphe-v21.35.448-Morphe-v2.6.0-dev.13-arm64-v8a.apk",
+    "stable_file": "YouTube-Morphe-v21.35.448-Morphe-v2.6.0-dev.15-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-13T19:51:59Z"
+    "timestamp": "2026-12-14T08:53:58Z"
   },
   "YouTube-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -132,15 +132,15 @@
   "YouTube-Tablet-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.6.0-dev.13",
+    "patches_version": "v2.6.0-dev.15",
     "patches_hash": "",
     "apk_version": "20.26.46",
     "final_pkg_name": "app.morphe.android.youtube",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.6.0-dev.13-arm64-v8a.apk",
+    "stable_file": "YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.6.0-dev.15-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-13T19:52:28Z"
+    "timestamp": "2026-12-14T08:54:27Z"
   },
   "YouTube-Tablet-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -314,15 +314,15 @@
   "Pluto-TV": {
     "patches_source": "semicoloncolonel/tv-morphe-patches",
     "channel": "dev",
-    "patches_version": "v1.3.0-dev.20",
-    "patches_hash": "1587c4fc6cff51ff623c64b4906239cc6b4254c6bb2c78693a3a25fc6bc9799b",
+    "patches_version": "v1.3.0-dev.22",
+    "patches_hash": "33920984ab8d83e5e961b7fbd1e6285ff855033d39016b77ee07c9fd7117f0d8",
     "apk_version": "17.4.0",
     "final_pkg_name": "tv.pluto.android",
     "brand": "semicoloncolonel",
     "arch": "armeabi-v7a",
-    "stable_file": "Pluto-TV-v17.4.0-semicoloncolonel-v1.3.0-dev.20-armeabi-v7a.apk",
+    "stable_file": "Pluto-TV-v17.4.0-semicoloncolonel-v1.3.0-dev.22-armeabi-v7a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-13T05:03:33Z"
+    "timestamp": "2026-12-14T08:56:00Z"
   },
   "Tubi-Phone": {
     "patches_source": "semicoloncolonel/mobile-morphe-patches",
