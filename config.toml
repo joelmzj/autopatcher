@@ -727,3 +727,18 @@ enable-patches = []
 exclude-patches = []
 dlurl = "https://github.com/23fpsz/Quackify/releases"
 asset-pattern = "standard-release.apk"
+
+[Spotify]
+enabled = true
+pkg-name = "com.spotify.music"
+app-name = "Spotify"
+patches-source = "k4z3x0r/kazexor-patches"
+brand = "k4z3x0r"
+arch = "arm64-v8a"
+channel = "stable"
+build-mode = "apk"
+version = "auto"
+force-patch = true
+enable-patches = []
+exclude-patches = ["Custom Spotify app name", "Spotify clone package"]
+apkmirror-dlurl = "https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/"
