@@ -1,29 +1,216 @@
 # ============================================================
-# Valores válidos de build-mode:
-#   "apk"    → genera solo el APK parcheado (default si se omite)
-#   "module" → genera solo el ZIP del módulo Magisk/KernelSU
-#   "both"   → genera ambos: APK + ZIP
+# CONFIGURACIÓN DEL PIPELINE
+# ------------------------------------------------------------
+# Cada sección [AppName] define una app a compilar y parchear.
+# Todas las flags son opcionales salvo pkg-name y patches-source.
+# ============================================================
 #
-# Valores válidos de channel:
-#   "stable" → usa la rama main del repo de parches
-#   "dev"    → usa la rama dev del repo de parches
+# ─── IDENTIDAD DE LA APP ────────────────────────────────────
 #
-# force-patch = true:
-#   Salta la verificación de compatibilidad de versión del CLI.
-#   Equivale al botón "Continue anyway" de Morphe Manager.
-#   Útil cuando se aplica un bundle de parches a una versión
-#   no listada en compatiblePackages (ej. YouTube Tablet).
+# enabled = (true / false)                          [default: true]
+#   Si es false, la app se omite completamente del run
+#   (no se procesa, no se descarga, no se parchea).
 #
-# enable-patches = [...]:
+# pkg-name = "com.paquete.app"                      [OBLIGATORIO]
+#   Package name (Application ID) del APK original.
+#   Se usa para:
+#     - filtrar parches en el CLI (--filter-package-name)
+#     - verificar el APK descargado tras la descarga
+#     - el whitelist de versionCodes en APKMirror
+#   IMPORTANTE: debe coincidir EXACTAMENTE con el package del APK
+#   que se descarga. Si no, el pipeline aborta tras la descarga.
+#
+# app-name = "Nombre Visible"                       [default: nombre de la tabla]
+#   Nombre legible que aparece en los logs y banners.
+#   No afecta al APK parcheado (eso lo controla `brand`).
+#
+# brand = "Patched"                                 [default: "Patched"]
+#   Etiqueta del parcheo. Aparece en:
+#     - el nombre del archivo final del APK (naming.py)
+#     - la sección de logs
+#     - el module_id del módulo Magisk si aplica
+#   Cambiar brand fuerza recompilación (el pipeline compara brand
+#   para decidir si recompila).
+#
+# ─── ORIGEN DE LOS PARCHES ──────────────────────────────────
+#
+# patches-source = "owner/repo" o "https://host/path"
+#                                                   [OBLIGATORIO]
+#   Repo de parches. Dos formatos:
+#     - Formato corto: "owner/repo" → asume GitHub
+#     - URL completa:  "https://gitlab.com/user/repo"
+#   Hosts soportados: github.com, gitlab.com.
+#
+# channel = "stable" | "dev"                        [default: "stable"]
+#   Rama/canal del repo de parches:
+#     - "stable" → última release estable
+#     - "dev"    → última prerelease (dev/alpha/beta/rc)
+#
+# ─── ARQUITECTURA Y VERSIÓN DEL APK ─────────────────────────
+#
+# arch = "arm64-v8a" | "armeabi-v7a" | "x86" | "x86_64"
+#                                                   [default: depende]
+#   Arquitectura del APK objetivo. Se usa para:
+#     - filtrar variantes en APKMirror
+#     - --striplibs del CLI de Morphe (elimina libs de otras archs)
+#     - nombre del APK final
+#     - módulo Magisk (MODULE_ARCH)
+#   Default: "armeabi-v7a" si tv-version=true, "arm64-v8a" si no.
+#   NOTA: "universal" NO es válido aquí porque el CLI rechaza
+#   --striplibs=universal. Para apps universales (ej. Quackify),
+#   usar la arch que necesite el usuario (ej. arm64-v8a) o el
+#   pipeline fallará al parchear.
+#
+# tv-version = (true / false)                       [default: false]
+#   Marca la app como "de Android TV". Cambia el comportamiento
+#   de selección de variante en APKMirror:
+#     - true  → busca primero variantes UNIVERSAL,
+#               fallback a `arch` si no hay universal
+#     - false → busca directamente `arch`
+#   Útil para apps cuyo APK "universal" de APKMirror incluye
+#   todas las arquitecturas de TV (mucho más común en TV que en móvil).
+#
+# version = "auto" | "x.y.z" | "experimental"       [default: "auto"]
+#   Versión del APK a descargar:
+#     - "auto"         → la resuelve del JSON de parches
+#                        (max(compatiblePackages[target_pkg].targets))
+#     - "x.y.z"        → fija esta versión (útil si los parches
+#                        no la declaran o quieres pinear)
+#     - "experimental" → incluye versiones marcadas como experimentales
+#   Si "auto" no encuentra versión, cae a APKMirror (última
+#   disponible) o al tag del último release (si hay dlurl).
+#
+# ─── SELECCIÓN DE PARCHES ───────────────────────────────────
+#
+# force-patch = (true / false)                      [default: false]
+#   Equivalente al botón "Continue anyway" del Morphe Manager.
+#   Añade `-x` (experimental) al list-patches y `--force` al
+#   comando patch. Sirve para aplicar parches a versiones NO
+#   listadas en compatiblePackages. Útil en:
+#     - apps "old" que ya no reciben actualización de parches
+#       (ej. YouTube-Tablet con versiones congeladas)
+#     - apps cuyo bundle no declara compatiblePackages exactas
+#   CUIDADO: no desactiva los checks internos del patch
+#   (ej. CheckCompatibilityPatch de Piko). Si los parches
+#   rechazan la versión, force-patch no ayuda.
+#
+# inclusive-patches = (true / false)                [default: false]
+#   Si es true, fuerza la activación de TODOS los parches
+#   disabled-by-default (los que tienen default:false / use:false
+#   en el bundle). Los universales (compatiblePackages: null) se
+#   EXCLUYEN de este forzado y solo se aplican si están en
+#   enable-patches.
+#
+# exclude-patches = ["Nombre 1", "Nombre 2", ...]   [default: []]
+#   Lista de parches a EXCLUIR explícitamente del bundle.
+#   Se pasan al CLI como `-d="Nombre"`. Tienen prioridad sobre
+#   cualquier otro criterio (enable-patches, inclusive-patches,
+#   filter-by-version).
+#
+# enable-patches = ["Nombre 1", "Nombre 2", ...]    [default: []]
 #   Lista de parches UNIVERSALES (compatiblePackages: null) que
-#   se quieren forzar. Por defecto los universales se EXCLUYEN
-#   del parcheo aunque inclusive-patches = true.
+#   se quieren forzar. Se pasan como `-e="Nombre"`.
+#   Normalmente los universales NO se aplican por defecto; esta
+#   lista los activa manualmente.
 #
-# patches-list-in-release = (true / false)
-# 
-# exclude-patches = [...]:
-#   Lista de parches a excluir explícitamente, sin importar
-#   si están enabled-by-default. Se pasan a morphe con -d=.
+# filter-by-version = (true / false)                [default: false]
+#   🔧 NUEVA (2026-12). Filtra los parches disabled-by-default
+#   que `inclusive-patches` fuerza: solo incluye los que tengan
+#   `target_apk_ver` en su lista `compatiblePackages[pkg]`.
+#   Resuelve el problema de bundles que mezclan familias (ej.
+#   Piko unificó "Old Twitter patches" + "NewX patches" bajo
+#   el mismo package com.twitter.android). Sin este filtro,
+#   inclusive-patches fuerza los Old sobre un APK NewX y el
+#   CheckCompatibilityPatch del repo aborta toda la cadena.
+#   Si es false (default), el comportamiento es el histórico
+#   (todos los disabled-by-default se fuerzan sin mirar versión).
+#
+# options = ["...", "..."]                          [default: []]
+#   Líneas de argumentos EXTRA para el CLI de Morphe. Cada
+#   elemento es una línea que se evalúa con `eval` (respeta
+#   comillas internas). Ejemplos:
+#     '-e "Change app name" -O "appName=YouTube"'
+#     '-d "Some patch" -O "someOption=value"'
+#   Para flags repetidos o complejos, mejor usar exclude-patches
+#   / enable-patches. Usar options solo para pares -e/-O
+#   dependientes o valores por patch.
+#
+# ─── MODO DE SALIDA ─────────────────────────────────────────
+#
+# build-mode = "apk" | "module" | "both"            [default: "apk"]
+#   - "apk"    → solo el APK parcheado (firmado con keystore)
+#   - "module" → solo el ZIP del módulo Magisk/KernelSU
+#   - "both"   → APK + ZIP
+#
+# single-app-bundle = (true / false)                [default: false]
+#   Si es true, indica que el repo de parches es un "bundle
+#   single-app" (solo contiene parches para esta app). Habilita
+#   un FAST-PATH: si el tag remoto NO cambió desde el último
+#   run, la app se omite SIN generar el JSON de parches ni
+#   descargar el APK. Ahorra tiempo/API quota en apps que
+#   solo cambian cuando cambia su propio bundle.
+#   También omite el cálculo de `patches_hash` (la decisión
+#   depende solo del tag + brand + arch).
+#
+# patches-list-in-release = (true / false)          [default: false]
+#   Reservado para futuros usos (publicar patches-list.json
+#   como asset del release). No implementado todavía.
+#
+# ─── DESCARGA DEL APK ───────────────────────────────────────
+#
+# apkmirror-dlurl = "https://www.apkmirror.com/apk/..."
+#                                                   [default: ""]
+#   URL de la página base de la app en APKMirror. La usada
+#   para: uploads → lista de versiones → búsqueda de variante.
+#   Si la URL apunta DIRECTAMENTE a un release (termina en
+#   "-release/"), el pipeline se salta el lookup de versiones
+#   y va directo a ese release (útil para versiones específicas).
+#   IMPORTANTE: usar la URL de la app (no de la versión) para
+#   que el pipeline pueda resolver distintas versiones según
+#   el patches-list.json.
+#
+# apkmirror-prefer-specific = (true / false)        [default: false]
+#   🔧 NUEVA (2026-11). Cambia la prioridad de selección de
+#   variantes en APKMirror:
+#     - false (default) → universal > específica (comportamiento
+#                        histórico)
+#     - true            → específica > universal (invierte)
+#   Necesaria para apps como Deezer cuyo parche falla si el APK
+#   contiene armeabi-v7a (el universal la incluye). Con
+#   prefer-specific=true, se elige una variante no-universal
+#   (arm64-v8a sola o arm64-v8a + x86 + x86_64).
+#
+# telegram-download-url = "https://..."             [default: ""]
+#   URL de descarga directa como FALLBACK cuando APKMirror
+#   falla (403, CF bloqueado, variante no disponible, etc.).
+#   Útil para apps distribuidas oficialmente fuera de Play Store
+#   (ej. Telegram desde telegram.org).
+#   El APK descargado se verifica (package + version) antes de
+#   parchear, igual que si viniera de APKMirror.
+#
+# dlurl = "https://github.com/owner/repo/releases"
+#                                                   [default: ""]
+#   URL de GitHub/GitLab Releases como fuente PRINCIPAL.
+#   Cuando se define, el pipeline descarga el APK desde aquí
+#   en lugar de APKMirror. Útil para:
+#     - apps que no están en APKMirror (ej. Quackify)
+#     - apps cuyo desarrollador publica APKs firmados
+#   Si ni APKMirror ni dlurl, la app falla.
+#   Nota: el APK descargado de dlurl se verifica (package +
+#   version). Si la versión no coincide exactamente con
+#   target_apk_ver, el pipeline puede abortar según tolerancia
+#   (ver logs: "Versión descargada difiere del bundle —
+#   tolerado por dlurl").
+#
+# asset-pattern = "standard-release.apk"            [default: ""]
+#   Filtro por nombre de asset cuando se descarga desde dlurl.
+#   Solo se consideran assets cuyo nombre CONTENGA esta cadena.
+#   Necesaria cuando el release tiene múltiples variantes del
+#   APK (ej. Quackify: -apple, -spotify, -standard). Sin este
+#   filtro, se elige el primero que aparezca en el JSON del
+#   release (puede ser la variante equivocada).
+#   Solo afecta a dlurl (APKMirror tiene su propio filtro por
+#   arch).
 # ============================================================
 
 [Morphe-Desktop]
@@ -273,7 +460,14 @@ channel = "stable"
 inclusive-patches = true
 build-mode = "apk"
 version = "auto"
-force-patch = true
+# 🔧 FIX A: force-patch=false + filter-by-version=true
+# El bundle de crimera/piko mezcla dos familias (Old Twitter + NewX)
+# bajo el mismo package com.twitter.android. Sin filter-by-version,
+# inclusive-patches fuerza los Old patches (solo válidos para 12.19.1)
+# sobre el APK NewX (12.48.1-prod.01), y CheckCompatibilityPatch
+# aborta toda la cadena.
+force-patch = false
+filter-by-version = true
 enable-patches = []
 exclude-patches = ["NewX: Clone", "NewX: Restore Twitter branding"]
 apkmirror-dlurl = "https://www.apkmirror.com/apk/x-corp/twitter/"

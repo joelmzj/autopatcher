@@ -310,13 +310,10 @@ for table_name in $(toml_get_table_names); do
 		app_args[telegram_download_url]=$(toml_get "$t" "telegram-download-url") || app_args[telegram_download_url]=""
 		app_args[pkg_name]=$(toml_get "$t" pkg-name) || app_args[pkg_name]=""
 		app_args[app_name]=$(toml_get "$t" app-name) || app_args[app_name]=$table_name
-		
+
 		app_args[tv_version]=$(toml_get "$t" "tv-version") || app_args[tv_version]="false"
 
 		# 🔧 KISS: `arch` del config es la única fuente de verdad.
-		# Se usa para: nombre APK, strip_libs, module_builder, versions_log, y
-		# fallback de búsqueda en APKMirror. El flag `tv-version` solo se pasa a
-		# dl_apkmirror como pista para buscar universal primero.
 		if ! app_args[arch]=$(toml_get "$t" arch); then
 			if [ "${app_args[tv_version]}" = "true" ]; then
 				app_args[arch]="armeabi-v7a"
@@ -339,10 +336,12 @@ for table_name in $(toml_get_table_names); do
 		app_args[dlurl]=$(toml_get "$t" "dlurl") || app_args[dlurl]=""
 		app_args[asset_pattern]=$(toml_get "$t" "asset-pattern") || app_args[asset_pattern]=""
 		app_args[apkmirror_prefer_specific]=$(toml_get "$t" "apkmirror-prefer-specific") || app_args[apkmirror_prefer_specific]="false"
+		# 🔧 FIX A: nueva flag para filtrar parches incompatibles por versión
+		app_args[filter_by_version]=$(toml_get "$t" "filter-by-version") || app_args[filter_by_version]="false"
 
 		patch_repo=$(toml_get "$t" "patches-source") || abort "Falta la clave 'patches-source' en la sección '$table_name' del config.toml"
 		parse_patches_source "$patch_repo"
-		
+
 		target_apk_ver=$(toml_get "$t" version) || target_apk_ver="auto"
 
 		mapfile -t exclude_patches < <(
@@ -436,10 +435,27 @@ for table_name in $(toml_get_table_names); do
 			exp_flag="-x"
 		fi
 
-		if java -jar "$MORPHE_CLI_JAR" list-patches \
+		# 🔧 LOG: capturar stdout y stderr del CLI para debug avanzado
+		cli_list_stdout="$TEMP_DIR/$table_name/list-patches-stdout.txt"
+		cli_list_stderr="$TEMP_DIR/$table_name/list-patches-stderr.txt"
+
+		java -jar "$MORPHE_CLI_JAR" list-patches \
 			--patches="$PATCHES_CLI_URL" \
-			$rel_flag $exp_flag -p -v -f "${app_args[pkg_name]}" 2>/dev/null | \
-			python3 "$(dirname "${BASH_SOURCE[0]}")/parse_cli_list.py" > "$generated_json" \
+			$rel_flag $exp_flag -p -v -f "${app_args[pkg_name]}" \
+			> "$cli_list_stdout" 2> "$cli_list_stderr" || true
+
+		{
+			echo ""
+			echo "=== CLI list-patches (stdout) ==="
+			cat "$cli_list_stdout" 2>/dev/null || echo "(vacío)"
+			echo ""
+			echo "=== CLI list-patches (stderr) ==="
+			cat "$cli_list_stderr" 2>/dev/null || echo "(vacío)"
+			echo "=== Fin CLI list-patches ==="
+			echo ""
+		} >> "$app_log"
+
+		if python3 "$(dirname "${BASH_SOURCE[0]}")/parse_cli_list.py" < "$cli_list_stdout" > "$generated_json" \
 			&& jq -e 'type == "object" and has("patches")' "$generated_json" >/dev/null 2>&1; then
 			patches_json_url="$generated_json"
 			json_is_valid=true
@@ -538,6 +554,9 @@ for table_name in $(toml_get_table_names); do
 			echo "Build mode: ${app_args[build_mode]}"
 			echo "Force patch: ${app_args[force_patch]}"
 			echo "Inclusive patches: ${app_args[inclusive_patches]}"
+			echo "Filter by version: ${app_args[filter_by_version]}"
+			echo "Prefer specific arch: ${app_args[apkmirror_prefer_specific]}"
+			echo "Asset pattern: ${app_args[asset_pattern]:-—}"
 			echo "Single-app bundle: $is_single_app"
 			echo "Patches hash: $new_patches_hash"
 			echo "DL URL: ${app_args[dlurl]:-—}"
@@ -608,6 +627,42 @@ for table_name in $(toml_get_table_names); do
 				fi
 			fi
 
+			# 🔧 FIX B: si la whitelist del CLI está vacía, intentar el raw patches-list.json del repo
+			if [ -z "$version_codes_whitelist" ] && [ -z "${app_args[dlurl]:-}" ]; then
+				pr "  Fallback: intentando extraer versionCodes del raw patches-list.json..."
+				raw_json_file=$(fetch_raw_patches_list "$PATCHES_HOST" "$PATCHES_PATH" "${app_args[channel]}" \
+					"$TEMP_DIR/$table_name/raw_patches_list.json" 2>/dev/null) || raw_json_file=""
+
+				if [ -n "$raw_json_file" ] && [ -f "$raw_json_file" ]; then
+					pr "  Raw JSON obtenido: $raw_json_file"
+					version_codes_whitelist=$(cat "$raw_json_file" | \
+						python3 "$(dirname "${BASH_SOURCE[0]}")/apkmirror_search.py" versioncodes \
+							"${app_args[pkg_name]}" "$target_apk_ver" "${app_args[arch]}" 2>/dev/null || echo "")
+					if [ -n "$version_codes_whitelist" ]; then
+						pr "  ✓ Whitelist obtenida del raw JSON: $version_codes_whitelist"
+					else
+						wpr "  Raw JSON sin versionCodes utilizables para ${app_args[pkg_name]}@$target_apk_ver"
+					fi
+				else
+					wpr "  No se pudo obtener el raw patches-list.json del repo"
+				fi
+
+				# 🔧 LOG: decisión de FIX B
+				{
+					echo ""
+					echo "=== FIX B fallback (raw patches-list.json) ==="
+					if [ -n "$raw_json_file" ] && [ -f "$raw_json_file" ]; then
+						echo "Resultado: OK"
+						echo "Archivo: $raw_json_file"
+						echo "Whitelist obtenida: ${version_codes_whitelist:-(vacía)}"
+					else
+						echo "Resultado: FALLÓ (no se pudo obtener el raw JSON)"
+					fi
+					echo "=== Fin FIX B ==="
+					echo ""
+				} >> "$app_log"
+			fi
+
 			if [ -n "$version_codes_whitelist" ]; then
 				pr "  versionCodes permitidos: $version_codes_whitelist"
 			else
@@ -624,10 +679,16 @@ for table_name in $(toml_get_table_names); do
 				downloaded_via_fallback=true
 			elif [ -n "${app_args[apkmirror_dlurl]:-}" ]; then
 				pr "Descargando versión $target_apk_ver para $table_name desde APKMirror..."
-				# 🔧 KISS: pasar `tv_version` como pista. dl_apkmirror decide:
-				#   - tv_version=true  → busca universal primero, fallback a $arch
-				#   - tv_version=false → busca $arch directamente (universal siempre matchea)
-				if ! dl_apkmirror "${app_args[apkmirror_dlurl]}" "$target_apk_ver" "$raw_apk" "${app_args[arch]}" "" false "$version_codes_whitelist" "${app_args[tv_version]}" "${app_args[apkmirror_prefer_specific]}"; then
+
+				# 🔧 LOG: marcador de inicio del bloque dl_apkmirror
+				{
+					echo ""
+					echo "=== dl_apkmirror (stdout+stderr combinados) ==="
+					echo ""
+				} >> "$app_log"
+
+				# 🔧 LOG: tee -a para mostrar en consola Y guardar en app_log
+				if ! dl_apkmirror "${app_args[apkmirror_dlurl]}" "$target_apk_ver" "$raw_apk" "${app_args[arch]}" "" false "$version_codes_whitelist" "${app_args[tv_version]}" "${app_args[apkmirror_prefer_specific]}" 2>&1 | tee -a "$app_log"; then
 					if [ -n "${app_args[telegram_download_url]:-}" ]; then
 						wpr "Fallo en APKMirror. Usando fallback directo desde Telegram..."
 						if ! curl -L -f -s -S --retry 3 --retry-delay 5 -A "$TELEGRAM_UA" -o "$raw_apk" "${app_args[telegram_download_url]}"; then
@@ -642,13 +703,18 @@ for table_name in $(toml_get_table_names); do
 					fi
 				else
 					pr "APK descargada desde APKMirror: $raw_apk"
-					# 🔧 KISS: solo log informativo. La arch del config es la fuente de verdad
-					# y NO se sobreescribe con la arquitectura real descargada.
 					if [ -f "${raw_apk}.arch.txt" ]; then
 						real_downloaded_arch=$(cat "${raw_apk}.arch.txt")
 						pr "  Arquitectura real descargada: $real_downloaded_arch (config: ${app_args[arch]})"
 					fi
 				fi
+
+				# 🔧 LOG: marcador de fin del bloque dl_apkmirror
+				{
+					echo ""
+					echo "=== Fin dl_apkmirror ==="
+					echo ""
+				} >> "$app_log"
 			elif [ -n "${app_args[telegram_download_url]:-}" ]; then
 				pr "Descargando APK directamente desde Telegram..."
 				if ! curl -L -f -s -S --retry 3 --retry-delay 5 -A "$TELEGRAM_UA" -o "$raw_apk" "${app_args[telegram_download_url]}"; then
@@ -692,6 +758,15 @@ for table_name in $(toml_get_table_names); do
 					fi
 				fi
 				pr "Verificación exitosa."
+
+				# 🔧 LOG: persistir la info completa del APK
+				{
+					echo ""
+					echo "=== APKEditor info (metadata del APK) ==="
+					echo "$apk_info"
+					echo "=== Fin APKEditor info ==="
+					echo ""
+				} >> "$app_log"
 			fi
 
 			if [ -f "$raw_apk" ] && ! unzip -l "$raw_apk" 2>/dev/null | grep -qE '[[:space:]]+AndroidManifest\.xml[[:space:]]*$'; then
@@ -706,11 +781,25 @@ for table_name in $(toml_get_table_names); do
 				pr "Mergeando bundle con APKEditor..."
 				apkm_file="${raw_apk%.apk}.apkm"
 				mv "$raw_apk" "$apkm_file"
-				if ! java -jar "$APKEDITOR_JAR" m -i "$apkm_file" -o "$raw_apk"; then
+
+				# 🔧 LOG: marcador y tee del merge
+				{
+					echo ""
+					echo "=== APKEditor merge (anti-split) ==="
+					echo ""
+				} >> "$app_log"
+
+				if ! java -jar "$APKEDITOR_JAR" m -i "$apkm_file" -o "$raw_apk" 2>&1 | tee -a "$app_log"; then
 					wpr "Fallo el merge del bundle para $table_name"
 					exit 1
 				fi
 				pr "Bundle mergeado: $raw_apk"
+
+				{
+					echo ""
+					echo "=== Fin APKEditor merge ==="
+					echo ""
+				} >> "$app_log"
 			else
 				pr "APK con firma original (válido como stock para módulo)"
 			fi
@@ -743,22 +832,47 @@ for table_name in $(toml_get_table_names); do
 				pr "  Leyendo lista de parches para forzar disabled-by-default..."
 
 				declare -a disabled_patches=()
+				# 🔧 FIX A: filtro por versión cuando filter-by-version=true
 				mapfile -t disabled_patches < <(
 					if [ -f "$json_for_whitelist" ]; then
 						cat "$json_for_whitelist"
 					else
 						curl -fsSL "$json_for_whitelist" 2>/dev/null
-					fi | jq -r '
+					fi | jq -r \
+						--arg pkg "${app_args[pkg_name]}" \
+						--arg ver "$target_apk_ver" \
+						--arg filter "${app_args[filter_by_version]}" '
 						(.patches // .)[]? |
 						select(
 							((has("default") and .default == false) or
 							 (has("use") and .use == false))
 							and
 							(.compatiblePackages != null)
+							and (
+								if $filter == "true" then
+									((.compatiblePackages[$pkg] // []) | index($ver)) != null
+								else
+									true
+								end
+							)
 						) |
 						.name // empty
 					' 2>/dev/null
 				)
+
+				# 🔧 LOG: decisión del filtro FIX A
+				{
+					echo ""
+					echo "=== Filtro de parches disabled-by-default ==="
+					echo "filter-by-version: ${app_args[filter_by_version]}"
+					echo "target_apk_ver: $target_apk_ver"
+					echo "Candidatos (tras filtro): ${#disabled_patches[@]}"
+					for dp in "${disabled_patches[@]}"; do
+						[ -n "$dp" ] && echo "  - $dp"
+					done
+					echo "=== Fin filtro ==="
+					echo ""
+				} >> "$app_log"
 
 				declare -a disabled_filtered=()
 				for dp in "${disabled_patches[@]}"; do
@@ -836,19 +950,19 @@ for table_name in $(toml_get_table_names); do
 		pr "  ID del paquete final (instalado): $final_pkg_name"
 
 			new_log=$(tail -c +$((log_size_before + 1)) "$app_log" 2>/dev/null || echo "")
-			
+
 			# Contar éxitos reales (INFO: Applied:), no intentos
 			applied=$(echo "$new_log" | grep -c 'INFO: Applied:' || true)
 			applied=${applied:-0}
-			
+
 			# Ignorar mayúsculas/minúsculas para Skipping
 			skipped=$(echo "$new_log" | grep -c 'WARNING: Skipping' || true)
 			skipped=${skipped:-0}
-			
+
 			# Detectar 'ERROR: Failed' (con F mayúscula)
 			failed=$(echo "$new_log" | grep -c 'ERROR: Failed' || true)
 			failed=${failed:-0}
-			
+
 			total=$((applied + skipped))
 
 			if [ "$failed" -gt 0 ]; then
@@ -988,7 +1102,7 @@ for table_name in $(toml_get_table_names); do
 
 					if [ -f "$module_apk_tmp" ]; then
 						module_log_content=$(tail -c +$((module_log_marker + 1)) "$app_log" 2>/dev/null || echo "")
-						
+
 						# Contar éxitos reales en la variante del módulo
 						module_applied=$(echo "$module_log_content" | grep -c 'INFO: Applied:' || true)
 						module_applied=${module_applied:-0}

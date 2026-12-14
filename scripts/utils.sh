@@ -817,6 +817,118 @@ get_latest_release_version() {
     echo "${tag#v}"
 }
 
+# ==============================================================================
+# 🔧 FIX B helper: URLs candidatas al raw patches-list.json del repo de parches
+# ------------------------------------------------------------------------------
+# Devuelve una URL por línea, en orden de preferencia. El caller (build.sh)
+# itera probando cada una hasta que una devuelve JSON válido.
+#
+#   - GitHub: https://raw.githubusercontent.com/{path}/{branch}/patches-list.json
+#   - GitLab: https://gitlab.com/{path}/-/raw/{branch}/patches-list.json
+#
+# Mapeo de branch por canal:
+#   - stable → main, master (en ese orden, fallback)
+#   - dev    → dev, main, master
+#
+# Por qué múltiples URLs: no todos los repos usan `main` (algunos usan `master`),
+# y el mapeo canal→branch no está garantizado. Probar candidatas es más robusto
+# que asumir una sola.
+#
+# Uso: get_raw_patches_list_urls HOST PATH [CHANNEL]
+#   HOST:    github | gitlab (case-insensitive)
+#   PATH:    user/repo (o grupo/subgrupo/repo en GitLab)
+#   CHANNEL: stable | dev | beta (default: stable)
+# ==============================================================================
+get_raw_patches_list_urls() {
+    local host="${1,,}"
+    local path="$2"
+    local channel="${3:-stable}"
+
+    if [ -z "$path" ]; then
+        return 1
+    fi
+
+    local branches
+    if [ "$channel" = "dev" ] || [ "$channel" = "beta" ]; then
+        branches=("dev" "main" "master")
+    else
+        branches=("main" "master")
+    fi
+
+    local base_url
+    case "$host" in
+        github)
+            base_url="https://raw.githubusercontent.com/${path}"
+            ;;
+        gitlab)
+            base_url="https://gitlab.com/${path}/-/raw"
+            ;;
+        *)
+            return 1
+            ;;
+    esac
+
+    local b
+    for b in "${branches[@]}"; do
+        echo "${base_url}/${b}/patches-list.json"
+    done
+}
+
+# ==============================================================================
+# 🔧 FIX B helper: descarga el raw patches-list.json probando URLs candidatas
+# ------------------------------------------------------------------------------
+# Itera las URLs de `get_raw_patches_list_urls` y devuelve la ruta al primer
+# archivo descargado que sea JSON válido con la estructura esperada
+# ({"patches": [...]} o [...]).
+#
+# El caller (build.sh) usa el archivo devuelto para pasárselo a
+# `apkmirror_search.py versioncodes`, que ya sabe extraer códigos de
+# `targets[].description` (donde el dev de HushMessenger los pone).
+#
+# Uso: fetch_raw_patches_list HOST PATH [CHANNEL] [OUTPUT_FILE]
+#   Devuelve: ruta al archivo descargado en stdout, exit 0 si OK.
+#   Si todas las URLs fallan o ningún JSON es válido: exit 1.
+#
+# Coste: 1 HTTP request por URL candidata hasta encontrar una válida. Cero
+# API quota (raw.githubusercontent.com y gitlab /-/raw no cuentan contra
+# el rate limit de la API REST).
+# ==============================================================================
+fetch_raw_patches_list() {
+    local host="${1,,}"
+    local path="$2"
+    local channel="${3:-stable}"
+    local output="${4:-${TEMP_DIR}/patches-list-raw.json}"
+
+    local -a urls
+    mapfile -t urls < <(get_raw_patches_list_urls "$host" "$path" "$channel")
+
+    if [ "${#urls[@]}" -eq 0 ]; then
+        return 1
+    fi
+
+    local url
+    for url in "${urls[@]}"; do
+        [ -z "$url" ] && continue
+
+        # raw.githubusercontent.com no usa GH_HEADER (es público).
+        # GitLab /-/raw tampoco requiere auth para repos públicos.
+        # Usamos req() para ambos (curl con UA de navegador).
+        if ! req "$url" "$output" >/dev/null 2>&1; then
+            continue
+        fi
+
+        # Validar: JSON con array en `.patches` o raíz array
+        if jq -e '(.patches | type == "array") or (type == "array")' \
+                "$output" >/dev/null 2>&1; then
+            echo "$output"
+            return 0
+        fi
+    done
+
+    rm -f "$output"
+    return 1
+}
+
 resolve_target_version_from_bundle() {
     local json_source="$1"
     local pkg_name="$2"
