@@ -4,7 +4,7 @@
      Repo:    amfakh/fakh-patches
      Pkg:     com.linkedin.android
      Canal:   stable  |  Brand: amfakh  |  Arch: arm64-v8a
-     Inicio:  2026-12-14T18:34:58Z
+     Inicio:  2026-12-14T20:42:10Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -842,8 +842,8 @@ Compatible packages:
 		4.1.1283: ARM64_V8A=219100, ARMEABI_V7A=219100, X86_64=219100, X86=219100
 
 Index: 175
-Name: Show video time
-Description: Shows the video's time above the seek bar, in the Video tab and the full screen video viewer.
+Name: Auto-scroll videos
+Description: Goes to the next video of the Video tab when one ends.
 Enabled: true
 Compatible packages:
 	Package name: com.linkedin.android
@@ -875,8 +875,8 @@ Compatible packages:
 		4.1.1283: ARM64_V8A=219100, ARMEABI_V7A=219100, X86_64=219100, X86=219100
 
 Index: 176
-Name: Auto-scroll videos
-Description: Goes to the next video of the Video tab when one ends.
+Name: Show video time
+Description: Shows the video's time above the seek bar, in the Video tab and the full screen video viewer.
 Enabled: true
 Compatible packages:
 	Package name: com.linkedin.android
