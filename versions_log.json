@@ -2,15 +2,15 @@
   "Instagram": {
     "patches_source": "SysAdminDoc/HushGram",
     "channel": "stable",
-    "patches_version": "v0.0.24",
+    "patches_version": "v0.0.25",
     "patches_hash": "",
-    "apk_version": "457.0.0.55.73",
+    "apk_version": "458.0.0.58.163",
     "final_pkg_name": "com.instagram.android",
     "brand": "HushGram",
     "arch": "arm64-v8a",
-    "stable_file": "Instagram-v457.0.0.55.73-HushGram-v0.0.24-arm64-v8a.apk",
+    "stable_file": "Instagram-v458.0.0.58.163-HushGram-v0.0.25-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-06T19:47:49Z"
+    "timestamp": "2026-12-15T06:00:52Z"
   },
   "Telegram": {
     "patches_source": "SysAdminDoc/HushTelegram",
@@ -340,15 +340,15 @@
   "Linkedin": {
     "patches_source": "amfakh/fakh-patches",
     "channel": "stable",
-    "patches_version": "v2.30.0",
-    "patches_hash": "83a76419daed8bc72348e02360f01864f382144bfe8e8812ce33a12e60235595",
-    "apk_version": "4.1.1283",
+    "patches_version": "v2.31.0",
+    "patches_hash": "c483cca8323f623f05c72ab62d3a5872dc03751a10654e6713716a4d9933492d",
+    "apk_version": "4.1.1284",
     "final_pkg_name": "com.linkedin.android",
     "brand": "amfakh",
     "arch": "arm64-v8a",
-    "stable_file": "Linkedin-v4.1.1283-amfakh-v2.30.0-arm64-v8a.apk",
+    "stable_file": "Linkedin-v4.1.1284-amfakh-v2.31.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-13T19:54:12Z"
+    "timestamp": "2026-12-15T06:02:27Z"
   },
   "Deezer": {
     "patches_source": "https://gitlab.com/johninnld/nl-morphe-patches",
@@ -378,15 +378,15 @@
   },
   "Spotify": {
     "patches_source": "k4z3x0r/kazexor-patches",
-    "channel": "stable",
-    "patches_version": "v1.147.1",
-    "patches_hash": "b16626d4cc14d2c33bf0077c78a6f3a3430dfd577de649c1d1d1e35e4a41ae4c",
+    "channel": "dev",
+    "patches_version": "v1.148.0-dev.11",
+    "patches_hash": "e42d3433f0ec3941f80b046005b1f437a3b5611fc9ac679b17ad4123e467a3da",
     "apk_version": "9.2.8.2987",
     "final_pkg_name": "com.spotify.music",
     "brand": "k4z3x0r",
     "arch": "arm64-v8a",
-    "stable_file": "Spotify-v9.2.8.2987-k4z3x0r-v1.147.1-arm64-v8a.apk",
+    "stable_file": "Spotify-v9.2.8.2987-k4z3x0r-v1.148.0-dev.11-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-14T20:43:28Z"
+    "timestamp": "2026-12-15T06:03:35Z"
   }
 }
