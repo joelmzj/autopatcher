@@ -45,7 +45,6 @@ on:
           - "Pluto-TV"
           - "Linkedin"
           - "Deezer"
-          - "Quackify"
           - "Spotify"
           # END: AUTO-GENERATED-APPS
       rebuild_custom:
