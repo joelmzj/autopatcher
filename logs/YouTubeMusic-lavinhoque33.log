@@ -1,0 +1,1361 @@
+
+═══════════════════════════════════════════════════════════════
+  🚀 PROCESANDO: YouTubeMusic-lavinhoque33
+     Repo:    lavinhoque33/revanced-patches
+     Pkg:     com.google.android.apps.youtube.music
+     Canal:   dev  |  Brand: lavinhoque33  |  Arch: arm64-v8a
+     Inicio:  2026-12-16T23:51:26Z
+═══════════════════════════════════════════════════════════════
+
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/lavinhoque33/revanced-patches/dev/patches-bundle.json
+INFO: GitHub: bundle (dev) → v1.70.0 @ https://github.com/lavinhoque33/revanced-patches/releases/download/v1.70.0/patches-1.70.0.mpp
+INFO: Latest dev via patches-bundle.json: v1.70.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/lavinhoque33-revanced-patches/v1.70.0__patches-1.70.0.mpp (31851472 bytes)
+INFO: Resolved patches (v1.70.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/lavinhoque33-revanced-patches/v1.70.0__patches-1.70.0.mpp
+INFO: Index: 0
+Name: Spoof Wi-Fi connection
+Description: Spoofs an existing Wi-Fi connection.
+Enabled: false
+
+Index: 1
+Name: Disable edge-to-edge display
+Description: Disable forced edge-to-edge display on Android 15+ by changing the app's target SDK version. This patch does not work if the app is installed by mounting.
+Enabled: false
+
+Index: 2
+Name: Change installer package name
+Description: Spoof the installer package name to make it appear that the app was installed from the Google Play Store.
+Enabled: false
+
+Index: 3
+Name: Override certificate pinning
+Description: Overrides certificate pinning, allowing to inspect traffic via a proxy.
+Enabled: false
+
+Index: 4
+Name: Spoof signature
+Description: Spoofs the signature of the app.
+Enabled: false
+
+Index: 5
+Name: Change version code
+Description: Changes the version code of the app to the value specified in patch options. Except when mounting, this can prevent app stores from updating the app and allow the app to be installed over an existing installation that has a higher version code. By default, the highest version code is set.
+Enabled: false
+
+Index: 6
+Name: Hide account components
+Description: Adds options to hide components related to the account menu.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 7
+Name: Hide action bar components
+Description: Adds options to hide action bar components and replace the offline download button with an external download button.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 8
+Name: Hide ads
+Description: Adds options to hide ads.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 9
+Name: Flyout menu components
+Description: Adds options to hide or change flyout menu components.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 10
+Name: Force original audio
+Description: Adds an option to disable audio tracks from being automatically enabled.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 11
+Name: Disable forced auto captions
+Description: Adds an option to disable captions from being automatically enabled.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 12
+Name: Hide layout components
+Description: Adds options to hide general layout components.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 13
+Name: Remove viewer discretion dialog
+Description: Adds an option to remove the dialog that appears when opening a video that has been age-restricted by accepting it automatically. This does not bypass the age restriction.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 14
+Name: Enable landscape mode
+Description: Adds an option to enable landscape mode when rotating the screen on phones.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 15
+Name: Restore old style library shelf
+Description: Adds an option to return the Library tab to the old style.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 16
+Name: Force portrait orientation
+Description: Adds an option to keep the app in portrait orientation when the device is rotated.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 17
+Name: Disable dislike redirection
+Description: Adds an option to disable redirection to the next track when clicking the Dislike button.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 18
+Name: Settings shortcut
+Description: Adds an optional toolbar settings button. Tap for YouTube Music settings; hold for RVX settings.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 19
+Name: Disable Cairo splash animation
+Description: Adds an option to disable Cairo splash animation.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 20
+Name: Spoof app version for lyrics
+Description: Adds options to spoof the YouTube Music client version. This can be used to restore old lyrics UI.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 21
+Name: Spoof app version
+Description: Adds options to spoof the YouTube Music client version. This can be used to restore old UI elements and features.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 22
+Name: Change start page
+Description: Adds an option to set which page the app opens in instead of the homepage.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 23
+Name: Disable audio ducking
+Description: Adds an option to keep the volume unchanged when another app plays a short sound, such as a notification.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 24
+Name: Casting
+Description: Adds an option to cast without ads to Google Cast devices and stream to Sonos or other UPnP speakers.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 25
+Name: Track crossfade
+Description: Adds a true dual-player crossfade between consecutive tracks. Requires YouTube Music 9.00 or newer; on older versions the patch is a no-op.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 26
+Name: Discord Rich Presence
+Description: Adds an option to show the playing track on your Discord profile.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 27
+Name: Downloads
+Description: Adds support to download songs and playlists for offline playback in YouTube Music's own device files library and player.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 28
+Name: Fade in and fade out
+Description: Adds optional fade-in and fade-out of the volume at the start and end of tracks.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 29
+Name: Jam queue sharing
+Description: Shares the host queue and playback controls through an authenticated Jam bridge. Mounted Music requires RVX Runtime and the official Jam Layer app.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 30
+Name: A–B repeat
+Description: Adds optional Now Playing controls to repeat a section of a track.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 31
+Name: Add to queue in tap order
+Description: Adds an opt-in setting to play songs added from the native song menu in tap order, before the rest of a local, unshuffled queue. Leaves Play next unchanged.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 32
+Name: Playlist track tap action
+Description: Adds an option to play only the tapped track of a playlist or album, or to add it to the queue, instead of replacing the queue with the whole playlist.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 33
+Name: Scrobbling
+Description: Adds options to add played tracks to Last.fm and ListenBrainz.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 34
+Name: Smart Shuffle
+Description: Long press playlist-header Shuffle to mix suggested songs into shuffled playlist playback. Suggestions can be kept or dismissed from the queue.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 35
+Name: Custom branding for YouTube Music
+Description: Adds in-app app-name, launcher-icon, header, splash, and settings-icon selection.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 36
+Name: Glass menus
+Description: Adds an optional frosted glass effect to menus on Android 12 and newer when the device supports window blur.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 37
+Name: Settings menu filter
+Description: Adds an option to hide items on the standard YouTube Music settings screen by their visible name.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 38
+Name: Third-party lyrics
+Description: Adds an option to show synced lyrics with experience enhancement from 19+ providers in the lyrics panel.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+
+Index: 39
+Name: Hide overlay filter
+Description: Adds an option to hide the dark overlay behind player flyout menus.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 40
+Name: Hide player overlay filter
+Description: Adds an option to hide the dark overlay behind the player controls.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 41
+Name: Theme
+Description: Adds an in-app appearance selector with light and dark presets. Includes dark splash color options.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 42
+Name: Translations for YouTube Music
+Description: Add translations or remove string resources.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 43
+Name: Visual preferences icons for YouTube Music
+Description: Adds icons to specific preferences in the settings.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 44
+Name: Disable music video in album
+Description: Adds option to redirect music videos from albums for non-premium users.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 45
+Name: Play albums songs
+Description: Adds an option to play the song version of album tracks instead of music videos.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 46
+Name: Android Auto
+Description: Bypasses certificate checks and restores YouTube Music Home recommendations, Library collections (including playlists), search and podcasts in Android Auto. Needs YouTube Music 9.15 or newer.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 47
+Name: Patches update notice
+Description: Notifies about newer fork patches and opens Manager to re-patch. Does not download APKs.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 48
+Name: Settings assistant
+Description: Adds optional on-device AI to settings search using Gemini Nano or a downloadable model.
+Enabled: false
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 49
+Name: Enable exclusive audio playback
+Description: Enables the option to play audio without video.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 50
+Name: Enable audio/video switch
+Description: Adds an option to switch between the audio and the video version of a track by redirecting videoId.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 51
+Name: Remove background playback restrictions
+Description: Removes restrictions on background playback, including for kids videos.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 52
+Name: Bitrate default value
+Description: Sets the audio quality to 'Always High' when you first install the app.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 53
+Name: Enable debug logging
+Description: Adds an option for debugging.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 54
+Name: Media notification controls
+Description: Adds options to disable the seekbar and previous/next buttons in the media notification and headphone controls.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 55
+Name: PoToken provider
+Description: Adds option to get PoToken using the built-in PoToken provider.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 56
+Name: Network proxy
+Description: Adds options to route supported network requests through an HTTP or HTTPS proxy. Including this patch may cause connectivity problems on certain devices.
+Enabled: false
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 57
+Name: Disable QUIC protocol
+Description: Adds an option to disable CronetEngine's QUIC protocol.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 58
+Name: App refresh rate
+Description: Adds an option to change the app refresh rate.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 59
+Name: Change share sheet
+Description: Adds an option to change the in-app share sheet to the system share sheet.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 60
+Name: Bypass image region restrictions
+Description: Adds an option to use a different host for static images, so that images blocked in some countries can be received.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 61
+Name: Sanitize sharing links
+Description: Adds an option to sanitize sharing links by removing tracking query parameters.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 62
+Name: Watch history
+Description: Adds an option to change the domain of the watch history or check its status.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 63
+Name: Glass player and navigation bar
+Description: Adds independent glass styles for the miniplayer and navigation bar, with live previews.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 64
+Name: Navigation bar components
+Description: Adds options to hide or change components related to the navigation bar.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 65
+Name: Player components
+Description: Adds options to hide or change components related to the player.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 66
+Name: Certificate spoof
+Description: Enables YouTube Music to work with Android Auto by spoofing the YouTube Music certificate.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 67
+Name: Spoof video streams
+Description: Adds options to spoof the client video streams to fix playback.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 68
+Name: GmsCore support
+Description: Allows the app to work without root by using a different package name when patched using a GmsCore instead of Google Play Services.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 69
+Name: Return YouTube Dislike
+Description: Adds an option to show the dislike count of songs using the Return YouTube Dislike API.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 70
+Name: Return YouTube Username
+Description: Adds an option to replace YouTube handles with usernames in comments using YouTube Data API v3.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 71
+Name: Settings for YouTube Music
+Description: Applies mandatory patches to implement ReVanced Extended settings into the application.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 72
+Name: Settings sections
+Description: Organizes RVX settings into sections with dedicated screens. Exclude to keep the classic layout.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 73
+Name: SponsorBlock
+Description: Adds options to enable and configure SponsorBlock, which can skip undesired video segments, such as non-music sections.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 74
+Name: Skip silence
+Description: Adds an option to automatically skip silent pauses in audio playback.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 75
+Name: Video effects
+Description: Adds an option to change the colors of videos or add visual effects, such as black and white. This patch works with YouTube Music 9.15 and newer.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+Index: 76
+Name: Video playback
+Description: Adds options to customize settings related to video playback, such as default video quality and playback speed.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.youtube.music
+	Compatible versions:
+		9.50.51
+		9.40.51
+		9.15.51
+		8.30.54
+		8.28.54
+		8.12.54
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
+
+=== Parcheo: YouTubeMusic-lavinhoque33 ===
+Fecha: 2026-12-16T23:51:30Z
+APK version: 9.50.51
+Patches version: v1.62.0-reseam-preview.1
+Patches source: lavinhoque33/revanced-patches
+Channel: dev
+Brand: lavinhoque33
+Arch: arm64-v8a
+TV version: false
+Build mode: apk
+Force patch: false
+Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: true
+Patches hash: 
+DL URL: —
+
+
+=== FIX B fallback (raw patches-list.json) ===
+Resultado: OK
+Archivo: temp/YouTubeMusic-lavinhoque33/raw_patches_list.json
+Whitelist obtenida: (vacía)
+=== Fin FIX B ===
+
+
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://apkmirror.com/apk/google-inc/youtube-music[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=youtube-music
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=youtube-music[0m
+[0;32m[+]   → Buscando en página 1: https://www.apkmirror.com/uploads/?appcategory=youtube-music[0m
+DEBUG: HTML de uploads = 407099 bytes
+DEBUG: content tras filtro primary = 361438 bytes
+DEBUG: 251 anchors totales
+DEBUG: versiones únicas = 64
+DEBUG   9.49.54	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-49-54-release/
+DEBUG   9.50.51	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/
+DEBUG   9.49.53	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-49-53-release/
+DEBUG   9.49.51	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-49-51-release/
+DEBUG   9.47.53	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-47-53-release/
+[0;32m[+]   → Encontrada en página 1[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 12 variantes encontradas
+  - BUNDLE arch=armeabi-v7a            dpi=120-480dpi     splits=30 vc=95051230     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-11-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=480-640dpi     splits=25 vc=95051230     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-5-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=480-640dpi     splits=26 vc=95051230     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-12-android-apk-download/
+  - APK    arch=armeabi-v7a            dpi=nodpi          splits= 0 vc=95051230     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-6-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=120-480dpi     splits=30 vc=95051240     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-3-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits=26 vc=95051240     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-4-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits=26 vc=95051240     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-2-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=nodpi          splits= 0 vc=95051240     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-android-apk-download/
+  - BUNDLE arch=x86                    dpi=480dpi         splits=25 vc=95051270     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-10-android-apk-download/
+  - APK    arch=x86                    dpi=nodpi          splits= 0 vc=95051270     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-9-android-apk-download/
+  - BUNDLE arch=x86_64                 dpi=480dpi         splits=25 vc=95051280     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-8-android-apk-download/
+  - APK    arch=x86_64                 dpi=nodpi          splits= 0 vc=95051280     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-7-android-apk-download/
+INFO: sin whitelist, sin filtro por versionCode
+INFO: elegida APK arch=arm64-v8a dpi=nodpi splits=0 vc=95051240
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-android-apk-download/download/?key=b1867396fba31598684e707c81825f88bf36ce33&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/youtube-music-9-50-51-android-apk-download/download/?key=b1867396fba31598684e707c81825f88bf36ce33&forcebaseapk=true[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17889530&key=74ec9208fe036897706bbe6bc5172a61afadf5f1&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17889530&key=74ec9208fe036897706bbe6bc5172a61afadf5f1&forcebaseapk=true[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → descarga OK (74606399 bytes)
+[0;32m[+] APK descargada y verificada: temp/YouTubeMusic-lavinhoque33/raw.apk[0m
+
+=== Fin dl_apkmirror ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 9.50.51
+Candidatos (tras filtro): 2
+  - Settings assistant
+  - Network proxy
+=== Fin filtro ===
+
+
+--- Argumentos de parches (2) ---
+  -e=Settings assistant
+  -e=Network proxy
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/lavinhoque33/revanced-patches/dev/patches-bundle.json
+INFO: GitHub: bundle (dev) → v1.70.0 @ https://github.com/lavinhoque33/revanced-patches/releases/download/v1.70.0/patches-1.70.0.mpp
+INFO: Latest dev via patches-bundle.json: v1.70.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/lavinhoque33-revanced-patches/v1.70.0__patches-1.70.0.mpp (31851472 bytes)
+INFO: Resolved patches (v1.70.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/lavinhoque33-revanced-patches/v1.70.0__patches-1.70.0.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.google.android.apps.youtube.music v9.50.51...
+INFO: Skipping disabled: Spoof Wi-Fi connection (default)
+INFO: Skipping disabled: Disable edge-to-edge display (default)
+INFO: Skipping disabled: Change installer package name (default)
+INFO: Skipping disabled: Override certificate pinning (default)
+INFO: Skipping disabled: Spoof signature (default)
+INFO: Skipping disabled: Change version code (default)
+INFO: Applying 71 patches...
+INFO: Deleting existing temporary files directory
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 4816 files can be decoded
+INFO: Executing patches
+INFO: Building instruction indexes for 37724 classes...
+WARN: "Change action bar position" is not supported in this version. Use YouTube Music versions up to 9.15.
+INFO: Flyout Download item: sheet Ljak;->l, items Lanxk;
+WARN: "Enable compact dialog" is not supported in this version. Use YouTube Music 8.30.54 or earlier.
+INFO: Applied: Add to queue in tap order
+INFO: Android Auto saved queue: session Lhfp;, owner Libp;, model Labsz;->e:Labsw;
+INFO: Applied: Android Auto
+INFO: Applied: App refresh rate
+INFO: A–B repeat: Lzbf; Exo position r, duration s; seek Lacoz;->aq(JLaqhv;)Z
+INFO: Applied: A–B repeat
+INFO: Applied: Bitrate default value
+INFO: Applied: Bypass image region restrictions
+INFO: Applied: Casting
+INFO: Applied: Certificate spoof
+INFO: Applied: Change share sheet
+INFO: Applied: Change start page
+INFO: Applied: Disable Cairo splash animation
+INFO: Applied: Disable QUIC protocol
+INFO: Applied: Disable audio ducking
+INFO: Applied: Disable dislike redirection
+INFO: Applied: Disable forced auto captions
+INFO: Applied: Disable music video in album
+INFO: Applied: Discord Rich Presence
+INFO: Download keep-alive: stock create/bind/start; destroy=hooked, timeout=hooked
+INFO: StreamSwap: loopback guard hooked Laawc;->b replacing Ltzs;->h
+INFO: Playback source inspector: published formats hooked on Lyyz;->k.
+INFO: Playback source inspector: active clip, selected tracks and positive file reads hooked.
+INFO: StreamSwap: local file route hooked Ljty;->i; reader Ljui;
+INFO: StreamSwap: response adapter installed Lwmg;; producers=4
+INFO: Playback source inspector: Now Playing menu shortcut hooked on Ljqi;.
+INFO: StreamSwap: online video for saved audio bound to Lwly;
+INFO: Downloaded checkmarks: rows via Ladzr;->is
+INFO: Downloaded checkmarks: grid cards via Ljgs;->is
+INFO: Downloaded checkmarks: header via Ljeb;->i
+INFO: AudioFirst: mode holder bridged, getter a, constructor hooks 0
+INFO: AudioFirst: queue item tracking Lhyf;, renderer Lapmt;, replacer u, toggle view Lhwk;
+INFO: AudioFirst: pill click Lhwj;->onClick, owner press Lhwi;->c, navigates with Lvzp;->a, item reference n, owner reported by 1 constructor
+INFO: AudioFirst: queue start Libj;->K, items v0, position v3
+INFO: AudioFirst: pill start position Labwu;->a, start k, command a
+INFO: AudioFirst: pill availability Lhwk;->c, look d, flag c
+INFO: AudioFirst: toggle gate Lhwi;->f
+INFO: AudioFirst: mode enum Liaj;, holder Lhwc;, setter e, taps Lvzj;->c
+INFO: Library restore: Lglo;->a, start Lhiw;->c
+INFO: No Playlist song menu: isolated lookup Ljoq;->rvxLookupSongMenu(Laknd;Ljava/util/concurrent/Executor;Lj$/util/Optional;)Lcom/google/common/util/concurrent/ListenableFuture;, complete renderer Lapmt;
+INFO: No Playlist menu client: Ljoq;->d:Ljava/lang/Object; is Liec;; 1 constructor(s)
+INFO: Device files Downloads chip: selector Lgmk;->a(Lactz;)Lwot;, factory Liui;->a(Lactz;)Lwot;
+INFO: OfflineReplay: exact gate command Lgth;->c v2; video v6
+INFO: PlayerFallback: request identity copy Ladbc;->d(Lwjg;Labwv;Lwaz;)Labwv;
+INFO: PlayerFallback: request identity copy Ladbc;->e(Labwv;Lwmd;)Labwv;
+INFO: PlayerFallback: request identity copy Ladbc;->f(Labwv;Lwmd;)Labwv;
+INFO: OfflineWatchMetadata: saved player provenance Lwmg;; request copy Labyv;->b(Labwv;)Labwv;
+INFO: PlayerFallback: selector Laawo;->o(Labwv;Lcom/google/common/util/concurrent/ListenableFuture;)Lcom/google/common/util/concurrent/ListenableFuture;
+INFO: PlayerFallback: selector Laawo;->p(Labwv;)Z
+INFO: PlayerFallback: selector Laawo;->b(Labwv;Ljava/lang/String;Labwz;Z)Landroid/util/Pair;
+INFO: PlayerFallback: selector Laawo;->c(Labwv;Ljava/lang/String;Labwz;Z)Lacaz;
+INFO: PlayerFallback: selector Laawo;->d(Labwv;Ljava/lang/String;ILaqaj;Labwz;)Lcom/google/common/util/concurrent/ListenableFuture;
+INFO: PlayerFallback: selector Laawo;->e(Labwv;Labwz;)Lcom/google/common/util/concurrent/ListenableFuture;
+INFO: PlayerFallback: selector Laawo;->f(Labwv;Labxf;Lxlp;Labwz;)Lcom/google/common/util/concurrent/ListenableFuture;
+INFO: PlayerFallback: selector Laawo;->g(Labwv;Lapgo;Lxlp;Labwz;)Lcom/google/common/util/concurrent/ListenableFuture;
+INFO: PlayerFallback: selector Laawo;->i(Labzj;Z)Lcom/google/common/util/concurrent/ListenableFuture;
+INFO: PlayerFallback: selector Laawo;->j(Labwv;Ljava/lang/String;Ljava/util/concurrent/Executor;Labwz;)V
+INFO: PlayerFallback: Onesie routeOffline Labyo;->u(Labwv;Ljava/lang/String;Ljava/util/concurrent/Executor;Labwz;)V
+INFO: PlayerFallback: Onesie skipOnesiePreparation Lacoz;->L(Labwv;Labwz;Ljava/lang/String;)V
+INFO: PlayerFallback: Onesie body read Lyvd;->run()V; owner Lyve;; exception v1
+INFO: PlayerFallback: Onesie NetFetch Lyrv;->onFailed(Lorg/chromium/net/UrlRequest;Lorg/chromium/net/UrlResponseInfo;Lorg/chromium/net/CronetException;)V; native cancel Lyrw;->cancel()V
+INFO: PlayerFallback: Onesie first failure Lytm;->b(Lbph;)J; controller Lytc;; scalar Lyuh;->d(Ltgd;Ljava/lang/String;Lwon;Ljava/lang/Exception;)V
+INFO: PlayerFallback: lazy connectivity race Lavzl;->e(Lavzr;)V; observer Lavzr;; disposable Lawai;->dispose()V
+INFO: PlayerFallback: scalar Labyo;->k(Labwv;Lapgo;Lxlp;Labwz;Labxf;)Lcom/google/common/util/concurrent/ListenableFuture;
+INFO: PlayerFallback: scalar Labyo;->t(Labwv;Ljava/lang/String;ILaqaj;Lyuc;ZLabwz;I)Lcom/google/common/util/concurrent/ListenableFuture;
+INFO: PlayerFallback: scalar Labyo;->x(Labwv;Ljava/lang/String;Laqaj;ZLabwz;)Lcom/google/common/util/concurrent/ListenableFuture;
+INFO: PlayerFallback: next Laijk;->m(Labwv;Lxlp;)Lcom/google/common/util/concurrent/ListenableFuture;
+INFO: PlayerFallback: next Laijk;->j(Labwv;Labwz;)Lcom/google/common/util/concurrent/ListenableFuture;
+INFO: PlayerFallback: paired Labye;->b(Labwv;Ljava/lang/String;Labwz;Z)Landroid/util/Pair;; packed Labye;->c(Labwv;Ljava/lang/String;Labwz;Z)Lacaz;; native on-error Lavzl;->S(Lawbh;)Lavzl;
+INFO: OfflineWatchMetadata: retained dispatch request copies Lifd;->b(Lacef;Lacdu;)V and Lacfz;->j(Lacfx;Lacdu;Ljava/util/function/Predicate;)V
+INFO: OfflineWatchMetadata: post-cursor commit Lieq;->j(ILacef;)V; request Lacfx;->a()Labwv;; row Labsp;->hB(Labto;)I
+INFO: PlayerFallback: native queue Liem;->gX, projection Lieu;->e()Ljava/util/List;
+INFO: OfflineReplay: shuffle request binding Lige;->s, request v13
+INFO: OfflineWatchMetadata: cancellable raw next Ltob;->y()V
+INFO: OfflineWatchMetadata: cancellation-guarded Labmb; delivery Labzo;->d(Lwmd;)V
+INFO: OfflineWatchMetadata: cancellation-guarded Labmb; delivery Labzo;->g(Lwjg;Ljava/lang/String;)V
+INFO: ReconnectSurfaces: lyrics presenter Ljpg;
+INFO: ReconnectSurfaces: panel controller Lvqv;
+INFO: ReconnectSurfaces: related Ljqi;.e()
+INFO: OfflineWatchMetadata: isolated next transport and occurrence-owned player tabs/reaction
+INFO: LibraryLanding: Laehh;->aa retained reload commit
+INFO: LibraryLanding: Lglr;->a native chip-header retention
+INFO: LibraryLanding: Lgjo;->a native no-cache response
+INFO: Library saved fragment restore: Lgjx;->onCreate
+INFO: Library direct start: Lhje;->t
+INFO: LibraryLanding: Lgmf;->ay, fresh/saved native renderer slots
+INFO: OfflineReplay: local-first playlist and album detail hooked in Lgjh; (Lglq;)
+INFO: OfflineReplay: seek from selected clip formats via Lywc;->rvxSeekSnap
+INFO: OfflineReplay: no-connection sheet hooked Lhjs;->a, controller Ljon;, dismiss a
+INFO: OfflineReplay: gate, player lookup and watch-next hooked; request Labwv;
+INFO: Applied: Enable audio/video switch
+INFO: Applied: Enable debug logging
+INFO: Applied: Enable exclusive audio playback
+INFO: Applied: Enable landscape mode
+INFO: Applied: Fade in and fade out
+INFO: Applied: Flyout menu components
+INFO: Applied: Force original audio
+INFO: Applied: Force portrait orientation
+INFO: Applied: Glass menus
+WARN: Thick seekbar option is unavailable: native seekbar style hooks are missing.
+WARN: "Enable smooth transition animation" is not supported in this version. Use YouTube Music 8.30.54 or earlier.
+WARN: "Restore old comments popup panels" is not supported in this version. Use YouTube Music 8.30.54 or earlier.
+INFO: WarmStartQueueGuard: failed or empty warm start restores from the device in Lidf;
+INFO: Applied: Glass player and navigation bar
+WARN: GmsCore support: AndroidX MediaRouter2 route refresh was not found.
+INFO: Applied: GmsCore support
+INFO: Applied: Hide account components
+INFO: Applied: Hide action bar components
+INFO: Applied: Hide ads
+INFO: Applied: Hide layout components
+INFO: Applied: Hide overlay filter
+INFO: Applied: Hide player overlay filter
+INFO: Applied: Jam queue sharing
+INFO: Applied: Media notification controls
+INFO: Applied: Navigation bar components
+INFO: Applied: Network proxy
+INFO: Applied: Patches update notice
+INFO: Applied: Play albums songs
+INFO: Applied: Player components
+INFO: Applied: Playlist track tap action
+INFO: Applied: PoToken provider
+INFO: Applied: Remove background playback restrictions
+INFO: Applied: Remove viewer discretion dialog
+INFO: Applied: Restore old style library shelf
+INFO: Applied: Return YouTube Dislike
+INFO: Applied: Return YouTube Username
+INFO: Applied: Sanitize sharing links
+INFO: Applied: Scrobbling
+INFO: Applied: Settings assistant
+INFO: Applied: Settings menu filter
+INFO: Applied: Settings sections
+INFO: Applied: Settings shortcut
+INFO: Applied: Skip silence
+INFO: Applied: Smart Shuffle
+INFO: Applied: SponsorBlock
+WARN: "Spoof app version" is not supported in this version. Use YouTube Music versions up to 8.03.
+INFO: Applied: Spoof app version
+INFO: Applied: Spoof app version for lyrics
+INFO: Applied: Spoof video streams
+INFO: Applied: Third-party lyrics
+Dec 16, 2026 11:51:52 PM app.morphe.patches.music.interaction.crossfade.PcmAudioPatchKt installPcmCrossfade
+INFO: Installed concrete Lblh; PCM adapter after silence/speed; covered 4 coordinator sink branches and native cold/warm player factory.
+Dec 16, 2026 11:51:52 PM app.morphe.patches.music.interaction.crossfade.PlaybackFadeHooksKt installPlaybackFades
+INFO: Hooked Lbyf; pause/play/flush, the track release runnable, the seek and the player work loop.
+INFO: Owned native graph: coordinator=Lzbf; factory=Lzbl;->a(Lzbf;Lbty;I)Landroidx/media3/exoplayer/ExoPlayer; player=Lbto; state=Lzbf;->s:Lzcl; collector=Lzbf;->T:Lbvu; listeners=Lbto;->D:Ldao; release=inlined decorators=2 PCM-branches=4
+INFO: Applied: Track crossfade
+INFO: Applied: Video effects
+INFO: Prefer original audio stream: Lyrh;->k, Lwjq;->O()Z, request/ABR, SABR capability and plain chunk source hooked.
+INFO: Applied: Video playback
+INFO: Applied: Visual preferences icons for YouTube Music
+INFO: Applied: Watch history
+INFO: Applied: Translations for YouTube Music
+INFO: Applied: Theme
+INFO: StreamSwap: preserved locally issued streaming data through the client spoof constructor.
+INFO: AudioFirst: tap hook rewrites Laknd;
+INFO: OfflineQueueActions: 1 local resolver scope Lgtx;->c(Laknd;Ljava/util/Map;)V; 1 metadata future Ljoq;->m(Laknd;Ljava/util/concurrent/Executor;)Lcom/google/common/util/concurrent/ListenableFuture; in Libp;->patch_jamLocalEnqueue(Laknd;)V; result Lied; via Lch;->L(Lapmt;)Lhyf;; 1 native completion gate Libn;->patch_jamLocalSuccess(Ljava/lang/Object;)V; 1 Up Next click; 1 native occurrence commit; 1 native occurrence publisher
+INFO: OfflineQueueActions: 1 isolated token-free Add to queue lookup Ljoq;->rvxLookupSongMenu(Laknd;Ljava/util/concurrent/Executor;Lj$/util/Optional;)Lcom/google/common/util/concurrent/ListenableFuture; in Ljoq;
+INFO: QueueAddTail: 1 page append Lgnw;->a(Ljava/lang/Object;)V at 245, 1 Shuffle reply Libj;->w(Lwjg;)V, lane Labsn;->hx(IILjava/util/Collection;)V, Labsn;->hF(IIII)V, edits hF/hG
+INFO: OfflineQueueActions: 1 optional Jam native edge Libp;->d(Laknd;)V
+INFO: OfflinePlayerActions: installed native player menu for Music 9.50.51
+INFO: Applied: Downloads
+INFO: Applied: Custom branding for YouTube Music
+INFO: Applied: Settings for YouTube Music
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 15919 unchanged extension classes to 3 DEX files
+INFO: Changed 837 of 53701 classes to mutable
+INFO: Writing 837 new classes to new DEX files
+INFO: Processing 837 classes in parallel (4 threads)
+INFO: Wrote 3 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797465098594/patcher/patched/newDex
+INFO: Stripped 779 modified and 0 removed classes from 5 original DEX files
+INFO: Carried the baseline profile over to 5 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 0 lib files
+INFO: Decoded 58 of 4816 files on request
+INFO: Unescaping strings
+INFO: Post-processing package name change
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 23491 of 27787 values in 27 files, 927 resource files and 0 configurations of patches for com.google.android.apps.youtube.music
+INFO: Reusing 4499 unchanged archive entries, rebuilding 929 entries, dropping 0 entries, leaving out 7 replaced entries
+INFO: Resource APK scan: 700ms write: 1.2s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/YouTubeMusic-lavinhoque33-v9.50.51-lavinhoque33-v1.62.0-reseam-preview.1-arm64-v8a.apk
+INFO: Patching took 20.6 seconds
+
+═══════════════════════════════════════════════════════════════
+  ✅ ÉXITO: YouTubeMusic-lavinhoque33  (34s)
+     APK:      YouTubeMusic-lavinhoque33-v9.50.51-lavinhoque33-v1.62.0-reseam-preview.1-arm64-v8a.apk
+     APK ver:  9.50.51
+     Parches:  v1.62.0-reseam-preview.1
+     Hash:     ...
+═══════════════════════════════════════════════════════════════
+
+
+--- Fin del parcheo ---
+APK final: build/YouTubeMusic-lavinhoque33-v9.50.51-lavinhoque33-v1.62.0-reseam-preview.1-arm64-v8a.apk
+Fecha de fin: 2026-12-16T23:52:00Z
