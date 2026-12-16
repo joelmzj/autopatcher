@@ -4,7 +4,7 @@
      Repo:    tomi38/quackify-morphe-patches
      Pkg:     com.quackify.app
      Canal:   stable  |  Brand: Quackify  |  Arch: arm64-v8a
-     Inicio:  2026-12-16T01:58:26Z
+     Inicio:  2026-12-16T13:07:57Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -29,7 +29,7 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: Quackify ===
-Fecha: 2026-12-16T01:58:29Z
+Fecha: 2026-12-16T13:08:03Z
 APK version: 0.14.26.12.13-b182-34193eb
 Patches version: v1.1.0
 Patches source: tomi38/quackify-morphe-patches
@@ -91,10 +91,10 @@ INFO: Reusing 259 unchanged archive entries, rebuilding 2 entries, dropping 3 en
 INFO: Resource APK scan: 0s write: 100ms
 INFO: Signing APK
 INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Quackify-v0.14.26.12.13-b182-34193eb-Quackify-v1.1.0-arm64-v8a.apk
-INFO: Patching took 1.1 seconds
+INFO: Patching took 1.6 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Quackify  (9s)
+  ❌ FALLÓ: Quackify  (15s)
      Revisa logs/Quackify.log para detalles
 ═══════════════════════════════════════════════════════════════
 
