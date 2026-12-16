@@ -197,15 +197,15 @@
   "Google-Photos": {
     "patches_source": "rushiranpise/morphe-patches",
     "channel": "stable",
-    "patches_version": "v1.23.1",
-    "patches_hash": "1c93643d46f999dd69334f1199b99ffab1d12bdec9b3656eef3a92c1bbdb400a",
-    "apk_version": "7.98.0.1001971222",
+    "patches_version": "v1.24.0",
+    "patches_hash": "ede4fc8d89a90a948870d66063a83a4c3794f5d6e24c58f6ccfb8b358919787f",
+    "apk_version": "7.98.0.1007591100",
     "final_pkg_name": "app.morphe.android.apps.photos",
     "brand": "rushiranpise",
     "arch": "arm64-v8a",
-    "stable_file": "Google-Photos-v7.98.0.1001971222-rushiranpise-v1.23.1-arm64-v8a.apk",
+    "stable_file": "Google-Photos-v7.98.0.1007591100-rushiranpise-v1.24.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-10-28T21:29:35Z"
+    "timestamp": "2026-12-16T22:01:59Z"
   },
   "Projectivy-Launcher": {
     "patches_source": "https://gitlab.com/johninnld/nl-morphe-patches",
@@ -379,14 +379,14 @@
   "Spotify": {
     "patches_source": "k4z3x0r/kazexor-patches",
     "channel": "dev",
-    "patches_version": "v1.153.0-dev.14",
-    "patches_hash": "397c9dcdaaa0a050de43e62c55f56d5c178df0076d5a95add84c2bf695fc3199",
+    "patches_version": "v1.154.0-dev.2",
+    "patches_hash": "19db9116f59d4c4018343f5f819b0ecc2feaad469c0d025239e35923d5bdf64f",
     "apk_version": "9.2.8.2987",
     "final_pkg_name": "com.spotify.music",
     "brand": "k4z3x0r",
     "arch": "arm64-v8a",
-    "stable_file": "Spotify-v9.2.8.2987-k4z3x0r-v1.153.0-dev.14-arm64-v8a.apk",
+    "stable_file": "Spotify-v9.2.8.2987-k4z3x0r-v1.154.0-dev.2-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-16T13:09:22Z"
+    "timestamp": "2026-12-16T22:04:16Z"
   }
 }

@@ -4,18 +4,18 @@
      Repo:    ajstrick81/morphe-androidtv-patches
      Pkg:     com.univision.prendetv
      Canal:   stable  |  Brand: ajstrick81  |  Arch: armeabi-v7a
-     Inicio:  2026-12-16T13:05:52Z
+     Inicio:  2026-12-16T22:02:07Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/ajstrick81/morphe-androidtv-patches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v1.69.1 @ https://github.com/ajstrick81/morphe-androidtv-patches/releases/download/v1.69.1/patches-1.69.1.mpp
-INFO: Latest stable via patches-bundle.json: v1.69.1
-INFO: GitHub: downloading patches-1.69.1.mpp from https://github.com/ajstrick81/morphe-androidtv-patches/releases/download/v1.69.1/patches-1.69.1.mpp
-INFO: GitHub: wrote 81228938 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/ajstrick81-morphe-androidtv-patches/v1.69.1__patches-1.69.1.mpp
-INFO: Resolved patches (v1.69.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/ajstrick81-morphe-androidtv-patches/v1.69.1__patches-1.69.1.mpp
+INFO: GitHub: bundle (main) → v1.70.0 @ https://github.com/ajstrick81/morphe-androidtv-patches/releases/download/v1.70.0/patches-1.70.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.70.0
+INFO: GitHub: downloading patches-1.70.0.mpp from https://github.com/ajstrick81/morphe-androidtv-patches/releases/download/v1.70.0/patches-1.70.0.mpp
+INFO: GitHub: wrote 81229660 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/ajstrick81-morphe-androidtv-patches/v1.70.0__patches-1.70.0.mpp
+INFO: Resolved patches (v1.70.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/ajstrick81-morphe-androidtv-patches/v1.70.0__patches-1.70.0.mpp
 INFO: Index: 58
 Name: Skip ads
 Description: Suppresses ViX ad delivery by emptying the LuraPlayer ad-break schedule — both the client-side VMAP breaks (third-party ads) and the first-party house / cross-promo breaks — so no ad-periods are inserted into the timeline, by removing the ad periods the server stitches into on-demand stream manifests, and by preventing the Innovid SSAI ad overlay from mounting.

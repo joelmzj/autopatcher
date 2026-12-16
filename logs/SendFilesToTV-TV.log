@@ -4,17 +4,17 @@
      Repo:    rushiranpise/morphe-patches
      Pkg:     com.yablio.sendfilestotv
      Canal:   stable  |  Brand: rushiranpise  |  Arch: armeabi-v7a
-     Inicio:  2026-12-16T13:06:01Z
+     Inicio:  2026-12-16T22:02:12Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/rushiranpise/morphe-patches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v1.24.0-dev.1 @ https://github.com/rushiforai/morphe-patches/releases/download/v1.24.0-dev.1/patches-1.24.0-dev.1.mpp
-INFO: Latest stable via patches-bundle.json: v1.24.0-dev.1
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.24.0-dev.1__patches-1.24.0-dev.1.mpp (3148977 bytes)
-INFO: Resolved patches (v1.24.0-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.24.0-dev.1__patches-1.24.0-dev.1.mpp
+INFO: GitHub: bundle (main) → v1.24.0 @ https://github.com/rushiforai/morphe-patches/releases/download/v1.24.0/patches-1.24.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.24.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.24.0__patches-1.24.0.mpp (3148971 bytes)
+INFO: Resolved patches (v1.24.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.24.0__patches-1.24.0.mpp
 INFO: Index: 203
 Name: Remove Ads
 Description: Removes ads.

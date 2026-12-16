@@ -4,18 +4,18 @@
      Repo:    semicoloncolonel/mobile-morphe-patches
      Pkg:     com.tubi.tv
      Canal:   dev  |  Brand: semicoloncolonel  |  Arch: arm64-v8a
-     Inicio:  2026-12-16T13:06:33Z
+     Inicio:  2026-12-16T22:02:36Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/semicoloncolonel/mobile-morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.4.0-dev.45 @ https://github.com/semicoloncolonel/mobile-enhancement-patches/releases/download/v1.4.0-dev.45/patches-1.4.0-dev.45.mpp
-INFO: Latest dev via patches-bundle.json: v1.4.0-dev.45
-INFO: GitHub: downloading patches-1.4.0-dev.45.mpp from https://github.com/semicoloncolonel/mobile-enhancement-patches/releases/download/v1.4.0-dev.45/patches-1.4.0-dev.45.mpp
-INFO: GitHub: wrote 4808396 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-mobile-morphe-patches/v1.4.0-dev.45__patches-1.4.0-dev.45.mpp
-INFO: Resolved patches (v1.4.0-dev.45) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-mobile-morphe-patches/v1.4.0-dev.45__patches-1.4.0-dev.45.mpp
+INFO: GitHub: bundle (dev) → v1.4.0-dev.46 @ https://github.com/semicoloncolonel/mobile-enhancement-patches/releases/download/v1.4.0-dev.46/patches-1.4.0-dev.46.mpp
+INFO: Latest dev via patches-bundle.json: v1.4.0-dev.46
+INFO: GitHub: downloading patches-1.4.0-dev.46.mpp from https://github.com/semicoloncolonel/mobile-enhancement-patches/releases/download/v1.4.0-dev.46/patches-1.4.0-dev.46.mpp
+INFO: GitHub: wrote 4808616 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-mobile-morphe-patches/v1.4.0-dev.46__patches-1.4.0-dev.46.mpp
+INFO: Resolved patches (v1.4.0-dev.46) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-mobile-morphe-patches/v1.4.0-dev.46__patches-1.4.0-dev.46.mpp
 INFO: Index: 352
 Name: Hide device identifiers
 Description: Hides details about your phone from the app. Choose which ones in the patch options. Works on any app.
