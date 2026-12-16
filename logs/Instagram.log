@@ -4,18 +4,18 @@
      Repo:    SysAdminDoc/HushGram
      Pkg:     com.instagram.android
      Canal:   stable  |  Brand: HushGram  |  Arch: arm64-v8a
-     Inicio:  2026-12-15T05:59:19Z
+     Inicio:  2026-12-16T01:53:21Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/SysAdminDoc/HushGram/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v0.0.25 @ https://github.com/SysAdminDoc/HushGram/releases/download/v0.0.25/patches-0.0.25.mpp
-INFO: Latest stable via patches-bundle.json: v0.0.25
-INFO: GitHub: downloading patches-0.0.25.mpp from https://github.com/SysAdminDoc/HushGram/releases/download/v0.0.25/patches-0.0.25.mpp
-INFO: GitHub: wrote 15207301 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushGram/v0.0.25__patches-0.0.25.mpp
-INFO: Resolved patches (v0.0.25) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushGram/v0.0.25__patches-0.0.25.mpp
+INFO: GitHub: bundle (main) → v0.0.26 @ https://github.com/SysAdminDoc/HushGram/releases/download/v0.0.26/patches-0.0.26.mpp
+INFO: Latest stable via patches-bundle.json: v0.0.26
+INFO: GitHub: downloading patches-0.0.26.mpp from https://github.com/SysAdminDoc/HushGram/releases/download/v0.0.26/patches-0.0.26.mpp
+INFO: GitHub: wrote 15466449 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushGram/v0.0.26__patches-0.0.26.mpp
+INFO: Resolved patches (v0.0.26) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushGram/v0.0.26__patches-0.0.26.mpp
 INFO: Index: 0
 Name: Hide ads
 Description: Hides sponsored posts, reels, stories and the ad in comments, and leaves no gap where an ad would have been. On by default. Turn it off in HushGram settings > Ads and privacy.
@@ -23,9 +23,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 1
 Name: Hide Instagram Plus prompts
@@ -34,9 +34,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 2
 Name: Install next to Instagram
@@ -45,9 +45,9 @@ Enabled: false
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 3
 Name: Don't report Blend visits
@@ -56,9 +56,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 4
 Name: Chat bubbles
@@ -67,9 +67,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 5
 Name: Copy links from chat buttons
@@ -78,9 +78,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 6
 Name: Ask before a call
@@ -89,9 +89,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 7
 Name: Call blocker
@@ -100,9 +100,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 8
 Name: Record calls
@@ -111,9 +111,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 9
 Name: Block likes, replies and posts in Ghost mode
@@ -122,9 +122,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 10
 Name: Glass in chats
@@ -133,9 +133,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 11
 Name: Center names in chats
@@ -144,9 +144,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 12
 Name: Chat history tools
@@ -155,9 +155,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 13
 Name: Primary and General tabs
@@ -166,9 +166,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 14
 Name: Hide Instants
@@ -177,9 +177,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 15
 Name: Keep in chat
@@ -188,9 +188,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 16
 Name: Lock your messages
@@ -199,9 +199,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 17
 Name: Swipe through a chat's photos and posts
@@ -210,9 +210,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 18
 Name: Message box buttons
@@ -221,9 +221,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 19
 Name: Hide New message button and suggestions
@@ -232,9 +232,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 20
 Name: Hide the notes row
@@ -243,9 +243,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 21
 Name: Chat plus menu
@@ -254,9 +254,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 22
 Name: Hide your active status
@@ -265,9 +265,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 23
 Name: Keep online history
@@ -276,9 +276,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 24
 Name: Shorter Active now
@@ -287,9 +287,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 25
 Name: Show when someone was last active
@@ -298,9 +298,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 26
 Name: Preview chats
@@ -309,9 +309,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 27
 Name: Swipe through a chat's reels
@@ -320,9 +320,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 28
 Name: Hide the Community Standards reminder
@@ -331,9 +331,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 29
 Name: Allow screenshots
@@ -342,9 +342,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 30
 Name: Don't report screenshots
@@ -353,9 +353,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 31
 Name: Hide the search bar in Messages
@@ -364,9 +364,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 32
 Name: Read messages without the seen receipt
@@ -375,9 +375,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 33
 Name: View DM photos and videos anonymously
@@ -386,9 +386,9 @@ Enabled: false
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 34
 Name: Hide suggested accounts in DMs
@@ -397,9 +397,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 35
 Name: Split the notes row
@@ -408,9 +408,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 36
 Name: Hide that you're typing
@@ -419,9 +419,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 37
 Name: Mark one-time photos and videos
@@ -430,9 +430,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 38
 Name: Save chat photos and videos
@@ -441,9 +441,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 39
 Name: Save profile picture
@@ -452,9 +452,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 40
 Name: Download any reel
@@ -463,9 +463,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 41
 Name: Download any story
@@ -474,9 +474,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 42
 Name: Ask for VP9 instead of AV1
@@ -485,9 +485,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 43
 Name: Download any video
@@ -496,9 +496,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 44
 Name: Download voice messages
@@ -507,9 +507,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 45
 Name: Explore without personalization
@@ -518,9 +518,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 46
 Name: Hide the Explore grid
@@ -529,9 +529,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 47
 Name: Map button on Search
@@ -540,9 +540,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 48
 Name: Don't save recent searches
@@ -551,9 +551,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 49
 Name: Show all recent searches
@@ -562,9 +562,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 50
 Name: Ambient light
@@ -573,9 +573,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 51
 Name: Hide the audio icon on posts
@@ -584,9 +584,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 52
 Name: Auto scroll in Home
@@ -595,9 +595,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 53
 Name: Back leaves Home
@@ -606,9 +606,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 54
 Name: Hide posts when you block someone
@@ -617,9 +617,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 55
 Name: Hide activity bubbles
@@ -628,9 +628,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 56
 Name: Expand captions
@@ -639,9 +639,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 57
 Name: Hide captions
@@ -650,9 +650,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 58
 Name: Carousel arrows
@@ -661,9 +661,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 59
 Name: Hide GIFs in comments
@@ -672,9 +672,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 60
 Name: Open comments without the keyboard
@@ -683,9 +683,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 61
 Name: Back closes the comment photo
@@ -694,9 +694,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 62
 Name: Zoom comment photos
@@ -705,9 +705,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 63
 Name: Hide comments
@@ -716,9 +716,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 64
 Name: Open comment GIFs full screen
@@ -727,9 +727,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 65
 Name: Don't reply on comment tap
@@ -738,9 +738,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 66
 Name: Translate comments automatically
@@ -749,9 +749,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 67
 Name: Ask before a like
@@ -760,9 +760,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 68
 Name: Ask before a refresh
@@ -771,9 +771,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 69
 Name: Hide Made with Edits
@@ -782,9 +782,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 70
 Name: Hide the comment emoji row
@@ -793,9 +793,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 71
 Name: Hide Follow on feed posts
@@ -804,9 +804,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 72
 Name: Start Home on Following
@@ -815,9 +815,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 73
 Name: Hide the line under names
@@ -826,9 +826,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 74
 Name: Hold for 2x on feed videos
@@ -837,9 +837,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 75
 Name: Hide the home feed
@@ -848,9 +848,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 76
 Name: Reels on Home below the name
@@ -859,9 +859,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 77
 Name: Change the like animation
@@ -870,9 +870,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 78
 Name: Show hidden like counts
@@ -881,9 +881,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 79
 Name: Three-dot menu items
@@ -892,9 +892,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 80
 Name: Full resolution photos
@@ -903,9 +903,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 81
 Name: Keep your place in Home
@@ -914,9 +914,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 82
 Name: Hide Reels in the feed
@@ -925,9 +925,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 83
 Name: Rounded post corners
@@ -936,9 +936,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 84
 Name: Save in the post menu
@@ -947,9 +947,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 85
 Name: Skip the collections tray
@@ -958,9 +958,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 86
 Name: Seek bar on feed videos
@@ -969,9 +969,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 87
 Name: Start feed videos with sound
@@ -980,9 +980,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 88
 Name: Hide suggested posts
@@ -991,9 +991,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 89
 Name: Stop swipe to create
@@ -1002,9 +1002,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 90
 Name: Stop swiping between tabs
@@ -1013,9 +1013,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 91
 Name: Tap a feed video to pause it
@@ -1024,9 +1024,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 92
 Name: Show a post's exact time
@@ -1035,9 +1035,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 93
 Name: Keep Home's top bar
@@ -1046,9 +1046,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 94
 Name: Don't send feed view history
@@ -1057,9 +1057,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 95
 Name: Watch again in the feed
@@ -1068,9 +1068,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 96
 Name: Long press to zoom
@@ -1079,9 +1079,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 97
 Name: Keep playing in the background
@@ -1090,9 +1090,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 98
 Name: Keep HDR on photo uploads
@@ -1101,9 +1101,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 99
 Name: Keep HDR on video uploads
@@ -1112,9 +1112,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 100
 Name: Turn off HDR brightness boosts
@@ -1123,9 +1123,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 101
 Name: Stop videos looping
@@ -1134,9 +1134,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 102
 Name: Data saver
@@ -1145,9 +1145,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 103
 Name: Default playback quality
@@ -1156,9 +1156,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 104
 Name: Resume long videos
@@ -1167,9 +1167,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 105
 Name: Tap to play
@@ -1178,9 +1178,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 106
 Name: Hide Meta AI
@@ -1189,9 +1189,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 107
 Name: Remove the advertising ID
@@ -1200,9 +1200,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 108
 Name: Search blocked accounts
@@ -1211,9 +1211,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 109
 Name: Remove the empty space at the bottom
@@ -1222,9 +1222,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 110
 Name: Remove build expired popup
@@ -1233,9 +1233,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 111
 Name: Clear the media cache
@@ -1244,9 +1244,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 112
 Name: Copy comment
@@ -1255,9 +1255,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 113
 Name: Save comment photo
@@ -1266,9 +1266,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 114
 Name: Search comments
@@ -1277,9 +1277,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 115
 Name: Skip the ad data reminder
@@ -1288,9 +1288,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 116
 Name: Emoji style
@@ -1299,9 +1299,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 117
 Name: Open links in external browser
@@ -1310,9 +1310,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 118
 Name: Font
@@ -1321,9 +1321,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 119
 Name: Glass tab bar
@@ -1332,9 +1332,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 120
 Name: GmsCore support
@@ -1343,9 +1343,9 @@ Enabled: false
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 121
 Name: Stop background wake-ups
@@ -1354,9 +1354,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 122
 Name: Pick the app icon
@@ -1365,9 +1365,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 123
 Name: Spoof location
@@ -1376,9 +1376,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 124
 Name: Group Instagram's notifications
@@ -1387,9 +1387,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 125
 Name: Phone layout on big screens
@@ -1398,9 +1398,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 126
 Name: Keep photo locations from Instagram
@@ -1409,9 +1409,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 127
 Name: Run without Play services
@@ -1420,9 +1420,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 128
 Name: Saved on your profile
@@ -1431,9 +1431,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 129
 Name: App-only proxy
@@ -1442,9 +1442,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 130
 Name: Use the highest refresh rate
@@ -1453,9 +1453,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 131
 Name: Restore trust on re-signed builds
@@ -1464,9 +1464,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 132
 Name: HushGram settings
@@ -1475,9 +1475,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 133
 Name: Hide rows in Instagram's settings
@@ -1486,9 +1486,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 134
 Name: Skip the contacts and location popups
@@ -1497,9 +1497,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 135
 Name: Sanitize sharing links
@@ -1508,9 +1508,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 136
 Name: Accent color
@@ -1519,9 +1519,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 137
 Name: Home header text
@@ -1530,9 +1530,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 138
 Name: HushGram launch screen
@@ -1541,9 +1541,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 139
 Name: Pure black dark mode
@@ -1552,9 +1552,9 @@ Enabled: false
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 140
 Name: Start on x86 devices
@@ -1563,9 +1563,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 141
 Name: Change version code
@@ -1574,9 +1574,9 @@ Enabled: false
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 142
 Name: Select all in Your activity
@@ -1585,9 +1585,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 143
 Name: Hide profile banners
@@ -1596,9 +1596,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 144
 Name: Ask before a follow
@@ -1607,9 +1607,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 145
 Name: Sent follow requests
@@ -1618,9 +1618,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 146
 Name: Hide Followers and Following on profiles
@@ -1629,9 +1629,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 147
 Name: Show if a profile follows you
@@ -1640,9 +1640,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 148
 Name: Jump a profile's posts to a date
@@ -1651,9 +1651,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 149
 Name: Hide highlights
@@ -1662,9 +1662,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 150
 Name: Hide Notes on profile pictures
@@ -1673,9 +1673,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 151
 Name: Profile posts as a list
@@ -1684,9 +1684,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 152
 Name: Sort reels on profiles
@@ -1695,9 +1695,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 153
 Name: Hide suggested people on profiles
@@ -1706,9 +1706,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 154
 Name: Hide profile tabs
@@ -1717,9 +1717,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 155
 Name: Hide the Threads button
@@ -1728,9 +1728,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 156
 Name: Control the reel above comments
@@ -1739,9 +1739,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 157
 Name: Hide AI-labeled reels
@@ -1750,9 +1750,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 158
 Name: Keep Reels auto scroll on
@@ -1761,9 +1761,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 159
 Name: Blur the bars around Reels
@@ -1772,9 +1772,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 160
 Name: Hide reels by caption words
@@ -1783,9 +1783,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 161
 Name: Clean up Reels
@@ -1794,9 +1794,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 162
 Name: Turn off double tap to like
@@ -1805,9 +1805,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 163
 Name: Hide the 2x popup on Reels
@@ -1816,9 +1816,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 164
 Name: Full screen Reels and Home
@@ -1827,9 +1827,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 165
 Name: Swipe through liked reels
@@ -1838,9 +1838,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 166
 Name: Open reel links on that reel
@@ -1849,9 +1849,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 167
 Name: Keep the tab bar on reel links
@@ -1860,9 +1860,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 168
 Name: Hide lives in Reels
@@ -1871,9 +1871,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 169
 Name: Hide reels with few views
@@ -1882,9 +1882,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 170
 Name: Find the reel you came from
@@ -1893,9 +1893,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 171
 Name: Hide paid partnership Reels
@@ -1904,9 +1904,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 172
 Name: Keep the tab bar on a reel's profile
@@ -1915,9 +1915,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 173
 Name: Swipe through saved reels
@@ -1926,9 +1926,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 174
 Name: Stop Reels scrolling
@@ -1937,9 +1937,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 175
 Name: Keep a seek bar on Reels
@@ -1948,9 +1948,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 176
 Name: Hide reels you've seen
@@ -1959,9 +1959,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 177
 Name: Double tap to skip on Reels
@@ -1970,9 +1970,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 178
 Name: Let the screen sleep when a reel stops
@@ -1981,9 +1981,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 179
 Name: Start reels with sound
@@ -1992,9 +1992,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 180
 Name: Keep the reel speed
@@ -2003,9 +2003,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 181
 Name: Hide suggested accounts in Reels
@@ -2014,9 +2014,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 182
 Name: Swipe left to open the profile
@@ -2025,9 +2025,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 183
 Name: Hide the Reels tab
@@ -2036,9 +2036,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 184
 Name: Tab bar layout
@@ -2047,9 +2047,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 185
 Name: Control taps and volume on Reels
@@ -2058,9 +2058,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 186
 Name: Show a reel's exact time
@@ -2069,9 +2069,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 187
 Name: Keep the Reels top bar
@@ -2080,9 +2080,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 188
 Name: Don't send reel watch history
@@ -2091,9 +2091,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 189
 Name: Pinch to zoom on Reels
@@ -2102,9 +2102,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 190
 Name: Hide the Repost button
@@ -2113,9 +2113,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 191
 Name: Hide the Share button
@@ -2124,9 +2124,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 192
 Name: Hide group buttons on the share sheet
@@ -2135,9 +2135,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 193
 Name: Stop Story auto-advance
@@ -2146,9 +2146,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 194
 Name: Keep story buttons below the story
@@ -2157,9 +2157,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 195
 Name: Hide Follow on stories
@@ -2168,9 +2168,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 196
 Name: Story text fonts
@@ -2179,9 +2179,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 197
 Name: View live anonymously
@@ -2190,9 +2190,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 198
 Name: Loop a story
@@ -2201,9 +2201,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 199
 Name: See who a story mentions
@@ -2212,9 +2212,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 200
 Name: Smooth story opening
@@ -2223,9 +2223,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 201
 Name: Stories priority
@@ -2234,9 +2234,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 202
 Name: Thicker story progress bar
@@ -2245,9 +2245,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 203
 Name: Upload stories at full quality
@@ -2256,9 +2256,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 204
 Name: Hide the reply box on stories
@@ -2267,9 +2267,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 205
 Name: Story ring size
@@ -2278,9 +2278,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 206
 Name: Story rings on saved posts
@@ -2289,9 +2289,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 207
 Name: Seek bar on stories
@@ -2300,9 +2300,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 208
 Name: View stories anonymously
@@ -2311,9 +2311,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 209
 Name: iOS look for shared posts
@@ -2322,9 +2322,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 210
 Name: Start stories with sound
@@ -2333,9 +2333,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 211
 Name: Speed button on stories
@@ -2344,9 +2344,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 212
 Name: Stop swipe up to reply
@@ -2355,9 +2355,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 213
 Name: Show a story's exact time
@@ -2366,9 +2366,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 214
 Name: Hide suggested stories
@@ -2377,9 +2377,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 215
 Name: Keep story viewers
@@ -2388,9 +2388,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 Index: 216
 Name: Keep stories playing while zooming
@@ -2399,17 +2399,17 @@ Enabled: true
 Compatible packages:
 	Package name: com.instagram.android
 	Compatible versions:
-		458.0.0.58.163
+		459.0.0.47.68
 	Version codes:
-		458.0.0.58.163: ARM64_V8A=386421780
+		459.0.0.47.68: ARM64_V8A=386513489, ARMEABI_V7A=386513438, X86=386513440
 
 === CLI list-patches (stderr) ===
 === Fin CLI list-patches ===
 
 === Parcheo: Instagram ===
-Fecha: 2026-12-15T05:59:23Z
-APK version: 458.0.0.58.163
-Patches version: v0.0.25
+Fecha: 2026-12-16T01:53:25Z
+APK version: 459.0.0.47.68
+Patches version: v0.0.26
 Patches source: SysAdminDoc/HushGram
 Channel: stable
 Brand: HushGram
@@ -2432,53 +2432,52 @@ DL URL: —
 INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=instagram-instagram
 [0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=instagram-instagram[0m
 [0;32m[+]   → Buscando en página 1: https://www.apkmirror.com/uploads/?appcategory=instagram-instagram[0m
-DEBUG: HTML de uploads = 403033 bytes
-DEBUG: content tras filtro primary = 357401 bytes
-DEBUG: 239 anchors totales
-DEBUG: versiones únicas = 63
+DEBUG: HTML de uploads = 399074 bytes
+DEBUG: content tras filtro primary = 354217 bytes
+DEBUG: 235 anchors totales
+DEBUG: versiones únicas = 61
+DEBUG   460.0.0.0.55	https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-0-55-release/
 DEBUG   459.0.0.47.68	https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/
 DEBUG   458.0.0.58.163	https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/
 DEBUG   460.0.0.0.35	https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-0-35-release/
 DEBUG   459.0.0.39.68	https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-39-68-release/
-DEBUG   457.0.0.55.73	https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-457-0-0-55-73-release/
 [0;32m[+]   → Encontrada en página 1[0m
-[0;32m[+] URL de release: https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/[0m
 [0;32m[+] Obteniendo página de release...[0m
 [0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
-[0;32m[+]   Con whitelist de versionCodes: 386421780[0m
+[0;32m[+]   Con whitelist de versionCodes: 386513489[0m
 [0;32m[+] --- diagnóstico paso 1 ---[0m
-INFO: 15 variantes encontradas
-  - BUNDLE arch=armeabi-v7a            dpi=320dpi         splits= 1 vc=386421779    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-3-android-apk-download/
-  - BUNDLE arch=arm64-v8a              dpi=320-480dpi     splits= 8 vc=386421780    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-7-android-apk-download/
-  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits= 2 vc=386421780    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-8-android-apk-download/
-  - BUNDLE arch=armeabi-v7a            dpi=480dpi         splits= 1 vc=386421786    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-9-android-apk-download/
-  - BUNDLE arch=arm64-v8a              dpi=480dpi         splits= 1 vc=386421787    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-4-android-apk-download/
-  - BUNDLE arch=arm64-v8a              dpi=480dpi         splits= 8 vc=386421793    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-11-android-apk-download/
-  - BUNDLE arch=arm64-v8a              dpi=160dpi         splits= 1 vc=386421822    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-12-android-apk-download/
-  - BUNDLE arch=x86_64                 dpi=480dpi         splits= 1 vc=386421824    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-6-android-apk-download/
-  - BUNDLE arch=armeabi-v7a            dpi=480dpi         splits= 1 vc=386421836    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-2-android-apk-download/
-  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits=14 vc=386421837    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-android-apk-download/
-  - BUNDLE arch=x86                    dpi=480dpi         splits= 1 vc=386421838    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-5-android-apk-download/
-  - BUNDLE arch=x86_64                 dpi=480dpi         splits= 1 vc=386421839    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-10-android-apk-download/
-  - APK    arch=armeabi-v7a            dpi=nodpi          splits= 1 vc=386421842    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-13-android-apk-download/
-  - BUNDLE arch=arm64-v8a              dpi=320dpi         splits= 1 vc=386509207    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-14-android-apk-download/
-  - BUNDLE arch=arm64-v8a              dpi=640dpi         splits= 1 vc=386513398    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-15-android-apk-download/
-INFO: 2 variantes con vc permitido
-INFO: elegida BUNDLE arch=arm64-v8a dpi=480-640dpi splits=2 vc=386421780
+INFO: 14 variantes encontradas
+  - BUNDLE arch=arm64-v8a              dpi=320-480dpi     splits= 1 vc=386513432    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-6-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=480dpi         splits= 1 vc=386513438    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=320-480dpi     splits= 8 vc=386513439    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-14-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits= 1 vc=386513439    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-2-android-apk-download/
+  - BUNDLE arch=x86                    dpi=480dpi         splits= 1 vc=386513440    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-4-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=480dpi         splits= 1 vc=386513444    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-8-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480dpi         splits= 1 vc=386513445    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-5-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=480dpi         splits= 1 vc=386513473    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-9-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480dpi         splits= 1 vc=386513474    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-12-android-apk-download/
+  - BUNDLE arch=x86                    dpi=480dpi         splits= 1 vc=386513475    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-13-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=480dpi         splits= 1 vc=386513488    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-10-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits=12 vc=386513489    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-11-android-apk-download/
+  - BUNDLE arch=x86                    dpi=480dpi         splits= 1 vc=386513490    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-3-android-apk-download/
+  - BUNDLE arch=x86_64                 dpi=480dpi         splits= 1 vc=386513491    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-7-android-apk-download/
+INFO: 1 variantes con vc permitido
+INFO: elegida BUNDLE arch=arm64-v8a dpi=480-640dpi splits=12 vc=386513489
 [0;32m[+] --- fin diagnóstico ---[0m
-[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-8-android-apk-download/[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-11-android-apk-download/[0m
 [0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-8-android-apk-download/download/?key=d25f02a0cceae6ee9aee46b11935563cf795784d
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-458-0-0-58-163-release/instagram-458-0-0-58-163-8-android-apk-download/download/?key=d25f02a0cceae6ee9aee46b11935563cf795784d[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-11-android-apk-download/download/?key=e4180ef74b6354f0c27d5bb1a928841058b77b50
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-0-0-47-68-release/instagram-459-0-0-47-68-11-android-apk-download/download/?key=e4180ef74b6354f0c27d5bb1a928841058b77b50[0m
 [0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17834016&key=1c0cc88e2653c4e8071bdfb6e64eacebcc527d5a
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17834016&key=1c0cc88e2653c4e8071bdfb6e64eacebcc527d5a[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17956654&key=6989475c548bc9da274a1cd0fd282063274cd944
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17956654&key=6989475c548bc9da274a1cd0fd282063274cd944[0m
 [0;32m[+] Descargando APK final...[0m
 [0;32m[+]   [descarga] ciclo 1/3[0m
 curl: (22) The requested URL returned error: 403
 [0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
 [cf_get] download: probando impersonate=chrome
-[cf_get] chrome → descarga OK (163347174 bytes)
+[cf_get] chrome → descarga OK (323313904 bytes)
 [0;32m[+] APK descargada y verificada: temp/Instagram/raw.apk[0m
 
 === Fin dl_apkmirror ===
@@ -2490,58 +2489,69 @@ curl: (22) The requested URL returned error: 403
       -i = temp/Instagram/raw.apkm
       -o = temp/Instagram/raw.apk 
  ________________________________ 
-00.011 I: [MERGE] Extracting to: temp/Instagram/tmp_1b4923d7
-00.325 I: [MERGE] Searching apk files ...
-00.335 I: [MERGE] Found apk files: 3
-00.561 I: [MERGE] Found modules: 3
-00.673 I: [MERGE] Merging: base
-00.676 I: [MERGE] Added [base] classes.dex -> classes.dex
-00.676 I: [MERGE] Added [base] classes2.dex -> classes2.dex
-00.676 I: [MERGE] Added [base] classes3.dex -> classes3.dex
-00.676 I: [MERGE] Added [base] classes4.dex -> classes4.dex
-00.677 I: [MERGE] Added [base] classes5.dex -> classes5.dex
-00.677 I: [MERGE] Added [base] classes6.dex -> classes6.dex
-00.677 I: [MERGE] Added [base] classes7.dex -> classes7.dex
-00.677 I: [MERGE] Added [base] classes8.dex -> classes8.dex
-00.677 I: [MERGE] Added [base] classes9.dex -> classes9.dex
-00.677 I: [MERGE] Added [base] classes10.dex -> classes10.dex
-00.677 I: [MERGE] Added [base] classes11.dex -> classes11.dex
-00.677 I: [MERGE] Added [base] classes12.dex -> classes12.dex
-00.677 I: [MERGE] Added [base] classes13.dex -> classes13.dex
-00.677 I: [MERGE] Added [base] classes14.dex -> classes14.dex
-00.677 I: [MERGE] Added [base] classes15.dex -> classes15.dex
-00.677 I: [MERGE] Added [base] classes16.dex -> classes16.dex
-00.678 I: [MERGE] Added [base] classes17.dex -> classes17.dex
-00.678 I: [MERGE] Added [base] classes18.dex -> classes18.dex
-00.678 I: [MERGE] Added [base] classes19.dex -> classes19.dex
-00.678 I: [MERGE] Added [base] classes20.dex -> classes20.dex
-00.678 I: [MERGE] Added [base] classes21.dex -> classes21.dex
-00.678 I: [MERGE] Added [base] classes22.dex -> classes22.dex
-00.678 I: [MERGE] Added [base] classes23.dex -> classes23.dex
-00.678 I: [MERGE] Added [base] classes24.dex -> classes24.dex
-00.678 I: [MERGE] Added [base] classes25.dex -> classes25.dex
-00.678 I: [MERGE] Added [base] classes26.dex -> classes26.dex
-00.679 I: [MERGE] Added [base] classes27.dex -> classes27.dex
-00.679 I: [MERGE] Added [base] classes28.dex -> classes28.dex
-00.679 I: [MERGE] Added [base] classes29.dex -> classes29.dex
-00.679 I: [MERGE] Added [base] classes30.dex -> classes30.dex
-00.679 I: [MERGE] Added [base] classes31.dex -> classes31.dex
-02.649 I: [MERGE] Merging: split_config.xxhdpi
-02.911 I: [MERGE] Merging: split_config.xxxhdpi
-03.235 I: [MERGE] Sanitizing manifest ...
-03.470 I: [MERGE] Applying: extractNativeLibs=true
-03.470 I: [MERGE] Writing apk ...
-03.493 I: [MERGE] Buffering compress changed files ...
-05.102 I: [MERGE] Writing files: 14875
-05.351 I: [MERGE] Writing signature block ...
-06.248 I: [MERGE] Saved to: temp/Instagram/raw.apk
+00.010 I: [MERGE] Extracting to: temp/Instagram/tmp_1b4923d7
+02.054 I: [MERGE] Searching apk files ...
+02.064 I: [MERGE] Found apk files: 13
+02.302 I: [MERGE] Found modules: 13
+02.414 I: [MERGE] Merging: base
+02.418 I: [MERGE] Added [base] classes.dex -> classes.dex
+02.418 I: [MERGE] Added [base] classes2.dex -> classes2.dex
+02.418 I: [MERGE] Added [base] classes3.dex -> classes3.dex
+02.418 I: [MERGE] Added [base] classes4.dex -> classes4.dex
+02.418 I: [MERGE] Added [base] classes5.dex -> classes5.dex
+02.418 I: [MERGE] Added [base] classes6.dex -> classes6.dex
+02.418 I: [MERGE] Added [base] classes7.dex -> classes7.dex
+02.418 I: [MERGE] Added [base] classes8.dex -> classes8.dex
+02.419 I: [MERGE] Added [base] classes9.dex -> classes9.dex
+02.419 I: [MERGE] Added [base] classes10.dex -> classes10.dex
+02.419 I: [MERGE] Added [base] classes11.dex -> classes11.dex
+02.419 I: [MERGE] Added [base] classes12.dex -> classes12.dex
+02.419 I: [MERGE] Added [base] classes13.dex -> classes13.dex
+02.419 I: [MERGE] Added [base] classes14.dex -> classes14.dex
+02.419 I: [MERGE] Added [base] classes15.dex -> classes15.dex
+02.419 I: [MERGE] Added [base] classes16.dex -> classes16.dex
+02.419 I: [MERGE] Added [base] classes17.dex -> classes17.dex
+02.419 I: [MERGE] Added [base] classes18.dex -> classes18.dex
+02.420 I: [MERGE] Added [base] classes19.dex -> classes19.dex
+02.420 I: [MERGE] Added [base] classes20.dex -> classes20.dex
+02.420 I: [MERGE] Added [base] classes21.dex -> classes21.dex
+02.420 I: [MERGE] Added [base] classes22.dex -> classes22.dex
+02.420 I: [MERGE] Added [base] classes23.dex -> classes23.dex
+02.420 I: [MERGE] Added [base] classes24.dex -> classes24.dex
+02.420 I: [MERGE] Added [base] classes25.dex -> classes25.dex
+02.420 I: [MERGE] Added [base] classes26.dex -> classes26.dex
+02.420 I: [MERGE] Added [base] classes27.dex -> classes27.dex
+02.420 I: [MERGE] Added [base] classes28.dex -> classes28.dex
+02.420 I: [MERGE] Added [base] classes29.dex -> classes29.dex
+02.420 I: [MERGE] Added [base] classes30.dex -> classes30.dex
+02.420 I: [MERGE] Added [base] classes31.dex -> classes31.dex
+02.420 I: [MERGE] Added [base] classes32.dex -> classes32.dex
+04.312 I: [MERGE] Merging: split_executorch
+04.318 I: [MERGE] Merging: split_pytorch
+04.321 I: [MERGE] Merging: split_heliumiab
+04.324 I: [MERGE] Merging: split_arservicesforpersonsegmentation
+04.327 I: [MERGE] Merging: split_slam
+04.330 I: [MERGE] Merging: split_config.xxhdpi
+04.606 I: [MERGE] Merging: split_spm
+04.610 I: [MERGE] Merging: split_config.xxxhdpi
+04.833 I: [MERGE] Merging: split_supmediastreamcontroller
+04.838 I: [MERGE] Merging: split_heliumiabexp
+04.840 I: [MERGE] Merging: split_horizon
+04.843 I: [MERGE] Merging: split_heliumcore
+04.998 I: [MERGE] Sanitizing manifest ...
+05.205 I: [MERGE] Applying: extractNativeLibs=true
+05.205 I: [MERGE] Writing apk ...
+05.234 I: [MERGE] Buffering compress changed files ...
+31.363 I: [MERGE] Writing files: 15595
+31.669 I: [MERGE] Writing signature block ...
+33.076 I: [MERGE] Saved to: temp/Instagram/raw.apk
 
 === Fin APKEditor merge ===
 
 
 === Filtro de parches disabled-by-default ===
 filter-by-version: false
-target_apk_ver: 458.0.0.58.163
+target_apk_ver: 459.0.0.47.68
 Candidatos (tras filtro): 5
   - Install next to Instagram
   - View DM photos and videos anonymously
@@ -2562,20 +2572,20 @@ Candidatos (tras filtro): 5
 
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/SysAdminDoc/HushGram/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v0.0.25 @ https://github.com/SysAdminDoc/HushGram/releases/download/v0.0.25/patches-0.0.25.mpp
-INFO: Latest stable via patches-bundle.json: v0.0.25
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushGram/v0.0.25__patches-0.0.25.mpp (15207301 bytes)
-INFO: Resolved patches (v0.0.25) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushGram/v0.0.25__patches-0.0.25.mpp
+INFO: GitHub: bundle (main) → v0.0.26 @ https://github.com/SysAdminDoc/HushGram/releases/download/v0.0.26/patches-0.0.26.mpp
+INFO: Latest stable via patches-bundle.json: v0.0.26
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushGram/v0.0.26__patches-0.0.26.mpp (15466449 bytes)
+INFO: Resolved patches (v0.0.26) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushGram/v0.0.26__patches-0.0.26.mpp
 INFO: Initializing patcher...
 INFO: Loading patches from 1 bundle(s)...
-INFO: Filtering patches for com.instagram.android v458.0.0.58.163...
+INFO: Filtering patches for com.instagram.android v459.0.0.47.68...
 INFO: Skipping disabled: Install next to Instagram
 INFO: Applying 216 patches...
 INFO: Deleting existing temporary files directory
 INFO: Decoding the manifest
-INFO: Decoding resources on request, 15097 files can be decoded
-INFO: Building instruction indexes for 255000 classes...
+INFO: Decoding resources on request, 15812 files can be decoded
 INFO: Executing patches
+INFO: Building instruction indexes for 259087 classes...
 INFO: Applied: Accent color
 INFO: Applied: Allow screenshots
 INFO: Applied: Ambient light
@@ -2620,8 +2630,6 @@ INFO: Applied: Download voice messages
 INFO: Applied: Emoji style
 INFO: Applied: Expand captions
 INFO: Applied: Explore without personalization
-Dec 15, 2026 6:00:20 AM app.morphe.patches.instagram.reels.origin.ReelOriginTargetsKt findTrialBridge
-WARNING: Find the reel you came from: expected one getter on LX/05uN; answering Ljava/lang/Boolean; for is_active_trial, found none. Find the reel you came from goes in looking for trial reels too.
 INFO: Applied: Find the reel you came from
 INFO: Applied: Font
 INFO: Applied: Full resolution photos
@@ -2796,37 +2804,37 @@ INFO: Applied: iOS look for shared posts
 INFO: Applied: Three-dot menu items
 INFO: Rebuilding APK...
 INFO: Compiling patched dex files
-INFO: Copied 5293 unchanged extension classes to 2 DEX files
-INFO: Changed 1376 of 260455 classes to mutable
-INFO: Writing 1376 new classes to new DEX files
-INFO: Processing 1376 classes in parallel (4 threads)
-INFO: Wrote 4 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797314406746/patcher/patched/newDex
-INFO: Stripped 1214 modified and 0 removed classes from 28 original DEX files
-INFO: Carried the baseline profile over to 35 DEX files
+INFO: Copied 5294 unchanged extension classes to 2 DEX files
+INFO: Changed 1367 of 264542 classes to mutable
+INFO: Writing 1367 new classes to new DEX files
+INFO: Processing 1367 classes in parallel (4 threads)
+INFO: Wrote 4 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797386114556/patcher/patched/newDex
+INFO: Stripped 1206 modified and 0 removed classes from 29 original DEX files
+INFO: Carried the baseline profile over to 36 DEX files
 INFO: Compiling modified resources
 INFO: Stripping libs (keeping architectures arm64-v8a)
 INFO: Stripped 0 lib files
-INFO: Decoded 14 of 15097 files on request
+INFO: Decoded 14 of 15812 files on request
 INFO: Unescaping strings
 INFO: Processing aapt macros
 INFO: Generating new resource IDs
 INFO: Writing resource APK
-INFO: Encoded 6229 of 6229 values in 6 files, 28 resource files and 0 configurations of patches for com.instagram.android
-INFO: Reusing 14839 unchanged archive entries, rebuilding 30 entries, dropping 0 entries, leaving out 33 replaced entries
-INFO: Resource APK scan: 400ms write: 2s
+INFO: Encoded 6221 of 6221 values in 6 files, 28 resource files and 0 configurations of patches for com.instagram.android
+INFO: Reusing 15558 unchanged archive entries, rebuilding 30 entries, dropping 0 entries, leaving out 34 replaced entries
+INFO: Resource APK scan: 300ms write: 2.6s
 INFO: Signing APK
-INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Instagram-v458.0.0.58.163-HushGram-v0.0.25-arm64-v8a.apk
-INFO: Patching took 44.1 seconds
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Instagram-v459.0.0.47.68-HushGram-v0.0.26-arm64-v8a.apk
+INFO: Patching took 44.0 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ✅ ÉXITO: Instagram  (1m33s)
-     APK:      Instagram-v458.0.0.58.163-HushGram-v0.0.25-arm64-v8a.apk
-     APK ver:  458.0.0.58.163
-     Parches:  v0.0.25
+  ✅ ÉXITO: Instagram  (2m39s)
+     APK:      Instagram-v459.0.0.47.68-HushGram-v0.0.26-arm64-v8a.apk
+     APK ver:  459.0.0.47.68
+     Parches:  v0.0.26
      Hash:     ...
 ═══════════════════════════════════════════════════════════════
 
 
 --- Fin del parcheo ---
-APK final: build/Instagram-v458.0.0.58.163-HushGram-v0.0.25-arm64-v8a.apk
-Fecha de fin: 2026-12-15T06:00:52Z
+APK final: build/Instagram-v459.0.0.47.68-HushGram-v0.0.26-arm64-v8a.apk
+Fecha de fin: 2026-12-16T01:56:00Z

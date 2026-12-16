@@ -4,7 +4,7 @@
      Repo:    tomi38/quackify-morphe-patches
      Pkg:     com.quackify.app
      Canal:   stable  |  Brand: Quackify  |  Arch: arm64-v8a
-     Inicio:  2026-12-15T06:02:31Z
+     Inicio:  2026-12-16T01:58:26Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -29,7 +29,7 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: Quackify ===
-Fecha: 2026-12-15T06:02:33Z
+Fecha: 2026-12-16T01:58:29Z
 APK version: 0.14.26.12.13-b182-34193eb
 Patches version: v1.1.0
 Patches source: tomi38/quackify-morphe-patches

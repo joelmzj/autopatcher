@@ -4,18 +4,18 @@
      Repo:    rushiranpise/morphe-patches
      Pkg:     com.google.android.apps.photos
      Canal:   stable  |  Brand: rushiranpise  |  Arch: arm64-v8a
-     Inicio:  2026-12-15T06:01:08Z
+     Inicio:  2026-12-16T01:57:25Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/rushiranpise/morphe-patches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v1.23.1 @ https://github.com/rushiranpise/morphe-patches/releases/download/v1.23.1/patches-1.23.1.mpp
-INFO: Latest stable via patches-bundle.json: v1.23.1
-INFO: GitHub: downloading patches-1.23.1.mpp from https://github.com/rushiranpise/morphe-patches/releases/download/v1.23.1/patches-1.23.1.mpp
-INFO: GitHub: wrote 3156350 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.23.1__patches-1.23.1.mpp
-INFO: Resolved patches (v1.23.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.23.1__patches-1.23.1.mpp
+INFO: GitHub: bundle (main) → v1.24.0-dev.1 @ https://github.com/rushiforai/morphe-patches/releases/download/v1.24.0-dev.1/patches-1.24.0-dev.1.mpp
+INFO: Latest stable via patches-bundle.json: v1.24.0-dev.1
+INFO: GitHub: downloading patches-1.24.0-dev.1.mpp from https://github.com/rushiforai/morphe-patches/releases/download/v1.24.0-dev.1/patches-1.24.0-dev.1.mpp
+INFO: GitHub: wrote 3148977 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.24.0-dev.1__patches-1.24.0-dev.1.mpp
+INFO: Resolved patches (v1.24.0-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.24.0-dev.1__patches-1.24.0-dev.1.mpp
 INFO: Index: 91
 Name: AMOLED dark theme
 Description: Makes Google Photos dark surfaces true black.
@@ -23,9 +23,9 @@ Enabled: false
 Compatible packages:
 	Package name: com.google.android.apps.photos
 	Compatible versions:
-		7.98.0.1001971222
+		7.98.0.1007591100
 	Version codes:
-		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+		7.98.0.1007591100: ARM64_V8A=52591199, ARMEABI_V7A=52591199, X86_64=52591199, X86=52591199
 
 Index: 92
 Name: Change package name
@@ -34,9 +34,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
 	Compatible versions:
-		7.98.0.1001971222
+		7.98.0.1007591100
 	Version codes:
-		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+		7.98.0.1007591100: ARM64_V8A=52591199, ARMEABI_V7A=52591199, X86_64=52591199, X86=52591199
 
 Index: 93
 Name: Custom branding
@@ -45,9 +45,9 @@ Enabled: false
 Compatible packages:
 	Package name: com.google.android.apps.photos
 	Compatible versions:
-		7.98.0.1001971222
+		7.98.0.1007591100
 	Version codes:
-		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+		7.98.0.1007591100: ARM64_V8A=52591199, ARMEABI_V7A=52591199, X86_64=52591199, X86=52591199
 
 Index: 94
 Name: Enable DCIM folders backup control
@@ -56,9 +56,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
 	Compatible versions:
-		7.98.0.1001971222
+		7.98.0.1007591100
 	Version codes:
-		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+		7.98.0.1007591100: ARM64_V8A=52591199, ARMEABI_V7A=52591199, X86_64=52591199, X86=52591199
 
 Index: 95
 Name: Fix DCIM folder classification
@@ -67,9 +67,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
 	Compatible versions:
-		7.98.0.1001971222
+		7.98.0.1007591100
 	Version codes:
-		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+		7.98.0.1007591100: ARM64_V8A=52591199, ARMEABI_V7A=52591199, X86_64=52591199, X86=52591199
 
 Index: 96
 Name: GmsCore support
@@ -78,9 +78,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
 	Compatible versions:
-		7.98.0.1001971222
+		7.98.0.1007591100
 	Version codes:
-		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+		7.98.0.1007591100: ARM64_V8A=52591199, ARMEABI_V7A=52591199, X86_64=52591199, X86=52591199
 
 Index: 97
 Name: Spoof features
@@ -89,9 +89,9 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
 	Compatible versions:
-		7.98.0.1001971222
+		7.98.0.1007591100
 	Version codes:
-		7.98.0.1001971222: ARM64_V8A=52589059, ARMEABI_V7A=52589059, X86_64=52589059, X86=52589059
+		7.98.0.1007591100: ARM64_V8A=52591199, ARMEABI_V7A=52591199, X86_64=52591199, X86=52591199
 
 Index: 205
 Name: Disable PairIP license check
