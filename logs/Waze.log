@@ -4,7 +4,7 @@
      Repo:    bearinmindcat/morphe-patches
      Pkg:     com.waze
      Canal:   stable  |  Brand: bearinmindcat  |  Arch: arm64-v8a
-     Inicio:  2026-12-17T09:07:22Z
+     Inicio:  2026-12-17T16:15:10Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -55,6 +55,19 @@ Compatible packages:
 		5.24.5.0
 
 Index: 228
+Name: Hide ads
+Description: Removes sponsored pins, stop ads and ad tracking.
+Enabled: true
+Compatible packages:
+	Package name: com.waze
+	Compatible versions:
+		5.27.5.0
+		5.27.0.1
+		5.26.90.901
+		5.26.5.0
+		5.24.5.0
+
+Index: 229
 Name: No Google Assistant
 Description: Removes Google Assistant from Waze.
 Enabled: false
@@ -67,7 +80,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 229
+Index: 230
 Name: No AI reporting
 Description: Turns off Gemini voice reporting.
 Enabled: false
@@ -80,7 +93,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 230
+Index: 231
 Name: All moods
 Description: Unlocks every mood, beta ones too.
 Enabled: false
@@ -93,7 +106,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 231
+Index: 232
 Name: Report speed limit
 Description: Lets you correct speed limits from the speedometer (unverified).
 Enabled: false
@@ -106,7 +119,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 232
+Index: 233
 Name: Speed cameras everywhere
 Description: Camera and police alerts in every country. Camera warnings are illegal in some.
 Enabled: false
@@ -119,7 +132,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 233
+Index: 234
 Name: Speed camera sound at any speed
 Description: Plays the camera sound even when you are not speeding.
 Enabled: true
@@ -132,7 +145,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 234
+Index: 235
 Name: Alert distances
 Description: How early each alert is announced.
 Enabled: true
@@ -145,7 +158,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 235
+Index: 236
 Name: Speed limit sign
 Description: One speed limit sign style in every country.
 Enabled: false
@@ -158,7 +171,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 236
+Index: 237
 Name: Navigation distances
 Description: Android Auto heads-up distances and the traffic bar threshold.
 Enabled: false
@@ -171,23 +184,10 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 237
+Index: 238
 Name: Open without device location
 Description: Opens Waze with location off and uses it once it is on. Still needs the location permission.
 Enabled: false
-Compatible packages:
-	Package name: com.waze
-	Compatible versions:
-		5.27.5.0
-		5.27.0.1
-		5.26.90.901
-		5.26.5.0
-		5.24.5.0
-
-Index: 238
-Name: Hide ads
-Description: Removes sponsored pins, stop ads and ad tracking.
-Enabled: true
 Compatible packages:
 	Package name: com.waze
 	Compatible versions:
@@ -382,259 +382,3 @@ Compatible packages:
 === CLI list-patches (stderr) ===
 === Fin CLI list-patches ===
 
-=== Parcheo: Waze ===
-Fecha: 2026-12-17T09:07:26Z
-APK version: 5.27.5.0
-Patches version: v2.10.4
-Patches source: bearinmindcat/morphe-patches
-Channel: stable
-Brand: bearinmindcat
-Arch: arm64-v8a
-TV version: false
-Build mode: module
-Force patch: true
-Inclusive patches: true
-Filter by version: false
-Prefer specific arch: false
-Asset pattern: —
-Single-app bundle: false
-Patches hash: 17dd890cd156df16e18d80c08323147e13da0801b72aa7fb8e7973c248f1dc59
-DL URL: —
-
-
-=== FIX B fallback (raw patches-list.json) ===
-Resultado: OK
-Archivo: temp/Waze/raw_patches_list.json
-Whitelist obtenida: (vacía)
-=== Fin FIX B ===
-
-
-=== dl_apkmirror (stdout+stderr combinados) ===
-
-[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/waze/waze-gps-maps-traffic-alerts-live-navigation/[0m
-INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=waze-gps-maps-traffic-alerts-live-navigation
-[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=waze-gps-maps-traffic-alerts-live-navigation[0m
-[0;32m[+]   → Buscando en página 1: https://www.apkmirror.com/uploads/?appcategory=waze-gps-maps-traffic-alerts-live-navigation[0m
-DEBUG: HTML de uploads = 408955 bytes
-DEBUG: content tras filtro primary = 363541 bytes
-DEBUG: 250 anchors totales
-DEBUG: versiones únicas = 62
-DEBUG   5.30.0.0	https://www.apkmirror.com/apk/waze/waze-gps-maps-traffic-alerts-live-navigation/waze-navigation-live-traffic-5-30-0-0-release/
-DEBUG   5.29.90.900	https://www.apkmirror.com/apk/waze/waze-gps-maps-traffic-alerts-live-navigation/waze-navigation-live-traffic-5-29-90-900-release/
-DEBUG   5.29.5.0	https://www.apkmirror.com/apk/waze/waze-gps-maps-traffic-alerts-live-navigation/waze-navigation-live-traffic-5-29-5-0-release/
-DEBUG   5.29.4.900	https://www.apkmirror.com/apk/waze/waze-gps-maps-traffic-alerts-live-navigation/waze-navigation-live-traffic-5-29-4-900-release/
-DEBUG   5.29.0.0	https://www.apkmirror.com/apk/waze/waze-gps-maps-traffic-alerts-live-navigation/waze-navigation-live-traffic-5-29-0-0-release/
-[0;32m[+]   → Encontrada en página 1[0m
-[0;32m[+] URL de release: https://www.apkmirror.com/apk/waze/waze-gps-maps-traffic-alerts-live-navigation/waze-navigation-live-traffic-5-27-5-0-release/[0m
-[0;32m[+] Obteniendo página de release...[0m
-[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
-[0;32m[+] --- diagnóstico paso 1 ---[0m
-INFO: 2 variantes encontradas
-  - BUNDLE arch=arm64-v8a + armeabi-v7a dpi=120-480dpi     splits=33 vc=1030750      https://www.apkmirror.com/apk/waze/waze-gps-maps-traffic-alerts-live-navigation/waze-navigation-live-traffic-5-27-5-0-release/waze-navigation-live-traffic-5-27-5-0-2-android-apk-download/
-  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits=27 vc=1030750      https://www.apkmirror.com/apk/waze/waze-gps-maps-traffic-alerts-live-navigation/waze-navigation-live-traffic-5-27-5-0-release/waze-navigation-live-traffic-5-27-5-0-android-apk-download/
-INFO: sin whitelist, sin filtro por versionCode
-INFO: elegida BUNDLE arch=arm64-v8a dpi=480-640dpi splits=27 vc=1030750
-[0;32m[+] --- fin diagnóstico ---[0m
-[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/waze/waze-gps-maps-traffic-alerts-live-navigation/waze-navigation-live-traffic-5-27-5-0-release/waze-navigation-live-traffic-5-27-5-0-android-apk-download/[0m
-[0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/waze/waze-gps-maps-traffic-alerts-live-navigation/waze-navigation-live-traffic-5-27-5-0-release/waze-navigation-live-traffic-5-27-5-0-android-apk-download/download/?key=86d0613ca1598c0309b1ac5479933a47e0ec4552
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/waze/waze-gps-maps-traffic-alerts-live-navigation/waze-navigation-live-traffic-5-27-5-0-release/waze-navigation-live-traffic-5-27-5-0-android-apk-download/download/?key=86d0613ca1598c0309b1ac5479933a47e0ec4552[0m
-[0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17164122&key=39f2f41d7ae9565178ea8f4b44a11b8c1548db7f
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17164122&key=39f2f41d7ae9565178ea8f4b44a11b8c1548db7f[0m
-[0;32m[+] Descargando APK final...[0m
-[0;32m[+]   [descarga] ciclo 1/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → descarga OK (100709619 bytes)
-[0;32m[+] APK descargada y verificada: temp/Waze/raw.apk[0m
-
-=== Fin dl_apkmirror ===
-
-
-=== APKEditor merge (anti-split) ===
-
-00.000 I: [MERGE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
-      -i = temp/Waze/raw.apkm
-      -o = temp/Waze/raw.apk 
- ___________________________ 
-00.015 I: [MERGE] Extracting to: temp/Waze/tmp_1b4923d7
-00.878 I: [MERGE] Searching apk files ...
-00.892 I: [MERGE] Found apk files: 28
-01.106 I: [MERGE] Found modules: 28
-01.239 I: [MERGE] Merging: base
-01.244 I: [MERGE] Added [base] classes.dex -> classes.dex
-01.246 I: [MERGE] Added [base] classes2.dex -> classes2.dex
-01.246 I: [MERGE] Added [base] classes3.dex -> classes3.dex
-01.247 I: [MERGE] Added [base] classes4.dex -> classes4.dex
-01.247 I: [MERGE] Added [base] classes5.dex -> classes5.dex
-01.247 I: [MERGE] Added [base] classes6.dex -> classes6.dex
-01.247 I: [MERGE] Added [base] classes7.dex -> classes7.dex
-01.247 I: [MERGE] Added [base] classes8.dex -> classes8.dex
-01.248 I: [MERGE] Added [base] classes9.dex -> classes9.dex
-01.248 I: [MERGE] Added [base] classes10.dex -> classes10.dex
-01.976 I: [MERGE] Merging: split_config.sv
-02.050 I: [MERGE] Merging: split_config.ko
-02.081 I: [MERGE] Merging: split_config.in
-02.132 I: [MERGE] Merging: split_config.arm64_v8a
-02.134 I: [MERGE] Merging: split_config.ms
-02.181 I: [MERGE] Merging: split_config.vi
-02.216 I: [MERGE] Merging: split_config.th
-02.277 I: [MERGE] Merging: split_config.ar
-02.323 I: [MERGE] Merging: split_config.ja
-02.389 I: [MERGE] Merging: split_config.xxhdpi
-02.466 I: [MERGE] Merging: split_config.xxxhdpi
-02.512 I: [MERGE] Merging: split_config.it
-02.546 I: [MERGE] Merging: split_config.en
-02.612 I: [MERGE] Merging: split_config.et
-02.645 I: [MERGE] Merging: split_config.zh
-02.699 I: [MERGE] Merging: split_config.es
-02.761 I: [MERGE] Merging: split_config.fi
-02.803 I: [MERGE] Merging: split_config.ru
-02.843 I: [MERGE] Merging: split_config.pt
-02.905 I: [MERGE] Merging: split_config.de
-02.945 I: [MERGE] Merging: split_config.hi
-02.988 I: [MERGE] Merging: split_config.pl
-03.031 I: [MERGE] Merging: split_config.tr
-03.075 I: [MERGE] Merging: split_config.nl
-03.119 I: [MERGE] Merging: split_config.uk
-03.164 I: [MERGE] Merging: split_config.fr
-03.236 I: [MERGE] Merging: split_config.hu
-03.334 I: [MERGE] Sanitizing manifest ...
-03.427 I: [MERGE] Applying: extractNativeLibs=false
-03.427 I: [MERGE] Writing apk ...
-03.443 I: [MERGE] Buffering compress changed files ...
-07.320 I: [MERGE] Writing files: 5153
-07.462 I: [MERGE] Writing signature block ...
-07.522 I: [MERGE] Saved to: temp/Waze/raw.apk
-
-=== Fin APKEditor merge ===
-
-
-=== Filtro de parches disabled-by-default ===
-filter-by-version: false
-target_apk_ver: 5.27.5.0
-Candidatos (tras filtro): 12
-  - No Google Assistant
-  - No AI reporting
-  - All moods
-  - Report speed limit
-  - Speed cameras everywhere
-  - Speed limit sign
-  - Navigation distances
-  - Open without device location
-  - Hide Work shortcut
-  - Bigger alert pins
-  - Map theme
-  - Stay awake in the background
-=== Fin filtro ===
-
-
---- Argumentos de parches (13) ---
-  -d=Change app name
-  -d=No Google Assistant
-  -e=No AI reporting
-  -e=All moods
-  -e=Report speed limit
-  -e=Speed cameras everywhere
-  -e=Speed limit sign
-  -e=Navigation distances
-  -e=Open without device location
-  -e=Hide Work shortcut
-  -e=Bigger alert pins
-  -e=Map theme
-  -e=Stay awake in the background
-
---- Salida de Morphe CLI (APK principal) ---
-
-INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
-INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/bearinmindcat/morphe-patches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v2.10.4 @ https://github.com/bearinmindcat/morphe-patches/releases/download/v2.10.4/patches-2.10.4.mpp
-INFO: Latest stable via patches-bundle.json: v2.10.4
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.10.4__patches-2.10.4.mpp (11473026 bytes)
-INFO: Resolved patches (v2.10.4) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.10.4__patches-2.10.4.mpp
-INFO: Initializing patcher...
-INFO: Loading patches from 1 bundle(s)...
-INFO: Filtering patches for com.waze v5.27.5.0...
-INFO: Skipping disabled: Change app name
-INFO: Skipping disabled: No Google Assistant
-INFO: Applying 26 patches...
-INFO: Deleting existing temporary files directory
-INFO: Decoding the manifest
-INFO: Decoding resources on request, 5252 files can be decoded
-INFO: Building instruction indexes for 61258 classes...
-INFO: Executing patches
-INFO: Applied: Alert distances
-INFO: Applied: All moods
-INFO: Applied: Any media app
-INFO: Applied: Average speed zone bar
-INFO: Applied: Bigger alert pins
-INFO: Applied: Bigger speedometer
-INFO: Applied: Flock cameras
-INFO: Applied: Full black
-INFO: Applied: Hide Work shortcut
-INFO: Applied: Hide ads
-INFO: Applied: Map skin
-INFO: Applied: Map theme
-INFO: Applied: Navigation distances
-INFO: Applied: No AI reporting
-INFO: Applied: Open without device location
-INFO: Applied: Patched YouTube Music
-INFO: Applied: Remove permissions
-INFO: Applied: Remove sign-in prompts
-INFO: Applied: Remove telemetry
-INFO: Applied: Report speed limit
-INFO: Applied: Share alerts with Maps
-INFO: Applied: Speed camera alerts
-INFO: Applied: Speed camera sound at any speed
-INFO: Applied: Speed cameras everywhere
-INFO: Applied: Speed limit sign
-INFO: Applied: Stay awake in the background
-INFO: Rebuilding APK...
-INFO: Compiling patched dex files
-INFO: Copied 86 unchanged extension classes to 1 DEX files
-INFO: Changed 28 of 61347 classes to mutable
-INFO: Writing 28 new classes to new DEX files
-INFO: Processing 28 classes (single threaded mode)
-INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797498463193/patcher/patched/newDex
-INFO: Stripped 25 modified and 0 removed classes from 4 original DEX files
-INFO: Carried the baseline profile over to 2 DEX files
-INFO: Compiling modified resources
-INFO: Stripping libs (keeping architectures arm64-v8a)
-INFO: Stripped 0 lib files
-INFO: Decoded 3 of 5252 files on request
-INFO: Unescaping strings
-INFO: Processing aapt macros
-INFO: Generating new resource IDs
-INFO: Writing resource APK
-INFO: Encoded 90 of 90 values in 1 files, 1 resource files and 0 configurations of patches for com.waze
-INFO: Reusing 5144 unchanged archive entries, rebuilding 3 entries, dropping 0 entries, leaving out 6 replaced entries
-INFO: Resource APK scan: 100ms write: 700ms
-INFO: Signing APK
-INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Waze-v5.27.5.0-bearinmindcat-v2.10.4-arm64-v8a.apk
-INFO: Patching took 6.3 seconds
-
---- Contenido de module.prop ---
-id=waze-stable-arm64
-name=Waze (bearinmindcat)
-version=v5.27.5.0 (patches v2.10.4.mpp)
-versionCode=2026121709
-author=joelmzj
-description=Waze (bearinmindcat) module
-updateJson=https://raw.githubusercontent.com/joelmzj/autopatcher/update/stable/waze-arm64.json
---------------------------------
-
-═══════════════════════════════════════════════════════════════
-  ✅ ÉXITO: Waze  (41s)
-     APK:      Waze-v5.27.5.0-bearinmindcat-v2.10.4-arm64-v8a.apk
-     APK ver:  5.27.5.0
-     Parches:  v2.10.4
-     Hash:     17dd890cd156df16e18d80c08323147e...
-═══════════════════════════════════════════════════════════════
-
-
---- Fin del parcheo ---
-APK final: build/Waze-v5.27.5.0-bearinmindcat-v2.10.4-arm64-v8a.apk
-Módulo: build/Waze-v5.27.5.0-bearinmindcat-v2.10.4-arm64-v8a.zip
-Fecha de fin: 2026-12-17T09:08:03Z
