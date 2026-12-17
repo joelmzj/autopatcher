@@ -1,1 +1,7 @@
-{}
+{
+  "Spotify": {
+    "first_failed_at": "2026-12-17T23:51:39Z",
+    "last_attempt_at": "2026-12-17T23:51:39Z",
+    "attempts": 1
+  }
+}

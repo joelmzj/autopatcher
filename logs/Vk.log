@@ -1,0 +1,287 @@
+
+═══════════════════════════════════════════════════════════════
+  🚀 PROCESANDO: Vk
+     Repo:    PerfLite/VK-Zen
+     Pkg:     com.vkontakte.android
+     Canal:   stable  |  Brand: PerfLite  |  Arch: arm64-v8a
+     Inicio:  2026-12-17T23:51:41Z
+═══════════════════════════════════════════════════════════════
+
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/PerfLite/VK-Zen/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v1.2.4 @ https://github.com/PerfLite/VK-Zen/releases/download/v1.2.4/patches-1.2.4.mpp
+INFO: Latest stable via patches-bundle.json: v1.2.4
+INFO: GitHub: downloading patches-1.2.4.mpp from https://github.com/PerfLite/VK-Zen/releases/download/v1.2.4/patches-1.2.4.mpp
+INFO: GitHub: wrote 1555616 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/PerfLite-VK-Zen/v1.2.4__patches-1.2.4.mpp
+INFO: Resolved patches (v1.2.4) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/PerfLite-VK-Zen/v1.2.4__patches-1.2.4.mpp
+INFO: Index: 0
+Name: Hide clips ads
+Description: Removes commercial video ads, market promos, and sponsored content from VK Clips.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 1
+Name: Hide feed ads
+Description: Hides sponsored posts, promo articles, and recommended mini-apps in newsfeed.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 2
+Name: Video ads
+Description: Blocks video player in-stream advertisements (prerolls, midrolls, postrolls, ad overlays), attached promo ad cards below videos, and VK Video / RuStore download prompts.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 3
+Name: Customize navigation bar
+Description: Removes unwanted tabs (Clips, Services, etc.) from the bottom navigation bar.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 4
+Name: Clone app
+Description: Changes the package name to com.vkontakte.morphe so VK can be installed side-by-side with official VK.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 5
+Name: App icon colors
+Description: Recolors the VK Zen launcher artwork: the glow around the logo and the background plate.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 6
+Name: Native anti-tamper bypass
+Description: Neutralizes signature and integrity checks in libvkcore.so and libvkmedia.so to prevent crashing on custom-signed APKs.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 7
+Name: Fix push notifications
+Description: Sends the official package name and signing certificate in Firebase requests, so a re-signed or cloned app gets an FCM token and receives push notifications in the background.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 8
+Name: Bypass security and package checks
+Description: Bypasses package verification in AuthBridge and BuildInfo to prevent profile crash and unofficial client warnings, disables dangerous app detection, and disables VPN detection in music.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 9
+Name: Disable telemetry
+Description: Disables MyTracker analytics. VK's internal AppStartReporter / BaseAnalyticsSender are intentionally left intact because they carry notification-sync/heartbeat traffic (stubbing them made the unread badge stick and delayed message pushes).
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 10
+Name: Bypass VPN detection
+Description: Bypasses VPN and proxy detection across the application so features and calls work smoothly over VPN.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 11
+Name: Disable audio ads
+Description: Disables audio ads in the VK music player by routing to the built-in stub ads component.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 12
+Name: Unlock background music playback
+Description: Removes background playback restrictions, disables screen-off pause, and disables restriction popups.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 13
+Name: Unlock offline music downloads
+Description: Makes the native download buttons (player icon and the "download" menu action) work without a VK Music subscription, so tracks are saved to VK's offline cache and appear in the "Downloaded" section for offline listening. Also re-enables the music player disk cache.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+Index: 14
+Name: Video quality preference
+Description: Automatically applies the user's preferred video playback quality (1080p, 720p, 480p, 360p) instead of falling back to Auto adaptive bitrate.
+Enabled: true
+Compatible packages:
+	Package name: com.vkontakte.android
+	Compatible versions:
+		8.201
+		8.200
+		8.195
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
+
+=== Parcheo: Vk ===
+Fecha: 2026-12-17T23:51:43Z
+APK version (inicial): 8.201
+Versiones candidatas: 8.201,8.200,8.195
+Patches version: v1.2.4
+Patches source: PerfLite/VK-Zen
+Channel: stable
+Brand: PerfLite
+Arch: arm64-v8a
+TV version: false
+Build mode: apk
+Force patch: false
+Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: true
+Patches hash: 
+DL URL: —
+
+
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://apkmirror.com/apk/google-inc/youtube-music[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=youtube-music
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=youtube-music[0m
+[0;32m[+]   Versiones candidatas (3): 8.201 8.200 8.195[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=youtube-music[0m
+DEBUG: HTML de uploads = 407862 bytes
+DEBUG: content tras filtro primary = 362843 bytes
+DEBUG: 253 anchors totales
+DEBUG: versiones únicas = 63
+DEBUG   9.49.54	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-49-54-release/
+DEBUG   9.50.51	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/
+DEBUG   9.49.53	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-49-53-release/
+DEBUG   9.49.51	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-49-51-release/
+DEBUG   9.47.53	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-47-53-release/
+[0;32m[+]     [page 1] max=2026-11-01S+ min=1.4.39 total=63[0m
+[0;32m[+]     [page 1] cacheado en: temp/Vk/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 8.201[0m
+[0;32m[+]     [page 2] fetch: https://www.apkmirror.com/uploads/page/2/?appcategory=youtube-music[0m
+DEBUG: HTML de uploads = 407700 bytes
+DEBUG: content tras filtro primary = 362752 bytes
+DEBUG: 254 anchors totales
+DEBUG: versiones únicas = 64
+DEBUG   9.36.50	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-36-50-release/
+DEBUG   9.34.53	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-34-53-release/
+DEBUG   9.35.54	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/
+DEBUG   9.34.52	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-34-52-release/
+DEBUG   9.33.53	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-33-53-release/
+[0;32m[+]     [page 2] max=2026-11-01S+ min=1.4.39 total=64[0m
+[0;32m[+]     [page 2] cacheado en: temp/Vk/pages/page_2.txt[0m
+[0;32m[+]     [page 3] fetch: https://www.apkmirror.com/uploads/page/3/?appcategory=youtube-music[0m
+DEBUG: HTML de uploads = 407655 bytes
+DEBUG: content tras filtro primary = 362707 bytes
+DEBUG: 254 anchors totales
+DEBUG: versiones únicas = 64
+DEBUG   9.19.51	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-19-51-release/
+DEBUG   9.20.52	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-20-52-release/
+DEBUG   9.19.50	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-19-50-release/
+DEBUG   9.18.51	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-18-51-release/
+DEBUG   9.18.50	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-18-50-release/
+[0;32m[+]     [page 3] max=2026-11-01S+ min=1.4.39 total=64[0m
+[0;32m[+]     [page 3] cacheado en: temp/Vk/pages/page_3.txt[0m
+[0;32m[+]     [page 4] fetch: https://www.apkmirror.com/uploads/page/4/?appcategory=youtube-music[0m
+DEBUG: HTML de uploads = 408021 bytes
+DEBUG: content tras filtro primary = 363073 bytes
+DEBUG: 255 anchors totales
+DEBUG: versiones únicas = 64
+DEBUG   9.05.51	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-05-51-release/
+DEBUG   9.04.50	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-04-50-release/
+DEBUG   9.03.52	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-03-52-release/
+DEBUG   8.51.52	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-8-51-52-release/
+DEBUG   9.02.50	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-02-50-release/
+[0;32m[+]     [page 4] max=2026-11-01S+ min=1.4.39 total=64[0m
+[0;32m[+]     [page 4] cacheado en: temp/Vk/pages/page_4.txt[0m
+[0;32m[+]     [page 5] fetch: https://www.apkmirror.com/uploads/page/5/?appcategory=youtube-music[0m
+DEBUG: HTML de uploads = 407719 bytes
+DEBUG: content tras filtro primary = 362771 bytes
+DEBUG: 254 anchors totales
+DEBUG: versiones únicas = 64
+DEBUG   8.39.53	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-8-39-53-release/
+DEBUG   8.38.53	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-8-38-53-release/
+DEBUG   8.38.52	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-8-38-52-release/
+DEBUG   8.37.56	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-8-37-56-release/
+DEBUG   8.37.55	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-8-37-55-release/
+[0;32m[+]     [page 5] max=2026-11-01S+ min=1.4.39 total=64[0m
+[0;32m[+]     [page 5] cacheado en: temp/Vk/pages/page_5.txt[0m
+[0;32m[+]     [page 6] fetch: https://www.apkmirror.com/uploads/page/6/?appcategory=youtube-music[0m
+DEBUG: HTML de uploads = 406641 bytes
+DEBUG: content tras filtro primary = 361693 bytes
+DEBUG: 250 anchors totales
+DEBUG: versiones únicas = 64
+DEBUG   8.25.54	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-8-25-54-release/
+DEBUG   8.26.51	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-8-26-51-release/
+DEBUG   8.25.53	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-8-25-53-release/
+DEBUG   8.24.54	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-8-24-54-release/
+DEBUG   8.23.52	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-8-23-52-release/
+[0;32m[+]     [page 6] max=2026-11-01S+ min=1.4.39 total=64[0m
+[0;32m[+]     [page 6] cacheado en: temp/Vk/pages/page_6.txt[0m
+[0;32m[+]     [page 7] fetch: https://www.apkmirror.com/uploads/page/7/?appcategory=youtube-music[0m
