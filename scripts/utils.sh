@@ -52,6 +52,12 @@ declare -g __APKMIRROR_RESP__=""
 declare -g __APKMIRROR_CAT__=""
 declare -g __APKMIRROR_EXAMPLE_URL__=""
 
+# 🔧 FALLBACK VERSIONES: contexto para whitelist por candidata
+# Seteadas por build.sh antes de llamar a dl_apkmirror.
+declare -g __DL_APKMIRROR_PKG__=""
+declare -g __DL_APKMIRROR_JSON__=""
+declare -g __DL_APKMIRROR_RAW_JSON__=""
+
 # ==============================================================================
 # CARGADOR MODULAR DE SUBSCRIPTS
 # ==============================================================================
@@ -66,13 +72,8 @@ load_module() {
     fi
 }
 
-# 1. Cargar gestor de parches y estado
 load_module "${CWD}/scripts/patch_manager.sh"
-
-# 2. Cargar gestor de la CLI de Morphe Desktop (modularizado)
 load_module "${CWD}/scripts/morphe_cli.sh"
-
-# 3. Cargar la función _cf_get para resolver Cloudflare en APKMirror
 load_module "${CWD}/scripts/cf_get.sh"
 
 
@@ -85,11 +86,9 @@ toml_file_to_json() {
     if [ ! -f "$f" ]; then return 1; fi
     if [[ "$f" == *.toml ]]; then
         local res=""
-        
         if command -v python3 >/dev/null 2>&1 || command -v python >/dev/null 2>&1; then
             local py_bin="python3"
             command -v python3 >/dev/null 2>&1 || py_bin="python"
-            
             res=$("$py_bin" - << 'EOF' "$f" 2>&1
 import json, sys, traceback
 filename = sys.argv[1]
@@ -102,7 +101,6 @@ except Exception as e:
     sys.stderr.write(f"PYTHON_TOML_ERROR: {e}\n")
     traceback.print_exc(file=sys.stderr)
     sys.exit(1)
-
 if data is not None:
     print(json.dumps(data))
 else:
@@ -110,7 +108,6 @@ else:
 EOF
             )
             local py_exit=$?
-            
             if [ $py_exit -eq 0 ] && [ -n "$res" ]; then
                 echo "$res"
                 return 0
@@ -119,7 +116,6 @@ EOF
                 echo "$res" >&2
             fi
         fi
-        
         abort "Failed to parse $f using Python"
     elif [[ "$f" == *.json ]]; then
         cat "$f"
@@ -231,23 +227,15 @@ source_release_pick_from_list() {
 
 # ==============================================================================
 # DESCARGA DE APKs DESDE RELEASES DE GITHUB / GITLAB
-# ------------------------------------------------------------------------------
-# Firma: dl_from_release_page URL OUTPUT [ARCH]
-#   URL    : "https://github.com/user/repo/releases"
-#            "https://gitlab.com/user/repo/-/releases"
-#            "https://algo.com/cualquier-cosa.apk" (URL directa)
-#   OUTPUT : ruta local del archivo destino (ej. temp/App/raw.apk)
-#   ARCH   : arquitectura preferida (default: arm64-v8a)
 # ==============================================================================
 dl_from_release_page() {
     local url="$1"
     local output="$2"
     local arch="${3:-arm64-v8a}"
-        local asset_pattern="${4:-}"
+    local asset_pattern="${4:-}"
 
     mkdir -p "$(dirname "$output")"
 
-    # Caso 1: URL directa a un .apk → descarga simple
     if [[ "$url" =~ \.apk(\?|$) ]]; then
         pr "  Descarga directa: $url"
         if [[ "$url" == *github.com/* ]]; then
@@ -259,7 +247,6 @@ dl_from_release_page() {
         return $?
     fi
 
-    # Caso 2: URL de página de releases → parsear host + path
     local host path
     if [[ "$url" =~ ^https://github\.com/([^/]+)/([^/]+)/releases/?$ ]]; then
         host="github"
@@ -272,7 +259,6 @@ dl_from_release_page() {
         return 1
     fi
 
-    # Obtener último release
     local list_url resp release_json
     list_url=$(source_release_list_url "$host" "$path") || return 1
     resp=$(source_release_req "$host" "$list_url" -) || return 1
@@ -283,7 +269,6 @@ dl_from_release_page() {
         return 1
     fi
 
-    # Mapear arch a regex de tokens habituales (ARMv8, ARM64, aarch64…)
     local arch_regex
     case "${arch,,}" in
         arm64-v8a)   arch_regex="arm64|armv8|aarch64|arm[-_]?v?8" ;;
@@ -293,7 +278,6 @@ dl_from_release_page() {
         *)           arch_regex="${arch,,}" ;;
     esac
 
-    # Elegir asset con prioridad: 0=match arch, 1=universal, 2=resto
     local asset_url
     case "$host" in
         github)
@@ -447,21 +431,58 @@ get_apkmirror_resp() {
     set -u
 }
 
+# ==============================================================================
+# 🔧 FALLBACK VERSIONES: dl_apkmirror
+# ------------------------------------------------------------------------------
+# Cambios respecto a versión anterior:
+#   - Arg 2 es `versions_csv` (una o varias versiones, orden descendente,
+#     separadas por coma) en lugar de una sola `version`.
+#   - Loop interno sobre candidatas (v1 → v2 → ...) hasta encontrar o agotar.
+#   - Caché de páginas en `temp/$app/pages/page_N.txt` (reutilizada entre
+#     candidatas).
+#   - Fail-fast: si v > max_p1 (demasiado nueva) → skip candidata.
+#   - Whitelist por candidata: se calcula solo cuando la candidata se
+#     encuentra (no se desperdicia en fallidas).
+#   - Escribe la versión encontrada en `temp/$app/found_version.txt`.
+#
+# Contexto requerido (variables globales, seteadas por build.sh):
+#   __DL_APKMIRROR_PKG__      - package name (para whitelist)
+#   __DL_APKMIRROR_JSON__     - path al JSON del CLI (para whitelist)
+#   __DL_APKMIRROR_RAW_JSON__ - path al raw JSON del repo (fallback FIX B)
+#
+# Retorno:
+#   0 = éxito (versión encontrada + APK descargado)
+#   1 = fallo (ninguna candidata encontrada O descarga fallida)
+# ==============================================================================
 dl_apkmirror() {
-    # 🔧 KISS: firma simplificada.
-    #   - tv_version:      "true" → intenta universal primero, fallback a $arch
-    #   - prefer_specific: "true" → invierte prioridad (no-universal primero,
-    #                              universal como último recurso). Útil para Deezer,
-    #                              cuyos parches fallan si el APK contiene armeabi-v7a.
-    # `arch` es SIEMPRE la del config.toml y se usa para: nombre APK, strip_libs,
-    # module_builder, versions_log.json, y fallback de búsqueda.
-    local url=$1 version=${2// /-} output=$3 arch=$4 dpi=$5 is_bundle=false get_latest_ver=${6:-false} version_code=${7:-} tv_version=${8:-false} prefer_specific=${9:-false}
+    local url=$1
+    local versions_csv=$2
+    local output=$3
+    local arch=$4
+    local dpi=${5:-}
+    local is_bundle=${6:-false}
+    local get_latest_ver=${7:-false}
+    local version_code=${8:-}       # legacy (no se usa; whitelist se calcula por candidata)
+    local tv_version=${9:-false}
+    local prefer_specific=${10:-false}
 
     if [ "$arch" = "arm-v7a" ]; then arch="armeabi-v7a"; fi
-    local clean_version="${version//[^0-9.]/}"
-    local search_version="${version//./-}"
 
-    # 🔧 KISS: cadena "fake" para TV, solo como pista de búsqueda.
+    # 🔧 Parsear CSV → array de candidatas (orden descendente)
+    local -a candidates
+    IFS=',' read -ra candidates <<< "$versions_csv"
+
+    if [ "${#candidates[@]}" -eq 0 ] || [ -z "${candidates[0]:-}" ]; then
+        epr "dl_apkmirror: sin versiones candidatas (versions_csv='$versions_csv')"
+        return 1
+    fi
+
+    # Contexto whitelist por candidata
+    local pkg_ctx="${__DL_APKMIRROR_PKG__:-}"
+    local json_ctx="${__DL_APKMIRROR_JSON__:-}"
+    local raw_json_ctx="${__DL_APKMIRROR_RAW_JSON__:-}"
+
+    # Pista TV (universal primero)
     local primary_search_arch="$arch"
     if [ "$tv_version" = "true" ]; then
         primary_search_arch="arm64-v8a + armeabi-v7a"
@@ -472,13 +493,23 @@ dl_apkmirror() {
     local cf_py="${CWD}/scripts/cf_get.py"
     local log_stderr="${TEMP_DIR}/search_stderr_$(basename "${output%.apk}").log"
 
-    # ------------------------------------------------------------------
-    # Detectar si la URL del config apunta directamente a un release
-    # ------------------------------------------------------------------
+    # Caché de páginas (local a esta app/sesión)
+    local cache_dir="$(dirname "$output")/pages"
+    mkdir -p "$cache_dir"
+
+    # Estado del loop
+    local found_version=""
     local release_url=""
+
+    # ------------------------------------------------------------------
+    # Detección de URL directa a release (comportamiento actual)
+    # ------------------------------------------------------------------
     if [[ "$url" =~ -release/?$ ]]; then
         pr "URL de release directa detectada en config: $url"
         release_url="$url"
+        # Con URL directa, no hay version fallback (la URL fija la versión).
+        # Se asume que el usuario la ha fijado a propósito.
+        found_version="${candidates[0]}"
     fi
 
     if [ -z "$release_url" ]; then
@@ -497,7 +528,7 @@ dl_apkmirror() {
         fi
 
         # --------------------------------------------------------------
-        # Paso 0b: extraer la URL real de uploads
+        # Paso 0b: extraer la URL de uploads
         # --------------------------------------------------------------
         local uploads_url
         uploads_url=$(echo "$base_html" | python3 "$search_py" uploads 2>"$log_stderr")
@@ -509,56 +540,197 @@ dl_apkmirror() {
         pr "URL de uploads: $uploads_url"
 
         # --------------------------------------------------------------
-        # Paso 0c: iterar páginas siguiendo el enlace real de "next"
+        # Paso 0c: búsqueda de versión con fallback, caché y fail-fast
         # --------------------------------------------------------------
-        local current_url="$uploads_url"
-        local page=1
-        local max_pages=15
-        while [ "$page" -le "$max_pages" ] && [ -n "$current_url" ]; do
-            pr "  → Buscando en página $page: $current_url"
+        pr "  Versiones candidatas (${#candidates[@]}): ${candidates[*]}"
+
+        # Estado de páginas cacheadas
+        local -A page_vers_cache   # page_N → vers_output
+        local -A page_next_url     # page_N → next URL (para iterar)
+        local last_cached_page=0
+        local last_cached_url="$uploads_url"   # URL de la siguiente página a fetchear
+
+        # Helper inline: max y min de una página
+        _page_max() { echo "$1" | cut -f1 | sort -V | tail -n1; }
+        _page_min() { echo "$1" | cut -f1 | sort -V | head -n1; }
+
+        # Helper: buscar versión en una página de cache
+        _grep_ver_in_page() {
+            local page_content="$1"
+            local ver="$2"
+            local clean_ver="${ver//[^0-9.]/}"
+            local search_ver="${ver//./-}"
+            local match=""
+            match=$(echo "$page_content" | awk -v v="$ver" -F'\t' '$1 == v { print $2; exit }')
+            if [ -z "$match" ]; then
+                match=$(echo "$page_content" | awk -v v="$clean_ver" -F'\t' '$1 == v { print $2; exit }')
+            fi
+            if [ -z "$match" ]; then
+                match=$(echo "$page_content" | awk -v v="$search_ver" -F'\t' '$1 == v { print $2; exit }')
+            fi
+            echo "$match"
+        }
+
+        # Helper: fetchear una página y cachearla + log
+        _fetch_page() {
+            local page_num="$1"
+            local page_url="$2"
+            local cache_file="$cache_dir/page_${page_num}.txt"
+
+            pr "    [page $page_num] fetch: $page_url"
 
             local uploads_html
-            uploads_html=$(python3 "$cf_py" "$current_url" 2>/dev/null) || {
-                wpr "No se pudo obtener el HTML de uploads (página $page)"
-                break
+            uploads_html=$(python3 "$cf_py" "$page_url" 2>/dev/null) || {
+                wpr "    No se pudo obtener el HTML de uploads (página $page_num)"
+                return 1
             }
 
             local vers_output
             vers_output=$(echo "$uploads_html" | python3 "$search_py" list true 2>"$log_stderr")
             if [ -s "$log_stderr" ]; then cat "$log_stderr" >&2; fi
 
-            # 1. Intentar coincidencia exacta (ej. "2.0.3-rc0")
-            release_url=$(echo "$vers_output" | awk -v v="$version" -F'\t' '$1 == v { print $2; exit }')
-            
-            # 2. Si falla, intentar con la versión limpia (ej. "2.0.30")
-            if [ -z "$release_url" ]; then
-                release_url=$(echo "$vers_output" | awk -v v="$clean_version" -F'\t' '$1 == v { print $2; exit }')
-            fi
-            
-            # 3. Si falla, intentar con la versión con guiones (ej. "2-0-3-rc0")
-            if [ -z "$release_url" ]; then
-                release_url=$(echo "$vers_output" | awk -v v="$search_version" -F'\t' '$1 == v { print $2; exit }')
+            if [ -z "$vers_output" ]; then
+                wpr "    Página $page_num sin versiones"
+                return 1
             fi
 
-            if [ -n "$release_url" ]; then
-                pr "  → Encontrada en página $page"
-                break
-            fi
+            echo "$vers_output" > "$cache_file"
+            page_vers_cache[$page_num]="$vers_output"
 
+            local p_max p_min p_total
+            p_max=$(_page_max "$vers_output")
+            p_min=$(_page_min "$vers_output")
+            p_total=$(echo "$vers_output" | wc -l | tr -d ' ')
+
+            pr "    [page $page_num] max=$p_max min=$p_min total=$p_total"
+            pr "    [page $page_num] cacheado en: $cache_file"
+
+            # Guardar next_url (si existe) para iterar hacia adelante
             local next_url
             next_url=$(echo "$uploads_html" | python3 "$search_py" next 2>/dev/null)
-            if [ -z "$next_url" ] || [[ "$next_url" != http* ]] || [ "$next_url" = "$current_url" ]; then
-                pr "  → No hay más páginas disponibles"
-                break
+            if [ -n "$next_url" ] && [[ "$next_url" == http* ]] && [ "$next_url" != "$page_url" ]; then
+                page_next_url[$page_num]="$next_url"
+            else
+                page_next_url[$page_num]=""
             fi
-            current_url="$next_url"
-            page=$((page + 1))
-        done
 
-        if [ -z "$release_url" ]; then
-            epr "No se encontró la versión '$clean_version' en las páginas de APKMirror"
+            return 0
+        }
+
+        # ==============================================================
+        # LOOP PRINCIPAL DE CANDIDATAS
+        # ==============================================================
+        local max_pages=15
+
+        # Primero: fetch y cachear la página 1 (base de todo)
+        if ! _fetch_page 1 "$uploads_url"; then
+            epr "No se pudo obtener la página 1 de uploads"
             return 1
         fi
+        last_cached_page=1
+        last_cached_url="${page_next_url[1]:-}"
+
+        local candidates_evaluated=0
+        local candidates_failed_ff=0
+
+        for candidate in "${candidates[@]}"; do
+            [ -z "$candidate" ] && continue
+            candidates_evaluated=$((candidates_evaluated + 1))
+
+            pr "  🔎 Candidata #$candidates_evaluated: $candidate"
+
+            # ---------- Fase 1: buscar en caché ----------
+            local match_url=""
+            local p
+            for p in $(echo "${!page_vers_cache[@]}" | tr ' ' '\n' | sort -n); do
+                local m
+                m=$(_grep_ver_in_page "${page_vers_cache[$p]}" "$candidate")
+                if [ -n "$m" ]; then
+                    match_url="$m"
+                    pr "  ✓ Encontrada en página $p (caché)"
+                    break
+                fi
+            done
+
+            if [ -n "$match_url" ]; then
+                release_url="$match_url"
+                found_version="$candidate"
+                break
+            fi
+
+            # ---------- Fase 2: fail-fast (demasiado nueva) ----------
+            local max_p1
+            max_p1=$(_page_max "${page_vers_cache[1]}")
+            if ! printf '%s\n%s\n' "$candidate" "$max_p1" | sort -V -C >/dev/null 2>&1; then
+                # sort -V -C devuelve != 0 si NO está ordenado asc
+                # → candidate > max_p1 → ausente de APKMirror (demasiado nueva)
+                pr "  ✗ Fail-fast: $candidate > max_p1=$max_p1 (ausente de APKMirror)"
+                candidates_failed_ff=$((candidates_failed_ff + 1))
+                continue
+            fi
+
+            # ---------- Fase 3: iterar páginas nuevas ----------
+            local found_in_new=false
+            while [ "$last_cached_page" -lt "$max_pages" ]; do
+                local next_page=$((last_cached_page + 1))
+
+                if [ -z "$last_cached_url" ]; then
+                    pr "  → No hay más páginas (última: $last_cached_page)"
+                    break
+                fi
+
+                if ! _fetch_page "$next_page" "$last_cached_url"; then
+                    wpr "  → Fetch falló para página $next_page, agotando búsqueda"
+                    break
+                fi
+
+                last_cached_page="$next_page"
+                last_cached_url="${page_next_url[$next_page]:-}"
+
+                local m2
+                m2=$(_grep_ver_in_page "${page_vers_cache[$next_page]}" "$candidate")
+                if [ -n "$m2" ]; then
+                    release_url="$m2"
+                    found_version="$candidate"
+                    found_in_new=true
+                    pr "  ✓ Encontrada en página $next_page"
+                    break
+                fi
+
+                # Fail-fast intra-loop: si candidate > max_pN de esta página
+                # → no estará en páginas posteriores (todas más viejas)
+                local max_pN
+                max_pN=$(_page_max "${page_vers_cache[$next_page]}")
+                if ! printf '%s\n%s\n' "$candidate" "$max_pN" | sort -V -C >/dev/null 2>&1; then
+                    pr "  ✗ Fail-fast: $candidate > max_p$next_page=$max_pN (gap/ausente)"
+                    candidates_failed_ff=$((candidates_failed_ff + 1))
+                    break
+                fi
+            done
+
+            if [ "$found_in_new" = "true" ]; then
+                break
+            fi
+
+            # Si agotó 15 páginas sin encontrar y sin fail-fast → siguiente candidata
+            if [ "$last_cached_page" -ge "$max_pages" ]; then
+                wpr "  ⚠️  Candidata $candidate agotó $max_pages páginas sin encontrar"
+            fi
+        done
+
+        # ---------- Resultado de la búsqueda ----------
+        if [ -z "$found_version" ] || [ -z "$release_url" ]; then
+            epr "No se encontró ninguna candidata en APKMirror"
+            epr "  Candidatas evaluadas: $candidates_evaluated (fail-fast: $candidates_failed_ff)"
+            epr "  Páginas cacheadas: $last_cached_page"
+            return 1
+        fi
+
+        pr "  → Versión seleccionada: $found_version"
+        pr "  → URL de release: $release_url"
+
+        # Escribir found_version.txt (para build.sh)
+        echo "$found_version" > "$(dirname "$output")/found_version.txt"
     fi
 
     pr "URL de release: $release_url"
@@ -573,23 +745,52 @@ dl_apkmirror() {
         return 1
     }
 
+    # ----------------------------------------------------------------
+    # 🔧 FALLBACK VERSIONES: whitelist POR CANDIDATA
+    # Se calcula solo cuando la candidata se encontró (no se desperdicia).
+    # Fuentes:
+    #   1) JSON del CLI (json_ctx) — contiene versionCodes por target
+    #   2) Raw JSON del repo (raw_json_ctx) — fallback FIX B
+    # ----------------------------------------------------------------
+    local candidate_whitelist=""
+    if [ -n "$pkg_ctx" ] && [ -n "$found_version" ]; then
+        # Intento 1: JSON del CLI
+        if [ -n "$json_ctx" ] && [ -f "$json_ctx" ]; then
+            candidate_whitelist=$(cat "$json_ctx" | \
+                python3 "$search_py" versioncodes "$pkg_ctx" "$found_version" "$arch" 2>/dev/null || echo "")
+        fi
+
+        # Intento 2: raw JSON (fallback FIX B)
+        if [ -z "$candidate_whitelist" ] && [ -n "$raw_json_ctx" ] && [ -f "$raw_json_ctx" ]; then
+            candidate_whitelist=$(cat "$raw_json_ctx" | \
+                python3 "$search_py" versioncodes "$pkg_ctx" "$found_version" "$arch" 2>/dev/null || echo "")
+        fi
+
+        if [ -n "$candidate_whitelist" ]; then
+            pr "  Whitelist por candidata ($found_version): $candidate_whitelist"
+        else
+            pr "  (sin whitelist para $found_version)"
+        fi
+    fi
+
     pr "Buscando variante (arch='$primary_search_arch', fallback='$arch', prefer_specific='$prefer_specific')..."
     local variant_output
     local real_arch=""
 
-    if [ -n "$version_code" ]; then
-        pr "  Con whitelist de versionCodes: $version_code"
-        variant_output=$(echo "$release_html" | python3 "$search_py" variant "$primary_search_arch" "$version_code" "$arch" "$prefer_specific" 2>"$log_stderr")
+    if [ -n "$candidate_whitelist" ]; then
+        variant_output=$(echo "$release_html" | python3 "$search_py" variant \
+            "$primary_search_arch" "$candidate_whitelist" "$arch" "$prefer_specific" 2>"$log_stderr")
     else
-        variant_output=$(echo "$release_html" | python3 "$search_py" variant "$primary_search_arch" "" "$arch" "$prefer_specific" 2>"$log_stderr")
+        variant_output=$(echo "$release_html" | python3 "$search_py" variant \
+            "$primary_search_arch" "" "$arch" "$prefer_specific" 2>"$log_stderr")
     fi
-    
+
     if [ -s "$log_stderr" ]; then
         pr "--- diagnóstico paso 1 ---"; cat "$log_stderr" >&2; pr "--- fin diagnóstico ---"
     fi
 
-    # Extraer URL y arquitectura real (separadas por tabulación)
-    local variant_page_url=$(echo "$variant_output" | head -n 1 | cut -f 1)
+    local variant_page_url
+    variant_page_url=$(echo "$variant_output" | head -n 1 | cut -f 1)
     real_arch=$(echo "$variant_output" | head -n 1 | cut -f 2)
 
     if [ -z "$variant_page_url" ] || [[ "$variant_page_url" != http* ]]; then
@@ -614,9 +815,7 @@ dl_apkmirror() {
 
     local download_url
     download_url=$(echo "$variant_html" | python3 "$search_py" download 2>"$log_stderr")
-    if [ -s "$log_stderr" ]; then
-        cat "$log_stderr" >&2
-    fi
+    if [ -s "$log_stderr" ]; then cat "$log_stderr" >&2; fi
 
     if [ -z "$download_url" ] || [[ "$download_url" != http* ]]; then
         epr "Paso 2 falló: no se encontró el botón de descarga"
@@ -636,9 +835,7 @@ dl_apkmirror() {
 
     local final_url
     final_url=$(echo "$step2_html" | python3 "$search_py" final 2>"$log_stderr")
-    if [ -s "$log_stderr" ]; then
-        cat "$log_stderr" >&2
-    fi
+    if [ -s "$log_stderr" ]; then cat "$log_stderr" >&2; fi
 
     if [ -z "$final_url" ] || [[ "$final_url" != http* ]]; then
         epr "Paso 3 falló: no se encontró el enlace final"
@@ -647,7 +844,7 @@ dl_apkmirror() {
     pr "Enlace final: $final_url"
 
     # ------------------------------------------------------------------
-    # 🔧 FIX C: Descarga final con 3 ciclos y refresh COMPLETO de key
+    # Descarga final con 3 ciclos y refresh COMPLETO de key
     # ------------------------------------------------------------------
     pr "Descargando APK final..."
     mkdir -p "$(dirname "$output")"
@@ -658,7 +855,6 @@ dl_apkmirror() {
         local target_url="$1"
         local referer_url="$2"
 
-        # Intento 1: curl directo
         if curl -L -f -s -S --retry 3 --retry-delay 5 \
             --connect-timeout 30 --max-time 1800 \
             -A "$CURL_UA" \
@@ -679,7 +875,6 @@ dl_apkmirror() {
             fi
         fi
 
-        # Intento 2: cf_get.py (multi-impersonate + solver, ver FIX B)
         pr "Curl falló, reintentando con cf_get.py (multi-target + solver)..."
         if python3 "$cf_py" download "$target_url" "$output" "$referer_url" "$TEMP_DIR/cookie.txt"; then
             if [ -f "$output" ] && [ -s "$output" ]; then
@@ -689,7 +884,6 @@ dl_apkmirror() {
         return 1
     }
 
-    # ── Bucle de 3 ciclos con refresh real de key ──────────────────
     local max_cycles=3
     local cycle=1
     local backoff=15
@@ -710,7 +904,6 @@ dl_apkmirror() {
         sleep "$backoff"
         backoff=$((backoff * 2))
 
-        # ── Refresh COMPLETO ──────────────────────────────────────
         local fresh_variant_html fresh_download fresh_step2_html fresh_final
         fresh_variant_html=$(python3 "$cf_py" "$variant_page_url" 2>/dev/null) || true
 
@@ -748,9 +941,7 @@ dl_apkmirror() {
 # ==============================================================================
 # RESOLUCIÓN INTELIGENTE DE VERSIONES DESDE EL BUNDLE DE PARCHES
 # ==============================================================================
-# ==============================================================================
-# FALLBACK: Obtener la última versión desde APKMirror
-# ==============================================================================
+
 get_latest_apkmirror_version() {
     local url="${1:-}"
     if [ -z "$url" ]; then return 1; fi
@@ -759,35 +950,24 @@ get_latest_apkmirror_version() {
     local search_py="${CWD}/scripts/apkmirror_search.py"
     local log_stderr="${TEMP_DIR}/search_stderr_latest.log"
 
-    # 1. Obtener página base
     local base_html
     base_html=$(python3 "$cf_py" "$url" 2>/dev/null) || return 1
     if [ -z "$base_html" ]; then return 1; fi
 
-    # 2. Extraer URL de uploads
     local uploads_url
     uploads_url=$(echo "$base_html" | python3 "$search_py" uploads 2>"$log_stderr")
     if [ -z "$uploads_url" ] || [[ "$uploads_url" != http* ]]; then return 1; fi
 
-    # 3. Obtener HTML de uploads (solo la primera página)
     local uploads_html
     uploads_html=$(python3 "$cf_py" "$uploads_url" 2>/dev/null) || return 1
     if [ -z "$uploads_html" ]; then return 1; fi
 
-    # 4. Parsear la primera versión de la lista (la más reciente)
     local latest_ver
     latest_ver=$(echo "$uploads_html" | python3 "$search_py" list true 2>/dev/null | head -n 1 | cut -f 1)
 
     echo "$latest_ver"
 }
 
-# ==============================================================================
-# FALLBACK: Obtener versión del tag del último release (GitHub/GitLab)
-# ------------------------------------------------------------------------------
-# Usado cuando el JSON de parches no trae versión (version: null) y no hay
-# apkmirror-dlurl, pero sí dlurl (ej. Quackify desde GitHub Releases).
-# Devuelve el tag sin la 'v' inicial: "v0.13.26.11.29" → "0.13.26.11.29"
-# ==============================================================================
 get_latest_release_version() {
     local url="${1:-}"
     if [ -z "$url" ]; then return 1; fi
@@ -819,25 +999,6 @@ get_latest_release_version() {
 
 # ==============================================================================
 # 🔧 FIX B helper: URLs candidatas al raw patches-list.json del repo de parches
-# ------------------------------------------------------------------------------
-# Devuelve una URL por línea, en orden de preferencia. El caller (build.sh)
-# itera probando cada una hasta que una devuelve JSON válido.
-#
-#   - GitHub: https://raw.githubusercontent.com/{path}/{branch}/patches-list.json
-#   - GitLab: https://gitlab.com/{path}/-/raw/{branch}/patches-list.json
-#
-# Mapeo de branch por canal:
-#   - stable → main, master (en ese orden, fallback)
-#   - dev    → dev, main, master
-#
-# Por qué múltiples URLs: no todos los repos usan `main` (algunos usan `master`),
-# y el mapeo canal→branch no está garantizado. Probar candidatas es más robusto
-# que asumir una sola.
-#
-# Uso: get_raw_patches_list_urls HOST PATH [CHANNEL]
-#   HOST:    github | gitlab (case-insensitive)
-#   PATH:    user/repo (o grupo/subgrupo/repo en GitLab)
-#   CHANNEL: stable | dev | beta (default: stable)
 # ==============================================================================
 get_raw_patches_list_urls() {
     local host="${1,,}"
@@ -874,25 +1035,6 @@ get_raw_patches_list_urls() {
     done
 }
 
-# ==============================================================================
-# 🔧 FIX B helper: descarga el raw patches-list.json probando URLs candidatas
-# ------------------------------------------------------------------------------
-# Itera las URLs de `get_raw_patches_list_urls` y devuelve la ruta al primer
-# archivo descargado que sea JSON válido con la estructura esperada
-# ({"patches": [...]} o [...]).
-#
-# El caller (build.sh) usa el archivo devuelto para pasárselo a
-# `apkmirror_search.py versioncodes`, que ya sabe extraer códigos de
-# `targets[].description` (donde el dev de HushMessenger los pone).
-#
-# Uso: fetch_raw_patches_list HOST PATH [CHANNEL] [OUTPUT_FILE]
-#   Devuelve: ruta al archivo descargado en stdout, exit 0 si OK.
-#   Si todas las URLs fallan o ningún JSON es válido: exit 1.
-#
-# Coste: 1 HTTP request por URL candidata hasta encontrar una válida. Cero
-# API quota (raw.githubusercontent.com y gitlab /-/raw no cuentan contra
-# el rate limit de la API REST).
-# ==============================================================================
 fetch_raw_patches_list() {
     local host="${1,,}"
     local path="$2"
@@ -910,14 +1052,10 @@ fetch_raw_patches_list() {
     for url in "${urls[@]}"; do
         [ -z "$url" ] && continue
 
-        # raw.githubusercontent.com no usa GH_HEADER (es público).
-        # GitLab /-/raw tampoco requiere auth para repos públicos.
-        # Usamos req() para ambos (curl con UA de navegador).
         if ! req "$url" "$output" >/dev/null 2>&1; then
             continue
         fi
 
-        # Validar: JSON con array en `.patches` o raíz array
         if jq -e '(.patches | type == "array") or (type == "array")' \
                 "$output" >/dev/null 2>&1; then
             echo "$output"
@@ -929,6 +1067,24 @@ fetch_raw_patches_list() {
     return 1
 }
 
+# ==============================================================================
+# 🔧 FALLBACK VERSIONES: resolve_target_version_from_bundle
+# ------------------------------------------------------------------------------
+# CAMBIO: en lugar de devolver solo `max(pool)`, devuelve TODAS las versiones
+# candidatas, una por línea (sin ordenar). El caller (build.sh) aplica
+# `sort -V -r` para orden descendente y manejo correcto de sufijos
+# (ej. `12.48.1-prod.01` > `12.48.1-beta.01`).
+#
+# Combinación por modo (sin ordenar, solo pool preferred):
+#   mode="auto"         → stable_versions primero, luego exp_versions
+#   mode="experimental" → exp_versions primero, luego stable_versions
+#
+# El orden dentro de cada grupo es el de descubrimiento (arbitrario);
+# el caller (build.sh) hace el sort final con `sort -V -r`.
+#
+# Retorno: exit 0 con versiones separadas por newline (stdout)
+#          exit 1 si no hay versiones
+# ==============================================================================
 resolve_target_version_from_bundle() {
     local json_source="$1"
     local pkg_name="$2"
@@ -971,7 +1127,6 @@ def _add(lst, v):
         lst.append(v)
 
 def _iter_targets_from_compatibility(compatibility):
-    """Solo targets cuyo packageName == target_pkg."""
     if not isinstance(compatibility, list):
         return
     for comp in compatibility:
@@ -984,7 +1139,6 @@ def _iter_targets_from_compatibility(compatibility):
                 yield t
 
 def _iter_targets_from_compatible_packages(compat_pkgs):
-    """Soporta array (ReVanced/Morphe) y dict (Hush)."""
     if isinstance(compat_pkgs, dict):
         for v in (compat_pkgs.get(target_pkg) or []):
             if isinstance(v, str):
@@ -1019,17 +1173,24 @@ for patch in patches:
         else:
             _add(stable_versions, ver)
 
-def _version_key(v):
-    return tuple(int(x) for x in re.findall(r'\d+', v))
-
 if not stable_versions and not exp_versions:
     sys.exit(1)
 
+# Combinar según modo (pool preferido primero, el otro como fallback).
+# NO ordenamos: build.sh aplica `sort -V -r` para orden descendente
+# con manejo correcto de sufijos (prod/beta/rc/...).
 if mode == 'experimental':
-    pool = exp_versions or stable_versions
+    preferred = exp_versions
+    fallback  = [v for v in stable_versions if v not in exp_versions]
 else:
-    pool = stable_versions or exp_versions
+    preferred = stable_versions
+    fallback  = [v for v in exp_versions if v not in stable_versions]
 
-print(max(pool, key=_version_key))
+ordered = preferred + fallback
+
+if not ordered:
+    sys.exit(1)
+
+print("\n".join(ordered))
 EOF
 }
