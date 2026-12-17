@@ -4,7 +4,7 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.spotify.music
      Canal:   dev  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-17T02:09:10Z
+     Inicio:  2026-12-17T09:09:18Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -422,18 +422,18 @@ Compatible packages:
 		9.2.8.2987
 
 Index: 865
-Name: Enable third-party & MIUI launcher widgets
-Description: Forces media-provider widget access and MIUI dynamic widget flags on to fix blank or unresponsive widgets on custom launchers.
-Enabled: true
+Name: Custom Spotify app name
+Description: Changes Spotify's launcher display label (e.g. Spotify Aurora) so patched or cloned installs stand out cleanly.
+Enabled: false
 Compatible packages:
 	Package name: com.spotify.music
 	Compatible versions:
 		9.2.8.2987
 
 Index: 866
-Name: Custom Spotify app name
-Description: Changes Spotify's launcher display label (e.g. Spotify Aurora) so patched or cloned installs stand out cleanly.
-Enabled: false
+Name: Enable third-party & MIUI launcher widgets
+Description: Forces media-provider widget access and MIUI dynamic widget flags on to fix blank or unresponsive widgets on custom launchers.
+Enabled: true
 Compatible packages:
 	Package name: com.spotify.music
 	Compatible versions:
