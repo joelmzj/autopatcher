@@ -776,4 +776,4 @@ version = "auto"
 force-patch = false
 enable-patches = []
 exclude-patches = ["Clone app"]
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube-music"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/vkl/vk/"
