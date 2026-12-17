@@ -67,6 +67,7 @@ on:
           - "Spotify"
           - "YouTube-lavinhoque33"
           - "YouTubeMusic-lavinhoque33"
+          - "Vk"
           # END: AUTO-GENERATED-APPS
       rebuild_custom:
         description: "Apps adicionales (coma-separadas). Se combina con el preset. '*' = todas."
