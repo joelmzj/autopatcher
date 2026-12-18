@@ -23,6 +23,10 @@ https://github.com/joelmzj/autopatcher
 ---
 
 ### Instagram (`com.instagram.android`)
+
+- **App:** v459.0.0.47.68
+- **Parches:** v0.0.26 (stable) · [SysAdminDoc/HushGram](https://github.com/SysAdminDoc/HushGram)
+- **Actualizado:** 2026-12-16 01:56 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.instagram.android%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Instagram%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EInstagram-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -30,6 +34,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Telegram (`org.telegram.messenger.web`)
+
+- **App:** v13.4.6
+- **Parches:** v0.0.29 (stable) · [SysAdminDoc/HushTelegram](https://github.com/SysAdminDoc/HushTelegram)
+- **Actualizado:** 2026-12-13 05:01 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522org.telegram.messenger.web%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Telegram%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ETelegram-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -37,6 +45,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Pinterest (`com.pinterest`)
+
+- **App:** v14.47.0
+- **Parches:** v0.0.17 (stable) · [SysAdminDoc/HushPinterest](https://github.com/SysAdminDoc/HushPinterest)
+- **Actualizado:** 2026-12-13 19:47 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.pinterest%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Pinterest%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EPinterest-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -44,6 +56,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Messenger (`com.facebook.orca`)
+
+- **App:** v590.0.0.61.199
+- **Parches:** v0.33.0 (stable) · [SysAdminDoc/HushMessenger](https://github.com/SysAdminDoc/HushMessenger)
+- **Actualizado:** 2026-12-14 18:31 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.facebook.orca%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Messenger%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EMessenger-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -51,6 +67,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Facebook (`com.facebook.katana`)
+
+- **App:** v589.0.0.103.55
+- **Parches:** v0.28.0 (stable) · [SysAdminDoc/Hushfacebook](https://github.com/SysAdminDoc/Hushfacebook)
+- **Actualizado:** 2026-12-13 19:50 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.facebook.katana%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Facebook%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EFacebook-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -58,6 +78,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### TikTok (`com.zhiliaoapp.musically`)
+
+- **App:** v48.2.1
+- **Parches:** v0.88.0 (stable) · [SysAdminDoc/hushfeed](https://github.com/SysAdminDoc/hushfeed)
+- **Actualizado:** 2026-12-13 05:02 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.zhiliaoapp.musically%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522TikTok%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ETikTok-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -65,6 +89,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### YouTubeMusic-Morphe (`app.morphe.android.apps.youtube.music`)
+
+- **App:** v9.35.54
+- **Parches:** v2.7.0-dev.6 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+- **Actualizado:** 2026-12-18 13:34 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.apps.youtube.music%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTubeMusic-Morphe%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTubeMusic-Morphe-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -72,6 +100,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### YouTubeMusic-anddea (`anddea.youtube.music`)
+
+- **App:** v9.15.51
+- **Parches:** v4.4.0-dev.9 (dev) · [anddea/revanced-patches](https://github.com/anddea/revanced-patches)
+- **Actualizado:** 2026-11-23 13:56 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522anddea.youtube.music%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTubeMusic-anddea%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTubeMusic-anddea-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -79,6 +111,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### YouTube-Morphe (`app.morphe.android.youtube`)
+
+- **App:** v21.35.448
+- **Parches:** v2.7.0-dev.6 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+- **Actualizado:** 2026-12-18 13:35 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.youtube%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTube-Morphe%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTube-Morphe-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -86,6 +122,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### YouTube-anddea (`anddea.youtube`)
+
+- **App:** v21.13.164
+- **Parches:** v4.4.0-dev.9 (dev) · [anddea/revanced-patches](https://github.com/anddea/revanced-patches)
+- **Actualizado:** 2026-11-23 13:58 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522anddea.youtube%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTube-anddea%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTube-anddea-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -93,6 +133,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### YouTube-Tablet-Morphe (`app.morphe.android.youtube`)
+
+- **App:** v20.26.46
+- **Parches:** v2.7.0-dev.6 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+- **Actualizado:** 2026-12-18 13:35 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.youtube%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTube-Tablet-Morphe%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTube-Tablet-Morphe-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -100,6 +144,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### YouTube-Tablet-anddea (`anddea.youtube`)
+
+- **App:** v20.21.37
+- **Parches:** v4.4.0-dev.9 (dev) · [anddea/revanced-patches](https://github.com/anddea/revanced-patches)
+- **Actualizado:** 2026-11-23 13:59 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522anddea.youtube%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTube-Tablet-anddea%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTube-Tablet-anddea-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -107,6 +155,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### X (`com.twitter.android`)
+
+- **App:** v12.48.1-prod.01
+- **Parches:** v3.12.0 (stable) · [crimera/piko](https://github.com/crimera/piko)
+- **Actualizado:** 2026-12-14 18:33 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.twitter.android%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522X%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EX-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -114,6 +166,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Google-Photos (`app.morphe.android.apps.photos`)
+
+- **App:** v7.98.0.1007591100
+- **Parches:** v1.24.0 (stable) · [rushiranpise/morphe-patches](https://github.com/rushiranpise/morphe-patches)
+- **Actualizado:** 2026-12-16 22:01 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.apps.photos%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Google-Photos%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EGoogle-Photos-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -121,6 +177,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Projectivy-Launcher (`com.spocky.projengmenu`)
+
+- **App:** v4.73
+- **Parches:** v1.80.0 (stable) · [gitlab.com/johninnld/nl-morphe-patches](https://gitlab.com/johninnld/nl-morphe-patches)
+- **Actualizado:** 2026-11-13 20:55 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.spocky.projengmenu%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Projectivy-Launcher%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EProjectivy-Launcher-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -128,6 +188,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### TizenTube-Youtube-original (`com.google.android.youtube.tv`)
+
+- **App:** v2.0.3
+- **Parches:** v1.5.0 (stable) · [MOD-PROD/Morphe-Patches-by-Modprod](https://github.com/MOD-PROD/Morphe-Patches-by-Modprod)
+- **Actualizado:** 2026-11-12 23:19 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.google.android.youtube.tv%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522TizenTube-Youtube-original%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ETizenTube-Youtube-original-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -135,6 +199,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Stremio-TV (`com.stremio.one`)
+
+- **App:** v1.12.1
+- **Parches:** v1.8.2 (stable) · [tikkamasalla/stremio-morphe-patches](https://github.com/tikkamasalla/stremio-morphe-patches)
+- **Actualizado:** 2026-11-13 20:57 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.stremio.one%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Stremio-TV%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EStremio-TV-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -142,6 +210,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Stremio-Phone (`com.stremio.one`)
+
+- **App:** v2.5.1
+- **Parches:** v1.8.2 (stable) · [tikkamasalla/stremio-morphe-patches](https://github.com/tikkamasalla/stremio-morphe-patches)
+- **Actualizado:** 2026-11-13 20:58 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.stremio.one%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Stremio-Phone%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EStremio-Phone-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -149,6 +221,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Vix-TV (`com.univision.prendetv`)
+
+- **App:** v4.52.0_tv
+- **Parches:** v1.54.0 (stable) · [ajstrick81/morphe-androidtv-patches](https://github.com/ajstrick81/morphe-androidtv-patches)
+- **Actualizado:** 2026-11-13 22:10 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.univision.prendetv%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Vix-TV%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EVix-TV-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -156,6 +232,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### SendFilesToTV-TV (`com.yablio.sendfilestotv`)
+
+- **App:** v1.4.22
+- **Parches:** v1.23.1 (stable) · [rushiranpise/morphe-patches](https://github.com/rushiranpise/morphe-patches)
+- **Actualizado:** 2026-11-14 00:16 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.yablio.sendfilestotv%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522SendFilesToTV-TV%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ESendFilesToTV-TV-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -163,6 +243,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### AnExplorer-TV (`dev.dworks.apps.anexplorer`)
+
+- **App:** v6.0.6
+- **Parches:** v1.23.1 (stable) · [rushiranpise/morphe-patches](https://github.com/rushiranpise/morphe-patches)
+- **Actualizado:** 2026-11-14 12:35 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522dev.dworks.apps.anexplorer%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522AnExplorer-TV%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EAnExplorer-TV-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -170,6 +254,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Tubi-TV (`com.tubitv`)
+
+- **App:** v10.46.5000
+- **Parches:** v1.2.0-dev.14 (dev) · [semicoloncolonel/tv-morphe-patches](https://github.com/semicoloncolonel/tv-morphe-patches)
+- **Actualizado:** 2026-11-19 14:40 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.tubitv%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Tubi-TV%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ETubi-TV-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -177,6 +265,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Tubi-Phone (`com.tubitv`)
+
+- **App:** v10.48.0
+- **Parches:** v1.3.0-dev.21 (dev) · [semicoloncolonel/mobile-morphe-patches](https://github.com/semicoloncolonel/mobile-morphe-patches)
+- **Actualizado:** 2026-12-01 21:04 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.tubitv%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Tubi-Phone%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ETubi-Phone-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -184,6 +276,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Pluto-TV (`tv.pluto.android`)
+
+- **App:** v17.4.0
+- **Parches:** v1.3.0-dev.25 (dev) · [semicoloncolonel/tv-morphe-patches](https://github.com/semicoloncolonel/tv-morphe-patches)
+- **Actualizado:** 2026-12-17 20:56 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522tv.pluto.android%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Pluto-TV%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EPluto-TV-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -191,6 +287,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Linkedin (`com.linkedin.android`)
+
+- **App:** v4.1.1287
+- **Parches:** v2.32.2 (stable) · [amfakh/fakh-patches](https://github.com/amfakh/fakh-patches)
+- **Actualizado:** 2026-12-17 16:16 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.linkedin.android%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Linkedin%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ELinkedin-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -198,6 +298,10 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Deezer (`deezer.android.app`)
+
+- **App:** v9.0.27.3
+- **Parches:** v1.108.1 (stable) · [gitlab.com/johninnld/nl-morphe-patches](https://gitlab.com/johninnld/nl-morphe-patches)
+- **Actualizado:** 2026-11-30 23:09 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522deezer.android.app%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Deezer%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EDeezer-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -205,27 +309,43 @@ https://github.com/joelmzj/autopatcher
 ```
 
 ### Spotify (`com.spotify.music`)
+
+- **App:** v9.2.8.2987
+- **Parches:** v1.159.0-dev.2 (dev) · [k4z3x0r/kazexor-patches](https://github.com/k4z3x0r/kazexor-patches)
+- **Actualizado:** 2026-12-18 18:33 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.spotify.music%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Spotify%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ESpotify-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
 ^Spotify-
 ```
 
-### YouTube-lavinhoque33 (`anddea.youtube`)
-- **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522anddea.youtube%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTube-lavinhoque33%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTube-lavinhoque33-%255C%2522%257D%2522%257D)
+### YouTube-lavinhoque33 (`lavinhoque33.youtube`)
+
+- **App:** v21.49.128
+- **Parches:** v1.70.0-reseam-preview.1 (dev) · [lavinhoque33/revanced-patches](https://github.com/lavinhoque33/revanced-patches)
+- **Actualizado:** 2026-12-18 18:34 UTC
+- **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522lavinhoque33.youtube%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTube-lavinhoque33%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTube-lavinhoque33-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
 ^YouTube-lavinhoque33-
 ```
 
-### YouTubeMusic-lavinhoque33 (`anddea.youtube.music`)
-- **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522anddea.youtube.music%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTubeMusic-lavinhoque33%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTubeMusic-lavinhoque33-%255C%2522%257D%2522%257D)
+### YouTubeMusic-lavinhoque33 (`lavinhoque33.youtube.music`)
+
+- **App:** v9.50.51
+- **Parches:** v1.70.0-reseam-preview.1 (dev) · [lavinhoque33/revanced-patches](https://github.com/lavinhoque33/revanced-patches)
+- **Actualizado:** 2026-12-18 18:35 UTC
+- **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522lavinhoque33.youtube.music%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTubeMusic-lavinhoque33%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTubeMusic-lavinhoque33-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
 ^YouTubeMusic-lavinhoque33-
 ```
 
 ### Vk (`com.vkontakte.android`)
+
+- **App:** v8.200
+- **Parches:** v1.2.4 (stable) · [PerfLite/VK-Zen](https://github.com/PerfLite/VK-Zen)
+- **Actualizado:** 2026-12-17 23:58 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.vkontakte.android%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Vk%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EVk-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
