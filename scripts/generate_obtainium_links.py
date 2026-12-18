@@ -2,6 +2,7 @@
 import json
 import os
 import sys
+from datetime import datetime
 from pathlib import Path
 from urllib.parse import quote
 
@@ -25,6 +26,7 @@ COMMON_SETTINGS = {
     "autoApkFilterByArch": True,
 }
 
+
 def build_link(app_id: str, app_name: str, apk_prefix: str) -> str:
     settings = {**COMMON_SETTINGS, "apkFilterRegEx": apk_prefix}
     config = {
@@ -39,15 +41,48 @@ def build_link(app_id: str, app_name: str, apk_prefix: str) -> str:
     inner = "obtainium://app/" + encoded_payload
     return REDIRECT_BASE + quote(inner, safe="")
 
+
+def patches_source_to_url(source: str) -> str:
+    """Convierte un patches-source (corto GitHub o URL completa) a URL."""
+    if not source:
+        return ""
+    if source.startswith("http://") or source.startswith("https://"):
+        return source
+    return f"https://github.com/{source}"
+
+
+def display_source(source: str) -> str:
+    """Texto legible para mostrar como link: sin protocolo."""
+    if not source:
+        return ""
+    for prefix in ("https://", "http://"):
+        if source.startswith(prefix):
+            return source[len(prefix):]
+    return source
+
+
+def format_timestamp(ts: str) -> str:
+    """ISO 8601 → 'YYYY-MM-DD HH:MM UTC'. Si no se puede parsear, devuelve tal cual."""
+    if not ts or ts == "unknown":
+        return "unknown"
+    try:
+        # Acepta 'Z' y '+00:00'
+        ts_clean = ts.replace("Z", "+00:00")
+        dt = datetime.fromisoformat(ts_clean)
+        return dt.strftime("%Y-%m-%d %H:%M UTC")
+    except Exception:
+        return ts
+
+
 def generate_markdown():
     config_path = Path("config.toml")
     vlog_path = Path("versions_log.json")
-    
+
     if not config_path.exists():
         sys.exit("❌ No se encontró config.toml")
-        
+
     data = toml.load(config_path)
-    
+
     vlog = {}
     if vlog_path.exists():
         try:
@@ -92,19 +127,42 @@ def generate_markdown():
             continue
 
         app_name = table_name
-        
+
         app_vlog = vlog.get(table_name, {})
         pkg_name = app_vlog.get("final_pkg_name") or app_config.get("pkg-name")
-        
+
         if not pkg_name:
             print(f"⚠️ Advertencia: {table_name} no tiene pkg-name, se omite.")
             continue
-        
+
+        # Metadatos desde versions_log (con fallback a config o 'unknown')
+        apk_version = app_vlog.get("apk_version") or "unknown"
+        patches_version = app_vlog.get("patches_version") or "unknown"
+        patches_source = app_vlog.get("patches_source") or app_config.get("patches-source", "")
+        channel = app_vlog.get("channel") or app_config.get("channel", "stable")
+        timestamp = app_vlog.get("timestamp") or "unknown"
+
+        patches_url = patches_source_to_url(patches_source)
+        patches_display = display_source(patches_source)
+        formatted_ts = format_timestamp(timestamp)
+
         apk_prefix = f"^{table_name}-"
-        
         link = build_link(pkg_name, app_name, apk_prefix)
-        
+
+        # Línea de parches: versión + (channel) + repo link
+        if patches_url and patches_display:
+            patches_line = (
+                f"- **Parches:** {patches_version} ({channel}) · "
+                f"[{patches_display}]({patches_url})"
+            )
+        else:
+            patches_line = f"- **Parches:** {patches_version} ({channel})"
+
         lines.append(f"### {app_name} (`{pkg_name}`)")
+        lines.append("")
+        lines.append(f"- **App:** v{apk_version}")
+        lines.append(patches_line)
+        lines.append(f"- **Actualizado:** {formatted_ts}")
         lines.append(f"- **Enlace directo (móvil):** [Añadir a Obtainium]({link})")
         lines.append("- **Cadena regex (manual):**")
         lines.append("```text")
@@ -115,6 +173,7 @@ def generate_markdown():
     lines.append("---")
     lines.append("> **Nota:** Solo se instalan los APKs (no los módulos).")
     return "\n".join(lines)
+
 
 if __name__ == "__main__":
     md = generate_markdown()

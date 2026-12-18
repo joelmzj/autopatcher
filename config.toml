@@ -742,6 +742,9 @@ version = "auto"
 force-patch = false
 enable-patches = []
 exclude-patches = []
+options = [
+  '-e "GmsCore support" -O "packageNameYouTube=lavinhoque33.youtube"'
+]
 apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube"
 
 [YouTubeMusic-lavinhoque33]
@@ -759,6 +762,9 @@ version = "auto"
 force-patch = false
 enable-patches = []
 exclude-patches = []
+options = [
+  '-e "GmsCore support" -O "packageNameYouTubeMusic=lavinhoque33.youtube.music"'
+]
 apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube-music"
 
 [Vk]
