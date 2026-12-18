@@ -4,18 +4,18 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.spotify.music
      Canal:   dev  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-17T23:56:42Z
+     Inicio:  2026-12-18T00:07:57Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.156.0-dev.1 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.156.0-dev.1/patches-1.156.0-dev.1.mpp
-INFO: Latest dev via patches-bundle.json: v1.156.0-dev.1
-INFO: GitHub: downloading patches-1.156.0-dev.1.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.156.0-dev.1/patches-1.156.0-dev.1.mpp
-INFO: GitHub: wrote 39861420 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.156.0-dev.1__patches-1.156.0-dev.1.mpp
-INFO: Resolved patches (v1.156.0-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.156.0-dev.1__patches-1.156.0-dev.1.mpp
+INFO: GitHub: bundle (dev) → v1.157.0-dev.1 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.157.0-dev.1/patches-1.157.0-dev.1.mpp
+INFO: Latest dev via patches-bundle.json: v1.157.0-dev.1
+INFO: GitHub: downloading patches-1.157.0-dev.1.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.157.0-dev.1/patches-1.157.0-dev.1.mpp
+INFO: GitHub: wrote 39864542 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.157.0-dev.1__patches-1.157.0-dev.1.mpp
+INFO: Resolved patches (v1.157.0-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.157.0-dev.1__patches-1.157.0-dev.1.mpp
 INFO: Index: 831
 Name: Suppress Spotify in-app promo modals
 Description: Stops Spotify's in-app message platform (upsell/promo popups, banners, bottom sheets) from showing.
@@ -179,15 +179,6 @@ Compatible packages:
 		9.2.8.2987
 
 Index: 849
-Name: Hide concerts, merch & live-event clutter
-Description: Hides concert campaigns, live-event shelves and merch prompts on Home and artist context menus (live-toggleable in Aurora Hub).
-Enabled: true
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.2.8.2987
-
-Index: 850
 Name: Hide Create (+) navigation entry
 Description: Turns off Spotify's Create (+) navigation entry flags for a cleaner bottom navigation bar (live-toggleable in Aurora Hub).
 Enabled: true
@@ -196,7 +187,7 @@ Compatible packages:
 	Compatible versions:
 		9.2.8.2987
 
-Index: 851
+Index: 850
 Name: Disable Smart Shuffle defaults & upsells
 Description: Prevents Smart Shuffle from being forced as default on Liked Songs and playlists and suppresses shuffle upsells (live-toggleable in Aurora Hub).
 Enabled: true
@@ -205,9 +196,18 @@ Compatible packages:
 	Compatible versions:
 		9.2.8.2987
 
-Index: 852
+Index: 851
 Name: Hide audiobooks upsell & podcast hero shelves
 Description: Hides locked audiobook prompt strings and oversized Podcast Hero carousels from the Home feed (live-toggleable in Aurora Hub).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 852
+Name: Hide concerts, merch & live-event clutter
+Description: Hides concert campaigns, live-event shelves and merch prompts on Home and artist context menus (live-toggleable in Aurora Hub).
 Enabled: true
 Compatible packages:
 	Package name: com.spotify.music
@@ -461,10 +461,10 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: Spotify ===
-Fecha: 2026-12-17T23:56:46Z
+Fecha: 2026-12-18T00:08:02Z
 APK version (inicial): 9.2.8.2987
 Versiones candidatas: 9.2.8.2987
-Patches version: v1.156.0-dev.1
+Patches version: v1.157.0-dev.1
 Patches source: k4z3x0r/kazexor-patches
 Channel: dev
 Brand: k4z3x0r
@@ -477,7 +477,7 @@ Filter by version: false
 Prefer specific arch: false
 Asset pattern: —
 Single-app bundle: false
-Patches hash: ae663a78af3ed59093abf56987962c1b9a0a968974edb76769f858276a59834a
+Patches hash: 54d535af22260c2d6e4249b9d88b7b6180746c580826bf3d0b7ade9de819ca66
 DL URL: —
 
 
@@ -488,8 +488,8 @@ INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-mus
 [0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
 [0;32m[+]   Versiones candidatas (1): 9.2.8.2987[0m
 [0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
-DEBUG: HTML de uploads = 405683 bytes
-DEBUG: content tras filtro primary = 360534 bytes
+DEBUG: HTML de uploads = 406444 bytes
+DEBUG: content tras filtro primary = 360653 bytes
 DEBUG: 235 anchors totales
 DEBUG: versiones únicas = 64
 DEBUG   9.2.8.2987	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-8-2987-release/
@@ -528,114 +528,220 @@ INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/downlo
 curl: (22) The requested URL returned error: 403
 [0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
 [cf_get] download: probando impersonate=chrome
-[cf_get] chrome → descarga OK (161356927 bytes)
-[0;32m[+] APK descargada y verificada: temp/Spotify/raw.apk[0m
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;33m[!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...[0m
+::warning::utils.sh [!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...
 
-=== Fin dl_apkmirror ===
+[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17822879&k...[0m
+[0;32m[+]   [descarga] ciclo 2/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;33m[!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...[0m
+::warning::utils.sh [!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...
 
+[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17822879&k...[0m
+[0;32m[+]   [descarga] ciclo 3/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;31m[-] No se pudo descargar la APK tras 3 ciclos (CF/403)[0m
+::error::utils.sh [-] No se pudo descargar la APK tras 3 ciclos (CF/403)
 
---- Argumentos de parches (2) ---
-  -d=Custom Spotify app name
-  -d=Spotify clone package
-
---- Salida de Morphe CLI (APK principal) ---
-
-INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
-INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.156.0-dev.1 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.156.0-dev.1/patches-1.156.0-dev.1.mpp
-INFO: Latest dev via patches-bundle.json: v1.156.0-dev.1
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.156.0-dev.1__patches-1.156.0-dev.1.mpp (39861420 bytes)
-INFO: Resolved patches (v1.156.0-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.156.0-dev.1__patches-1.156.0-dev.1.mpp
-INFO: Initializing patcher...
-INFO: Loading patches from 1 bundle(s)...
-INFO: Filtering patches for com.spotify.music v9.2.8.2987...
-INFO: Skipping disabled: Spotify clone package
-INFO: Skipping disabled: Custom Spotify app name
-INFO: Skipping disabled: True Black OLED Audio Surface (default)
-INFO: Applying 46 patches...
-INFO: Deleting existing temporary files directory
-INFO: Building instruction indexes for 113965 classes...
-INFO: Executing patches
-INFO: Decoding the manifest
-INFO: Decoding resources on request, 4917 files can be decoded
-INFO: Applied: Android Auto & Car Head Unit Bridge
-INFO: Applied: Audio Clarity EQ, Sub-Bass Boost & Stereo Balance
-INFO: Applied: Audiophile DAC, A-B Loop, Shuffle+ & Auto-Skipper
-INFO: Applied: Auto-Pause Shield, Multipoint Guard & Focus Recovery
-INFO: Applied: Biometric PIN Lock, Recents Shield & Per-App Proxy
-INFO: Applied: Block playlist display ads & ad telemetry
-INFO: Applied: Chat, AI DJ, Jam & Social Hidden Lab
-INFO: Applied: Clean Spotify tracking share URLs
-INFO: Applied: Custom Accent Studio, Vinyl DSP & RoundyUI
-INFO: Applied: Disable Canvas video loops
-INFO: Applied: Disable Smart Shuffle defaults & upsells
-INFO: Applied: Driving HUD & Compact Now-Playing Ticker
-INFO: Applied: Ear Health Guard & Low-Battery Eco Mode
-INFO: Applied: Enable third-party & MIUI launcher widgets
-INFO: Applied: Force internal audio capture policy (DSP / EQ)
-INFO: Applied: Hide Create (+) navigation entry
-INFO: Applied: Hide Home/Browse Brand Ads, Promos & Watch Feed
-INFO: Applied: Hide audiobooks upsell & podcast hero shelves
-INFO: Applied: Hide concerts, merch & live-event clutter
-INFO: Applied: Keep Screen Awake on Lyrics & LRCLIB Fetcher
-INFO: Applied: LAN Streamer, Songlink, Pomodoro & HD Saver
-INFO: Applied: Listening Stats, Mini Wrapped & Session M3U Backup
-INFO: Applied: Local Quick-Pins Dock & Double-Back Exit Guard
-INFO: Applied: Lyrics .LRC Exporter & Custom Speed Studio
-INFO: Applied: Mute heart & UI touch haptics
-INFO: Applied: Native Home feed pull-to-refresh
-INFO: Applied: Now Playing Touch Lock, Scroll Lock & Shake Gestures
-INFO: Applied: OLED Bedtime Veil & 120Hz Smooth Scroll Lock
-INFO: Applied: Per-Device Audio & Day/Night Profile Scheduler
-INFO: Applied: Playback, Karaoke & AutoMix Hidden Lab
-INFO: Applied: Podcast Sponsor Chapters
-INFO: Applied: Restore Spotify APK Signature & Update Guard
-INFO: Applied: Smart Sleep Timer Pro & Fade-In Morning Alarm
-INFO: Applied: Smart audio-ad automatic volume mute
-INFO: Applied: Spotify Aurora Settings Hub
-INFO: Applied: Spotify Remote Config & Flag Explorer
-INFO: Applied: Strip Premium tab & upgrade banners
-INFO: Applied: Suppress Player Upsells & Block Video Ad Pre-Cache
-INFO: Applied: Suppress Spotify in-app promo modals
-INFO: Applied: Track Notes, Podcast Bookmarks & Anki Flashcards
-INFO: Applied: Ultra-Lite Image Blocker & Safe Cache Cleaner
-INFO: Applied: Unlock Library 20-pin capacity
-INFO: Applied: Video, Lyrics & Transcripts Hidden Lab
-INFO: Applied: Visual, Snake Game, Import & Debug Hidden Lab
-INFO: Applied: Zero Advertising ID & telemetry hygiene
-INFO: Applied: Zero-wait Esperanto ad slot interceptor
-INFO: Rebuilding APK...
-INFO: Compiling patched dex files
-INFO: Copied 644 unchanged extension classes to 1 DEX files
-INFO: Changed 565 of 114609 classes to mutable
-INFO: Writing 565 new classes to new DEX files
-INFO: Processing 565 classes in parallel (4 threads)
-INFO: Wrote 2 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797551842416/patcher/patched/newDex
-INFO: Stripped 565 modified and 0 removed classes from 13 original DEX files
-INFO: Carried the baseline profile over to 15 DEX files
-INFO: Compiling modified resources
-INFO: Stripping libs (keeping architectures arm64-v8a)
-INFO: Stripped 36 lib files
-INFO: Decoded 0 of 4917 files on request
-INFO: Unescaping strings
-INFO: Processing aapt macros
-INFO: Generating new resource IDs
-INFO: Writing resource APK
-INFO: Reusing 4607 unchanged archive entries, rebuilding 2 entries, dropping 36 entries, leaving out 15 replaced entries
-INFO: Resource APK scan: 600ms write: 1.4s
-INFO: Signing APK
-INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Spotify-v9.2.8.2987-k4z3x0r-v1.156.0-dev.1-arm64-v8a.apk
-INFO: Patching took 17.5 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ✅ ÉXITO: Spotify  (1m0s)
-     APK:      Spotify-v9.2.8.2987-k4z3x0r-v1.156.0-dev.1-arm64-v8a.apk
-     APK ver:  9.2.8.2987
-     Parches:  v1.156.0-dev.1
-     Hash:     ae663a78af3ed59093abf56987962c1b...
+  ❌ FALLÓ: Spotify  (13m52s)
+     Revisa logs/Spotify.log para detalles
 ═══════════════════════════════════════════════════════════════
 
-
---- Fin del parcheo ---
-APK final: build/Spotify-v9.2.8.2987-k4z3x0r-v1.156.0-dev.1-arm64-v8a.apk
-Fecha de fin: 2026-12-17T23:57:42Z
