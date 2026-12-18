@@ -4,18 +4,18 @@
      Repo:    amfakh/fakh-patches
      Pkg:     com.linkedin.android
      Canal:   stable  |  Brand: amfakh  |  Arch: arm64-v8a
-     Inicio:  2026-12-18T13:37:26Z
+     Inicio:  2026-12-18T18:32:42Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/amfakh/fakh-patches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v2.32.2 @ https://github.com/amfakh/fakh-patches/releases/download/v2.32.2/patches-2.32.2.mpp
-INFO: Latest stable via patches-bundle.json: v2.32.2
-INFO: GitHub: downloading patches-2.32.2.mpp from https://github.com/amfakh/fakh-patches/releases/download/v2.32.2/patches-2.32.2.mpp
-INFO: GitHub: wrote 5155658 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.32.2__patches-2.32.2.mpp
-INFO: Resolved patches (v2.32.2) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.32.2__patches-2.32.2.mpp
+INFO: GitHub: bundle (main) → v2.32.3 @ https://github.com/amfakh/fakh-patches/releases/download/v2.32.3/patches-2.32.3.mpp
+INFO: Latest stable via patches-bundle.json: v2.32.3
+INFO: GitHub: downloading patches-2.32.3.mpp from https://github.com/amfakh/fakh-patches/releases/download/v2.32.3/patches-2.32.3.mpp
+INFO: GitHub: wrote 5160291 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.32.3__patches-2.32.3.mpp
+INFO: Resolved patches (v2.32.3) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.32.3__patches-2.32.3.mpp
 INFO: Index: 157
 Name: Hide ads
 Description: Removes promoted (sponsored) posts from the feed.
