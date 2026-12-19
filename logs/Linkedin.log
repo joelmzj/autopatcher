@@ -4,7 +4,7 @@
      Repo:    amfakh/fakh-patches
      Pkg:     com.linkedin.android
      Canal:   stable  |  Brand: amfakh  |  Arch: arm64-v8a
-     Inicio:  2026-12-19T14:07:24Z
+     Inicio:  2026-12-19T18:22:30Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -992,8 +992,8 @@ Compatible packages:
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
 Index: 182
-Name: Show video time
-Description: Shows the video's time above the seek bar, in the Video tab and the full screen video viewer.
+Name: Auto-scroll videos
+Description: Goes to the next video of the Video tab when one ends.
 Enabled: true
 Compatible packages:
 	Package name: com.linkedin.android
@@ -1031,8 +1031,8 @@ Compatible packages:
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
 Index: 183
-Name: Auto-scroll videos
-Description: Goes to the next video of the Video tab when one ends.
+Name: Show video time
+Description: Shows the video's time above the seek bar, in the Video tab and the full screen video viewer.
 Enabled: true
 Compatible packages:
 	Package name: com.linkedin.android
@@ -2086,3 +2086,193 @@ Compatible packages:
 === CLI list-patches (stderr) ===
 === Fin CLI list-patches ===
 
+=== Parcheo: Linkedin ===
+Fecha: 2026-12-19T18:22:34Z
+APK version (inicial): 4.1.1287
+Versiones candidatas: 4.1.1287,4.1.1285,4.1.1284,4.1.1283,4.1.1282.1,4.1.1281,4.1.1280,4.1.1278,4.1.1276,4.1.1275,4.1.1272,4.1.1270,4.1.1269,4.1.1267,4.1.1264
+Patches version: v2.32.3
+Patches source: amfakh/fakh-patches
+Channel: stable
+Brand: amfakh
+Arch: arm64-v8a
+TV version: false
+Build mode: apk
+Force patch: true
+Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: false
+Patches hash: 5f2f3605fac7d996ce4873494d0460b0ab6e76bb43800a6e24fecf345701dcb2
+DL URL: —
+
+
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=linkedin-linkedin
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=linkedin-linkedin[0m
+[0;32m[+]   Versiones candidatas (15): 4.1.1287 4.1.1285 4.1.1284 4.1.1283 4.1.1282.1 4.1.1281 4.1.1280 4.1.1278 4.1.1276 4.1.1275 4.1.1272 4.1.1270 4.1.1269 4.1.1267 4.1.1264[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=linkedin-linkedin[0m
+DEBUG: HTML de uploads = 407517 bytes
+DEBUG: content tras filtro primary = 362507 bytes
+DEBUG: 251 anchors totales
+DEBUG: versiones únicas = 69
+DEBUG   4.1.1287	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/
+DEBUG   4.1.1286	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1286-release/
+DEBUG   4.1.1285	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1285-release/
+DEBUG   4.1.1284	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1284-release/
+DEBUG   4.1.1282.1	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1282-1-release/
+[0;32m[+]     [page 1] max=2612.19 min=0.53.4 total=69[0m
+[0;32m[+]     [page 1] cacheado en: temp/Linkedin/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 4.1.1287[0m
+[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
+[0;32m[+]   → Versión seleccionada: 4.1.1287[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+]   Whitelist por candidata (4.1.1287): 219500[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 3 variantes encontradas
+  - BUNDLE arch=universal              dpi=120-480dpi     splits=33 vc=219500       https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-2-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits=26 vc=219500       https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-android-apk-download/
+  - APK    arch=universal              dpi=nodpi          splits= 0 vc=219500       https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-3-android-apk-download/
+INFO: 3 variantes con vc permitido
+INFO: elegida APK arch=universal dpi=nodpi splits=0 vc=219500
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-3-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-3-android-apk-download/download/?key=feab13a90c4c923f870fccae87dcef59a788a2f8&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-3-android-apk-download/download/?key=feab13a90c4c923f870fccae87dcef59a788a2f8&forcebaseapk=true[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18006496&key=5ade85771b797b13fd280ccafc982cc7d4f1b54d&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18006496&key=5ade85771b797b13fd280ccafc982cc7d4f1b54d&forcebaseapk=true[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → descarga OK (135993347 bytes)
+[0;32m[+] APK descargada y verificada: temp/Linkedin/raw.apk[0m
+
+=== Fin dl_apkmirror ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 4.1.1287
+Candidatos (tras filtro): 0
+=== Fin filtro ===
+
+
+--- Argumentos de parches (2) ---
+  -d=Material You
+  -d=Material icons in the navigation bar
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/amfakh/fakh-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v2.32.3 @ https://github.com/amfakh/fakh-patches/releases/download/v2.32.3/patches-2.32.3.mpp
+INFO: Latest stable via patches-bundle.json: v2.32.3
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.32.3__patches-2.32.3.mpp (5160291 bytes)
+INFO: Resolved patches (v2.32.3) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.32.3__patches-2.32.3.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.linkedin.android v4.1.1287...
+INFO: Skipping disabled: Material icons in the navigation bar
+INFO: Skipping disabled: Material You
+INFO: Applying 51 patches...
+INFO: Deleting existing temporary files directory
+INFO: Building instruction indexes for 74834 classes...
+INFO: Executing patches
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 22520 files can be decoded
+INFO: Applied: Always show navigation bar
+INFO: Applied: Anonymous profile viewing
+INFO: Applied: Auto-scroll videos
+INFO: Applied: Block device fingerprinting
+INFO: Applied: Copy text
+INFO: Applied: Dark app icon
+INFO: Applied: Disable analytics
+INFO: Applied: Disable double-tap like
+INFO: Applied: Disable screenshot share sheet
+INFO: Applied: Download media
+INFO: Applied: Expand lnkd.in links
+INFO: Applied: Expand posts
+INFO: Applied: Ghost mode
+INFO: Applied: Glass navigation bar
+INFO: Applied: GmsCore support
+INFO: Applied: Hide "Recommended for you"
+INFO: Applied: Hide "Show translation"
+INFO: Applied: Hide Follow and Connect
+INFO: Applied: Hide Premium upsells
+INFO: Applied: Hide ads
+INFO: Applied: Hide celebration posts
+INFO: Applied: Hide connection degree
+INFO: Applied: Hide engagement counts
+INFO: Applied: Hide gaps and dividers
+INFO: Applied: Hide job posts
+INFO: Applied: Hide network activity
+INFO: Applied: Hide notification badges
+INFO: Applied: Hide promoted jobs
+INFO: Applied: Hide puzzle games
+INFO: Applied: Hide sponsored messages
+INFO: Applied: Hide suggested posts
+INFO: Applied: Hide tab labels
+INFO: Applied: Hide the "New posts" button
+INFO: Applied: Hide top bar buttons
+INFO: Applied: Hide video posts
+INFO: Applied: Keep feed on reopen
+INFO: Applied: Mark as read when you reply
+INFO: Applied: More tab
+INFO: Applied: Most recent comments first
+INFO: Applied: Muted authors
+INFO: Applied: Muted words
+INFO: Applied: Navigation bar
+INFO: Applied: Open links directly
+INFO: Applied: Pitch black
+INFO: Applied: Puzzle games shortcut
+INFO: Applied: Sanitize share links
+INFO: Applied: Show More tab items in profile menu
+INFO: Applied: Show exact post time
+INFO: Applied: Show video time
+INFO: Applied: Swipe between tabs
+INFO: Applied: Tap to hide controls in viewers
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 674 unchanged extension classes to 1 DEX files
+INFO: Changed 344 of 75519 classes to mutable
+INFO: Writing 344 new classes to new DEX files
+INFO: Processing 344 classes (single threaded mode)
+INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797704563195/patcher/patched/newDex
+INFO: Stripped 333 modified and 0 removed classes from 7 original DEX files
+INFO: Carried the baseline profile over to 10 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 33 lib files
+INFO: Decoded 3936 of 22520 files on request
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 3876 of 3876 values in 3 files, 33 resource files and 0 configurations of patches for com.linkedin.android
+INFO: Reusing 22334 unchanged archive entries, rebuilding 35 entries, dropping 33 entries, leaving out 9 replaced entries
+INFO: Resource APK scan: 700ms write: 1s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Linkedin-v4.1.1287-amfakh-v2.32.3-arm64-v8a.apk
+INFO: Patching took 15.3 seconds
+
+═══════════════════════════════════════════════════════════════
+  ✅ ÉXITO: Linkedin  (31s)
+     APK:      Linkedin-v4.1.1287-amfakh-v2.32.3-arm64-v8a.apk
+     APK ver:  4.1.1287
+     Parches:  v2.32.3
+     Hash:     5f2f3605fac7d996ce4873494d0460b0...
+═══════════════════════════════════════════════════════════════
+
+
+--- Fin del parcheo ---
+APK final: build/Linkedin-v4.1.1287-amfakh-v2.32.3-arm64-v8a.apk
+Fecha de fin: 2026-12-19T18:23:01Z

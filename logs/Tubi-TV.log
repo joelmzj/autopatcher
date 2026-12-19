@@ -4,18 +4,18 @@
      Repo:    semicoloncolonel/tv-morphe-patches
      Pkg:     com.tubi.tv
      Canal:   dev  |  Brand: semicoloncolonel  |  Arch: armeabi-v7a
-     Inicio:  2026-12-19T13:49:47Z
+     Inicio:  2026-12-19T18:04:48Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/semicoloncolonel/tv-morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.3.0-dev.26 @ https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.3.0-dev.26/patches-1.3.0-dev.26.mpp
-INFO: Latest dev via patches-bundle.json: v1.3.0-dev.26
-INFO: GitHub: downloading patches-1.3.0-dev.26.mpp from https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.3.0-dev.26/patches-1.3.0-dev.26.mpp
-INFO: GitHub: wrote 1361526 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.26__patches-1.3.0-dev.26.mpp
-INFO: Resolved patches (v1.3.0-dev.26) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.26__patches-1.3.0-dev.26.mpp
+INFO: GitHub: bundle (dev) → v1.3.0-dev.27 @ https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.3.0-dev.27/patches-1.3.0-dev.27.mpp
+INFO: Latest dev via patches-bundle.json: v1.3.0-dev.27
+INFO: GitHub: downloading patches-1.3.0-dev.27.mpp from https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.3.0-dev.27/patches-1.3.0-dev.27.mpp
+INFO: GitHub: wrote 1361551 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.27__patches-1.3.0-dev.27.mpp
+INFO: Resolved patches (v1.3.0-dev.27) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.27__patches-1.3.0-dev.27.mpp
 INFO: Index: 88
 Name: Hide device identifiers
 Description: Hides details about your device from the app. Choose which ones in the patch options. Works on any app.
@@ -26,7 +26,7 @@ Enabled: false
 
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Tubi-TV  (8m46s)
+  ❌ FALLÓ: Tubi-TV  (8m49s)
      Revisa logs/Tubi-TV.log para detalles
 ═══════════════════════════════════════════════════════════════
 

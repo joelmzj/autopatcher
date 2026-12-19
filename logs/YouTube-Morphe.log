@@ -4,17 +4,17 @@
      Repo:    MorpheApp/morphe-patches
      Pkg:     com.google.android.youtube
      Canal:   dev  |  Brand: Morphe  |  Arch: arm64-v8a
-     Inicio:  2026-12-19T13:48:09Z
+     Inicio:  2026-12-19T18:03:01Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/MorpheApp/morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v2.7.0-dev.7 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.7.0-dev.7/patches-2.7.0-dev.7.mpp
-INFO: Latest dev via patches-bundle.json: v2.7.0-dev.7
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.7__patches-2.7.0-dev.7.mpp (23572134 bytes)
-INFO: Resolved patches (v2.7.0-dev.7) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.7__patches-2.7.0-dev.7.mpp
+INFO: GitHub: bundle (dev) → v2.7.0-dev.8 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.7.0-dev.8/patches-2.7.0-dev.8.mpp
+INFO: Latest dev via patches-bundle.json: v2.7.0-dev.8
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.8__patches-2.7.0-dev.8.mpp (23608627 bytes)
+INFO: Resolved patches (v2.7.0-dev.8) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.8__patches-2.7.0-dev.8.mpp
 INFO: Index: 0
 Name: Clone app
 Description: Changes the app package name to allow installing the same app multiple times. By default ".morphe" is appended to the package name. Each cloned install must use a unique package name. Cloning does not work with all apps and using this patch may cause app crashes or other unexpected behavior.
@@ -1796,10 +1796,10 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: YouTube-Morphe ===
-Fecha: 2026-12-19T13:48:13Z
+Fecha: 2026-12-19T18:03:05Z
 APK version (inicial): 21.35.448
 Versiones candidatas: 21.35.448,21.28.208,21.23.492,20.26.46
-Patches version: v2.7.0-dev.7
+Patches version: v2.7.0-dev.8
 Patches source: MorpheApp/morphe-patches
 Channel: dev
 Brand: Morphe
@@ -1823,8 +1823,8 @@ INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=youtube
 [0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=youtube[0m
 [0;32m[+]   Versiones candidatas (4): 21.35.448 21.28.208 21.23.492 20.26.46[0m
 [0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=youtube[0m
-DEBUG: HTML de uploads = 406791 bytes
-DEBUG: content tras filtro primary = 361973 bytes
+DEBUG: HTML de uploads = 406865 bytes
+DEBUG: content tras filtro primary = 362047 bytes
 DEBUG: 253 anchors totales
 DEBUG: versiones únicas = 66
 DEBUG   21.50.523-EXTENDED	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-50-523-extended-release/
@@ -1832,12 +1832,12 @@ DEBUG   21.51.367	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-51
 DEBUG   21.50.523	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-50-523-release/
 DEBUG   21.51.367-SECONDARY	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-51-367-secondary-release/
 DEBUG   21.50.523-SECONDARY	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-50-523-secondary-release/
-[0;32m[+]     [page 1] max=beta min=1.3.0 total=66[0m
+[0;32m[+]     [page 1] max=2612.19 min=1.3.3-261212 total=66[0m
 [0;32m[+]     [page 1] cacheado en: temp/YouTube-Morphe/pages/page_1.txt[0m
 [0;32m[+]   🔎 Candidata #1: 21.35.448[0m
 [0;32m[+]     [page 2] fetch: https://www.apkmirror.com/uploads/page/2/?appcategory=youtube[0m
-DEBUG: HTML de uploads = 406611 bytes
-DEBUG: content tras filtro primary = 361780 bytes
+DEBUG: HTML de uploads = 406683 bytes
+DEBUG: content tras filtro primary = 361852 bytes
 DEBUG: 254 anchors totales
 DEBUG: versiones únicas = 68
 DEBUG   21.49.122-BETA	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-49-122-beta-release/
@@ -1845,11 +1845,11 @@ DEBUG   21.49.121-BETA	https://www.apkmirror.com/apk/google-inc/youtube/youtube-
 DEBUG   21.47.483-SECONDARY	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-47-483-secondary-release/
 DEBUG   21.47.483-EXTENDED	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-47-483-extended-release/
 DEBUG   21.46.524	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-46-524-release/
-[0;32m[+]     [page 2] max=beta min=1.3.0 total=68[0m
+[0;32m[+]     [page 2] max=2612.19 min=1.3.3-261212 total=68[0m
 [0;32m[+]     [page 2] cacheado en: temp/YouTube-Morphe/pages/page_2.txt[0m
 [0;32m[+]     [page 3] fetch: https://www.apkmirror.com/uploads/page/3/?appcategory=youtube[0m
-DEBUG: HTML de uploads = 406347 bytes
-DEBUG: content tras filtro primary = 361472 bytes
+DEBUG: HTML de uploads = 406064 bytes
+DEBUG: content tras filtro primary = 360547 bytes
 DEBUG: 254 anchors totales
 DEBUG: versiones únicas = 69
 DEBUG   21.45.82-SECONDARY	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-45-82-secondary-release/
@@ -1857,11 +1857,11 @@ DEBUG   21.45.82-BETA	https://www.apkmirror.com/apk/google-inc/youtube/youtube-2
 DEBUG   21.45.80-BETA	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-45-80-beta-release/
 DEBUG   21.43.525	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-43-525-release/
 DEBUG   21.44.534-SECONDARY	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-44-534-secondary-release/
-[0;32m[+]     [page 3] max=beta min=1.3.0 total=69[0m
+[0;32m[+]     [page 3] max=2612.19 min=1.3.3-261212 total=69[0m
 [0;32m[+]     [page 3] cacheado en: temp/YouTube-Morphe/pages/page_3.txt[0m
 [0;32m[+]     [page 4] fetch: https://www.apkmirror.com/uploads/page/4/?appcategory=youtube[0m
-DEBUG: HTML de uploads = 405906 bytes
-DEBUG: content tras filtro primary = 361130 bytes
+DEBUG: HTML de uploads = 405976 bytes
+DEBUG: content tras filtro primary = 361200 bytes
 DEBUG: 254 anchors totales
 DEBUG: versiones únicas = 69
 DEBUG   21.41.529	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-41-529-release/
@@ -1869,11 +1869,11 @@ DEBUG   21.42.240	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-42
 DEBUG   21.40.166	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-40-166-release/
 DEBUG   21.41.525-EXTENDED	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-41-525-extended-release/
 DEBUG   21.41.525-SECONDARY	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-41-525-secondary-release/
-[0;32m[+]     [page 4] max=beta min=1.3.0 total=69[0m
+[0;32m[+]     [page 4] max=2612.19 min=1.3.3-261212 total=69[0m
 [0;32m[+]     [page 4] cacheado en: temp/YouTube-Morphe/pages/page_4.txt[0m
 [0;32m[+]     [page 5] fetch: https://www.apkmirror.com/uploads/page/5/?appcategory=youtube[0m
-DEBUG: HTML de uploads = 405813 bytes
-DEBUG: content tras filtro primary = 361037 bytes
+DEBUG: HTML de uploads = 404887 bytes
+DEBUG: content tras filtro primary = 360111 bytes
 DEBUG: 254 anchors totales
 DEBUG: versiones únicas = 69
 DEBUG   21.38.124	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-38-124-release/
@@ -1881,7 +1881,7 @@ DEBUG   21.37.43	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-37-
 DEBUG   21.38.124-SECONDARY	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-38-124-secondary-release/
 DEBUG   21.37.47	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-37-47-release/
 DEBUG   21.38.123	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-38-123-release/
-[0;32m[+]     [page 5] max=beta min=1.3.0 total=69[0m
+[0;32m[+]     [page 5] max=2612.19 min=1.3.3-261212 total=69[0m
 [0;32m[+]     [page 5] cacheado en: temp/YouTube-Morphe/pages/page_5.txt[0m
 [0;32m[+]   ✓ Encontrada en página 5[0m
 [0;32m[+]   → Versión seleccionada: 21.35.448[0m
@@ -1900,11 +1900,11 @@ INFO: elegida APK arch=universal dpi=nodpi splits=0 vc=1561295329
 [0;32m[+] --- fin diagnóstico ---[0m
 [0;32m[+] Variante elegida: https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-35-448-release/youtube-21-35-448-android-apk-download/[0m
 [0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-35-448-release/youtube-21-35-448-android-apk-download/download/?key=7333edfffcb26320eb76be996393d00858f70feb&forcebaseapk=true
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-35-448-release/youtube-21-35-448-android-apk-download/download/?key=7333edfffcb26320eb76be996393d00858f70feb&forcebaseapk=true[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-35-448-release/youtube-21-35-448-android-apk-download/download/?key=c4015839cc296ed77e49cbc8fad1c9f9038ad3dd&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-35-448-release/youtube-21-35-448-android-apk-download/download/?key=c4015839cc296ed77e49cbc8fad1c9f9038ad3dd&forcebaseapk=true[0m
 [0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15878135&key=273185c5d1f52b87ea12266f6be7c4e9a3d9b073&forcebaseapk=true
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15878135&key=273185c5d1f52b87ea12266f6be7c4e9a3d9b073&forcebaseapk=true[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15878135&key=655a4be25c3799cf24772f4132e3ea078ba3b997&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15878135&key=655a4be25c3799cf24772f4132e3ea078ba3b997&forcebaseapk=true[0m
 [0;32m[+] Descargando APK final...[0m
 [0;32m[+]   [descarga] ciclo 1/3[0m
 curl: (22) The requested URL returned error: 403
@@ -1933,10 +1933,10 @@ Candidatos (tras filtro): 2
 
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/MorpheApp/morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v2.7.0-dev.7 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.7.0-dev.7/patches-2.7.0-dev.7.mpp
-INFO: Latest dev via patches-bundle.json: v2.7.0-dev.7
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.7__patches-2.7.0-dev.7.mpp (23572134 bytes)
-INFO: Resolved patches (v2.7.0-dev.7) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.7__patches-2.7.0-dev.7.mpp
+INFO: GitHub: bundle (dev) → v2.7.0-dev.8 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.7.0-dev.8/patches-2.7.0-dev.8.mpp
+INFO: Latest dev via patches-bundle.json: v2.7.0-dev.8
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.8__patches-2.7.0-dev.8.mpp (23608627 bytes)
+INFO: Resolved patches (v2.7.0-dev.8) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.8__patches-2.7.0-dev.8.mpp
 INFO: Initializing patcher...
 INFO: Loading patches from 1 bundle(s)...
 INFO: Filtering patches for com.google.android.youtube v21.35.448...
@@ -2104,7 +2104,7 @@ INFO: Copied 12416 unchanged extension classes to 4 DEX files
 INFO: Changed 1560 of 67370 classes to mutable
 INFO: Writing 1560 new classes to new DEX files
 INFO: Processing 1560 classes in parallel (4 threads)
-INFO: Wrote 4 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797688103746/patcher/patched/newDex
+INFO: Wrote 4 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797703396332/patcher/patched/newDex
 INFO: Stripped 1383 modified and 0 removed classes from 7 original DEX files
 INFO: Carried the baseline profile over to 12 DEX files
 INFO: Compiling modified resources
@@ -2118,20 +2118,20 @@ INFO: Generating new resource IDs
 INFO: Writing resource APK
 INFO: Encoded 4211 of 4211 values in 87 files, 1312 resource files and 541 configurations of patches for com.google.android.youtube
 INFO: Reusing 16670 unchanged archive entries, rebuilding 1314 entries, dropping 111 entries, leaving out 9 replaced entries
-INFO: Resource APK scan: 600ms write: 2.1s
+INFO: Resource APK scan: 700ms write: 1.8s
 INFO: Signing APK
-INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/YouTube-Morphe-v21.35.448-Morphe-v2.7.0-dev.7-arm64-v8a.apk
-INFO: Patching took 15.4 seconds
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/YouTube-Morphe-v21.35.448-Morphe-v2.7.0-dev.8-arm64-v8a.apk
+INFO: Patching took 18.4 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ✅ ÉXITO: YouTube-Morphe  (32s)
-     APK:      YouTube-Morphe-v21.35.448-Morphe-v2.7.0-dev.7-arm64-v8a.apk
+  ✅ ÉXITO: YouTube-Morphe  (35s)
+     APK:      YouTube-Morphe-v21.35.448-Morphe-v2.7.0-dev.8-arm64-v8a.apk
      APK ver:  21.35.448
-     Parches:  v2.7.0-dev.7
+     Parches:  v2.7.0-dev.8
      Hash:     ...
 ═══════════════════════════════════════════════════════════════
 
 
 --- Fin del parcheo ---
-APK final: build/YouTube-Morphe-v21.35.448-Morphe-v2.7.0-dev.7-arm64-v8a.apk
-Fecha de fin: 2026-12-19T13:48:41Z
+APK final: build/YouTube-Morphe-v21.35.448-Morphe-v2.7.0-dev.8-arm64-v8a.apk
+Fecha de fin: 2026-12-19T18:03:36Z
