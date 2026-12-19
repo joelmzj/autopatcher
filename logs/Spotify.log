@@ -4,26 +4,26 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.spotify.music
      Canal:   dev  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-19T18:23:06Z
+     Inicio:  2026-12-19T21:18:49Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.159.1-dev.1 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.159.1-dev.1/patches-1.159.1-dev.1.mpp
-INFO: Latest dev via patches-bundle.json: v1.159.1-dev.1
-INFO: GitHub: downloading patches-1.159.1-dev.1.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.159.1-dev.1/patches-1.159.1-dev.1.mpp
-INFO: GitHub: wrote 9366343 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.159.1-dev.1__patches-1.159.1-dev.1.mpp
-INFO: Resolved patches (v1.159.1-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.159.1-dev.1__patches-1.159.1-dev.1.mpp
-WARN: No compatible patches found in: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.159.1-dev.1__patches-1.159.1-dev.1.mpp
+INFO: GitHub: bundle (dev) → v1.159.1-dev.2 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.159.1-dev.2/patches-1.159.1-dev.2.mpp
+INFO: Latest dev via patches-bundle.json: v1.159.1-dev.2
+INFO: GitHub: downloading patches-1.159.1-dev.2.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.159.1-dev.2/patches-1.159.1-dev.2.mpp
+INFO: GitHub: wrote 9366273 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.159.1-dev.2__patches-1.159.1-dev.2.mpp
+INFO: Resolved patches (v1.159.1-dev.2) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.159.1-dev.2__patches-1.159.1-dev.2.mpp
+WARN: No compatible patches found in: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.159.1-dev.2__patches-1.159.1-dev.2.mpp
 
 === CLI list-patches (stderr) ===
 === Fin CLI list-patches ===
 
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Spotify  (8m49s)
+  ❌ FALLÓ: Spotify  (8m46s)
      Revisa logs/Spotify.log para detalles
 ═══════════════════════════════════════════════════════════════
 

@@ -1,17 +1,17 @@
 {
   "Tubi-TV": {
     "first_failed_at": "2026-12-18T22:45:29Z",
-    "last_attempt_at": "2026-12-19T18:13:37Z",
-    "attempts": 5
+    "last_attempt_at": "2026-12-19T21:09:52Z",
+    "attempts": 6
   },
   "Tubi-Phone": {
     "first_failed_at": "2026-12-18T22:54:18Z",
-    "last_attempt_at": "2026-12-19T18:22:25Z",
-    "attempts": 5
+    "last_attempt_at": "2026-12-19T21:18:38Z",
+    "attempts": 6
   },
   "Spotify": {
     "first_failed_at": "2026-12-19T18:31:55Z",
-    "last_attempt_at": "2026-12-19T18:31:55Z",
-    "attempts": 1
+    "last_attempt_at": "2026-12-19T21:27:35Z",
+    "attempts": 2
   }
 }
