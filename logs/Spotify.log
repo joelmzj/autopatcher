@@ -4,7 +4,7 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.spotify.music
      Canal:   dev  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-19T07:35:32Z
+     Inicio:  2026-12-19T14:07:33Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -71,6 +71,15 @@ Compatible packages:
 		9.2.8.2987
 
 Index: 630
+Name: OLED Bedtime Veil & 120Hz Smooth Scroll Lock
+Description: Combines hardware warm blue-light bedtime veil / extra-dim overlay with 90Hz/120Hz smooth refresh-rate lock — each toggleable inside Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 631
 Name: Disable Canvas video loops
 Description: Disables Spotify's Canvas background video loops to keep static album art, save battery and cut mobile data usage (live-toggleable in Aurora Hub).
 Enabled: true
@@ -79,18 +88,9 @@ Compatible packages:
 	Compatible versions:
 		9.2.8.2987
 
-Index: 631
+Index: 632
 Name: Mute heart & UI touch haptics
 Description: Turns off Spotify's heart-button haptic vibration flag for quieter tactile operation (live-toggleable in Aurora Hub).
-Enabled: true
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.2.8.2987
-
-Index: 632
-Name: OLED Bedtime Veil & 120Hz Smooth Scroll Lock
-Description: Combines hardware warm blue-light bedtime veil / extra-dim overlay with 90Hz/120Hz smooth refresh-rate lock — each toggleable inside Aurora Hub.
 Enabled: true
 Compatible packages:
 	Package name: com.spotify.music

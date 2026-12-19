@@ -1,12 +1,12 @@
 {
   "Tubi-TV": {
     "first_failed_at": "2026-12-18T22:45:29Z",
-    "last_attempt_at": "2026-12-19T07:26:38Z",
-    "attempts": 3
+    "last_attempt_at": "2026-12-19T13:58:33Z",
+    "attempts": 4
   },
   "Tubi-Phone": {
     "first_failed_at": "2026-12-18T22:54:18Z",
-    "last_attempt_at": "2026-12-19T07:35:22Z",
-    "attempts": 3
+    "last_attempt_at": "2026-12-19T14:07:20Z",
+    "attempts": 4
   }
 }
