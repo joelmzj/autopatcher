@@ -4,7 +4,7 @@
      Repo:    semicoloncolonel/mobile-morphe-patches
      Pkg:     com.tubi.tv
      Canal:   dev  |  Brand: semicoloncolonel  |  Arch: arm64-v8a
-     Inicio:  2026-12-19T02:00:12Z
+     Inicio:  2026-12-19T07:26:38Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -41,7 +41,7 @@ Enabled: false
 
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Tubi-Phone  (8m47s)
+  ❌ FALLÓ: Tubi-Phone  (8m44s)
      Revisa logs/Tubi-Phone.log para detalles
 ═══════════════════════════════════════════════════════════════
 
