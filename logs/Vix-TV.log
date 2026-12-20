@@ -4,19 +4,19 @@
      Repo:    ajstrick81/morphe-androidtv-patches
      Pkg:     com.univision.prendetv
      Canal:   stable  |  Brand: ajstrick81  |  Arch: armeabi-v7a
-     Inicio:  2026-12-19T21:00:55Z
+     Inicio:  2026-12-19T23:47:52Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/ajstrick81/morphe-androidtv-patches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v1.71.1 @ https://github.com/ajstrick81/morphe-androidtv-patches/releases/download/v1.71.1/patches-1.71.1.mpp
-INFO: Latest stable via patches-bundle.json: v1.71.1
-INFO: GitHub: downloading patches-1.71.1.mpp from https://github.com/ajstrick81/morphe-androidtv-patches/releases/download/v1.71.1/patches-1.71.1.mpp
-INFO: GitHub: wrote 81232562 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/ajstrick81-morphe-androidtv-patches/v1.71.1__patches-1.71.1.mpp
-INFO: Resolved patches (v1.71.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/ajstrick81-morphe-androidtv-patches/v1.71.1__patches-1.71.1.mpp
-INFO: Index: 58
+INFO: GitHub: bundle (main) → v1.72.0 @ https://github.com/ajstrick81/morphe-androidtv-patches/releases/download/v1.72.0/patches-1.72.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.72.0
+INFO: GitHub: downloading patches-1.72.0.mpp from https://github.com/ajstrick81/morphe-androidtv-patches/releases/download/v1.72.0/patches-1.72.0.mpp
+INFO: GitHub: wrote 81236456 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/ajstrick81-morphe-androidtv-patches/v1.72.0__patches-1.72.0.mpp
+INFO: Resolved patches (v1.72.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/ajstrick81-morphe-androidtv-patches/v1.72.0__patches-1.72.0.mpp
+INFO: Index: 59
 Name: Skip ads
 Description: Suppresses ViX ad delivery by emptying the LuraPlayer ad-break schedule — both the client-side VMAP breaks (third-party ads) and the first-party house / cross-promo breaks — so no ad-periods are inserted into the timeline, by removing the ad periods the server stitches into on-demand stream manifests, and by preventing the Innovid SSAI ad overlay from mounting.
 Enabled: true
@@ -30,7 +30,7 @@ Compatible packages:
 		4.51.0_tv
 		4.52.0_tv
 
-Index: 59
+Index: 60
 Name: Log player URLs (debug)
 Description: Research aid, off by default: writes every URL the media player and the LuraPlayer SDK open to the device's local logcat (tag VIXURL). Nothing is sent anywhere.
 Enabled: false
@@ -44,7 +44,7 @@ Compatible packages:
 		4.51.0_tv
 		4.52.0_tv
 
-Index: 60
+Index: 61
 Name: Override certificate pinning
 Description: Allows HTTPS traffic inspection tools like AdGuard Premium to intercept app connections. Enables ViX live (Lura SSAI) ad suppression when used alongside AdGuard Premium. Security trade-off: the app will also trust ANY user-installed CA; turn it off if you don't use an HTTPS-filtering proxy.
 Enabled: true
