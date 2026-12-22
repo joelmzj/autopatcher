@@ -4,19 +4,19 @@
      Repo:    amfakh/fakh-patches
      Pkg:     com.linkedin.android
      Canal:   stable  |  Brand: amfakh  |  Arch: arm64-v8a
-     Inicio:  2026-12-22T16:46:21Z
+     Inicio:  2026-12-22T22:07:32Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/amfakh/fakh-patches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v2.33.1 @ https://github.com/amfakh/fakh-patches/releases/download/v2.33.1/patches-2.33.1.mpp
-INFO: Latest stable via patches-bundle.json: v2.33.1
-INFO: GitHub: downloading patches-2.33.1.mpp from https://github.com/amfakh/fakh-patches/releases/download/v2.33.1/patches-2.33.1.mpp
-INFO: GitHub: wrote 5282753 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.33.1__patches-2.33.1.mpp
-INFO: Resolved patches (v2.33.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.33.1__patches-2.33.1.mpp
-INFO: Index: 166
+INFO: GitHub: bundle (main) → v2.34.0 @ https://github.com/amfakh/fakh-patches/releases/download/v2.34.0/patches-2.34.0.mpp
+INFO: Latest stable via patches-bundle.json: v2.34.0
+INFO: GitHub: downloading patches-2.34.0.mpp from https://github.com/amfakh/fakh-patches/releases/download/v2.34.0/patches-2.34.0.mpp
+INFO: GitHub: wrote 5407724 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.34.0__patches-2.34.0.mpp
+INFO: Resolved patches (v2.34.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.34.0__patches-2.34.0.mpp
+INFO: Index: 167
 Name: Hide ads
 Description: Removes promoted (sponsored) posts from the feed.
 Enabled: true
@@ -55,7 +55,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 167
+Index: 168
 Name: Download media
 Description: Adds download buttons to profile photos and banners and Download media to the ⋯ menu of posts.
 Enabled: true
@@ -94,7 +94,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 168
+Index: 169
 Name: Copy text
 Description: Adds Copy text to the ⋯ menu of posts and comments.
 Enabled: true
@@ -133,7 +133,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 169
+Index: 170
 Name: Disable double-tap like
 Description: Stops double tapping a post or photo from liking it.
 Enabled: true
@@ -172,7 +172,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 170
+Index: 171
 Name: Hide suggested posts
 Description: Removes "Suggested" posts from outside your network from the feed.
 Enabled: true
@@ -211,7 +211,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 171
+Index: 172
 Name: Hide promoted jobs
 Description: Removes promoted job listings from the Jobs tab and job search.
 Enabled: true
@@ -250,7 +250,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 172
+Index: 173
 Name: Expand posts
 Description: Shows posts expanded by default. Tapping the text collapses them.
 Enabled: true
@@ -289,7 +289,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 173
+Index: 174
 Name: Muted words
 Description: Hides posts with the words or phrases you list.
 Enabled: true
@@ -328,7 +328,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 174
+Index: 175
 Name: Muted authors
 Description: Hides posts by the people and pages you list.
 Enabled: true
@@ -367,7 +367,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 175
+Index: 176
 Name: Hide celebration posts
 Description: Hides work anniversaries and new jobs from the feed.
 Enabled: true
@@ -406,7 +406,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 176
+Index: 177
 Name: Hide job posts
 Description: Hides job cards from the feed.
 Enabled: true
@@ -445,7 +445,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 177
+Index: 178
 Name: Hide network activity
 Description: Hides the likes, comments and reposts of people you know from the feed.
 Enabled: true
@@ -484,7 +484,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 178
+Index: 179
 Name: Hide video posts
 Description: Hides video posts from the feed.
 Enabled: true
@@ -523,7 +523,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 179
+Index: 180
 Name: Hide "Recommended for you"
 Description: Hides the lists of people and pages to follow from the feed.
 Enabled: true
@@ -562,7 +562,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 180
+Index: 181
 Name: Hide puzzle games
 Description: Hides the puzzle games from the feed.
 Enabled: true
@@ -601,7 +601,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 181
+Index: 182
 Name: Hide the "New posts" button
 Description: Hides the "New posts" button above the feed.
 Enabled: true
@@ -640,7 +640,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 182
+Index: 183
 Name: Hide "Show translation"
 Description: Hides "Show translation" under posts and comments.
 Enabled: true
@@ -679,7 +679,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 183
+Index: 184
 Name: Hide engagement counts
 Description: Hides the like, comment and repost counts of posts.
 Enabled: true
@@ -718,7 +718,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 184
+Index: 185
 Name: Hide Follow and Connect
 Description: Hides the Follow and Connect buttons on posts and comments.
 Enabled: true
@@ -757,7 +757,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 185
+Index: 186
 Name: Hide connection degree
 Description: Hides the 1st, 2nd and 3rd next to names.
 Enabled: true
@@ -796,7 +796,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 186
+Index: 187
 Name: Show exact post time
 Description: Shows the date and time of a post instead of 3d or 5h.
 Enabled: true
@@ -835,7 +835,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 187
+Index: 188
 Name: Most recent comments first
 Description: Opens comments sorted by Most recent.
 Enabled: true
@@ -874,7 +874,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 188
+Index: 189
 Name: Hide Premium upsells
 Description: Removes Premium and AI upsell cards and banners, including on profiles and the profile menu.
 Enabled: true
@@ -913,7 +913,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 189
+Index: 190
 Name: Keep feed on reopen
 Description: Keeps your place in the feed when you come back to LinkedIn.
 Enabled: true
@@ -952,7 +952,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 190
+Index: 191
 Name: Disable screenshot share sheet
 Description: Stops the Share sheet from opening when you take a screenshot of a post.
 Enabled: true
@@ -991,7 +991,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 191
+Index: 192
 Name: Show video time
 Description: Shows the video's time above the seek bar, in the Video tab and the full screen video viewer.
 Enabled: true
@@ -1030,7 +1030,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 192
+Index: 193
 Name: Auto-scroll videos
 Description: Goes to the next video of the Video tab when one ends.
 Enabled: true
@@ -1069,7 +1069,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 193
+Index: 194
 Name: Tap to hide controls in viewers
 Description: Tap a video or document in full screen to hide its caption and buttons, like photos.
 Enabled: true
@@ -1108,7 +1108,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 194
+Index: 195
 Name: Open links directly
 Description: Opens outside links without LinkedIn's warning page.
 Enabled: true
@@ -1147,7 +1147,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 195
+Index: 196
 Name: Expand lnkd.in links
 Description: Opens the real address of lnkd.in short links instead of the redirect.
 Enabled: true
@@ -1186,7 +1186,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 196
+Index: 197
 Name: Sanitize share links
 Description: Removes tracking parameters from LinkedIn links when they are copied or shared.
 Enabled: true
@@ -1225,7 +1225,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 197
+Index: 198
 Name: Ghost mode
 Description: Stops sending typing indicators and automatic read receipts.
 Enabled: true
@@ -1264,7 +1264,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 198
+Index: 199
 Name: Mark as read when you reply
 Description: With Ghost mode on, marks a chat you reply to as read.
 Enabled: true
@@ -1303,7 +1303,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 199
+Index: 200
 Name: Hide sponsored messages
 Description: Hides sponsored messages from the chat list.
 Enabled: true
@@ -1342,7 +1342,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 200
+Index: 201
 Name: GmsCore support
 Description: Makes "Continue with Google" work by signing in through microG RE (GmsCore) instead of Google Play services. Needs microG RE installed and signed in to a Google account.
 Enabled: true
@@ -1381,7 +1381,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 201
+Index: 202
 Name: Hide top bar buttons
 Description: Lets you hide the Post and Messaging buttons of the top bar, and show or hide the EU-only feed sort button and the video viewer's "Sort videos by" option.
 Enabled: true
@@ -1420,7 +1420,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 202
+Index: 203
 Name: Material icons in the navigation bar
 Description: Material icons for the navigation bar tabs.
 Enabled: true
@@ -1459,7 +1459,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 203
+Index: 204
 Name: More tab
 Description: Lets you hide items of the More tab (Puzzle games, Groups, Events, Newsletters).
 Enabled: true
@@ -1498,7 +1498,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 204
+Index: 205
 Name: Puzzle games shortcut
 Description: Adds Puzzle games to the shortcuts of the LinkedIn app icon.
 Enabled: true
@@ -1537,7 +1537,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 205
+Index: 206
 Name: Show More tab items in profile menu
 Description: Lists the items of the More tab at the bottom of the profile menu.
 Enabled: true
@@ -1576,7 +1576,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 206
+Index: 207
 Name: Glass navigation bar
 Description: Draws the navigation bar as a floating, translucent capsule with a sliding selection pill. Slide a finger along it to switch tabs. Can blur what's behind it.
 Enabled: true
@@ -1615,163 +1615,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 207
-Name: Hide tab labels
-Description: Hides the text under the icons of the navigation bar.
-Enabled: true
-Compatible packages:
-	Package name: com.linkedin.android
-	Compatible versions:
-		4.1.1264
-		4.1.1267
-		4.1.1269
-		4.1.1270
-		4.1.1272
-		4.1.1275
-		4.1.1276
-		4.1.1278
-		4.1.1280
-		4.1.1281
-		4.1.1282.1
-		4.1.1283
-		4.1.1284
-		4.1.1285
-		4.1.1287
-	Version codes:
-		4.1.1264: ARM64_V8A=217200, ARMEABI_V7A=217200, X86_64=217200, X86=217200
-		4.1.1267: ARM64_V8A=217500, ARMEABI_V7A=217500, X86_64=217500, X86=217500
-		4.1.1269: ARM64_V8A=217700, ARMEABI_V7A=217700, X86_64=217700, X86=217700
-		4.1.1270: ARM64_V8A=217800, ARMEABI_V7A=217800, X86_64=217800, X86=217800
-		4.1.1272: ARM64_V8A=218000, ARMEABI_V7A=218000, X86_64=218000, X86=218000
-		4.1.1275: ARM64_V8A=218300, ARMEABI_V7A=218300, X86_64=218300, X86=218300
-		4.1.1276: ARM64_V8A=218400, ARMEABI_V7A=218400, X86_64=218400, X86=218400
-		4.1.1278: ARM64_V8A=218600, ARMEABI_V7A=218600, X86_64=218600, X86=218600
-		4.1.1280: ARM64_V8A=218800, ARMEABI_V7A=218800, X86_64=218800, X86=218800
-		4.1.1281: ARM64_V8A=218900, ARMEABI_V7A=218900, X86_64=218900, X86=218900
-		4.1.1282.1: ARM64_V8A=219001, ARMEABI_V7A=219001, X86_64=219001, X86=219001
-		4.1.1283: ARM64_V8A=219100, ARMEABI_V7A=219100, X86_64=219100, X86=219100
-		4.1.1284: ARM64_V8A=219200, ARMEABI_V7A=219200, X86_64=219200, X86=219200
-		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
-		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
-
 Index: 208
-Name: Hide notification badges
-Description: Hides the count badges on the navigation bar tabs.
-Enabled: true
-Compatible packages:
-	Package name: com.linkedin.android
-	Compatible versions:
-		4.1.1264
-		4.1.1267
-		4.1.1269
-		4.1.1270
-		4.1.1272
-		4.1.1275
-		4.1.1276
-		4.1.1278
-		4.1.1280
-		4.1.1281
-		4.1.1282.1
-		4.1.1283
-		4.1.1284
-		4.1.1285
-		4.1.1287
-	Version codes:
-		4.1.1264: ARM64_V8A=217200, ARMEABI_V7A=217200, X86_64=217200, X86=217200
-		4.1.1267: ARM64_V8A=217500, ARMEABI_V7A=217500, X86_64=217500, X86=217500
-		4.1.1269: ARM64_V8A=217700, ARMEABI_V7A=217700, X86_64=217700, X86=217700
-		4.1.1270: ARM64_V8A=217800, ARMEABI_V7A=217800, X86_64=217800, X86=217800
-		4.1.1272: ARM64_V8A=218000, ARMEABI_V7A=218000, X86_64=218000, X86=218000
-		4.1.1275: ARM64_V8A=218300, ARMEABI_V7A=218300, X86_64=218300, X86=218300
-		4.1.1276: ARM64_V8A=218400, ARMEABI_V7A=218400, X86_64=218400, X86=218400
-		4.1.1278: ARM64_V8A=218600, ARMEABI_V7A=218600, X86_64=218600, X86=218600
-		4.1.1280: ARM64_V8A=218800, ARMEABI_V7A=218800, X86_64=218800, X86=218800
-		4.1.1281: ARM64_V8A=218900, ARMEABI_V7A=218900, X86_64=218900, X86=218900
-		4.1.1282.1: ARM64_V8A=219001, ARMEABI_V7A=219001, X86_64=219001, X86=219001
-		4.1.1283: ARM64_V8A=219100, ARMEABI_V7A=219100, X86_64=219100, X86=219100
-		4.1.1284: ARM64_V8A=219200, ARMEABI_V7A=219200, X86_64=219200, X86=219200
-		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
-		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
-
-Index: 209
-Name: Swipe between tabs
-Description: Swipe sideways to switch tabs of the navigation bar.
-Enabled: true
-Compatible packages:
-	Package name: com.linkedin.android
-	Compatible versions:
-		4.1.1264
-		4.1.1267
-		4.1.1269
-		4.1.1270
-		4.1.1272
-		4.1.1275
-		4.1.1276
-		4.1.1278
-		4.1.1280
-		4.1.1281
-		4.1.1282.1
-		4.1.1283
-		4.1.1284
-		4.1.1285
-		4.1.1287
-	Version codes:
-		4.1.1264: ARM64_V8A=217200, ARMEABI_V7A=217200, X86_64=217200, X86=217200
-		4.1.1267: ARM64_V8A=217500, ARMEABI_V7A=217500, X86_64=217500, X86=217500
-		4.1.1269: ARM64_V8A=217700, ARMEABI_V7A=217700, X86_64=217700, X86=217700
-		4.1.1270: ARM64_V8A=217800, ARMEABI_V7A=217800, X86_64=217800, X86=217800
-		4.1.1272: ARM64_V8A=218000, ARMEABI_V7A=218000, X86_64=218000, X86=218000
-		4.1.1275: ARM64_V8A=218300, ARMEABI_V7A=218300, X86_64=218300, X86=218300
-		4.1.1276: ARM64_V8A=218400, ARMEABI_V7A=218400, X86_64=218400, X86=218400
-		4.1.1278: ARM64_V8A=218600, ARMEABI_V7A=218600, X86_64=218600, X86=218600
-		4.1.1280: ARM64_V8A=218800, ARMEABI_V7A=218800, X86_64=218800, X86=218800
-		4.1.1281: ARM64_V8A=218900, ARMEABI_V7A=218900, X86_64=218900, X86=218900
-		4.1.1282.1: ARM64_V8A=219001, ARMEABI_V7A=219001, X86_64=219001, X86=219001
-		4.1.1283: ARM64_V8A=219100, ARMEABI_V7A=219100, X86_64=219100, X86=219100
-		4.1.1284: ARM64_V8A=219200, ARMEABI_V7A=219200, X86_64=219200, X86=219200
-		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
-		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
-
-Index: 210
-Name: Always show navigation bar
-Description: Keeps the navigation bar on screen while you scroll.
-Enabled: true
-Compatible packages:
-	Package name: com.linkedin.android
-	Compatible versions:
-		4.1.1264
-		4.1.1267
-		4.1.1269
-		4.1.1270
-		4.1.1272
-		4.1.1275
-		4.1.1276
-		4.1.1278
-		4.1.1280
-		4.1.1281
-		4.1.1282.1
-		4.1.1283
-		4.1.1284
-		4.1.1285
-		4.1.1287
-	Version codes:
-		4.1.1264: ARM64_V8A=217200, ARMEABI_V7A=217200, X86_64=217200, X86=217200
-		4.1.1267: ARM64_V8A=217500, ARMEABI_V7A=217500, X86_64=217500, X86=217500
-		4.1.1269: ARM64_V8A=217700, ARMEABI_V7A=217700, X86_64=217700, X86=217700
-		4.1.1270: ARM64_V8A=217800, ARMEABI_V7A=217800, X86_64=217800, X86=217800
-		4.1.1272: ARM64_V8A=218000, ARMEABI_V7A=218000, X86_64=218000, X86=218000
-		4.1.1275: ARM64_V8A=218300, ARMEABI_V7A=218300, X86_64=218300, X86=218300
-		4.1.1276: ARM64_V8A=218400, ARMEABI_V7A=218400, X86_64=218400, X86=218400
-		4.1.1278: ARM64_V8A=218600, ARMEABI_V7A=218600, X86_64=218600, X86=218600
-		4.1.1280: ARM64_V8A=218800, ARMEABI_V7A=218800, X86_64=218800, X86=218800
-		4.1.1281: ARM64_V8A=218900, ARMEABI_V7A=218900, X86_64=218900, X86=218900
-		4.1.1282.1: ARM64_V8A=219001, ARMEABI_V7A=219001, X86_64=219001, X86=219001
-		4.1.1283: ARM64_V8A=219100, ARMEABI_V7A=219100, X86_64=219100, X86=219100
-		4.1.1284: ARM64_V8A=219200, ARMEABI_V7A=219200, X86_64=219200, X86=219200
-		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
-		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
-
-Index: 211
 Name: Navigation bar
 Description: Lets you choose and sort the navigation bar tabs, including Post, Video, News and Messaging.
 Enabled: true
@@ -1810,7 +1654,163 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
+Index: 209
+Name: Hide tab labels
+Description: Hides the text under the icons of the navigation bar.
+Enabled: true
+Compatible packages:
+	Package name: com.linkedin.android
+	Compatible versions:
+		4.1.1264
+		4.1.1267
+		4.1.1269
+		4.1.1270
+		4.1.1272
+		4.1.1275
+		4.1.1276
+		4.1.1278
+		4.1.1280
+		4.1.1281
+		4.1.1282.1
+		4.1.1283
+		4.1.1284
+		4.1.1285
+		4.1.1287
+	Version codes:
+		4.1.1264: ARM64_V8A=217200, ARMEABI_V7A=217200, X86_64=217200, X86=217200
+		4.1.1267: ARM64_V8A=217500, ARMEABI_V7A=217500, X86_64=217500, X86=217500
+		4.1.1269: ARM64_V8A=217700, ARMEABI_V7A=217700, X86_64=217700, X86=217700
+		4.1.1270: ARM64_V8A=217800, ARMEABI_V7A=217800, X86_64=217800, X86=217800
+		4.1.1272: ARM64_V8A=218000, ARMEABI_V7A=218000, X86_64=218000, X86=218000
+		4.1.1275: ARM64_V8A=218300, ARMEABI_V7A=218300, X86_64=218300, X86=218300
+		4.1.1276: ARM64_V8A=218400, ARMEABI_V7A=218400, X86_64=218400, X86=218400
+		4.1.1278: ARM64_V8A=218600, ARMEABI_V7A=218600, X86_64=218600, X86=218600
+		4.1.1280: ARM64_V8A=218800, ARMEABI_V7A=218800, X86_64=218800, X86=218800
+		4.1.1281: ARM64_V8A=218900, ARMEABI_V7A=218900, X86_64=218900, X86=218900
+		4.1.1282.1: ARM64_V8A=219001, ARMEABI_V7A=219001, X86_64=219001, X86=219001
+		4.1.1283: ARM64_V8A=219100, ARMEABI_V7A=219100, X86_64=219100, X86=219100
+		4.1.1284: ARM64_V8A=219200, ARMEABI_V7A=219200, X86_64=219200, X86=219200
+		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
+		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
+
+Index: 210
+Name: Hide notification badges
+Description: Hides the count badges on the navigation bar tabs.
+Enabled: true
+Compatible packages:
+	Package name: com.linkedin.android
+	Compatible versions:
+		4.1.1264
+		4.1.1267
+		4.1.1269
+		4.1.1270
+		4.1.1272
+		4.1.1275
+		4.1.1276
+		4.1.1278
+		4.1.1280
+		4.1.1281
+		4.1.1282.1
+		4.1.1283
+		4.1.1284
+		4.1.1285
+		4.1.1287
+	Version codes:
+		4.1.1264: ARM64_V8A=217200, ARMEABI_V7A=217200, X86_64=217200, X86=217200
+		4.1.1267: ARM64_V8A=217500, ARMEABI_V7A=217500, X86_64=217500, X86=217500
+		4.1.1269: ARM64_V8A=217700, ARMEABI_V7A=217700, X86_64=217700, X86=217700
+		4.1.1270: ARM64_V8A=217800, ARMEABI_V7A=217800, X86_64=217800, X86=217800
+		4.1.1272: ARM64_V8A=218000, ARMEABI_V7A=218000, X86_64=218000, X86=218000
+		4.1.1275: ARM64_V8A=218300, ARMEABI_V7A=218300, X86_64=218300, X86=218300
+		4.1.1276: ARM64_V8A=218400, ARMEABI_V7A=218400, X86_64=218400, X86=218400
+		4.1.1278: ARM64_V8A=218600, ARMEABI_V7A=218600, X86_64=218600, X86=218600
+		4.1.1280: ARM64_V8A=218800, ARMEABI_V7A=218800, X86_64=218800, X86=218800
+		4.1.1281: ARM64_V8A=218900, ARMEABI_V7A=218900, X86_64=218900, X86=218900
+		4.1.1282.1: ARM64_V8A=219001, ARMEABI_V7A=219001, X86_64=219001, X86=219001
+		4.1.1283: ARM64_V8A=219100, ARMEABI_V7A=219100, X86_64=219100, X86=219100
+		4.1.1284: ARM64_V8A=219200, ARMEABI_V7A=219200, X86_64=219200, X86=219200
+		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
+		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
+
+Index: 211
+Name: Swipe between tabs
+Description: Swipe sideways to switch tabs of the navigation bar.
+Enabled: true
+Compatible packages:
+	Package name: com.linkedin.android
+	Compatible versions:
+		4.1.1264
+		4.1.1267
+		4.1.1269
+		4.1.1270
+		4.1.1272
+		4.1.1275
+		4.1.1276
+		4.1.1278
+		4.1.1280
+		4.1.1281
+		4.1.1282.1
+		4.1.1283
+		4.1.1284
+		4.1.1285
+		4.1.1287
+	Version codes:
+		4.1.1264: ARM64_V8A=217200, ARMEABI_V7A=217200, X86_64=217200, X86=217200
+		4.1.1267: ARM64_V8A=217500, ARMEABI_V7A=217500, X86_64=217500, X86=217500
+		4.1.1269: ARM64_V8A=217700, ARMEABI_V7A=217700, X86_64=217700, X86=217700
+		4.1.1270: ARM64_V8A=217800, ARMEABI_V7A=217800, X86_64=217800, X86=217800
+		4.1.1272: ARM64_V8A=218000, ARMEABI_V7A=218000, X86_64=218000, X86=218000
+		4.1.1275: ARM64_V8A=218300, ARMEABI_V7A=218300, X86_64=218300, X86=218300
+		4.1.1276: ARM64_V8A=218400, ARMEABI_V7A=218400, X86_64=218400, X86=218400
+		4.1.1278: ARM64_V8A=218600, ARMEABI_V7A=218600, X86_64=218600, X86=218600
+		4.1.1280: ARM64_V8A=218800, ARMEABI_V7A=218800, X86_64=218800, X86=218800
+		4.1.1281: ARM64_V8A=218900, ARMEABI_V7A=218900, X86_64=218900, X86=218900
+		4.1.1282.1: ARM64_V8A=219001, ARMEABI_V7A=219001, X86_64=219001, X86=219001
+		4.1.1283: ARM64_V8A=219100, ARMEABI_V7A=219100, X86_64=219100, X86=219100
+		4.1.1284: ARM64_V8A=219200, ARMEABI_V7A=219200, X86_64=219200, X86=219200
+		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
+		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
+
 Index: 212
+Name: Always show navigation bar
+Description: Keeps the navigation bar on screen while you scroll.
+Enabled: true
+Compatible packages:
+	Package name: com.linkedin.android
+	Compatible versions:
+		4.1.1264
+		4.1.1267
+		4.1.1269
+		4.1.1270
+		4.1.1272
+		4.1.1275
+		4.1.1276
+		4.1.1278
+		4.1.1280
+		4.1.1281
+		4.1.1282.1
+		4.1.1283
+		4.1.1284
+		4.1.1285
+		4.1.1287
+	Version codes:
+		4.1.1264: ARM64_V8A=217200, ARMEABI_V7A=217200, X86_64=217200, X86=217200
+		4.1.1267: ARM64_V8A=217500, ARMEABI_V7A=217500, X86_64=217500, X86=217500
+		4.1.1269: ARM64_V8A=217700, ARMEABI_V7A=217700, X86_64=217700, X86=217700
+		4.1.1270: ARM64_V8A=217800, ARMEABI_V7A=217800, X86_64=217800, X86=217800
+		4.1.1272: ARM64_V8A=218000, ARMEABI_V7A=218000, X86_64=218000, X86=218000
+		4.1.1275: ARM64_V8A=218300, ARMEABI_V7A=218300, X86_64=218300, X86=218300
+		4.1.1276: ARM64_V8A=218400, ARMEABI_V7A=218400, X86_64=218400, X86=218400
+		4.1.1278: ARM64_V8A=218600, ARMEABI_V7A=218600, X86_64=218600, X86=218600
+		4.1.1280: ARM64_V8A=218800, ARMEABI_V7A=218800, X86_64=218800, X86=218800
+		4.1.1281: ARM64_V8A=218900, ARMEABI_V7A=218900, X86_64=218900, X86=218900
+		4.1.1282.1: ARM64_V8A=219001, ARMEABI_V7A=219001, X86_64=219001, X86=219001
+		4.1.1283: ARM64_V8A=219100, ARMEABI_V7A=219100, X86_64=219100, X86=219100
+		4.1.1284: ARM64_V8A=219200, ARMEABI_V7A=219200, X86_64=219200, X86=219200
+		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
+		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
+
+Index: 213
 Name: Dark app icon
 Description: Black app icon with the white "in".
 Enabled: true
@@ -1849,7 +1849,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 213
+Index: 214
 Name: Material You
 Description: Uses your wallpaper's colors across the app (Android 12+).
 Enabled: true
@@ -1888,7 +1888,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 214
+Index: 215
 Name: Hide gaps and dividers
 Description: Removes the gray gaps between posts and the dividers between list items, so the feed and lists are one flat surface.
 Enabled: true
@@ -1927,7 +1927,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 215
+Index: 216
 Name: Pitch black
 Description: Black backgrounds in dark mode.
 Enabled: true
@@ -1966,7 +1966,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 216
+Index: 217
 Name: Anonymous profile viewing
 Description: Lets you view profiles without showing up in "Who viewed your profile".
 Enabled: true
@@ -2005,7 +2005,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 217
+Index: 218
 Name: Block device fingerprinting
 Description: Stops the Microsoft Fraud Protection SDK and the hidden pre-sign-in page from collecting and sending a device fingerprint.
 Enabled: true
@@ -2044,7 +2044,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 218
+Index: 219
 Name: Disable analytics
 Description: Stops most LinkedIn analytics events, video analytics, ad conversion and measurement tracking, performance counters and the advertising ID from being sent.
 Enabled: true
@@ -2086,3 +2086,193 @@ Compatible packages:
 === CLI list-patches (stderr) ===
 === Fin CLI list-patches ===
 
+=== Parcheo: Linkedin ===
+Fecha: 2026-12-22T22:07:36Z
+APK version (inicial): 4.1.1287
+Versiones candidatas: 4.1.1287,4.1.1285,4.1.1284,4.1.1283,4.1.1282.1,4.1.1281,4.1.1280,4.1.1278,4.1.1276,4.1.1275,4.1.1272,4.1.1270,4.1.1269,4.1.1267,4.1.1264
+Patches version: v2.34.0
+Patches source: amfakh/fakh-patches
+Channel: stable
+Brand: amfakh
+Arch: arm64-v8a
+TV version: false
+Build mode: apk
+Force patch: true
+Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: false
+Patches hash: 73507e09d9741ba491639098750e1a96e265839f48fad08813e8e31e5ac743a9
+DL URL: —
+
+
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=linkedin-linkedin
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=linkedin-linkedin[0m
+[0;32m[+]   Versiones candidatas (15): 4.1.1287 4.1.1285 4.1.1284 4.1.1283 4.1.1282.1 4.1.1281 4.1.1280 4.1.1278 4.1.1276 4.1.1275 4.1.1272 4.1.1270 4.1.1269 4.1.1267 4.1.1264[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=linkedin-linkedin[0m
+DEBUG: HTML de uploads = 407578 bytes
+DEBUG: content tras filtro primary = 362568 bytes
+DEBUG: 252 anchors totales
+DEBUG: versiones únicas = 66
+DEBUG   4.1.1288	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1288-release/
+DEBUG   4.1.1287	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/
+DEBUG   4.1.1286	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1286-release/
+DEBUG   4.1.1285	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1285-release/
+DEBUG   4.1.1284	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1284-release/
+[0;32m[+]     [page 1] max=2026121668 min=0.182 total=66[0m
+[0;32m[+]     [page 1] cacheado en: temp/Linkedin/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 4.1.1287[0m
+[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
+[0;32m[+]   → Versión seleccionada: 4.1.1287[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+]   Whitelist por candidata (4.1.1287): 219500[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 3 variantes encontradas
+  - BUNDLE arch=universal              dpi=120-480dpi     splits=33 vc=219500       https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-2-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits=26 vc=219500       https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-android-apk-download/
+  - APK    arch=universal              dpi=nodpi          splits= 0 vc=219500       https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-3-android-apk-download/
+INFO: 3 variantes con vc permitido
+INFO: elegida APK arch=universal dpi=nodpi splits=0 vc=219500
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-3-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-3-android-apk-download/download/?key=40dcacdcb89343b58320b1ca4a44d68732d29582&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-3-android-apk-download/download/?key=40dcacdcb89343b58320b1ca4a44d68732d29582&forcebaseapk=true[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18006496&key=d2526f185ac794c39bfd5a1db0e3c9af3dafe5f2&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18006496&key=d2526f185ac794c39bfd5a1db0e3c9af3dafe5f2&forcebaseapk=true[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → descarga OK (135993347 bytes)
+[0;32m[+] APK descargada y verificada: temp/Linkedin/raw.apk[0m
+
+=== Fin dl_apkmirror ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 4.1.1287
+Candidatos (tras filtro): 0
+=== Fin filtro ===
+
+
+--- Argumentos de parches (2) ---
+  -d=Material You
+  -d=Material icons in the navigation bar
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/amfakh/fakh-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v2.34.0 @ https://github.com/amfakh/fakh-patches/releases/download/v2.34.0/patches-2.34.0.mpp
+INFO: Latest stable via patches-bundle.json: v2.34.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.34.0__patches-2.34.0.mpp (5407724 bytes)
+INFO: Resolved patches (v2.34.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.34.0__patches-2.34.0.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.linkedin.android v4.1.1287...
+INFO: Skipping disabled: Material icons in the navigation bar
+INFO: Skipping disabled: Material You
+INFO: Applying 51 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+INFO: Building instruction indexes for 74834 classes...
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 22520 files can be decoded
+INFO: Applied: Always show navigation bar
+INFO: Applied: Anonymous profile viewing
+INFO: Applied: Auto-scroll videos
+INFO: Applied: Block device fingerprinting
+INFO: Applied: Copy text
+INFO: Applied: Dark app icon
+INFO: Applied: Disable analytics
+INFO: Applied: Disable double-tap like
+INFO: Applied: Disable screenshot share sheet
+INFO: Applied: Download media
+INFO: Applied: Expand lnkd.in links
+INFO: Applied: Expand posts
+INFO: Applied: Ghost mode
+INFO: Applied: Glass navigation bar
+INFO: Applied: GmsCore support
+INFO: Applied: Hide "Recommended for you"
+INFO: Applied: Hide "Show translation"
+INFO: Applied: Hide Follow and Connect
+INFO: Applied: Hide Premium upsells
+INFO: Applied: Hide ads
+INFO: Applied: Hide celebration posts
+INFO: Applied: Hide connection degree
+INFO: Applied: Hide engagement counts
+INFO: Applied: Hide gaps and dividers
+INFO: Applied: Hide job posts
+INFO: Applied: Hide network activity
+INFO: Applied: Hide notification badges
+INFO: Applied: Hide promoted jobs
+INFO: Applied: Hide puzzle games
+INFO: Applied: Hide sponsored messages
+INFO: Applied: Hide suggested posts
+INFO: Applied: Hide tab labels
+INFO: Applied: Hide the "New posts" button
+INFO: Applied: Hide top bar buttons
+INFO: Applied: Hide video posts
+INFO: Applied: Keep feed on reopen
+INFO: Applied: Mark as read when you reply
+INFO: Applied: More tab
+INFO: Applied: Most recent comments first
+INFO: Applied: Muted authors
+INFO: Applied: Muted words
+INFO: Applied: Navigation bar
+INFO: Applied: Open links directly
+INFO: Applied: Pitch black
+INFO: Applied: Puzzle games shortcut
+INFO: Applied: Sanitize share links
+INFO: Applied: Show More tab items in profile menu
+INFO: Applied: Show exact post time
+INFO: Applied: Show video time
+INFO: Applied: Swipe between tabs
+INFO: Applied: Tap to hide controls in viewers
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 724 unchanged extension classes to 1 DEX files
+INFO: Changed 316 of 75570 classes to mutable
+INFO: Writing 316 new classes to new DEX files
+INFO: Processing 316 classes (single threaded mode)
+INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797977266657/patcher/patched/newDex
+INFO: Stripped 304 modified and 0 removed classes from 7 original DEX files
+INFO: Carried the baseline profile over to 10 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 33 lib files
+INFO: Decoded 3936 of 22520 files on request
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 3876 of 3876 values in 3 files, 33 resource files and 0 configurations of patches for com.linkedin.android
+INFO: Reusing 22334 unchanged archive entries, rebuilding 35 entries, dropping 33 entries, leaving out 9 replaced entries
+INFO: Resource APK scan: 700ms write: 1.4s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Linkedin-v4.1.1287-amfakh-v2.34.0-arm64-v8a.apk
+INFO: Patching took 14.5 seconds
+
+═══════════════════════════════════════════════════════════════
+  ✅ ÉXITO: Linkedin  (31s)
+     APK:      Linkedin-v4.1.1287-amfakh-v2.34.0-arm64-v8a.apk
+     APK ver:  4.1.1287
+     Parches:  v2.34.0
+     Hash:     73507e09d9741ba491639098750e1a96...
+═══════════════════════════════════════════════════════════════
+
+
+--- Fin del parcheo ---
+APK final: build/Linkedin-v4.1.1287-amfakh-v2.34.0-arm64-v8a.apk
+Fecha de fin: 2026-12-22T22:08:03Z
