@@ -4,34 +4,34 @@
      Repo:    semicoloncolonel/mobile-morphe-patches
      Pkg:     com.tubi.tv
      Canal:   dev  |  Brand: semicoloncolonel  |  Arch: arm64-v8a
-     Inicio:  2026-12-22T01:47:11Z
+     Inicio:  2026-12-22T08:28:00Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/semicoloncolonel/mobile-morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.4.0-dev.68 @ https://github.com/semicoloncolonel/mobile-enhancement-patches/releases/download/v1.4.0-dev.68/patches-1.4.0-dev.68.mpp
-INFO: Latest dev via patches-bundle.json: v1.4.0-dev.68
-INFO: GitHub: downloading patches-1.4.0-dev.68.mpp from https://github.com/semicoloncolonel/mobile-enhancement-patches/releases/download/v1.4.0-dev.68/patches-1.4.0-dev.68.mpp
-INFO: GitHub: wrote 4902111 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-mobile-morphe-patches/v1.4.0-dev.68__patches-1.4.0-dev.68.mpp
-INFO: Resolved patches (v1.4.0-dev.68) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-mobile-morphe-patches/v1.4.0-dev.68__patches-1.4.0-dev.68.mpp
-INFO: Index: 367
+INFO: GitHub: bundle (dev) → v1.4.0-dev.69 @ https://github.com/semicoloncolonel/mobile-enhancement-patches/releases/download/v1.4.0-dev.69/patches-1.4.0-dev.69.mpp
+INFO: Latest dev via patches-bundle.json: v1.4.0-dev.69
+INFO: GitHub: downloading patches-1.4.0-dev.69.mpp from https://github.com/semicoloncolonel/mobile-enhancement-patches/releases/download/v1.4.0-dev.69/patches-1.4.0-dev.69.mpp
+INFO: GitHub: wrote 4924259 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-mobile-morphe-patches/v1.4.0-dev.69__patches-1.4.0-dev.69.mpp
+INFO: Resolved patches (v1.4.0-dev.69) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-mobile-morphe-patches/v1.4.0-dev.69__patches-1.4.0-dev.69.mpp
+INFO: Index: 369
 Name: Hide device identifiers
 Description: Hides details about your phone from the app. Choose which ones in the patch options. Works on any app.
 Enabled: false
 
-Index: 429
+Index: 431
 Name: Hide marketing pop-ups
 Description: Hides the marketing pop-ups that apps show through Braze or Airship. Push notifications still arrive. Apps without them are left unchanged.
 Enabled: false
 
-Index: 430
+Index: 432
 Name: Spoof signature
 Description: Reports the app's original signing certificate to its own signature checks, so a self tamper check that expects the stock certificate still passes. It does not change the app's identity to Google or any server, so on its own it does not restore push on a de-Googled phone.
 Enabled: false
 
-Index: 431
+Index: 433
 Name: Reject cookie consent
 Description: Answers the cookie and privacy banner with "Reject all" before it is shown, in apps that use OneTrust or Sourcepoint. Choices made later in the app's privacy settings are kept. Apps without them are left unchanged.
 Enabled: false
@@ -41,7 +41,7 @@ Enabled: false
 
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Tubi-Phone  (8m43s)
+  ❌ FALLÓ: Tubi-Phone  (8m45s)
      Revisa logs/Tubi-Phone.log para detalles
 ═══════════════════════════════════════════════════════════════
 

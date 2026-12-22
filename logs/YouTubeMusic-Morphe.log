@@ -4,18 +4,18 @@
      Repo:    MorpheApp/morphe-patches
      Pkg:     com.google.android.apps.youtube.music
      Canal:   dev  |  Brand: Morphe  |  Arch: arm64-v8a
-     Inicio:  2026-12-22T01:11:43Z
+     Inicio:  2026-12-22T08:17:19Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/MorpheApp/morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v2.7.0-dev.12 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.7.0-dev.12/patches-2.7.0-dev.12.mpp
-INFO: Latest dev via patches-bundle.json: v2.7.0-dev.12
-INFO: GitHub: downloading patches-2.7.0-dev.12.mpp from https://github.com/MorpheApp/morphe-patches/releases/download/v2.7.0-dev.12/patches-2.7.0-dev.12.mpp
-INFO: GitHub: wrote 23769898 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.12__patches-2.7.0-dev.12.mpp
-INFO: Resolved patches (v2.7.0-dev.12) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.12__patches-2.7.0-dev.12.mpp
+INFO: GitHub: bundle (dev) → v2.7.0-dev.14 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.7.0-dev.14/patches-2.7.0-dev.14.mpp
+INFO: Latest dev via patches-bundle.json: v2.7.0-dev.14
+INFO: GitHub: downloading patches-2.7.0-dev.14.mpp from https://github.com/MorpheApp/morphe-patches/releases/download/v2.7.0-dev.14/patches-2.7.0-dev.14.mpp
+INFO: GitHub: wrote 23817944 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.14__patches-2.7.0-dev.14.mpp
+INFO: Resolved patches (v2.7.0-dev.14) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.14__patches-2.7.0-dev.14.mpp
 INFO: Index: 0
 Name: Clone app
 Description: Changes the app package name to allow installing the same app multiple times. By default ".morphe" is appended to the package name. Each cloned install must use a unique package name. Cloning does not work with all apps and using this patch may cause app crashes or other unexpected behavior.
@@ -825,10 +825,10 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: YouTubeMusic-Morphe ===
-Fecha: 2026-12-22T01:11:49Z
+Fecha: 2026-12-22T08:17:22Z
 APK version (inicial): 9.35.54
 Versiones candidatas: 9.35.54,9.15.51
-Patches version: v2.7.0-dev.12
+Patches version: v2.7.0-dev.14
 Patches source: MorpheApp/morphe-patches
 Channel: dev
 Brand: Morphe
@@ -845,8 +845,228 @@ Patches hash:
 DL URL: —
 
 
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://apkmirror.com/apk/google-inc/youtube-music[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=youtube-music
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=youtube-music[0m
+[0;32m[+]   Versiones candidatas (2): 9.35.54 9.15.51[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=youtube-music[0m
+DEBUG: HTML de uploads = 408971 bytes
+DEBUG: content tras filtro primary = 364074 bytes
+DEBUG: 253 anchors totales
+DEBUG: versiones únicas = 67
+DEBUG   9.51.51	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-51-51-release/
+DEBUG   9.50.52	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-52-release/
+DEBUG   9.49.54	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-49-54-release/
+DEBUG   9.50.51	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-50-51-release/
+DEBUG   9.49.53	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-49-53-release/
+[0;32m[+]     [page 1] max=2026.12.18.1048586977 min=1.1.0.5 total=67[0m
+[0;32m[+]     [page 1] cacheado en: temp/YouTubeMusic-Morphe/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 9.35.54[0m
+[0;32m[+]     [page 2] fetch: https://www.apkmirror.com/uploads/page/2/?appcategory=youtube-music[0m
+DEBUG: HTML de uploads = 402560 bytes
+DEBUG: content tras filtro primary = 357612 bytes
+DEBUG: 248 anchors totales
+DEBUG: versiones únicas = 65
+DEBUG   9.37.53	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-37-53-release/
+DEBUG   9.36.51	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-36-51-release/
+DEBUG   9.36.50	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-36-50-release/
+DEBUG   9.34.53	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-34-53-release/
+DEBUG   9.35.54	https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/
+[0;32m[+]     [page 2] max=2026.12.18.1048586977 min=1.2026.342 total=65[0m
+[0;32m[+]     [page 2] cacheado en: temp/YouTubeMusic-Morphe/pages/page_2.txt[0m
+[0;32m[+]   ✓ Encontrada en página 2[0m
+[0;32m[+]   → Versión seleccionada: 9.35.54[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+]   (sin whitelist para 9.35.54)[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 13 variantes encontradas
+  - BUNDLE arch=armeabi-v7a            dpi=320dpi         splits= 2 vc=93554230     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-13-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=480dpi         splits=25 vc=93554230     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-9-android-apk-download/
+  - APK    arch=armeabi-v7a            dpi=nodpi          splits= 0 vc=93554230     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-10-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=213-480dpi     splits=12 vc=93554240     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-11-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=320-480dpi     splits=27 vc=93554240     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-12-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits=26 vc=93554240     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-7-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=nodpi          splits= 0 vc=93554240     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-8-android-apk-download/
+  - BUNDLE arch=x86                    dpi=480dpi         splits=25 vc=93554270     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-3-android-apk-download/
+  - BUNDLE arch=x86                    dpi=480dpi         splits=25 vc=93554270     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-android-apk-download/
+  - APK    arch=x86                    dpi=nodpi          splits= 0 vc=93554270     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-2-android-apk-download/
+  - BUNDLE arch=x86_64                 dpi=480dpi         splits=25 vc=93554280     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-5-android-apk-download/
+  - BUNDLE arch=x86_64                 dpi=480dpi         splits=25 vc=93554280     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-4-android-apk-download/
+  - APK    arch=x86_64                 dpi=nodpi          splits= 0 vc=93554280     https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-6-android-apk-download/
+INFO: sin whitelist, sin filtro por versionCode
+INFO: elegida APK arch=arm64-v8a dpi=nodpi splits=0 vc=93554240
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-8-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-8-android-apk-download/download/?key=d5ef91e97806dd235ad05e8659f2b86787f7d9b7&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-35-54-release/youtube-music-9-35-54-8-android-apk-download/download/?key=d5ef91e97806dd235ad05e8659f2b86787f7d9b7&forcebaseapk=true[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15806657&key=3e7956d20053017a349062ba0d6a0f6baad04889&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15806657&key=3e7956d20053017a349062ba0d6a0f6baad04889&forcebaseapk=true[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → descarga OK (71412054 bytes)
+[0;32m[+] APK descargada y verificada: temp/YouTubeMusic-Morphe/raw.apk[0m
+
+=== Fin dl_apkmirror ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 9.35.54
+Candidatos (tras filtro): 3
+  - Open other music player links
+  - Network proxy
+  - Manual song replacement
+=== Fin filtro ===
+
+
+--- Argumentos de parches (3) ---
+  -e=Open other music player links
+  -e=Network proxy
+  -e=Manual song replacement
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/MorpheApp/morphe-patches/dev/patches-bundle.json
+INFO: GitHub: bundle (dev) → v2.7.0-dev.14 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.7.0-dev.14/patches-2.7.0-dev.14.mpp
+INFO: Latest dev via patches-bundle.json: v2.7.0-dev.14
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.14__patches-2.7.0-dev.14.mpp (23817944 bytes)
+INFO: Resolved patches (v2.7.0-dev.14) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.14__patches-2.7.0-dev.14.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.google.android.apps.youtube.music v9.35.54...
+INFO: Skipping disabled: Clone app (default)
+INFO: Skipping disabled: Change installer source (default)
+INFO: Skipping disabled: Override certificate pinning (default)
+INFO: Skipping disabled: Spoof signature (default)
+INFO: Skipping disabled: Disable Play Store updates (default)
+INFO: Applying 78 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+INFO: Building instruction indexes for 37249 classes...
+INFO: Extracting raw resources on request
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 5388 files can be decoded
+INFO: Applied: A-B loop
+INFO: Applied: Android Auto
+INFO: Applied: Android Auto third-party apps
+INFO: Applied: Animated artwork
+INFO: Applied: App refresh rate
+INFO: Applied: Apple Music player
+INFO: Applied: Ask Music
+INFO: Applied: Casting
+INFO: Applied: Change header
+INFO: Applied: Change miniplayer color
+INFO: Applied: Change start page
+INFO: Applied: Check watch history domain name resolution
+INFO: Applied: Crossfade
+INFO: Applied: Custom branding
+INFO: Applied: Custom font
+INFO: Applied: Disable DRC audio
+INFO: Applied: Disable QUIC protocol
+INFO: Applied: Disable audio ducking
+INFO: Applied: Disable auto captions
+INFO: Applied: Disable dislike redirection
+INFO: Applied: Disable swipe to change track
+INFO: Applied: Discord Rich Presence
+INFO: Applied: Downloads
+INFO: Applied: Enable audio/video switch
+INFO: Applied: Enable debugging
+INFO: Applied: Enable exclusive audio playback
+INFO: Applied: Enable forced miniplayer
+INFO: Applied: Enable swipe to dismiss miniplayer
+INFO: Applied: Force original audio
+INFO: Applied: Force portrait orientation
+INFO: Applied: Gemini support for Android Auto
+INFO: Applied: Glass menus
+INFO: Applied: GmsCore support
+INFO: Applied: Gradient effects
+INFO: Applied: Hide ads
+INFO: Applied: Hide flyout menu components
+INFO: Applied: Hide layout components
+INFO: Applied: Hide music action buttons
+INFO: Applied: Jam queue sharing
+INFO: Applied: Manual song replacement
+INFO: Applied: Media notification controls
+INFO: Applied: Miniplayer previous and next buttons
+INFO: Applied: Navigation bar
+INFO: Applied: Network proxy
+INFO: Applied: No automatic mix
+INFO: Applied: Open other music player links
+INFO: Applied: Open system share sheet
+INFO: Applied: Pause when muted
+INFO: Applied: Play album songs
+INFO: Applied: Playback speed
+INFO: Applied: Player view count
+INFO: Applied: Playlist tags
+INFO: Applied: Playlist track tap action
+INFO: Applied: PoToken provider
+INFO: Applied: Queue likes filter
+INFO: Applied: Remember repeat state
+INFO: Applied: Remember shuffle state
+INFO: Applied: Remember video quality
+INFO: Applied: Remove background playback restrictions
+INFO: Applied: Remove viewer discretion dialog
+INFO: Applied: Return YouTube Dislike
+INFO: Applied: Sanitize sharing links
+INFO: Applied: Save start time
+INFO: Applied: Scrobbling
+INFO: Applied: Settings assistant
+INFO: Applied: Settings menu filter
+INFO: Applied: Share links of other music services
+INFO: Applied: Shuffle only unplayed album tracks
+INFO: Applied: Skip silence
+INFO: Applied: Smart downloads
+INFO: Applied: Smart loudness control
+INFO: Applied: SoundProof
+INFO: Applied: SponsorBlock
+INFO: Applied: Spoof app version
+INFO: Applied: Spoof video streams
+INFO: Applied: Theme
+INFO: Applied: Video effects
+INFO: Applied: Third-party lyrics
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 9913 unchanged extension classes to 4 DEX files
+INFO: Changed 825 of 47297 classes to mutable
+INFO: Writing 825 new classes to new DEX files
+INFO: Processing 825 classes in parallel (4 threads)
+INFO: Wrote 3 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797927452002/patcher/patched/newDex
+INFO: Stripped 690 modified and 0 removed classes from 5 original DEX files
+INFO: Carried the baseline profile over to 5 DEX files
+INFO: Compiling modified resources
+INFO: Decoded 0 of 5388 files on request
+INFO: Unescaping strings
+INFO: Post-processing package name change
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 2804 of 2804 values in 83 files, 163 resource files and 271 configurations of patches for com.google.android.apps.youtube.music
+INFO: Reusing 5061 unchanged archive entries, rebuilding 165 entries, dropping 0 entries, leaving out 7 replaced entries
+INFO: Resource APK scan: 300ms write: 800ms
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/YouTubeMusic-Morphe-v9.35.54-Morphe-v2.7.0-dev.14-arm64-v8a.apk
+INFO: Patching took 8.0 seconds
+
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: YouTubeMusic-Morphe  (8m46s)
-     Revisa logs/YouTubeMusic-Morphe.log para detalles
+  ✅ ÉXITO: YouTubeMusic-Morphe  (22s)
+     APK:      YouTubeMusic-Morphe-v9.35.54-Morphe-v2.7.0-dev.14-arm64-v8a.apk
+     APK ver:  9.35.54
+     Parches:  v2.7.0-dev.14
+     Hash:     ...
 ═══════════════════════════════════════════════════════════════
 
+
+--- Fin del parcheo ---
+APK final: build/YouTubeMusic-Morphe-v9.35.54-Morphe-v2.7.0-dev.14-arm64-v8a.apk
+Fecha de fin: 2026-12-22T08:17:41Z

@@ -1,37 +1,17 @@
 {
   "Tubi-TV": {
     "first_failed_at": "2026-12-18T22:45:29Z",
-    "last_attempt_at": "2026-12-22T01:47:11Z",
-    "attempts": 16
+    "last_attempt_at": "2026-12-22T08:28:00Z",
+    "attempts": 17
   },
   "Tubi-Phone": {
     "first_failed_at": "2026-12-18T22:54:18Z",
-    "last_attempt_at": "2026-12-22T01:55:54Z",
-    "attempts": 16
+    "last_attempt_at": "2026-12-22T08:36:45Z",
+    "attempts": 17
   },
   "Spotify": {
     "first_failed_at": "2026-12-19T18:31:55Z",
-    "last_attempt_at": "2026-12-22T02:13:31Z",
-    "attempts": 12
-  },
-  "YouTubeMusic-Morphe": {
-    "first_failed_at": "2026-12-21T18:39:48Z",
-    "last_attempt_at": "2026-12-22T01:20:29Z",
-    "attempts": 2
-  },
-  "YouTube-Morphe": {
-    "first_failed_at": "2026-12-21T18:48:32Z",
-    "last_attempt_at": "2026-12-22T01:29:13Z",
-    "attempts": 2
-  },
-  "YouTube-Tablet-Morphe": {
-    "first_failed_at": "2026-12-21T18:57:16Z",
-    "last_attempt_at": "2026-12-22T01:37:56Z",
-    "attempts": 2
-  },
-  "Pluto-TV": {
-    "first_failed_at": "2026-12-22T02:04:38Z",
-    "last_attempt_at": "2026-12-22T02:04:38Z",
-    "attempts": 1
+    "last_attempt_at": "2026-12-22T08:46:14Z",
+    "attempts": 13
   }
 }
