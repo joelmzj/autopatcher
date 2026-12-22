@@ -97,8 +97,8 @@ https://github.com/joelmzj/autopatcher
 ### YouTubeMusic-Morphe (`app.morphe.android.apps.youtube.music`)
 
 - **App:** v9.35.54
-- **Parches:** v2.7.0-dev.10 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
-- **Actualizado:** 2026-12-20 15:04 UTC
+- **Parches:** v2.7.0-dev.14 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+- **Actualizado:** 2026-12-22 08:17 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.apps.youtube.music%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTubeMusic-Morphe%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTubeMusic-Morphe-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -119,8 +119,8 @@ https://github.com/joelmzj/autopatcher
 ### YouTube-Morphe (`app.morphe.android.youtube`)
 
 - **App:** v21.35.448
-- **Parches:** v2.7.0-dev.10 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
-- **Actualizado:** 2026-12-20 15:04 UTC
+- **Parches:** v2.7.0-dev.14 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+- **Actualizado:** 2026-12-22 08:18 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.youtube%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTube-Morphe%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTube-Morphe-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -141,8 +141,8 @@ https://github.com/joelmzj/autopatcher
 ### YouTube-Tablet-Morphe (`app.morphe.android.youtube`)
 
 - **App:** v20.26.46
-- **Parches:** v2.7.0-dev.10 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
-- **Actualizado:** 2026-12-20 15:05 UTC
+- **Parches:** v2.7.0-dev.14 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+- **Actualizado:** 2026-12-22 08:18 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.youtube%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTube-Tablet-Morphe%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTube-Tablet-Morphe-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -283,9 +283,9 @@ https://github.com/joelmzj/autopatcher
 
 ### Pluto-TV (`tv.pluto.android`)
 
-- **App:** v17.4.0
-- **Parches:** v1.3.0-dev.26 (dev) · [semicoloncolonel/tv-morphe-patches](https://github.com/semicoloncolonel/tv-morphe-patches)
-- **Actualizado:** 2026-12-18 22:54 UTC
+- **App:** v17.6.0
+- **Parches:** v1.3.0-dev.29 (dev) · [semicoloncolonel/tv-morphe-patches](https://github.com/semicoloncolonel/tv-morphe-patches)
+- **Actualizado:** 2026-12-22 08:37 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522tv.pluto.android%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Pluto-TV%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EPluto-TV-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -295,8 +295,8 @@ https://github.com/joelmzj/autopatcher
 ### Linkedin (`com.linkedin.android`)
 
 - **App:** v4.1.1287
-- **Parches:** v2.33.0 (stable) · [amfakh/fakh-patches](https://github.com/amfakh/fakh-patches)
-- **Actualizado:** 2026-12-21 08:29 UTC
+- **Parches:** v2.33.1 (stable) · [amfakh/fakh-patches](https://github.com/amfakh/fakh-patches)
+- **Actualizado:** 2026-12-22 08:37 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.linkedin.android%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Linkedin%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ELinkedin-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
