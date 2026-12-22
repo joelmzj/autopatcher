@@ -4,19 +4,19 @@
      Repo:    bearinmindcat/morphe-patches
      Pkg:     com.google.android.apps.maps
      Canal:   stable  |  Brand: bearinmindcat  |  Arch: arm64-v8a
-     Inicio:  2026-12-22T08:18:40Z
+     Inicio:  2026-12-22T16:26:48Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/bearinmindcat/morphe-patches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v2.10.5 @ https://github.com/bearinmindcat/morphe-patches/releases/download/v2.10.5/patches-2.10.5.mpp
-INFO: Latest stable via patches-bundle.json: v2.10.5
-INFO: GitHub: downloading patches-2.10.5.mpp from https://github.com/bearinmindcat/morphe-patches/releases/download/v2.10.5/patches-2.10.5.mpp
-INFO: GitHub: wrote 11666841 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.10.5__patches-2.10.5.mpp
-INFO: Resolved patches (v2.10.5) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.10.5__patches-2.10.5.mpp
-INFO: Index: 71
+INFO: GitHub: bundle (main) → v2.10.6 @ https://github.com/bearinmindcat/morphe-patches/releases/download/v2.10.6/patches-2.10.6.mpp
+INFO: Latest stable via patches-bundle.json: v2.10.6
+INFO: GitHub: downloading patches-2.10.6.mpp from https://github.com/bearinmindcat/morphe-patches/releases/download/v2.10.6/patches-2.10.6.mpp
+INFO: GitHub: wrote 11818945 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.10.6__patches-2.10.6.mpp
+INFO: Resolved patches (v2.10.6) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.10.6__patches-2.10.6.mpp
+INFO: Index: 77
 Name: Account sheet cleanup
 Description: Removes the "More from this app" label from the account sheet, and keeps the sheet open when you come back from Settings or Customization or tap "Your profile", instead of dropping back to the map.
 Enabled: true
@@ -25,7 +25,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 72
+Index: 78
 Name: Remove sign-in prompts
 Description: Removes Google's sign-in prompts: the first-launch "Make it your map" page, the search screen's "Tired of typing?" card and the account sheet's "Sign in" pill. Tapping "Your profile" (or the pill, where it still shows) answers with a "Can't sign in" toast instead of nothing. With Add microG-RE support, which signs in, only the first-launch page and the card go.
 Enabled: true
@@ -34,7 +34,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 73
+Index: 79
 Name: Trim account menu
 Description: Removes Your Timeline, Location sharing, Your data in Maps and Help & feedback from the account sheet. Left out with Add microG-RE support, whose account features need them.
 Enabled: true
@@ -43,7 +43,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 74
+Index: 80
 Name: Bypass Play Services checks
 Description: Makes Maps' bundled Play services signature and availability checks always pass, so it runs re-signed and with Play services disabled or absent, and lets it load tiles, search and routing by sending Google's own package and certificate in the identity headers the Maps backend checks. Where Play services or Android Auto rejects the re-signed app, Maps degrades instead of crashing. Also skips Google's "isn't Play Protect certified" page, and with no Play services at all uses Android's own Cronet so the map still loads.
 Enabled: true
@@ -52,7 +52,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 75
+Index: 81
 Name: Location provider toggle
 Description: Adds a Location source choice to the Customization screen: Android's own location providers, microG-RE's or Google Play services' fused provider. With Android, neither is ever asked for a location. A source that is missing or disabled is never used, so location keeps working without it. Also keeps the network (Wi-Fi/cell) provider registered when no fused provider answers, instead of GPS only, so a fix does not go stale indoors.
 Enabled: true
@@ -61,7 +61,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 76
+Index: 82
 Name: Add microG-RE support
 Description: Builds microG Maps, a separate app that signs in to your Google account through microG-RE (MicroG-RE or ReVanced GmsCore). Not for root installs; for original microG, use Add original microG support.
 Enabled: false
@@ -70,7 +70,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 77
+Index: 83
 Name: Add original microG support
 Description: Signs in through original microG on ROMs with signature spoofing. Keeps Maps' own package name; allow signature spoofing for it.
 Enabled: false
@@ -79,7 +79,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 78
+Index: 84
 Name: Any media app
 Description: Navigation's Default media app (Settings > Navigation) offers every music and podcast app that works with Android Auto, such as Poweramp, also where Google switches media controls off. Spotify connects like the other apps; YouTube Music only connects to Google's own Maps.
 Enabled: true
@@ -88,7 +88,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 79
+Index: 85
 Name: Follow playing media
 Description: Navigation's media controls show what any app is playing (needs notification access).
 Enabled: true
@@ -97,7 +97,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 80
+Index: 86
 Name: Hide ads and clutter
 Description: Hides promoted map pins (on the map, in search results and along a route) and "Sponsored" search results, Gemini's AI summaries ("Know before you go" and the review summary), the row of businesses under an address on its place sheet, the home tab's Explore feed, the Explore / Contribute / You tabs and the share sheet Maps opens on a screenshot. Each can be switched back on on the Customization screen.
 Enabled: true
@@ -106,7 +106,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 81
+Index: 87
 Name: Media panel can be closed
 Description: Navigation's media button stays above the media controls, so they can be closed again; the lowered sheet ends right below them and the row of media apps scrolls.
 Enabled: true
@@ -115,7 +115,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 82
+Index: 88
 Name: Remove permissions
 Description: Removes permissions that only serve Google-account features or Google's data collection: background location, physical activity, contacts, microphone (voice search stops working), camera (Lens and Live View stop working), car speed, advertising ID, push messages and Google services settings. Left out with Add microG-RE support, whose account features need them.
 Enabled: true
@@ -124,7 +124,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 83
+Index: 89
 Name: Remove telemetry
 Description: Points the Firebase Installations and Play services compliance check-ins at an unresolvable host, turns Firebase Analytics off, stops every ad impression and click ping from being sent, and deregisters Google's logging, performance-monitoring, survey and Location History libraries and the on-device federated-learning services. With Add microG-RE support, Firebase Installations and Location History are left alone, so Timeline, account sync and push messages keep working.
 Enabled: true
@@ -133,7 +133,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 84
+Index: 90
 Name: Proxy
 Description: Adds a Proxy screen to Customization that sends Maps' own traffic, map data included, through an HTTP proxy -- for example Orbot's (127.0.0.1:8118) to use Tor. Map data never falls back to a direct connection: if the proxy stops, Maps stops loading. Needs a recent Play services network engine (Cronet); Maps warns when it cannot take the proxy.
 Enabled: true
@@ -142,7 +142,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 85
+Index: 91
 Name: Better offline maps
 Description: Reworks the offline area picker: zooming out really selects more instead of being shrunk to Google's size cap, the box can be resized by dragging its edges and corners, a large area is split into several downloads whose true total size is shown, and areas already downloaded are drawn on the map. Can be turned off on the Customization screen.
 Enabled: true
@@ -151,7 +151,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 86
+Index: 92
 Name: Blue pin
 Description: Chromium-coloured flat map pin on every in-app product logo and the search bar's leading icon.
 Enabled: true
@@ -160,7 +160,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 87
+Index: 93
 Name: Change app name
 Description: Sets the launcher and in-app app name.
 Enabled: true
@@ -169,7 +169,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 88
+Index: 94
 Name: Change package name
 Description: Installs alongside stock Google Maps under its own package name. On by default, because stock Maps comes built into most phones and cannot be replaced by a patched copy.
 Enabled: true
@@ -178,7 +178,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 89
+Index: 95
 Name: Legacy icon
 Description: Uses the flat multicolour pin Maps had before the 2025 gradient icon as the launcher icon and on the screen Maps opens with. With Add microG-RE support, microG's C sits in the pin's circle.
 Enabled: true
@@ -187,7 +187,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 90
+Index: 96
 Name: Offline saved places
 Description: Save places without a Google account, kept only on the phone: Save opens Maps' own "Place saved" sheet (Want to go, Travel plans, Starred places, Favorites, your own lists, a note), and a "Local saved" row on the account sheet rebuilds Maps' You tab -- your recent places, your lists and labels (Home, Work, your own) -- with export and import (backup file, KML, Google Takeout's saved lists and Saved Places.json, several files or the whole Takeout .zip at once). It also has a Timeline: where the phone has been, grouped into days and visits, kept only on the phone, with GPX export. Recording is off until switched on there; it shows a notification while it runs. With Add microG-RE support, Maps' own Save keeps syncing to your account and Local saved instead copies the account's saved lists to the phone (Pull from Google account).
 Enabled: true
@@ -196,7 +196,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 91
+Index: 97
 Name: Review counts in navigation search
 Description: Places found while navigating show their review count next to the rating.
 Enabled: true
@@ -205,7 +205,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 92
+Index: 98
 Name: Black theme
 Description: AMOLED-black theme. Pins Maps' own dark mode and its separate navigation colour scheme, and remaps colour resources, drawable fills and draw-time paints so no surface is left grey.
 Enabled: true
@@ -214,7 +214,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 93
+Index: 99
 Name: Customization screen
 Description: Adds a Customization row under Settings on the account sheet and at the top of Settings, with switches for the patches here that can be turned back off inside the app.
 Enabled: true
@@ -223,7 +223,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 94
+Index: 100
 Name: Light map
 Description: Adds a Customization switch that keeps the map light while Maps' menus are dark.
 Enabled: true
@@ -232,7 +232,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 95
+Index: 101
 Name: Zoom controls in navigation
 Description: Adds +, − and reset tiles during turn-by-turn that change the navigation zoom while the camera keeps following the car.
 Enabled: true
@@ -241,7 +241,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 96
+Index: 102
 Name: Power saving mode
 Description: Brings the Pixel-only power saving mode to every phone: while driving with navigation, press the power button and Maps shows only key information such as the next turn on a black screen. Turn it on or off in Settings > Navigation > Power saving mode. Pixels that have it built in keep Google's own version unless Power saving mode is turned on in Power Saving Options, a row on the account sheet under Customization, which also has: a navigation button that opens the power saving screen without locking the phone, switching to it by itself when idle, the normal screen near turns, a speedometer on it, a lower frame rate, and its black map in navigation or all over Maps.
 Enabled: true
@@ -250,7 +250,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 97
+Index: 103
 Name: Rectangle shapes
 Description: Squares off rounded corners across the UI, including the two round navigation buttons.
 Enabled: true
@@ -259,7 +259,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 98
+Index: 104
 Name: 120 refresh rate
 Description: Lifts the 60 Hz limit Maps puts on itself, on the app and on the map, so it can run at your screen's full refresh rate (such as 120 Hz). Uses more battery, most of all while navigating. Off by default: switch it on on the Customization screen.
 Enabled: true
@@ -268,7 +268,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 99
+Index: 105
 Name: Map region
 Description: Adds a Customization option to pick the country the map's names and borders are shown for.
 Enabled: true
@@ -277,7 +277,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 100
+Index: 106
 Name: Avoid Flock cameras
 Description: Steers driving directions around Flock cameras: when Google's route passes one, a camera-free way is worked out with BRouter, an OpenStreetMap router, and Maps asks Google again for a route through it, so Google still times and navigates the trip, and keeps it through reroutes. A detour longer than half again the distance is dropped. Off until turned on in Waze & external data source, with Flock cameras; your route's start and end go to brouter.de. Trips with stops are left as they are.
 Enabled: true
@@ -286,7 +286,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 101
+Index: 107
 Name: Flock cameras
 Description: Puts Flock and other license plate reader cameras on the map, from OpenStreetMap -- the cameras DeFlock's volunteers map -- and chimes and shows a note when one is coming up ahead. Off until turned on in Waze & external data source, a row on the account sheet, because it downloads the ones near you from an OpenStreetMap server, over the same area as the speed cameras.
 Enabled: true
@@ -295,7 +295,16 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 102
+Index: 108
+Name: Don't duck media for voice guidance
+Description: Navigation's spoken prompts no longer take audio focus, so music and podcasts keep their volume instead of being ducked or paused. Off by default.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.maps
+	Compatible versions:
+		26.44.06.1006895251
+
+Index: 109
 Name: Speed cameras
 Description: Chimes and shows a note when a speed or red light camera is coming up ahead, and puts the cameras on the map, from OpenStreetMap. Off until turned on in Waze & external data source, a row on the account sheet, because it downloads the cameras near you from an OpenStreetMap server -- an area you choose there, about 25 to 175 km across.
 Enabled: true
@@ -304,7 +313,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 103
+Index: 110
 Name: Speeding chime
 Description: Plays a chime when your speed passes the speed limit during navigation, as Waze does. Maps itself only turns its speedometer red. When it chimes is chosen in Waze & external data source, a row on the account sheet.
 Enabled: true
@@ -313,7 +322,7 @@ Compatible packages:
 	Compatible versions:
 		26.44.06.1006895251
 
-Index: 104
+Index: 111
 Name: Waze alerts
 Description: Shows the alerts a Waze on the same phone is tracking -- police to begin with, and any of crashes, hazards, traffic jams, closures and speed cameras -- as pins on the map, with a chime and a note as one comes up ahead. Off until turned on in Waze & external data source. Waze has to be patched with Share alerts with Maps, signed in and open; in the background is enough.
 Enabled: true
@@ -325,3 +334,195 @@ Compatible packages:
 === CLI list-patches (stderr) ===
 === Fin CLI list-patches ===
 
+=== Parcheo: GoogleMaps ===
+Fecha: 2026-12-22T16:26:52Z
+APK version (inicial): 26.44.06.1006895251
+Versiones candidatas: 26.44.06.1006895251
+Patches version: v2.10.6
+Patches source: bearinmindcat/morphe-patches
+Channel: stable
+Brand: bearinmindcat
+Arch: arm64-v8a
+TV version: false
+Build mode: module
+Force patch: true
+Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: false
+Patches hash: 9829458b49583f053ab161fe360266e4a2ea4e5a08340253d8a31f5958a4fb8b
+DL URL: —
+
+
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/google-inc/maps/[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=maps
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=maps[0m
+[0;32m[+]   Versiones candidatas (1): 26.44.06.1006895251[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=maps[0m
+DEBUG: HTML de uploads = 406700 bytes
+DEBUG: content tras filtro primary = 361714 bytes
+DEBUG: 251 anchors totales
+DEBUG: versiones únicas = 66
+DEBUG   26.51.00.1043628008	https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-51-00-1043628008-release/
+DEBUG   26.49.01.1032234246	https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-49-01-1032234246-release/
+DEBUG   26.50.01.1037654286	https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-50-01-1037654286-release/
+DEBUG   26.50.00.1037654286	https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-50-00-1037654286-release/
+DEBUG   26.48.01.1027729593	https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-48-01-1027729593-release/
+[0;32m[+]     [page 1] max=beta min=0.0.178 total=66[0m
+[0;32m[+]     [page 1] cacheado en: temp/GoogleMaps/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 26.44.06.1006895251[0m
+[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
+[0;32m[+]   → Versión seleccionada: 26.44.06.1006895251[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-44-06-1006895251-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-44-06-1006895251-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+]   (sin whitelist para 26.44.06.1006895251)[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 3 variantes encontradas
+  - BUNDLE arch=arm64-v8a              dpi=240-640dpi     splits=28 vc=1068856906   https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-44-06-1006895251-release/google-maps-26-44-06-1006895251-android-apk-download/
+  - BUNDLE arch=universal              dpi=120-480dpi     splits=34 vc=1068856906   https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-44-06-1006895251-release/google-maps-26-44-06-1006895251-2-android-apk-download/
+  - APK    arch=universal              dpi=nodpi          splits= 0 vc=1068856906   https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-44-06-1006895251-release/google-maps-26-44-06-1006895251-3-android-apk-download/
+INFO: sin whitelist, sin filtro por versionCode
+INFO: elegida APK arch=universal dpi=nodpi splits=0 vc=1068856906
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-44-06-1006895251-release/google-maps-26-44-06-1006895251-3-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-44-06-1006895251-release/google-maps-26-44-06-1006895251-3-android-apk-download/download/?key=76bdd8a1c8432b7766853fa5eca34b0780f6ea3c&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-44-06-1006895251-release/google-maps-26-44-06-1006895251-3-android-apk-download/download/?key=76bdd8a1c8432b7766853fa5eca34b0780f6ea3c&forcebaseapk=true[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17078190&key=1672d1a2e8df5431f2a54aa87658bd7f9ac89542&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17078190&key=1672d1a2e8df5431f2a54aa87658bd7f9ac89542&forcebaseapk=true[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → descarga OK (306396273 bytes)
+[0;32m[+] APK descargada y verificada: temp/GoogleMaps/raw.apk[0m
+
+=== Fin dl_apkmirror ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 26.44.06.1006895251
+Candidatos (tras filtro): 2
+  - Add microG-RE support
+  - Add original microG support
+=== Fin filtro ===
+
+
+--- Argumentos de parches (5) ---
+  -d=Change app name
+  -d=Change package name
+  -d=Legacy icon
+  -d=Add original microG support
+  -d=Add microG-RE support
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/bearinmindcat/morphe-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v2.10.6 @ https://github.com/bearinmindcat/morphe-patches/releases/download/v2.10.6/patches-2.10.6.mpp
+INFO: Latest stable via patches-bundle.json: v2.10.6
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.10.6__patches-2.10.6.mpp (11818945 bytes)
+INFO: Resolved patches (v2.10.6) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.10.6__patches-2.10.6.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.google.android.apps.maps v26.44.06.1006895251...
+INFO: Skipping disabled: Add microG-RE support
+INFO: Skipping disabled: Add original microG support
+INFO: Skipping disabled: Change app name
+INFO: Skipping disabled: Change package name
+INFO: Skipping disabled: Legacy icon
+INFO: Applying 30 patches...
+INFO: Deleting existing temporary files directory
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 9148 files can be decoded
+INFO: Executing patches
+INFO: Building instruction indexes for 72579 classes...
+INFO: Applied: 120 refresh rate
+INFO: Applied: Account sheet cleanup
+INFO: Applied: Any media app
+INFO: Applied: Avoid Flock cameras
+INFO: Applied: Better offline maps
+Dec 22, 2026 4:27:16 PM org.ungoogled.patches.maps.ui.SharedUiPatchesKt shapeShimsPatch$lambda$0$0
+INFO: Shape/colour shims: 1386 call sites in 702 methods; avatars kept round: [Lbuns;, Lcom/google/android/libraries/onegoogle/account/disc/AvatarView;, Lcom/google/android/libraries/onegoogle/account/disc/SimpleAvatarView;, Lcvel;]
+INFO: Applied: Black theme
+INFO: Applied: Blue pin
+INFO: Applied: Bypass Play Services checks
+INFO: Applied: Customization screen
+INFO: Applied: Don't duck media for voice guidance
+INFO: Applied: Flock cameras
+INFO: Applied: Follow playing media
+INFO: Applied: Hide ads and clutter
+INFO: Applied: Light map
+INFO: Applied: Location provider toggle
+INFO: Applied: Map region
+INFO: Applied: Media panel can be closed
+INFO: Applied: Offline saved places
+INFO: Applied: Proxy
+Dec 22, 2026 4:27:39 PM org.ungoogled.patches.maps.ui.rectangle.RectangleShapesPatchKt rectangleShapesResourcePatch$lambda$0$0
+INFO: Rectangle shapes: 77 dimens, 76 styles, 111 drawables, 8 masks in 4 densities
+INFO: Applied: Rectangle shapes
+INFO: Applied: Remove permissions
+INFO: Applied: Remove sign-in prompts
+INFO: Applied: Remove telemetry
+INFO: Applied: Review counts in navigation search
+INFO: Applied: Speed cameras
+INFO: Applied: Speeding chime
+INFO: Applied: Trim account menu
+INFO: Applied: Waze alerts
+INFO: Applied: Zoom controls in navigation
+INFO: Applied: Power saving mode
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 363 unchanged extension classes to 1 DEX files
+INFO: Changed 647 of 72957 classes to mutable
+INFO: Writing 647 new classes to new DEX files
+INFO: Processing 647 classes in parallel (4 threads)
+INFO: Wrote 2 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797956824246/patcher/patched/newDex
+INFO: Stripped 632 modified and 0 removed classes from 9 original DEX files
+INFO: Carried the baseline profile over to 12 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 57 lib files
+INFO: Decoded 6302 of 9148 files on request
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 0 of 0 values in 0 files, 475 resource files and 13 configurations of patches for com.google.android.apps.maps
+INFO: Reusing 8750 unchanged archive entries, rebuilding 477 entries, dropping 68 entries, leaving out 12 replaced entries
+INFO: Resource APK scan: 600ms write: 1.6s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/GoogleMaps-v26.44.06.1006895251-bearinmindcat-v2.10.6-arm64-v8a.apk
+INFO: Patching took 41.9 seconds
+
+--- Contenido de module.prop ---
+id=googlemaps-stable-arm64
+name=GoogleMaps (bearinmindcat)
+version=v26.44.06.1006895251 (patches v2.10.6.mpp)
+versionCode=2026122216
+author=joelmzj
+description=GoogleMaps (bearinmindcat) module
+updateJson=https://raw.githubusercontent.com/joelmzj/autopatcher/update/stable/googlemaps-arm64.json
+--------------------------------
+
+═══════════════════════════════════════════════════════════════
+  ✅ ÉXITO: GoogleMaps  (1m17s)
+     APK:      GoogleMaps-v26.44.06.1006895251-bearinmindcat-v2.10.6-arm64-v8a.apk
+     APK ver:  26.44.06.1006895251
+     Parches:  v2.10.6
+     Hash:     9829458b49583f053ab161fe360266e4...
+═══════════════════════════════════════════════════════════════
+
+
+--- Fin del parcheo ---
+APK final: build/GoogleMaps-v26.44.06.1006895251-bearinmindcat-v2.10.6-arm64-v8a.apk
+Módulo: build/GoogleMaps-v26.44.06.1006895251-bearinmindcat-v2.10.6-arm64-v8a.zip
+Fecha de fin: 2026-12-22T16:28:05Z

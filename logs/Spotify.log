@@ -4,7 +4,7 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.spotify.music
      Canal:   dev  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-22T08:37:29Z
+     Inicio:  2026-12-22T16:46:30Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -23,7 +23,7 @@ WARN: No compatible patches found in: /home/runner/work/autopatcher/autopatcher/
 
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Spotify  (8m45s)
+  ❌ FALLÓ: Spotify  (8m46s)
      Revisa logs/Spotify.log para detalles
 ═══════════════════════════════════════════════════════════════
 
