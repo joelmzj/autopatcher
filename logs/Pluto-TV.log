@@ -4,17 +4,17 @@
      Repo:    semicoloncolonel/tv-morphe-patches
      Pkg:     tv.pluto.android
      Canal:   dev  |  Brand: semicoloncolonel  |  Arch: armeabi-v7a
-     Inicio:  2026-12-21T19:15:15Z
+     Inicio:  2026-12-22T01:55:54Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/semicoloncolonel/tv-morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.3.0-dev.27 @ https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.3.0-dev.27/patches-1.3.0-dev.27.mpp
-INFO: Latest dev via patches-bundle.json: v1.3.0-dev.27
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.27__patches-1.3.0-dev.27.mpp (1361551 bytes)
-INFO: Resolved patches (v1.3.0-dev.27) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.27__patches-1.3.0-dev.27.mpp
+INFO: GitHub: bundle (dev) → v1.3.0-dev.28 @ https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.3.0-dev.28/patches-1.3.0-dev.28.mpp
+INFO: Latest dev via patches-bundle.json: v1.3.0-dev.28
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.28__patches-1.3.0-dev.28.mpp (1361695 bytes)
+INFO: Resolved patches (v1.3.0-dev.28) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.3.0-dev.28__patches-1.3.0-dev.28.mpp
 INFO: Index: 76
 Name: Mask live ad breaks
 Description: Covers live ad breaks with a "We'll be right back!" screen and mutes them.
@@ -151,6 +151,9 @@ Compatible packages:
 	Form factor: TV
 	Compatible versions:
 		5.27.0
+		5.28.0
+	Version codes:
+		5.28.0: ARM64_V8A=515814, ARMEABI_V7A=515814, X86_64=515814, X86=515814
 	Package name: com.espn.score_center
 	Form factor: TV
 	Compatible versions:
@@ -383,6 +386,9 @@ Compatible packages:
 	Form factor: TV
 	Compatible versions:
 		5.27.0
+		5.28.0
+	Version codes:
+		5.28.0: ARM64_V8A=515814, ARMEABI_V7A=515814, X86_64=515814, X86=515814
 	Package name: com.plexapp.android
 	Form factor: TV
 	Compatible versions:
@@ -450,4 +456,30 @@ Enabled: false
 
 === CLI list-patches (stderr) ===
 === Fin CLI list-patches ===
+
+=== Parcheo: Pluto-TV ===
+Fecha: 2026-12-22T01:55:57Z
+APK version (inicial): 17.4.0
+Versiones candidatas: 17.4.0,17.3.0
+Patches version: v1.3.0-dev.28
+Patches source: semicoloncolonel/tv-morphe-patches
+Channel: dev
+Brand: semicoloncolonel
+Arch: armeabi-v7a
+TV version: true
+Build mode: apk
+Force patch: true
+Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: false
+Patches hash: 1904cf74046d6f187950320bd668a7642bd27c53f934e9c51bfbcbf0b2ea974c
+DL URL: —
+
+
+═══════════════════════════════════════════════════════════════
+  ❌ FALLÓ: Pluto-TV  (8m44s)
+     Revisa logs/Pluto-TV.log para detalles
+═══════════════════════════════════════════════════════════════
 

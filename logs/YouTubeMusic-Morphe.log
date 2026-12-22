@@ -4,18 +4,18 @@
      Repo:    MorpheApp/morphe-patches
      Pkg:     com.google.android.apps.youtube.music
      Canal:   dev  |  Brand: Morphe  |  Arch: arm64-v8a
-     Inicio:  2026-12-21T18:31:02Z
+     Inicio:  2026-12-22T01:11:43Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/MorpheApp/morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v2.7.0-dev.11 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.7.0-dev.11/patches-2.7.0-dev.11.mpp
-INFO: Latest dev via patches-bundle.json: v2.7.0-dev.11
-INFO: GitHub: downloading patches-2.7.0-dev.11.mpp from https://github.com/MorpheApp/morphe-patches/releases/download/v2.7.0-dev.11/patches-2.7.0-dev.11.mpp
-INFO: GitHub: wrote 23774200 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.11__patches-2.7.0-dev.11.mpp
-INFO: Resolved patches (v2.7.0-dev.11) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.11__patches-2.7.0-dev.11.mpp
+INFO: GitHub: bundle (dev) → v2.7.0-dev.12 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.7.0-dev.12/patches-2.7.0-dev.12.mpp
+INFO: Latest dev via patches-bundle.json: v2.7.0-dev.12
+INFO: GitHub: downloading patches-2.7.0-dev.12.mpp from https://github.com/MorpheApp/morphe-patches/releases/download/v2.7.0-dev.12/patches-2.7.0-dev.12.mpp
+INFO: GitHub: wrote 23769898 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.12__patches-2.7.0-dev.12.mpp
+INFO: Resolved patches (v2.7.0-dev.12) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.7.0-dev.12__patches-2.7.0-dev.12.mpp
 INFO: Index: 0
 Name: Clone app
 Description: Changes the app package name to allow installing the same app multiple times. By default ".morphe" is appended to the package name. Each cloned install must use a unique package name. Cloning does not work with all apps and using this patch may cause app crashes or other unexpected behavior.
@@ -825,10 +825,10 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: YouTubeMusic-Morphe ===
-Fecha: 2026-12-21T18:31:08Z
+Fecha: 2026-12-22T01:11:49Z
 APK version (inicial): 9.35.54
 Versiones candidatas: 9.35.54,9.15.51
-Patches version: v2.7.0-dev.11
+Patches version: v2.7.0-dev.12
 Patches source: MorpheApp/morphe-patches
 Channel: dev
 Brand: Morphe
