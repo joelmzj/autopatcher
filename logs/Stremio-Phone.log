@@ -4,7 +4,7 @@
      Repo:    tikkamasalla/stremio-morphe-patches
      Pkg:     com.stremio.one
      Canal:   stable  |  Brand: tikkamasalla  |  Arch: arm64-v8a
-     Inicio:  2026-12-23T08:26:15Z
+     Inicio:  2026-12-23T16:30:42Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -127,7 +127,7 @@ Compatible packages:
 
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Stremio-Phone  (8m42s)
+  ❌ FALLÓ: Stremio-Phone  (8m44s)
      Revisa logs/Stremio-Phone.log para detalles
 ═══════════════════════════════════════════════════════════════
 
