@@ -4,7 +4,7 @@
      Repo:    SysAdminDoc/Hushfacebook
      Pkg:     com.facebook.katana
      Canal:   stable  |  Brand: HushFacebook  |  Arch: arm64-v8a
-     Inicio:  2026-12-23T01:55:46Z
+     Inicio:  2026-12-23T08:08:26Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -14,7 +14,6 @@ INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.co
 INFO: GitHub: bundle (main) → v0.28.0 @ https://github.com/SysAdminDoc/Hushfacebook/releases/download/v0.28.0/patches-0.28.0.mpp
 INFO: Latest stable via patches-bundle.json: v0.28.0
 INFO: GitHub: downloading patches-0.28.0.mpp from https://github.com/SysAdminDoc/Hushfacebook/releases/download/v0.28.0/patches-0.28.0.mpp
-WARN: download v0.28.0__patches-0.28.0.mpp attempt 1 failed: SocketTimeoutException: Socket timeout has expired [url=https://github.com/SysAdminDoc/Hushfacebook/releases/download/v0.28.0/patches-0.28.0.mpp, socket_timeout=60000] ms
 INFO: GitHub: wrote 11561585 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-Hushfacebook/v0.28.0__patches-0.28.0.mpp
 INFO: Resolved patches (v0.28.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-Hushfacebook/v0.28.0__patches-0.28.0.mpp
 INFO: Index: 0
@@ -1484,7 +1483,7 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: Facebook ===
-Fecha: 2026-12-23T01:56:53Z
+Fecha: 2026-12-23T08:08:30Z
 APK version (inicial): 589.0.0.103.55
 Versiones candidatas: 589.0.0.103.55
 Patches version: v0.29.0
@@ -1505,7 +1504,7 @@ DL URL: —
 
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Facebook  (9m51s)
+  ❌ FALLÓ: Facebook  (8m43s)
      Revisa logs/Facebook.log para detalles
 ═══════════════════════════════════════════════════════════════
 

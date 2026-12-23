@@ -4,7 +4,7 @@
      Repo:    semicoloncolonel/tv-morphe-patches
      Pkg:     com.tubi.tv
      Canal:   dev  |  Brand: semicoloncolonel  |  Arch: armeabi-v7a
-     Inicio:  2026-12-23T02:07:17Z
+     Inicio:  2026-12-23T08:35:10Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -26,7 +26,7 @@ Enabled: false
 
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Tubi-TV  (8m48s)
+  ❌ FALLÓ: Tubi-TV  (8m43s)
      Revisa logs/Tubi-TV.log para detalles
 ═══════════════════════════════════════════════════════════════
 

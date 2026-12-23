@@ -4,6 +4,130 @@
      Repo:    tikkamasalla/stremio-morphe-patches
      Pkg:     com.stremio.one
      Canal:   stable  |  Brand: tikkamasalla  |  Arch: arm64-v8a
-     Inicio:  2026-12-23T02:07:02Z
+     Inicio:  2026-12-23T08:26:15Z
+═══════════════════════════════════════════════════════════════
+
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/tikkamasalla/stremio-morphe-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v1.9.0 @ https://github.com/tikkamasalla/stremio-morphe-patches/releases/download/v1.9.0/patches-1.9.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.9.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/tikkamasalla-stremio-morphe-patches/v1.9.0__patches-1.9.0.mpp (2831635 bytes)
+INFO: Resolved patches (v1.9.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/tikkamasalla-stremio-morphe-patches/v1.9.0__patches-1.9.0.mpp
+INFO: Index: 0
+Name: Mod settings manifest
+Description: Declares the Mod settings screen in the manifest. Runs with Mod settings.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+
+Index: 1
+Name: Mod settings
+Description: Adds one Mod settings screen with every setting of these patches: from the top of Stremio Settings or by holding Back on TV 1.10.4 and newer, from the launcher shortcut or App info on phone 2.x.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+
+Index: 2
+Name: Side-by-side install
+Description: Installs the patched app separately as Stremio Morphe (package com.stremio.one.morphe) so it can sit next to the normal Stremio instead of replacing it. Off by default.
+Enabled: false
+Compatible packages:
+	Package name: com.stremio.one
+
+Index: 3
+Name: Auto-pick best stream
+Description: Skips the stream list and plays the top ranked stream. Enable Always show stream list to see every stream.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+
+Index: 4
+Name: Intro Skip
+Description: Adds intro and recap skip controls for TV shows and anime in Stremio.
+
+Intro Skip v1.0.0
+Repository: https://github.com/tikkamasalla/stremio-morphe-patches
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+
+Index: 5
+Name: Hide spoilers
+Description: Hides thumbnails and synopses for unwatched episodes in Stremio.
+
+Hide spoilers v1.0.0
+Repository: https://github.com/tikkamasalla/stremio-morphe-patches
+Enabled: false
+Compatible packages:
+	Package name: com.stremio.one
+
+Index: 6
+Name: Remember tracks per show
+Description: Remembers the last audio and subtitle choice for each series and applies it to other episodes.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+
+Index: 7
+Name: LiveEar tap
+Description: Copies the player's buffered audio ahead of playback so the detector can build features with no extra download. Runs only while Fingerprint Lookahead is on.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+
+Index: 8
+Name: Binge with external players
+Description: Auto-plays the next episode in the same external player when an episode finishes in Vimu, MX Player, VLC or mpv.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+
+Index: 9
+Name: External player progress
+Description: Saves watch progress in Stremio when playing in an external player, and starts the player at the saved position.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+
+Index: 10
+Name: External player progress manifest
+Description: Declares the keep-alive service for External player progress. Runs with that patch.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+
+Index: 11
+Name: Avoid SDH subtitles
+Description: Prefers full dialogue subtitles over SDH/CC tracks and strips sound notes when none remain.
+
+Avoid SDH v1.0.0
+Repository: https://github.com/tikkamasalla/stremio-morphe-patches
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+
+Index: 12
+Name: Skip broken styled subtitle lines
+Description: A styled (ASS/SSA) subtitle entry with a single time is skipped instead of stopping the video.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+
+Index: 13
+Name: Smoother playback
+Description: Frame-rate matching (Seamless only / Always / Off), a larger, debrid-friendly playback buffer, and no stream re-open freeze when arriving addon subtitles would not change what is on screen, for Stremio's own player.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
+
+
+═══════════════════════════════════════════════════════════════
+  ❌ FALLÓ: Stremio-Phone  (8m42s)
+     Revisa logs/Stremio-Phone.log para detalles
 ═══════════════════════════════════════════════════════════════
 

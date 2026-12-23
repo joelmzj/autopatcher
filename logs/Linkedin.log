@@ -4,7 +4,7 @@
      Repo:    amfakh/fakh-patches
      Pkg:     com.linkedin.android
      Canal:   stable  |  Brand: amfakh  |  Arch: arm64-v8a
-     Inicio:  2026-12-23T02:24:58Z
+     Inicio:  2026-12-23T08:52:40Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -1733,8 +1733,8 @@ Compatible packages:
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
 Index: 211
-Name: Navigation bar
-Description: Lets you choose and sort the navigation bar tabs, including Post, Video, News and Messaging.
+Name: Always show navigation bar
+Description: Keeps the navigation bar on screen while you scroll.
 Enabled: true
 Compatible packages:
 	Package name: com.linkedin.android
@@ -1772,8 +1772,8 @@ Compatible packages:
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
 Index: 212
-Name: Always show navigation bar
-Description: Keeps the navigation bar on screen while you scroll.
+Name: Navigation bar
+Description: Lets you choose and sort the navigation bar tabs, including Post, Video, News and Messaging.
 Enabled: true
 Compatible packages:
 	Package name: com.linkedin.android

@@ -1,22 +1,32 @@
 {
   "Tubi-TV": {
     "first_failed_at": "2026-12-18T22:45:29Z",
-    "last_attempt_at": "2026-12-23T02:16:05Z",
-    "attempts": 20
+    "last_attempt_at": "2026-12-23T08:43:53Z",
+    "attempts": 21
   },
   "Tubi-Phone": {
     "first_failed_at": "2026-12-18T22:54:18Z",
-    "last_attempt_at": "2026-12-23T02:24:53Z",
-    "attempts": 20
+    "last_attempt_at": "2026-12-23T08:52:37Z",
+    "attempts": 21
   },
   "Spotify": {
     "first_failed_at": "2026-12-19T18:31:55Z",
-    "last_attempt_at": "2026-12-23T02:34:00Z",
-    "attempts": 16
+    "last_attempt_at": "2026-12-23T09:01:32Z",
+    "attempts": 17
   },
   "Facebook": {
     "first_failed_at": "2026-12-23T02:05:37Z",
-    "last_attempt_at": "2026-12-23T02:05:37Z",
+    "last_attempt_at": "2026-12-23T08:17:09Z",
+    "attempts": 2
+  },
+  "Stremio-TV": {
+    "first_failed_at": "2026-12-23T08:26:15Z",
+    "last_attempt_at": "2026-12-23T08:26:15Z",
+    "attempts": 1
+  },
+  "Stremio-Phone": {
+    "first_failed_at": "2026-12-23T08:34:57Z",
+    "last_attempt_at": "2026-12-23T08:34:57Z",
     "attempts": 1
   }
 }
