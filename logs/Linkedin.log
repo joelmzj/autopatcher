@@ -4,7 +4,7 @@
      Repo:    amfakh/fakh-patches
      Pkg:     com.linkedin.android
      Canal:   stable  |  Brand: amfakh  |  Arch: arm64-v8a
-     Inicio:  2026-12-22T22:07:32Z
+     Inicio:  2026-12-23T02:24:58Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -1616,45 +1616,6 @@ Compatible packages:
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
 Index: 208
-Name: Navigation bar
-Description: Lets you choose and sort the navigation bar tabs, including Post, Video, News and Messaging.
-Enabled: true
-Compatible packages:
-	Package name: com.linkedin.android
-	Compatible versions:
-		4.1.1264
-		4.1.1267
-		4.1.1269
-		4.1.1270
-		4.1.1272
-		4.1.1275
-		4.1.1276
-		4.1.1278
-		4.1.1280
-		4.1.1281
-		4.1.1282.1
-		4.1.1283
-		4.1.1284
-		4.1.1285
-		4.1.1287
-	Version codes:
-		4.1.1264: ARM64_V8A=217200, ARMEABI_V7A=217200, X86_64=217200, X86=217200
-		4.1.1267: ARM64_V8A=217500, ARMEABI_V7A=217500, X86_64=217500, X86=217500
-		4.1.1269: ARM64_V8A=217700, ARMEABI_V7A=217700, X86_64=217700, X86=217700
-		4.1.1270: ARM64_V8A=217800, ARMEABI_V7A=217800, X86_64=217800, X86=217800
-		4.1.1272: ARM64_V8A=218000, ARMEABI_V7A=218000, X86_64=218000, X86=218000
-		4.1.1275: ARM64_V8A=218300, ARMEABI_V7A=218300, X86_64=218300, X86=218300
-		4.1.1276: ARM64_V8A=218400, ARMEABI_V7A=218400, X86_64=218400, X86=218400
-		4.1.1278: ARM64_V8A=218600, ARMEABI_V7A=218600, X86_64=218600, X86=218600
-		4.1.1280: ARM64_V8A=218800, ARMEABI_V7A=218800, X86_64=218800, X86=218800
-		4.1.1281: ARM64_V8A=218900, ARMEABI_V7A=218900, X86_64=218900, X86=218900
-		4.1.1282.1: ARM64_V8A=219001, ARMEABI_V7A=219001, X86_64=219001, X86=219001
-		4.1.1283: ARM64_V8A=219100, ARMEABI_V7A=219100, X86_64=219100, X86=219100
-		4.1.1284: ARM64_V8A=219200, ARMEABI_V7A=219200, X86_64=219200, X86=219200
-		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
-		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
-
-Index: 209
 Name: Hide tab labels
 Description: Hides the text under the icons of the navigation bar.
 Enabled: true
@@ -1693,7 +1654,7 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 210
+Index: 209
 Name: Hide notification badges
 Description: Hides the count badges on the navigation bar tabs.
 Enabled: true
@@ -1732,9 +1693,48 @@ Compatible packages:
 		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
 		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
 
-Index: 211
+Index: 210
 Name: Swipe between tabs
 Description: Swipe sideways to switch tabs of the navigation bar.
+Enabled: true
+Compatible packages:
+	Package name: com.linkedin.android
+	Compatible versions:
+		4.1.1264
+		4.1.1267
+		4.1.1269
+		4.1.1270
+		4.1.1272
+		4.1.1275
+		4.1.1276
+		4.1.1278
+		4.1.1280
+		4.1.1281
+		4.1.1282.1
+		4.1.1283
+		4.1.1284
+		4.1.1285
+		4.1.1287
+	Version codes:
+		4.1.1264: ARM64_V8A=217200, ARMEABI_V7A=217200, X86_64=217200, X86=217200
+		4.1.1267: ARM64_V8A=217500, ARMEABI_V7A=217500, X86_64=217500, X86=217500
+		4.1.1269: ARM64_V8A=217700, ARMEABI_V7A=217700, X86_64=217700, X86=217700
+		4.1.1270: ARM64_V8A=217800, ARMEABI_V7A=217800, X86_64=217800, X86=217800
+		4.1.1272: ARM64_V8A=218000, ARMEABI_V7A=218000, X86_64=218000, X86=218000
+		4.1.1275: ARM64_V8A=218300, ARMEABI_V7A=218300, X86_64=218300, X86=218300
+		4.1.1276: ARM64_V8A=218400, ARMEABI_V7A=218400, X86_64=218400, X86=218400
+		4.1.1278: ARM64_V8A=218600, ARMEABI_V7A=218600, X86_64=218600, X86=218600
+		4.1.1280: ARM64_V8A=218800, ARMEABI_V7A=218800, X86_64=218800, X86=218800
+		4.1.1281: ARM64_V8A=218900, ARMEABI_V7A=218900, X86_64=218900, X86=218900
+		4.1.1282.1: ARM64_V8A=219001, ARMEABI_V7A=219001, X86_64=219001, X86=219001
+		4.1.1283: ARM64_V8A=219100, ARMEABI_V7A=219100, X86_64=219100, X86=219100
+		4.1.1284: ARM64_V8A=219200, ARMEABI_V7A=219200, X86_64=219200, X86=219200
+		4.1.1285: ARM64_V8A=219300, ARMEABI_V7A=219300, X86_64=219300, X86=219300
+		4.1.1287: ARM64_V8A=219500, ARMEABI_V7A=219500, X86_64=219500, X86=219500
+
+Index: 211
+Name: Navigation bar
+Description: Lets you choose and sort the navigation bar tabs, including Post, Video, News and Messaging.
 Enabled: true
 Compatible packages:
 	Package name: com.linkedin.android
@@ -2086,193 +2086,3 @@ Compatible packages:
 === CLI list-patches (stderr) ===
 === Fin CLI list-patches ===
 
-=== Parcheo: Linkedin ===
-Fecha: 2026-12-22T22:07:36Z
-APK version (inicial): 4.1.1287
-Versiones candidatas: 4.1.1287,4.1.1285,4.1.1284,4.1.1283,4.1.1282.1,4.1.1281,4.1.1280,4.1.1278,4.1.1276,4.1.1275,4.1.1272,4.1.1270,4.1.1269,4.1.1267,4.1.1264
-Patches version: v2.34.0
-Patches source: amfakh/fakh-patches
-Channel: stable
-Brand: amfakh
-Arch: arm64-v8a
-TV version: false
-Build mode: apk
-Force patch: true
-Inclusive patches: true
-Filter by version: false
-Prefer specific arch: false
-Asset pattern: —
-Single-app bundle: false
-Patches hash: 73507e09d9741ba491639098750e1a96e265839f48fad08813e8e31e5ac743a9
-DL URL: —
-
-
-=== dl_apkmirror (stdout+stderr combinados) ===
-
-[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/[0m
-INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=linkedin-linkedin
-[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=linkedin-linkedin[0m
-[0;32m[+]   Versiones candidatas (15): 4.1.1287 4.1.1285 4.1.1284 4.1.1283 4.1.1282.1 4.1.1281 4.1.1280 4.1.1278 4.1.1276 4.1.1275 4.1.1272 4.1.1270 4.1.1269 4.1.1267 4.1.1264[0m
-[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=linkedin-linkedin[0m
-DEBUG: HTML de uploads = 407578 bytes
-DEBUG: content tras filtro primary = 362568 bytes
-DEBUG: 252 anchors totales
-DEBUG: versiones únicas = 66
-DEBUG   4.1.1288	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1288-release/
-DEBUG   4.1.1287	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/
-DEBUG   4.1.1286	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1286-release/
-DEBUG   4.1.1285	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1285-release/
-DEBUG   4.1.1284	https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1284-release/
-[0;32m[+]     [page 1] max=2026121668 min=0.182 total=66[0m
-[0;32m[+]     [page 1] cacheado en: temp/Linkedin/pages/page_1.txt[0m
-[0;32m[+]   🔎 Candidata #1: 4.1.1287[0m
-[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
-[0;32m[+]   → Versión seleccionada: 4.1.1287[0m
-[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/[0m
-[0;32m[+] URL de release: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/[0m
-[0;32m[+] Obteniendo página de release...[0m
-[0;32m[+]   Whitelist por candidata (4.1.1287): 219500[0m
-[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
-[0;32m[+] --- diagnóstico paso 1 ---[0m
-INFO: 3 variantes encontradas
-  - BUNDLE arch=universal              dpi=120-480dpi     splits=33 vc=219500       https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-2-android-apk-download/
-  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits=26 vc=219500       https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-android-apk-download/
-  - APK    arch=universal              dpi=nodpi          splits= 0 vc=219500       https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-3-android-apk-download/
-INFO: 3 variantes con vc permitido
-INFO: elegida APK arch=universal dpi=nodpi splits=0 vc=219500
-[0;32m[+] --- fin diagnóstico ---[0m
-[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-3-android-apk-download/[0m
-[0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-3-android-apk-download/download/?key=40dcacdcb89343b58320b1ca4a44d68732d29582&forcebaseapk=true
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/linkedin/linkedin-linkedin/linkedin-community-network-4-1-1287-release/linkedin-community-network-4-1-1287-3-android-apk-download/download/?key=40dcacdcb89343b58320b1ca4a44d68732d29582&forcebaseapk=true[0m
-[0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18006496&key=d2526f185ac794c39bfd5a1db0e3c9af3dafe5f2&forcebaseapk=true
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18006496&key=d2526f185ac794c39bfd5a1db0e3c9af3dafe5f2&forcebaseapk=true[0m
-[0;32m[+] Descargando APK final...[0m
-[0;32m[+]   [descarga] ciclo 1/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → descarga OK (135993347 bytes)
-[0;32m[+] APK descargada y verificada: temp/Linkedin/raw.apk[0m
-
-=== Fin dl_apkmirror ===
-
-
-=== Filtro de parches disabled-by-default ===
-filter-by-version: false
-target_apk_ver: 4.1.1287
-Candidatos (tras filtro): 0
-=== Fin filtro ===
-
-
---- Argumentos de parches (2) ---
-  -d=Material You
-  -d=Material icons in the navigation bar
-
---- Salida de Morphe CLI (APK principal) ---
-
-INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
-INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/amfakh/fakh-patches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v2.34.0 @ https://github.com/amfakh/fakh-patches/releases/download/v2.34.0/patches-2.34.0.mpp
-INFO: Latest stable via patches-bundle.json: v2.34.0
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.34.0__patches-2.34.0.mpp (5407724 bytes)
-INFO: Resolved patches (v2.34.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/amfakh-fakh-patches/v2.34.0__patches-2.34.0.mpp
-INFO: Initializing patcher...
-INFO: Loading patches from 1 bundle(s)...
-INFO: Filtering patches for com.linkedin.android v4.1.1287...
-INFO: Skipping disabled: Material icons in the navigation bar
-INFO: Skipping disabled: Material You
-INFO: Applying 51 patches...
-INFO: Deleting existing temporary files directory
-INFO: Executing patches
-INFO: Building instruction indexes for 74834 classes...
-INFO: Decoding the manifest
-INFO: Decoding resources on request, 22520 files can be decoded
-INFO: Applied: Always show navigation bar
-INFO: Applied: Anonymous profile viewing
-INFO: Applied: Auto-scroll videos
-INFO: Applied: Block device fingerprinting
-INFO: Applied: Copy text
-INFO: Applied: Dark app icon
-INFO: Applied: Disable analytics
-INFO: Applied: Disable double-tap like
-INFO: Applied: Disable screenshot share sheet
-INFO: Applied: Download media
-INFO: Applied: Expand lnkd.in links
-INFO: Applied: Expand posts
-INFO: Applied: Ghost mode
-INFO: Applied: Glass navigation bar
-INFO: Applied: GmsCore support
-INFO: Applied: Hide "Recommended for you"
-INFO: Applied: Hide "Show translation"
-INFO: Applied: Hide Follow and Connect
-INFO: Applied: Hide Premium upsells
-INFO: Applied: Hide ads
-INFO: Applied: Hide celebration posts
-INFO: Applied: Hide connection degree
-INFO: Applied: Hide engagement counts
-INFO: Applied: Hide gaps and dividers
-INFO: Applied: Hide job posts
-INFO: Applied: Hide network activity
-INFO: Applied: Hide notification badges
-INFO: Applied: Hide promoted jobs
-INFO: Applied: Hide puzzle games
-INFO: Applied: Hide sponsored messages
-INFO: Applied: Hide suggested posts
-INFO: Applied: Hide tab labels
-INFO: Applied: Hide the "New posts" button
-INFO: Applied: Hide top bar buttons
-INFO: Applied: Hide video posts
-INFO: Applied: Keep feed on reopen
-INFO: Applied: Mark as read when you reply
-INFO: Applied: More tab
-INFO: Applied: Most recent comments first
-INFO: Applied: Muted authors
-INFO: Applied: Muted words
-INFO: Applied: Navigation bar
-INFO: Applied: Open links directly
-INFO: Applied: Pitch black
-INFO: Applied: Puzzle games shortcut
-INFO: Applied: Sanitize share links
-INFO: Applied: Show More tab items in profile menu
-INFO: Applied: Show exact post time
-INFO: Applied: Show video time
-INFO: Applied: Swipe between tabs
-INFO: Applied: Tap to hide controls in viewers
-INFO: Rebuilding APK...
-INFO: Compiling patched dex files
-INFO: Copied 724 unchanged extension classes to 1 DEX files
-INFO: Changed 316 of 75570 classes to mutable
-INFO: Writing 316 new classes to new DEX files
-INFO: Processing 316 classes (single threaded mode)
-INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1797977266657/patcher/patched/newDex
-INFO: Stripped 304 modified and 0 removed classes from 7 original DEX files
-INFO: Carried the baseline profile over to 10 DEX files
-INFO: Compiling modified resources
-INFO: Stripping libs (keeping architectures arm64-v8a)
-INFO: Stripped 33 lib files
-INFO: Decoded 3936 of 22520 files on request
-INFO: Unescaping strings
-INFO: Processing aapt macros
-INFO: Generating new resource IDs
-INFO: Writing resource APK
-INFO: Encoded 3876 of 3876 values in 3 files, 33 resource files and 0 configurations of patches for com.linkedin.android
-INFO: Reusing 22334 unchanged archive entries, rebuilding 35 entries, dropping 33 entries, leaving out 9 replaced entries
-INFO: Resource APK scan: 700ms write: 1.4s
-INFO: Signing APK
-INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Linkedin-v4.1.1287-amfakh-v2.34.0-arm64-v8a.apk
-INFO: Patching took 14.5 seconds
-
-═══════════════════════════════════════════════════════════════
-  ✅ ÉXITO: Linkedin  (31s)
-     APK:      Linkedin-v4.1.1287-amfakh-v2.34.0-arm64-v8a.apk
-     APK ver:  4.1.1287
-     Parches:  v2.34.0
-     Hash:     73507e09d9741ba491639098750e1a96...
-═══════════════════════════════════════════════════════════════
-
-
---- Fin del parcheo ---
-APK final: build/Linkedin-v4.1.1287-amfakh-v2.34.0-arm64-v8a.apk
-Fecha de fin: 2026-12-22T22:08:03Z
