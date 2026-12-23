@@ -4,6 +4,2327 @@
      Repo:    SysAdminDoc/hushfeed
      Pkg:     com.zhiliaoapp.musically
      Canal:   stable  |  Brand: HushFeed  |  Arch: arm64-v8a
-     Inicio:  2026-12-23T16:20:16Z
+     Inicio:  2026-12-23T21:48:23Z
 ═══════════════════════════════════════════════════════════════
 
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/SysAdminDoc/hushfeed/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v0.90.0 @ https://github.com/SysAdminDoc/hushfeed/releases/download/v0.90.0/patches-0.90.0.mpp
+INFO: Latest stable via patches-bundle.json: v0.90.0
+INFO: GitHub: downloading patches-0.90.0.mpp from https://github.com/SysAdminDoc/hushfeed/releases/download/v0.90.0/patches-0.90.0.mpp
+INFO: GitHub: wrote 13379610 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-hushfeed/v0.90.0__patches-0.90.0.mpp
+INFO: Resolved patches (v0.90.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-hushfeed/v0.90.0__patches-0.90.0.mpp
+INFO: Index: 0
+Name: Hide the risk control CAPTCHA
+Description: Lets Hide CAPTCHA popups also skip the puzzle TikTok's account safety check raises while you're just browsing. SMS and two-step checks always show. It sits on TikTok's account checks, which is why it isn't picked for you.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 1
+Name: Hide CAPTCHA popups
+Description: Skips the puzzle TikTok shows while you're just browsing. A puzzle right after you like, follow, comment or repost still shows, and so do sign-in, SMS and two-step checks. Starts off. Turn it on in Hushfeed settings > Feed screen, then restart TikTok.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 2
+Name: Feed filter
+Description: Hides ads in the feed, and lets you hide other things you don't want to see, like LIVEs, Shop posts, AI videos or videos with words, creators or sounds you pick. Hiding ads and creator commission posts is on by default. Everything else starts off in Hushfeed settings > Feed filter.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 3
+Name: Allow screenshots and Circle to Search
+Description: Lets screenshots, screen recordings and Circle to Search work on TikTok screens that would otherwise come out black. Starts off. Turn it on in Hushfeed settings > App, then restart TikTok.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 4
+Name: Disable screen capture detection
+Description: Stops TikTok from noticing and reacting when you take a screenshot or record the screen. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 5
+Name: Show author region
+Description: Shows the country a video was posted from next to the creator's name. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 6
+Name: Keep playing in the background
+Description: Keeps the video playing when you leave TikTok or turn the screen off, with a notification to pause it. It can also start the video over when it ends. Handy for music and talks. If you only want it on some videos, a second switch adds TikTok's own row to the long-press menu. TikTok Lite gets the main switch and a notification of Hushfeed's own. Starts off. Turn it on in Hushfeed settings > Playback, then restart TikTok.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 7
+Name: Block author button
+Description: Adds buttons on videos to block the creator, hide them only on your phone, or block the sound, so you can get rid of what you don't want in one tap. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 8
+Name: Block sound on sound pages
+Description: Adds a Block sound button under Save on a sound's page, the one the spinning record on a video opens, so you can skip every video using that sound from the sound itself. Needs Feed filter. On by default. Turn it off in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 9
+Name: Hide caption extras
+Description: Turns the words TikTok marks for a search in a caption back into plain text, and can leave out the hashtags and the See translation link, on videos and photo posts. All three switches start off in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 10
+Name: Subtitle tools
+Description: Lets you make captions bigger, change their background and keep them in clear display, bring back TikTok's captions switch where it's missing, skip the part of a video whose caption has a promo word you list, and save subtitle files with downloaded videos. Starts off. Turn it on in Hushfeed settings > Feed screen, Feed filter for promo words, and Downloads for subtitle files.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 11
+Name: Remember clear display
+Description: Keeps clear display, TikTok's mode that hides the buttons over a video, on as you swipe to the next video (`Keep Clear display across videos` turns that part off). It can also turn on by itself after a delay you pick, which starts off in Hushfeed settings > Feed screen. When clear display ends, the Following stories bubble TikTok hid comes back too. In TikTok Lite, it keeps clear display on as you swipe.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 12
+Name: Confirm feed interactions
+Description: Asks for a second tap before Follow, a like, or a quick repost goes through, so a stray tap doesn't count, and can ask if you're sure before Not interested, an unfollow or a block. It can also count the likes, follows and comments you send each day, warn you about a burst in the last hour, keep a history of each day you can export, and hold a like or follow that comes too soon after the last. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 13
+Name: Copy bio and IDs
+Description: Lets you long-press a bio to copy it, makes the @names in a bio open those profiles on a tap, and adds share sheet buttons that copy a display name, username, user ID or video ID. On a profile card inside a LIVE room, long-press the bio or the name to copy it, long-press the username for the user ID, or tap the copy mark by the username. On by default. Turn it off in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 14
+Name: Advanced downloads
+Description: Adds more ways to save: pick the video quality, save full-size photos, the sound on its own or a photo post as one video, hold a profile picture or story to save it, save a story, a video's cover or a mini drama's episodes from the share sheet, put a save button on the video, and pick videos on a profile grid to save in one run (or delete your own picked posts). A video already on the phone saves with no connection. Starts off. Turn it on in Hushfeed settings > Downloads. The save button's switch is in Feed screen > Buttons on videos.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 15
+Name: Downloads
+Description: Saves videos and photos without TikTok's watermark, even when the creator turned downloads off. You can also choose the folders and file names. In TikTok Lite, Lite's own save works on those videos too, and its copies come without the watermark. On by default. Turn it off in Hushfeed settings > Downloads.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 16
+Name: Allow Duet and Stitch
+Description: Shows the Duet and Stitch buttons on videos whose creator turned them off, so you can still make one, and Add to Story in the share sheet and on stories when the creator turned off content reuse. TikTok may still refuse some videos or the upload. Starts off. Turn it on in Hushfeed settings > Share sheet.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 17
+Name: Show engagement rate
+Description: Shows how many people liked, commented on, shared or saved a video compared with how many watched it, next to the creator's name. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 18
+Name: Show exact counts
+Description: Shows likes, comments and other counts as full numbers, like 1,234,567 instead of 1.2M. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 19
+Name: Keep the Favorites tab
+Description: Keeps the Favorites tab and your saved videos on your profile when TikTok tries out a version of the app that hides them, and makes the collections popup you get by holding the Favorites button dark when TikTok is. Both are on by default. Turn them off in Hushfeed settings > App, where you can also add a search field to the Add to collection sheet.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 20
+Name: Hide feed save button
+Description: Removes the save button from the right side of the feed, for a cleaner screen. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 21
+Name: Hide feed follow button
+Description: Removes the + follow button under creators' pictures on the feed, so you don't follow someone by accident. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 22
+Name: Mute feed videos
+Description: Mutes feed videos without changing your phone's volume, so music from another app keeps playing. You can also add a mute button on videos, or keep the sound and let other apps play until a video starts and after you leave it. Starts off. Turn it on in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 23
+Name: Feed text sizes
+Description: Lets you make video descriptions, creator names and post dates bigger or smaller, or give them a color and a backdrop, so they're easier to read. Starts off. Pick them in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 24
+Name: Hide feed LIVE button
+Description: Removes the LIVE button and the side menu button from the top left of the feed, for a cleaner screen, and can stop a right swipe on For You from opening the side menu. Each has its own switch, and all start off. Turn them on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 25
+Name: Hide feed search button
+Description: Removes the search button from the top right of the feed and the one over the video while comments are open. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 26
+Name: Double-tap controls
+Description: Lets a double tap on a video do nothing, open its comments, copy the link, save the sound or the frame on screen, name the song with Shazam, speed the video up, jump back or forward, or set a sleep timer instead of liking it, so you don't like videos by accident. Each corner of the video can get its own action too. In TikTok Lite, a double tap can do nothing instead of liking. Starts off. Pick an action in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 27
+Name: Long-press controls
+Description: Lets a long press on a video like it, open the comments, copy the link, save the sound or the frame on screen, name the song with Shazam, or set a sleep timer, and can give a creator's videos For You's full long-press menu. Starts off. Pick an action in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 28
+Name: Swipe-left controls
+Description: Lets a left swipe on a video open its comments, open the popup that saves it to one of your collections, or do nothing, instead of opening the creator's profile. Starts off. Pick an action in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 29
+Name: Ghost mode
+Description: Stops TikTok telling people you viewed their story or profile, or that you're typing. What TikTok already recorded stays. Each of the three has its own switch under it, and separate ones hide your online status, let you watch LIVEs unseen, keep your likes on the phone and open shared links without saying who shared them. Starts off. Turn it on in Hushfeed settings > Privacy. TikTok can see all of these but keeping your likes on the phone.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 30
+Name: Turn off haptics
+Description: Stops the little vibrations TikTok makes when you tap or hold things. Your keyboard and your phone's own vibrations stay. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 31
+Name: Always upload in HD
+Description: Posts every video you upload in HD, as if you'd turned on TikTok's own HD upload setting each time. Videos TikTok doesn't count as high quality post as usual. You can also keep the original frame rate up to 120 fps on supported phones. Both switches start off in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 32
+Name: Keep your LIVE's quality up
+Description: Keeps a LIVE you broadcast from your phone at the quality it started with. TikTok makes the picture smaller or rougher when your upload slows down or your phone works too hard. Needs a fast, steady upload. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 33
+Name: Report a newer phone to game LIVE
+Description: Tells TikTok's LIVE server you have a newer phone while you set up a LIVE, so a game LIVE can offer qualities it holds back from some phones. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 34
+Name: LIVE controls
+Description: Stops a LIVE in the feed from opening by itself after a countdown. It can show a LIVE's exact viewer count and battle scores instead of rounded ones, offer a quality choice and clear screen in more LIVE rooms, hide the chat that scrolls over a LIVE, keep your quality pick after TikTok restarts, and line up the LIVEs you swipe to after one from the Following row in that row's order. Starts off. Turn it on in Hushfeed settings > Playback. It also keeps a LIVE in the feed from showing the Service+ row of the LIVE before it (or hides that row altogether), can hide the AI summary on LIVE previews, can have a LIVE preview play the stream instead of a highlight from earlier in it, and can add a Record button to a LIVE room that saves what you watch from when you tap it.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 35
+Name: Automatic video advance
+Description: Moves on to the next video by itself when one ends, so you can watch hands-free. It can also turn on TikTok's auto scroll in search results, or only put TikTok's Auto scroll in the press-and-hold menu, and it can slow down the slide to the next video after a swipe. Starts off. Turn it on in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 36
+Name: Stay on the video in full screen
+Description: When a video ends in TikTok's full screen view, it stays on that video instead of moving to the next one. Swiping still moves on. Starts off. Turn it on in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 37
+Name: Keep the next videos in full screen
+Description: From most pages, TikTok's full screen view opens with only the video you were on, so there's nothing to swipe to and it can't move on by itself. This brings the videos after it along. Starts off. Turn it on in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 38
+Name: Stop video looping
+Description: Stops a video at its end instead of playing it again. Starts off. Turn it on in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 39
+Name: Story controls
+Description: Lets a story replay when it ends instead of moving on and keeps a photo story on screen until you tap or swipe. It can also show the like count under the like button on someone else's story. Starts off. Turn it on in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 40
+Name: Not interested button
+Description: Adds a button on videos that tells TikTok you're not interested in one tap, so it can show you fewer like it. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 41
+Name: Custom offline videos limit
+Description: Lets you pick how many videos TikTok saves for watching offline, from 1 to 10,000, and keep them until you delete them. Handy when you're often without internet. Starts off. Turn it on in Hushfeed settings > Downloads.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 42
+Name: Play original audio
+Description: Plays videos and mini dramas with their original audio instead of TikTok's AI dub in your app language. Captions and translations stay as they are. Starts off. Turn it on in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 43
+Name: Paused video buttons
+Description: Adds Find song and Translate buttons on either side of the play icon while a video is paused. Find song names the song with Shazam. Translate opens the picture in Google Translate or Google Lens, and the screen where you crop a picture gets a Translate button too. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 44
+Name: Picture-in-picture
+Description: Keeps the video playing in a small window when you leave TikTok, so you can keep watching while you use other apps. Starts off. Turn it on in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 45
+Name: Always show publish date
+Description: Shows the date a video was posted next to the creator's name, so you can tell how old it is. It can also show the exact time, dates and lengths on profile grids, hide the view counts there, sort the videos a grid has loaded, start your Liked grid at a year or month you pick, or add a drag handle and jump buttons to long grids. Its date options can cover the dates on comments, chats and search results too. On by default. Turn it off in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 46
+Name: Prefer H.264 playback
+Description: Plays videos in an older format your phone decodes more easily, which can help older phones play smoothly and run cooler. Videos without it play as before. Starts off. Turn it on in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 47
+Name: Playback quality
+Description: Lets you choose the video quality, like highest, lowest or 720p, and set a lower quality for mobile data to use less data. Starts off. Pick a quality in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 48
+Name: Play SDR instead of HDR
+Description: Plays the normal version of HDR videos, so your screen doesn't suddenly jump to full brightness. Starts off. Turn it on in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 49
+Name: Disable the long press quick share
+Description: Stops a long press on Share from opening TikTok's quick share, so you don't send a video by accident. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 50
+Name: Disable the long press repost
+Description: Stops a long press on Like from opening TikTok's repost option, so you don't repost by accident. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 51
+Name: Hide comment typing suggestions
+Description: Hides the emoji and sticker suggestions that pop up above the comment box while you type. The emoji and sticker buttons still work. Starts off. Turn it on in Hushfeed settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 52
+Name: Resume videos after scrolling
+Description: When you scroll back to a video, it picks up where you left off instead of starting over. On by default. Turn it off in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 53
+Name: Schedule posts
+Description: Shows TikTok's own Schedule option on the post page for accounts TikTok hasn't offered it to, so you can pick a date and time for a post. TikTok's servers still decide whether a scheduled post goes up. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 54
+Name: Stop search autoplay
+Description: Stops videos in search results from playing by themselves. Each one shows its cover until you open it, so searching stays quiet. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 55
+Name: Use non-personalized search
+Description: Shows search results that aren't tailored to your account. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 56
+Name: Show LIVE search
+Description: Adds TikTok's search button inside the LIVE section where TikTok supports it, so you can look for LIVEs. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 57
+Name: Hide search suggestions
+Description: Hides the searches TikTok suggests before you type, and can hide the Popular LIVE list and the search rewards banner. Your own search history stays. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 58
+Name: Show the progress bar
+Description: Shows the progress bar on videos where TikTok hides it, so you can see how long a video is and skip around. On by default. Turn it off in Hushfeed settings > Playback, where you can also show the time beside the bar or give it a bigger handle. Seek bars for video stories and sound previews are there too.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 59
+Name: Show the progress bar thumbnail
+Description: Shows a small preview picture while you drag the progress bar, so you can find the part you want. On by default. Turn it off in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 60
+Name: Hide already seen videos
+Description: Remembers the videos you've watched and hides them when the feed sends them again, so you only see new ones. It can also keep a watch history you can search and reopen videos from. Both stay on your phone. Starts off. Turn them on in Hushfeed settings > Feed filter.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 61
+Name: Skip content warnings
+Description: Plays videos without the warning screen you'd have to tap through first, and can hide the Check sources and Check your sources banners. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 62
+Name: Share sheet tools
+Description: Lets you hide people, apps and buttons you don't use from the share sheet, add apps you do use, and copy a video's link with one press on Share. Starts off. Turn it on in Hushfeed settings > Share sheet.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 63
+Name: Hide sound page buttons
+Description: Hide Jam Sound and Use sound on sound pages or Join this hashtag on hashtag pages. Both switches start off in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 64
+Name: Keep pulled sounds
+Description: Plays the sound on videos TikTok muted for copyright or because of where you live. TikTok may still say the sound isn't available. Starts off. Turn it on in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 65
+Name: Hold-and-slide 2x lock
+Description: Turns on TikTok's own gesture where you hold a video, slide down and let go to keep it playing fast without holding. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 66
+Name: Playback speed
+Description: Remembers the speed you picked for the next video, and lets you set a default speed, add speeds up to 3x to the menu and choose the speed for press and hold. On by default. Turn it off in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 67
+Name: Use system font
+Description: Shows TikTok's text in your phone's own font, in one of 26 fonts that come with Hushfeed or in a .ttf or .otf font file you import, instead of TikTok's, and can use your phone's emoji too. Starts off. Turn it on in Hushfeed settings > App, then restart TikTok.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 68
+Name: Smaller text sizes
+Description: Adds three stops below the smallest size on TikTok's own Text size slider, for smaller text and more on screen. Starts off. Turn it on in Hushfeed settings > App, then pick a stop in Settings and privacy > Accessibility > Text size and restart TikTok.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 69
+Name: Turn off screen transitions
+Description: Opens and closes TikTok's screens without the sliding animation, so moving around feels quicker. Swipes still follow your finger. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 70
+Name: UI scale
+Description: Makes TikTok's whole interface smaller, text and buttons alike, so more fits on screen. Starts at 100%, which changes nothing. Pick a size in Hushfeed settings > App, then restart TikTok.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 71
+Name: Fit the video to the screen
+Description: Shows the whole video instead of cutting off its sides on folding phones, squarer screens and split screen, and fits photo slideshows whole on squarer screens. Four more switches cover the whole screen instead. One crops the video, one stretches it, one does a little of each and one keeps the middle at its own shape and stretches only the top and bottom. Two more are for landscape and square videos on OLED screens: one shifts each video a little and one puts a blurred still of it in the black space. Starts off. Turn it on in Hushfeed settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 72
+Name: Remove avatar rings
+Description: Takes the story and LIVE rings off profile pictures, so tapping a picture opens the profile instead of a story or LIVE. It can also open a LIVE creator's Story from their profile picture or their chat in the Inbox. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 73
+Name: Hide video overlays
+Description: Lets you hide clutter over videos, like the caption, the music line, buttons on the right, surveys and location labels, so you see more of the video. It can also make the music disc spin again or keep it still. Each has its own switch. In TikTok Lite, it can hide the buttons on the right, their counts, the caption and the search suggestion under a video. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 74
+Name: Change app name
+Description: Shows a name you choose under the app icon, so the patched TikTok is easy to tell apart from another copy. Type the name in this patch's options. Inside the app it still says TikTok.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 75
+Name: Custom launcher icon
+Description: Gives TikTok's home screen icon a themed version that takes your wallpaper's color on Android 13 and up. The options can also make it black, plain, Material You, any background color or your own picture, and put Hushfeed's H in the status bar. Only patching again without it puts the old icons back.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 76
+Name: Run beside the store app
+Description: Lets a renamed copy of TikTok, made with Morphe's Clone app patch, sign in while the regular TikTok stays installed. It does nothing unless Clone app renamed the package. If Google sign-in fails in the copy, use email or phone.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 77
+Name: Keep the screen's brightness in the camera
+Description: Stops TikTok from turning your screen brighter while you film, edit or post a video. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 78
+Name: Open the comments at full height
+Description: Opens the comment sheet at the full height of the screen instead of part way up, or at a height you pick from 40 to 90 percent of it. Starts off. Turn it on in Hushfeed settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 79
+Name: Show commenter handle and region
+Description: Shows a commenter's @username in place of their display name and the country their account is set to after the comment's time. It can also give each commenter's name a color of its own. Each starts off. Turn them on in Hushfeed settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 80
+Name: Copy comments without username
+Description: When you copy a comment, you get just its text, without the username in front. On by default. Turn it off in Hushfeed settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 81
+Name: Hide TikTok's sticker sets
+Description: Hides TikTok's own sticker sets in the sticker panel in comments and chats, the ones it adds for you and any from its sticker store. Sets you made stay. Starts off. Turn it on in Hushfeed settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 82
+Name: Lift text length limits
+Description: Lets you write longer comments, repost notes and bios than the app normally allows, and put more hashtags in a post's caption than its cap. TikTok can still refuse a text that's too long or a post with too many hashtags. Starts off. Turn it on in Hushfeed settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 83
+Name: Load all saved stickers
+Description: Loads every sticker you saved in one go when you open the sticker panel, instead of the first 100. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 84
+Name: Create stickers
+Description: Adds a Create button to the Saved page of the comment sticker panel. Pick a photo and it turns into one of your saved stickers. Make sticker in the share sheet uses the photo on screen. On videos it opens TikTok's sticker editor, or uses the cover when the editor can't open. Profiles that have stickers keep their Stickers tab, and it opens their sticker sets. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 85
+Name: Keep recent stickers
+Description: Adds Recently used above Saved in the comment sticker panel, with the last stickers you sent, and keeps it when you close and reopen the app. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 86
+Name: Comment publish diagnostics
+Description: Adds a note to Hushfeed's diagnostic report about how far a comment got when it fails to post, which helps track down comments that vanish without an error. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 87
+Name: Comment send fix
+Description: Fixes comments that TikTok sometimes drops without any message, so the comment you send actually posts. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 88
+Name: Comment sort controls
+Description: Shows TikTok's full comment sort menu on every video, with hot, newest, media and creator options, even when your account only got a cut-down version. Starts off. Turn it on in Hushfeed settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 89
+Name: Comment tools
+Description: Hides comments with words you pick or from accounts you pick, and adds a search box for a video's comments. It can also make links tappable and show poll results before you vote. Starts off. Turn it on in Hushfeed settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 90
+Name: Hide comment popup ads
+Description: Stops the brand animation that pops up over the comments when someone types a word or emoji an advertiser paid for. Starts off. Turn it on in Hushfeed settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 91
+Name: Report a newer phone to effects
+Description: Tells TikTok's effects server you have a newer phone, so effects it turns down on older phones get another chance. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 92
+Name: Open external links directly
+Description: Opens website links from profiles, stories, chats and videos in your phone's own browser instead of TikTok's built-in one. On by default. Turn it off in Hushfeed settings > Privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 93
+Name: Feature Gate Lab
+Description: Adds an advanced page that lists the hidden settings TikTok uses to test features and lets you change them. It's for people who like to experiment. Starts off. Turn it on in Hushfeed settings > Diagnostics.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 94
+Name: Feature Gate Recorder
+Description: Records which hidden TikTok settings the app reads while you use it, and which ones changed. It's a research tool and changes nothing in TikTok. Start a recording in Hushfeed settings > Diagnostics.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 95
+Name: Foldable split comment view
+Description: On a folding phone or tablet, shows comments beside the video instead of over it when the screen is wide enough. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 96
+Name: Turn profiles and comment pictures on tablets
+Description: On a tablet where TikTok lets its main screen turn, a profile opened from search and a comment's picture turn with it instead of flipping the screen to portrait. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 97
+Name: Follow diagnostics
+Description: Tells you when TikTok quietly turned down a follow, and why, since the app shows it as if it worked. With diagnostic logging on, the details go in the report too. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 98
+Name: Gallery video preview
+Description: Preview a gallery video on your screen in the camera or before going LIVE. It stays off the recording and the broadcast. Starts off.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 99
+Name: Activity status log
+Description: Keeps a log of when TikTok showed people in your inbox as active, on this phone only, so you can look back at it. TikTok only shows this for people who share their activity status with you. Starts off. Turn it on in Hushfeed settings > Inbox.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 100
+Name: Keep a streak going
+Description: Sends a daily message you choose, or TikTok's own spark, to people you pick, at a time you set, so your message streaks keep going on days you don't open TikTok. Starts off. Turn it on in Hushfeed settings > Inbox.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 101
+Name: Expand activity list
+Description: Shows the whole Activity and New followers lists in the Inbox, so you don't have to tap View all. Starts off. Turn it on in Hushfeed settings > Inbox.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 102
+Name: Group likes per comment
+Description: Shows one row in the Inbox's Likes list for each comment or video people liked, with everyone counted, instead of a new row every few likes. Starts off. Turn it on in Hushfeed settings > Inbox.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 103
+Name: Hide inbox stories
+Description: Hides the row of stories at the top of the Inbox. It uses the same switch as Hide inbox items. Starts off. Turn it on in Hushfeed settings > Inbox.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 104
+Name: Hide read receipts
+Description: Stops TikTok telling people you've read their messages. Your own unread badges still clear as usual. Starts off. Turn it on in Hushfeed settings > Inbox. TikTok can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 105
+Name: Hide suggested accounts
+Description: Hides TikTok's People you may like suggestions in the Inbox, on profiles, on the Friends tab and in the feed, and the Trending creators grid on an empty Following tab. It uses the same switch as Hide inbox items. Starts off. Turn it on in Hushfeed settings > Inbox.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 106
+Name: Hide inbox items
+Description: Lets you hide Inbox rows you don't use, like message requests, TikTok Shop, the stories row and the On this day memory and Thoughts in it, call buttons, sticker suggestions, TikTok's tips and the shortcuts above the message box in chats. One switch hides both Create a story and Add close friends after the last story. Notifications you pick, like LIVE or system notices, can stay out of the Inbox. The stories trays at the top of the Inbox and the Following feed can show only stories or only LIVEs, with smaller or larger circles, and the ring around an unseen story can take another color. Also offers search in loaded Activity notifications and TikTok's Main, Requests, Unread and Starred tabs on any account, a way to rebuild message search, room to pin more than 5 chats, local unread counts, separate cards for shared posts, the time under each chat message and a way to keep your place in a chat you scrolled up in. Starts off. Turn it on in Hushfeed settings > Inbox.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 107
+Name: Keep unsent messages
+Description: Keeps a message in your chat when the other person unsends it, instead of removing it, and can mark it as unsent. A button removes the kept messages. Messages you unsend yourself are still removed. Starts off. Turn it on in Hushfeed settings > Inbox.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 108
+Name: Notification controls
+Description: Lets you turn off new follower notifications and streak reminders, which TikTok has no switch for, or turn off TikTok's notifications altogether. Starts off. Turn it on in Hushfeed settings > Inbox.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 109
+Name: Fix notifications on OPPO, OnePlus and realme
+Description: On OPPO, OnePlus and realme phones TikTok can send its notifications through OPPO's push service, which only delivers to TikTok as TikTok signed it, not to a patched copy. This has TikTok use Google's push service on those phones, like it does on other phones. Other phones don't change. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 110
+Name: Split activity list
+Description: Shows the Inbox's Activity page as two lists, your newest comments on top and likes below, each scrolling on its own, with a bar between them that swaps them or hides the lower one. Starts off. Turn it on in Hushfeed settings > Inbox.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 111
+Name: Block suggested video notifications
+Description: Stops TikTok's "Videos you might like" notifications about popular videos it picked for you. Messages, comments, likes and posts from people you follow still come through. On by default. Turn it off in Hushfeed settings > Inbox.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 112
+Name: Keep the app language
+Description: Lets you keep the language you picked in TikTok's own settings. When TikTok starts and decides the phone's language changed, it drops that pick and follows the phone, which can leave it in the wrong language after a reboot. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 113
+Name: Disable login requirement
+Description: Stops TikTok from forcing you to sign in before you can keep browsing. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 114
+Name: Fix Google login
+Description: Makes Sign in with Google work in the patched app, where it would otherwise fail. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 115
+Name: Skip passkey sign-in
+Description: Lets you sign in another way, like your password or a code by email or text, when TikTok wants a passkey. Password managers won't hand a passkey to a patched app, so that step can't finish here. With the switch on, TikTok treats your phone as one without passkeys. Starts on. Turn it off in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 116
+Name: Fix Spotify login
+Description: Makes Add to Spotify work in the patched app. The Spotify app turns down a patched TikTok, so you sign in on Spotify's own page instead. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 117
+Name: Feed tab navigation
+Description: Lets you hide feed and bottom tabs you don't use, put Discover, Community or Shop in the bottom bar and Friends in the top tabs, rename the bottom tabs, pick the bottom bar's icons and height, choose the tab TikTok opens on, stop For You reloading when you tap Home and hold Profile to open your Watch history. In TikTok Lite, it can hide feed and bottom tabs. Starts off, except holding Home to open Hushfeed settings. Find it in Hushfeed settings > Feed tabs.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 118
+Name: Skip first-launch setup
+Description: Skips TikTok's setup screens on a fresh install, like the interest picker and the swipe tutorial. Sign-in and age screens still show. Its switch is on once picked, since setup runs before you can reach settings. Turn it off in Hushfeed settings > App.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 119
+Name: Limit background traffic
+Description: Lets you stop TikTok loading upcoming videos ahead of time, which uses less data in the background, but videos may take a moment longer to start. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 120
+Name: Drop the animated image cache
+Description: Lets you make TikTok decode animated stickers and GIFs one frame at a time as they play, instead of a few frames ahead, so they use a little less memory. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 121
+Name: Skip the splash ad
+Description: Lets you stop the full-screen ad TikTok can show while it starts up. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 122
+Name: Skip update checks
+Description: Lets you stop two background tasks TikTok uses to check for updates, one of them when your phone starts. Some in-app update prompts may stop. Play Store updates still work. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 123
+Name: Block P2P video relay
+Description: Removes the files TikTok uses to pass videos on to other viewers through your phone's internet connection. The app gets about 4.5 MB smaller. It's built in while patching, so only patching again without it brings them back.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 124
+Name: Remove content credential and card scanner assets
+Description: Removes TikTok's payment card scanner and content credential files, saving about 11 MB of storage. Anything in TikTok that needs them may stop working. Only patching again without it brings them back.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 125
+Name: Remove unused language packs
+Description: Removes the app languages you don't list in this patch's options, saving up to about 26 MB of storage. English is always kept. With no list it keeps them all. Only patching again brings removed ones back.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 126
+Name: Remove LIVE extras
+Description: Removes the script for games inside LIVEs and turns off animated gift effects. It saves very little space. The catch: LIVE games and animated gifts may stop working. Co-hosting, joining a LIVE as a guest, invitations and battle scores aren't touched.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 127
+Name: Remove voice tools
+Description: Removes TikTok's speech recognition files, saving about 16 MB of storage. The catch: voice search, naming a song by listening, talking to TikTok's AI assistant and TikTok's music check on videos you post all stop working. Only patching again without it brings them back.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 128
+Name: Remove creation tools
+Description: Removes two effects engine libraries TikTok doesn't load for the camera, effects, Retouch or the video editor, saving about 45 MB. Those all keep working. If a creation tool ever closes TikTok, repatch without this one.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 129
+Name: Block popups
+Description: Lets you stop TikTok's popups, like friend suggestions and offers. Each one joins a checklist after it first appears, and once ticked it won't come back. Sign-in, age and verification screens are never blocked. Starts off. Turn it on in Hushfeed settings > Feed screen.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 130
+Name: Network proxy
+Description: Sends TikTok's feed, search and comments through a proxy server you set up. Videos and LIVEs still load directly, and so do Hushfeed's own saves and short-link lookups. HTTP and SOCKS5 both work, with or without a password. Other apps aren't affected. You can also turn off QUIC without a proxy. Both switches start off. Choose them in Hushfeed settings > Region, then restart TikTok.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 131
+Name: Keep the screen's refresh rate
+Description: Stops TikTok slowing your screen down to the video's frame rate, so scrolling stays smooth on 90 or 120 Hz phones. TikTok doesn't ask on every phone, and where it doesn't, this changes nothing. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 132
+Name: Freeze TikTok's experiments
+Description: Lets you keep the settings TikTok's servers sent it so far. TikTok tests new layouts and features on people by sending new ones all the time, and with this on it ignores them. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 133
+Name: Repost diagnostics
+Description: With diagnostic logging on, notes when you repost a video and what TikTok answered, to help track down reposts that don't stick. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 134
+Name: Diagnostic tools
+Description: Adds logs and reports you can save or share when something goes wrong, so a problem is easier to report and fix. Starts off. Turn it on in Hushfeed settings > Diagnostics.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 135
+Name: Settings
+Description: Adds the Hushfeed settings page to TikTok, at the top of Settings and privacy. Pressing and holding For You at the top of the feed opens it too. In TikTok Lite, it's the first row in the menu at the top of your profile, and pressing and holding the app's icon offers Open Hushfeed settings. That page is where you turn Hushfeed's features on and off, and pick any of TikTok's own Settings and privacy rows to hide. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 136
+Name: Sanitize sharing links
+Description: Removes the tracking codes from TikTok links you share, so the link carries less about you. It can also swap tiktok.com for another site. On by default. Turn it off in Hushfeed settings > Privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 137
+Name: Hide the launcher shortcuts
+Description: Empties the menu that pops up when you press and hold TikTok's icon on your home screen. Tapping the icon still opens the app. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 138
+Name: Region spoof
+Description: Makes TikTok's region and time zone match the country you set for SIM spoof. It changes every region check, sign-in included, and its store region switch is experimental, so it isn't picked for you. Starts off. Turn it on in Hushfeed settings > Region. TikTok can see this one.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 139
+Name: SIM spoof
+Description: Makes TikTok see the SIM country and carrier you choose. It may not change your region, since TikTok also goes by your internet connection and account. Starts off. Turn it on in Hushfeed settings > Region. TikTok can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 140
+Name: Disable telemetry
+Description: Stops TikTok sending usage statistics and crash reports to TikTok and the tracking services it uses, so less of what you do in the app leaves your phone. Starts off. Turn it on in Hushfeed settings > Privacy. TikTok can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 141
+Name: Accent color
+Description: Swaps the red of TikTok's main buttons and red text for blue, green, purple, orange, teal or a color code you type in this patch's options, or for the color of the phone's wallpaper theme on Android 12 and up. Unread dots and counts change with it. Warnings stay red, and so can icons with the red drawn in. The feed's like heart and save bookmark can take colors of their own. The buttons and red text can switch between TikTok's red, the five colors and a color of your own later in Hushfeed settings > App, without patching again, and so can the follow plus, the unread dots, the like heart, the save bookmark and the text on Lynx pages.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 142
+Name: AMOLED dark theme
+Description: Makes TikTok's dark mode backgrounds pure black, or a dark color you pick in this patch's options. Black lets OLED screens switch those pixels off. Light mode doesn't change. Turn it on with the AMOLED dark mode switch in Hushfeed settings > App. It starts off, so TikTok keeps its own dark grays until you do, and a phone that already had it on keeps it on.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 144
+Name: Translate one comment
+Description: Adds Translate under each comment and reply. Pick one or more languages in Comments. Starts off.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 145
+Name: Translate comments
+Description: Translates comments as they load, using TikTok's own translator, so you don't have to tap Translate on each one. Starts off. Turn it on in Hushfeed settings > Comments, where more rows list languages TikTok's automatic translation should leave alone, keep videos in the language they were made in, pick the language translations come out in, and add TikTok's translate button beside the comment count.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 146
+Name: Hide Play Store update offer
+Description: Stops the Play Store offering to swap the patched TikTok for the store version. The catch: a build with a lower version number won't install over it, and uninstalling to go back can erase TikTok's data on your phone.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 147
+Name: Enable voice comments
+Description: Lets you turn on TikTok's voice comments, so you can record and post a spoken comment, for accounts that don't have them yet. Other people can play the ones you post. Starts off. Turn it on in Hushfeed settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 148
+Name: Account cleanup
+Description: Adds Remove all reposts, Remove all likes, Clear Favorites, Remove all comments, Remove selected comments, Remove all notifications and Unfollow accounts that don't follow you back to Hushfeed settings > Privacy. Each one takes items off your account one at a time through TikTok's own requests, with a pause between them, and stops on the first error. A switch there also lets one tap remove a video from your own Liked videos, Favorites or Reposts.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 149
+Name: Stop on-device AI profiling
+Description: Lets you stop TikTok's built-in AI engine from starting, so it doesn't get a copy of everything TikTok logs about your use. TikTok works as if the engine weren't there. Starts off. Turn it on in Hushfeed settings > Privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 150
+Name: App lock
+Description: Asks for your fingerprint, face or PIN before TikTok opens, and again when you come back after a time you pick, so nobody else can open it on your phone. Starts off. Turn it on in Hushfeed settings > Privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 151
+Name: In-app browser privacy guard
+Description: Stops websites you open in TikTok's built-in browser from reaching into the TikTok app. TikTok's own pages, like Watch history and checkout, keep working. Starts off. Turn it on in Hushfeed settings > Privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 152
+Name: Camera and microphone indicator
+Description: Shows a small mark in the top corner while TikTok is using the camera or microphone, so you always know when it is. Starts off. Turn it on in Hushfeed settings > Privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 153
+Name: Block contact list access
+Description: Gives TikTok an empty contact list when it tries to read your phone's contacts, so it can't use them to suggest friends. Starts off. Turn it on in Hushfeed settings > Privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 154
+Name: Device privacy guard
+Description: Stops TikTok reading what you copied and gives it a blank advertising ID. Can also hide a VPN connection and root status with details about root tools, and give TikTok a new device identity. Each switch starts off in Hushfeed settings > Privacy. Changing Hide root needs a restart. TikTok can see a new device identity.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 155
+Name: Block installed app scanning
+Description: Gives TikTok an empty list when it asks which apps are on your phone, so it learns less about you. Opening another app from TikTok still works. Starts off. Turn it on in Hushfeed settings > Privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 156
+Name: Location access governor
+Description: Gives TikTok no location when it asks, so it can't see where you are from your phone's location services. Starts off. Turn it on in Hushfeed settings > Privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 157
+Name: Network request report
+Description: Counts the requests TikTok sends to its servers and adds the totals to the diagnostic report. It changes nothing in TikTok, but it has no switch and most people don't need it.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 158
+Name: Resource and battery governor
+Description: Stops TikTok reading your phone's motion sensors, which it can use to identify your phone, and stops a background speed test that can use a lot of memory. Starts off. Turn it on in Hushfeed settings > Privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 159
+Name: Stop saving search history
+Description: Stops TikTok saving your new searches on your phone. Older searches stay until you delete them, and TikTok's servers may keep their own record. Starts off. Turn it on in Hushfeed settings > Privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 160
+Name: Look like the store app
+Description: Makes the patched app answer TikTok's checks as if it came from the Play Store, which can help when follows or likes undo themselves. TikTok has other checks, so it may not be enough. On once picked. Turn it off in Hushfeed settings > App.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 161
+Name: Trust user certificates
+Description: Lets TikTok trust security certificates you install yourself, so a tool like mitmproxy can show what the app sends. The risk: anyone who gets a certificate onto your phone can read TikTok's traffic too. Use it only on a test phone.
+Enabled: false
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+	Package name: com.zhiliaoapp.musically.go
+	Compatible versions:
+		47.8.2
+	Version codes:
+		47.8.2: ARM64_V8A=470802, ARMEABI_V7A=470802, X86_64=470802, X86=470802
+
+Index: 162
+Name: Stop recording watch history
+Description: Stops TikTok adding the videos you watch to your Watch history. The catch: your views stop counting, and For You learns less about what you like. Starts off. Turn it on in Hushfeed settings > Privacy. TikTok can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 163
+Name: Enable creator playlists
+Description: Lets you turn on TikTok's own playlists, so you can group your videos into playlists on your profile, for accounts TikTok hasn't offered them to yet. TikTok's servers may still refuse to save one. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 164
+Name: Profile background
+Description: Opens TikTok's own profile background editor in Edit profile on accounts TikTok hasn't offered it to yet, and shows the backgrounds other profiles have set. TikTok's servers may still refuse to save one for such an account. Starts off. Turn it on in Hushfeed settings > App.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 165
+Name: Show follow status
+Description: Shows on a profile whether that person follows you back, and marks accounts in your follow lists that don't. On by default. Turn it off in Hushfeed settings > App. Separate switches add the month an account was made and what changed on a profile since your last visit. Optional local counts and appearance controls apply to your own profile, and local edits to other people's profiles show only on this phone.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 166
+Name: Hide floating promotions
+Description: Hides the floating promotion badges, coins and timers on the feed, and can hide the rewards button on your profile. Starts off. Turn it on in Hushfeed settings > Feed screen, and App for the rewards button.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+Index: 167
+Name: Hide profile shortcuts
+Description: Hides the shortcuts you pick from the row under a profile's bio, like TikTok Studio or Your orders, and the profile tabs you pick, like Reposts or Liked videos, with the tabs that stay in your order. It can hide the Thoughts bubble, the Add bio, Add college and post idea prompts and the tip bubbles on your own profile, plus Balance and the TikTok Minis icons in your profile's menu, and close the Get Coins page and coin package sheets as they open. It can also turn Thoughts on for accounts TikTok left out. Starts off. Turn it on in Hushfeed settings > App, then restart TikTok.
+Enabled: true
+Compatible packages:
+	Package name: com.zhiliaoapp.musically
+	Compatible versions:
+		48.3.3
+	Version codes:
+		48.3.3: ARM64_V8A=2024803030, ARMEABI_V7A=2024803030, X86_64=2024803030, X86=2024803030
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
+
+=== Parcheo: TikTok ===
+Fecha: 2026-12-23T21:48:28Z
+APK version (inicial): 48.3.3
+Versiones candidatas: 48.3.3
+Patches version: v0.90.0
+Patches source: SysAdminDoc/hushfeed
+Channel: stable
+Brand: HushFeed
+Arch: arm64-v8a
+TV version: false
+Build mode: apk
+Force patch: false
+Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: true
+Patches hash: 
+DL URL: —
+
+
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=tik-tok-including-musical-ly
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=tik-tok-including-musical-ly[0m
+[0;32m[+]   Versiones candidatas (1): 48.3.3[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=tik-tok-including-musical-ly[0m
+DEBUG: HTML de uploads = 409335 bytes
+DEBUG: content tras filtro primary = 364068 bytes
+DEBUG: 253 anchors totales
+DEBUG: versiones únicas = 69
+DEBUG   48.3.15	https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly/tiktok-videos-shop-live-48-3-15-release/
+DEBUG   48.3.3	https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly/tiktok-videos-shop-live-48-3-3-release/
+DEBUG   48.3.2	https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly/tiktok-videos-shop-live-48-3-2-release/
+DEBUG   48.2.4	https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly/tiktok-videos-shop-live-48-2-4-release/
+DEBUG   48.2.15	https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly/tiktok-videos-shop-live-48-2-15-release/
+[0;32m[+]     [page 1] max=7144 min=1.13.75 total=69[0m
+[0;32m[+]     [page 1] cacheado en: temp/TikTok/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 48.3.3[0m
+[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
+[0;32m[+]   → Versión seleccionada: 48.3.3[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly/tiktok-videos-shop-live-48-3-3-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly/tiktok-videos-shop-live-48-3-3-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+]   Whitelist por candidata (48.3.3): 2024803030[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 2 variantes encontradas
+  - BUNDLE arch=arm64-v8a + armeabi-v7a dpi=120-640dpi     splits=125 vc=2024803030   https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly/tiktok-videos-shop-live-48-3-3-release/tiktok-videos-shop-live-48-3-3-2-android-apk-download/
+  - APK    arch=arm64-v8a + armeabi-v7a dpi=nodpi          splits= 0 vc=2024803030   https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly/tiktok-videos-shop-live-48-3-3-release/tiktok-videos-shop-live-48-3-3-android-apk-download/
+INFO: 2 variantes con vc permitido
+INFO: elegida APK arch=arm64-v8a + armeabi-v7a dpi=nodpi splits=0 vc=2024803030
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly/tiktok-videos-shop-live-48-3-3-release/tiktok-videos-shop-live-48-3-3-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly/tiktok-videos-shop-live-48-3-3-release/tiktok-videos-shop-live-48-3-3-android-apk-download/download/?key=3097aa683c57f2f3f246639e77ed1c22d5432b6c&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-including-musical-ly/tiktok-videos-shop-live-48-3-3-release/tiktok-videos-shop-live-48-3-3-android-apk-download/download/?key=3097aa683c57f2f3f246639e77ed1c22d5432b6c&forcebaseapk=true[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18074948&key=be238d450856ec04cc469bb18f40db031c4baccb&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18074948&key=be238d450856ec04cc469bb18f40db031c4baccb&forcebaseapk=true[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → descarga OK (485042032 bytes)
+[0;32m[+] APK descargada y verificada: temp/TikTok/raw.apk[0m
+
+=== Fin dl_apkmirror ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 48.3.3
+Candidatos (tras filtro): 17
+  - Hide the risk control CAPTCHA
+  - Change app name
+  - Custom launcher icon
+  - Feature Gate Recorder
+  - Skip first-launch setup
+  - Block P2P video relay
+  - Remove content credential and card scanner assets
+  - Remove unused language packs
+  - Remove LIVE extras
+  - Remove voice tools
+  - Remove creation tools
+  - Region spoof
+  - Accent color
+  - Hide Play Store update offer
+  - Network request report
+  - Look like the store app
+  - Trust user certificates
+=== Fin filtro ===
+
+
+--- Argumentos de parches (17) ---
+  -d=Change app name
+  -d=Custom launcher icon
+  -e=Hide the risk control CAPTCHA
+  -e=Feature Gate Recorder
+  -e=Skip first-launch setup
+  -e=Block P2P video relay
+  -e=Remove content credential and card scanner assets
+  -e=Remove unused language packs
+  -e=Remove LIVE extras
+  -e=Remove voice tools
+  -e=Remove creation tools
+  -e=Region spoof
+  -e=Accent color
+  -e=Hide Play Store update offer
+  -e=Network request report
+  -e=Look like the store app
+  -e=Trust user certificates
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/SysAdminDoc/hushfeed/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v0.90.0 @ https://github.com/SysAdminDoc/hushfeed/releases/download/v0.90.0/patches-0.90.0.mpp
+INFO: Latest stable via patches-bundle.json: v0.90.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-hushfeed/v0.90.0__patches-0.90.0.mpp (13379610 bytes)
+INFO: Resolved patches (v0.90.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-hushfeed/v0.90.0__patches-0.90.0.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.zhiliaoapp.musically v48.3.3...
+INFO: Skipping disabled: Change app name
+INFO: Skipping disabled: Custom launcher icon
+INFO: Applying 165 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+INFO: Extracting raw resources on request
+INFO: Building instruction indexes for 488881 classes...
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 26460 files can be decoded
+INFO: Applied: AMOLED dark theme
+[Accent color] Lynx text colors follow the accent at 5 stores, and Lynx view backgrounds too.
+INFO: Applied: Accent color
+INFO: Applied: Account cleanup
+INFO: Applied: Activity status log
+INFO: Applied: Advanced downloads
+INFO: Applied: Allow Duet and Stitch
+INFO: Applied: Allow screenshots and Circle to Search
+INFO: Applied: Always show publish date
+INFO: Applied: Always upload in HD
+INFO: Applied: App lock
+[Automatic video advance] Profile pages use the background queue: 6 starting reads, 1 on screen, the end of a video, the mode read, the trigger's session check and the player's play.
+INFO: Applied: Automatic video advance
+[P2P Relay Blocker] Emptied 8 reviewed files (13.38 MiB unpacked).
+INFO: Applied: Block P2P video relay
+INFO: Applied: Block author button
+[Contact list blocker] Intercepted 3 ContentResolver.query sites.
+INFO: Applied: Block contact list access
+[Installed apps blocker] Intercepted 1 package query sites.
+INFO: Applied: Block installed app scanning
+INFO: Applied: Block popups
+INFO: Applied: Block sound on sound pages
+INFO: Applied: Block suggested video notifications
+[Camera/mic indicator] Instrumented 3 camera opens, 2 camera releases, 1 recorder starts and 2 recorder stops.
+INFO: Applied: Camera and microphone indicator
+INFO: Applied: Comment publish diagnostics
+INFO: Applied: Comment send fix
+INFO: Applied: Comment sort controls
+INFO: Applied: Comment tools
+INFO: Applied: Confirm feed interactions
+INFO: Applied: Copy bio and IDs
+INFO: Applied: Copy comments without username
+INFO: Applied: Create stickers
+INFO: Applied: Custom offline videos limit
+[Device privacy guard] Intercepted 4 clipboard read sites.
+[Device privacy guard] Intercepted 49 VPN and advertising-id sites and 15 network-interface sites.
+[Device privacy guard] Intercepted 2 Settings string reads for a new device identity.
+[Device privacy guard] Answered 4 direct advertising id service reads and 16 advertising id field reads.
+[Device privacy guard] Guarded 5 root results.
+INFO: Applied: Device privacy guard
+INFO: Applied: Diagnostic tools
+INFO: Applied: Disable login requirement
+INFO: Applied: Disable screen capture detection
+INFO: Applied: Disable telemetry
+INFO: Applied: Disable the long press quick share
+INFO: Applied: Disable the long press repost
+INFO: Applied: Double-tap controls
+INFO: Applied: Downloads
+INFO: Applied: Drop the animated image cache
+INFO: Applied: Enable creator playlists
+INFO: Applied: Enable voice comments
+INFO: Applied: Expand activity list
+INFO: Applied: Feature Gate Lab
+INFO: Applied: Feature Gate Recorder
+INFO: Applied: Feed filter
+INFO: Applied: Feed tab navigation
+INFO: Applied: Feed text sizes
+INFO: Applied: Fit the video to the screen
+INFO: Applied: Fix Google login
+INFO: Applied: Fix Spotify login
+INFO: Applied: Fix notifications on OPPO, OnePlus and realme
+INFO: Applied: Foldable split comment view
+INFO: Applied: Follow diagnostics
+INFO: Applied: Freeze TikTok's experiments
+INFO: Applied: Gallery video preview
+INFO: Applied: Ghost mode
+INFO: Applied: Group likes per comment
+INFO: Applied: Hide CAPTCHA popups
+[Hide Play Store update offer] TikTok reads its own version code as 2024803030 at 6 package reads.
+INFO: Applied: Hide Play Store update offer
+INFO: Applied: Hide TikTok's sticker sets
+INFO: Applied: Hide already seen videos
+INFO: Applied: Hide caption extras
+INFO: Applied: Hide comment popup ads
+INFO: Applied: Hide comment typing suggestions
+INFO: Applied: Hide feed LIVE button
+INFO: Applied: Hide feed follow button
+INFO: Applied: Hide feed save button
+INFO: Applied: Hide feed search button
+INFO: Applied: Hide floating promotions
+INFO: Applied: Hide inbox items
+INFO: Applied: Hide inbox stories
+INFO: Applied: Hide profile shortcuts
+INFO: Applied: Hide read receipts
+INFO: Applied: Hide search suggestions
+INFO: Applied: Hide sound page buttons
+INFO: Applied: Hide suggested accounts
+INFO: Applied: Hide the launcher shortcuts
+INFO: Applied: Hide the risk control CAPTCHA
+INFO: Applied: Hide video overlays
+INFO: Applied: Hold-and-slide 2x lock
+[Browser privacy guard] Intercepted 22 bridge sites, 73 navigation sites, 12 interface reloads and 66 navigation callbacks across 12 WebView types.
+INFO: Applied: In-app browser privacy guard
+INFO: Applied: Keep a streak going
+[Background play] Hooked the mode read, the scene and photo post checks, the page's claim on the sound, the end of a background video and 3 reads of the remembered switch.
+INFO: Applied: Keep playing in the background
+INFO: Applied: Keep pulled sounds
+INFO: Applied: Keep recent stickers
+INFO: Applied: Keep the Favorites tab
+INFO: Applied: Keep the app language
+INFO: Applied: Keep the next videos in full screen
+INFO: Applied: Keep the screen's brightness in the camera
+INFO: Applied: Keep the screen's refresh rate
+INFO: Applied: Keep unsent messages
+INFO: Applied: Keep your LIVE's quality up
+INFO: Applied: LIVE controls
+INFO: Applied: Lift text length limits
+INFO: Applied: Limit background traffic
+INFO: Applied: Load all saved stickers
+[Location governor] Intercepted 3 location access sites.
+[Location governor] Redirected the location API host in 4 methods.
+INFO: Applied: Location access governor
+INFO: Applied: Long-press controls
+INFO: Applied: Look like the store app
+INFO: Applied: Mute feed videos
+INFO: Applied: Network proxy
+INFO: Applied: Network request report
+INFO: Applied: Not interested button
+[Notification controls] Took 5 wake lock calls.
+INFO: Applied: Notification controls
+INFO: Applied: Open external links directly
+INFO: Applied: Open the comments at full height
+INFO: Applied: Paused video buttons
+INFO: Applied: Picture-in-picture
+INFO: Applied: Play SDR instead of HDR
+INFO: Applied: Play original audio
+INFO: Applied: Playback quality
+INFO: Applied: Playback speed
+INFO: Applied: Prefer H.264 playback
+INFO: Applied: Profile background
+INFO: Applied: Region spoof
+INFO: Applied: Remember clear display
+[LIVE Stream Suite Optimizer] Emptied 1 reviewed files (0.07 MiB unpacked).
+INFO: Applied: Remove LIVE extras
+INFO: Applied: Remove avatar rings
+[Core Asset De-bloat] Emptied 6 reviewed files (10.88 MiB unpacked).
+INFO: Applied: Remove content credential and card scanner assets
+[Studio & Creation De-bloat] Emptied 4 reviewed files (73.61 MiB unpacked).
+INFO: Applied: Remove creation tools
+[Language Pack Purger] Kept every reviewed language pack.
+INFO: Applied: Remove unused language packs
+[Voice Tools De-bloat] Emptied 8 reviewed files (16.16 MiB unpacked).
+INFO: Applied: Remove voice tools
+INFO: Applied: Report a newer phone to effects
+INFO: Applied: Report a newer phone to game LIVE
+INFO: Applied: Repost diagnostics
+[Resource and battery governor] Intercepted 2 sensor registration sites.
+[Resource and battery governor] Followed the puzzle check's sensors at 6 places.
+INFO: Applied: Resource and battery governor
+INFO: Applied: Resume videos after scrolling
+INFO: Applied: Run beside the store app
+INFO: Applied: SIM spoof
+INFO: Applied: Sanitize sharing links
+INFO: Applied: Schedule posts
+INFO: Applied: Settings
+INFO: Applied: Share sheet tools
+INFO: Applied: Show LIVE search
+INFO: Applied: Show author region
+INFO: Applied: Show commenter handle and region
+INFO: Applied: Show engagement rate
+INFO: Applied: Show exact counts
+[Show follow status] Added five owned profile count presentation hooks.
+[Show follow status] Added owned nickname badges and both warning presentation hooks.
+INFO: Applied: Show follow status
+INFO: Applied: Show the progress bar
+INFO: Applied: Show the progress bar thumbnail
+INFO: Applied: Skip content warnings
+INFO: Applied: Skip first-launch setup
+INFO: Applied: Skip passkey sign-in
+INFO: Applied: Skip the splash ad
+INFO: Applied: Skip update checks
+INFO: Applied: Smaller text sizes
+INFO: Applied: Split activity list
+INFO: Applied: Stay on the video in full screen
+INFO: Applied: Stop on-device AI profiling
+INFO: Applied: Stop recording watch history
+INFO: Applied: Stop saving search history
+INFO: Applied: Stop search autoplay
+INFO: Applied: Stop video looping
+INFO: Applied: Story controls
+INFO: Applied: Subtitle tools
+INFO: Applied: Swipe-left controls
+INFO: Applied: Translate comments
+INFO: Applied: Translate one comment
+INFO: Applied: Trust user certificates
+INFO: Applied: Turn off haptics
+INFO: Applied: Turn off screen transitions
+INFO: Applied: Turn profiles and comment pictures on tablets
+INFO: Applied: UI scale
+INFO: Applied: Use non-personalized search
+INFO: Applied: Use system font
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 7099 unchanged extension classes to 2 DEX files
+INFO: Changed 2861 of 496035 classes to mutable
+INFO: Writing 2861 new classes to new DEX files
+INFO: Processing 2861 classes in parallel (4 threads)
+INFO: Wrote 5 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798062520250/patcher/patched/newDex
+INFO: Stripped 2806 modified and 0 removed classes from 46 original DEX files
+INFO: Carried the baseline profile over to 19 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 291 lib files
+INFO: Decoded 21 of 26460 files on request
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 14628 of 14628 values in 19 files, 1 resource files and 0 configurations of patches for com.zhiliaoapp.musically
+INFO: Reusing 26255 unchanged archive entries, rebuilding 3 entries, dropping 305 entries, leaving out 51 replaced entries
+INFO: Resource APK scan: 800ms write: 2s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/TikTok-v48.3.3-HushFeed-v0.90.0-arm64-v8a.apk
+INFO: Patching took 38.7 seconds
+
+═══════════════════════════════════════════════════════════════
+  ✅ ÉXITO: TikTok  (58s)
+     APK:      TikTok-v48.3.3-HushFeed-v0.90.0-arm64-v8a.apk
+     APK ver:  48.3.3
+     Parches:  v0.90.0
+     Hash:     ...
+═══════════════════════════════════════════════════════════════
+
+
+--- Fin del parcheo ---
+APK final: build/TikTok-v48.3.3-HushFeed-v0.90.0-arm64-v8a.apk
+Fecha de fin: 2026-12-23T21:49:21Z

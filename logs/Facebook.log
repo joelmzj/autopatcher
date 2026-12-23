@@ -4,7 +4,7 @@
      Repo:    SysAdminDoc/Hushfacebook
      Pkg:     com.facebook.katana
      Canal:   stable  |  Brand: HushFacebook  |  Arch: arm64-v8a
-     Inicio:  2026-12-23T16:11:28Z
+     Inicio:  2026-12-23T21:45:39Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -1827,7 +1827,7 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: Facebook ===
-Fecha: 2026-12-23T16:11:33Z
+Fecha: 2026-12-23T21:45:43Z
 APK version (inicial): 591.1.0.61.56
 Versiones candidatas: 591.1.0.61.56,589.0.0.103.55
 Patches version: v0.29.0
@@ -1847,8 +1847,369 @@ Patches hash:
 DL URL: —
 
 
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/facebook-2/facebook[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=facebook
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=facebook[0m
+[0;32m[+]   Versiones candidatas (2): 591.1.0.61.56 589.0.0.103.55[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=facebook[0m
+DEBUG: HTML de uploads = 404726 bytes
+DEBUG: content tras filtro primary = 359854 bytes
+DEBUG: 242 anchors totales
+DEBUG: versiones únicas = 67
+DEBUG   593.0.0.0.37	https://www.apkmirror.com/apk/facebook-2/facebook/facebook-593-0-0-0-37-release/
+DEBUG   591.1.0.61.56	https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/
+DEBUG   590.1.0.55.111	https://www.apkmirror.com/apk/facebook-2/facebook/facebook-590-1-0-55-111-release/
+DEBUG   592.0.0.1.55	https://www.apkmirror.com/apk/facebook-2/facebook/facebook-592-0-0-1-55-release/
+DEBUG   593.0.0.0.15	https://www.apkmirror.com/apk/facebook-2/facebook/facebook-593-0-0-0-15-release/
+[0;32m[+]     [page 1] max=7144 min=1.13.75 total=67[0m
+[0;32m[+]     [page 1] cacheado en: temp/Facebook/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 591.1.0.61.56[0m
+[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
+[0;32m[+]   → Versión seleccionada: 591.1.0.61.56[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+]   Whitelist por candidata (591.1.0.61.56): 708120120[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 22 variantes encontradas
+  - BUNDLE arch=arm64-v8a              dpi=480dpi         splits= 1 vc=708120027    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-7-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits= 2 vc=708120029    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-19-android-apk-download/
+  - BUNDLE arch=x86_64                 dpi=480dpi         splits= 1 vc=708120031    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-17-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=480dpi         splits= 1 vc=708120032    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-9-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480dpi         splits= 1 vc=708120033    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-4-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=213-480dpi     splits= 1 vc=708120035    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-15-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=480dpi         splits= 1 vc=708120038    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-6-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480dpi         splits= 1 vc=708120039    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-3-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480dpi         splits= 9 vc=708120041    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-21-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=640dpi         splits= 1 vc=708120041    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-8-android-apk-download/
+  - BUNDLE arch=x86                    dpi=480dpi         splits= 1 vc=708120042    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-18-android-apk-download/
+  - BUNDLE arch=x86_64                 dpi=480dpi         splits= 1 vc=708120043    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-16-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480dpi         splits= 1 vc=708120100    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-5-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=120-480dpi     splits= 4 vc=708120102    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-10-android-apk-download/
+  - BUNDLE arch=x86_64                 dpi=480dpi         splits= 1 vc=708120104    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-20-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=480dpi         splits= 1 vc=708120117    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=640dpi         splits= 1 vc=708120118    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-2-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=320dpi         splits= 1 vc=708120119    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-14-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=160-640dpi     splits=18 vc=708120120    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-13-android-apk-download/
+  - BUNDLE arch=x86                    dpi=480dpi         splits= 1 vc=708120121    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-12-android-apk-download/
+  - BUNDLE arch=x86_64                 dpi=480dpi         splits= 1 vc=708120122    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-11-android-apk-download/
+  - APK    arch=armeabi-v7a            dpi=nodpi          splits= 0 vc=708120124    https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-22-android-apk-download/
+INFO: 1 variantes con vc permitido
+INFO: elegida BUNDLE arch=arm64-v8a dpi=160-640dpi splits=18 vc=708120120
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-13-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-13-android-apk-download/download/?key=441ab311143cb5d06e37cca490dacf2fc4e9428f
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/facebook-2/facebook/facebook-591-1-0-61-56-release/facebook-591-1-0-61-56-13-android-apk-download/download/?key=441ab311143cb5d06e37cca490dacf2fc4e9428f[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18071620&key=8f14ab5d9c25a9ae9432d0d054891330a5404c65
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18071620&key=8f14ab5d9c25a9ae9432d0d054891330a5404c65[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → descarga OK (308314218 bytes)
+[0;32m[+] APK descargada y verificada: temp/Facebook/raw.apk[0m
+
+=== Fin dl_apkmirror ===
+
+
+=== APKEditor merge (anti-split) ===
+
+00.000 I: [MERGE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+      -i = temp/Facebook/raw.apkm
+      -o = temp/Facebook/raw.apk 
+ _______________________________ 
+00.011 I: [MERGE] Extracting to: temp/Facebook/tmp_1b4923d7
+02.459 I: [MERGE] Searching apk files ...
+02.478 I: [MERGE] Found apk files: 21
+03.105 I: [MERGE] Found modules: 21
+03.279 I: [MERGE] Merging: base
+03.282 I: [MERGE] Added [base] classes.dex -> classes.dex
+03.282 I: [MERGE] Added [base] classes2.dex -> classes2.dex
+03.283 I: [MERGE] Added [base] classes3.dex -> classes3.dex
+03.283 I: [MERGE] Added [base] classes4.dex -> classes4.dex
+03.283 I: [MERGE] Added [base] classes5.dex -> classes5.dex
+03.283 I: [MERGE] Added [base] classes6.dex -> classes6.dex
+03.283 I: [MERGE] Added [base] classes7.dex -> classes7.dex
+03.283 I: [MERGE] Added [base] classes8.dex -> classes8.dex
+03.283 I: [MERGE] Added [base] classes9.dex -> classes9.dex
+03.283 I: [MERGE] Added [base] classes10.dex -> classes10.dex
+03.284 I: [MERGE] Added [base] classes11.dex -> classes11.dex
+03.284 I: [MERGE] Added [base] classes12.dex -> classes12.dex
+03.284 I: [MERGE] Added [base] classes13.dex -> classes13.dex
+03.284 I: [MERGE] Added [base] classes14.dex -> classes14.dex
+03.284 I: [MERGE] Added [base] classes15.dex -> classes15.dex
+03.284 I: [MERGE] Added [base] classes16.dex -> classes16.dex
+03.284 I: [MERGE] Added [base] classes17.dex -> classes17.dex
+03.284 I: [MERGE] Added [base] classes18.dex -> classes18.dex
+03.285 I: [MERGE] Added [base] classes19.dex -> classes19.dex
+03.285 I: [MERGE] Added [base] classes20.dex -> classes20.dex
+03.285 I: [MERGE] Added [base] classes21.dex -> classes21.dex
+03.285 I: [MERGE] Added [base] classes22.dex -> classes22.dex
+03.285 I: [MERGE] Added [base] classes23.dex -> classes23.dex
+03.285 I: [MERGE] Added [base] classes24.dex -> classes24.dex
+03.285 I: [MERGE] Added [base] classes25.dex -> classes25.dex
+03.286 I: [MERGE] Added [base] classes26.dex -> classes26.dex
+03.286 I: [MERGE] Added [base] classes27.dex -> classes27.dex
+03.286 I: [MERGE] Added [base] classes28.dex -> classes28.dex
+03.286 I: [MERGE] Added [base] classes29.dex -> classes29.dex
+03.286 I: [MERGE] Added [base] classes30.dex -> classes30.dex
+03.286 I: [MERGE] Added [base] classes31.dex -> classes31.dex
+03.286 I: [MERGE] Added [base] classes32.dex -> classes32.dex
+03.286 I: [MERGE] Added [base] classes33.dex -> classes33.dex
+03.286 I: [MERGE] Added [base] classes34.dex -> classes34.dex
+03.287 I: [MERGE] Added [base] classes35.dex -> classes35.dex
+03.287 I: [MERGE] Added [base] classes36.dex -> classes36.dex
+04.445 I: [MERGE] Merging: split_executorch
+04.450 I: [MERGE] Merging: split_pytorch
+04.455 I: [MERGE] Merging: split_papaya
+04.460 I: [MERGE] Merging: split_i18n_zh_TW
+04.465 I: [MERGE] Merging: split_instantgamesads
+04.468 I: [MERGE] Merging: split_heliumiab
+04.472 I: [MERGE] Merging: split_maps_native
+04.475 I: [MERGE] Merging: split_arservicesoptional
+04.478 I: [MERGE] Merging: split_s_smartcropnative_smartplacementnative_smarttrim
+04.481 I: [MERGE] Merging: split_config.xhdpi
+04.886 I: [MERGE] Merging: split_config.xxhdpi
+05.209 I: [MERGE] Merging: split_s_maplibre_maps_native
+05.215 I: [MERGE] Merging: split_config.xxxhdpi
+05.592 I: [MERGE] Merging: split_config.hdpi
+05.840 I: [MERGE] Merging: split_s_smartcropnative_smartplacementnative
+05.844 I: [MERGE] Merging: split_heliumiabexp
+05.847 I: [MERGE] Merging: split_config.mdpi
+06.190 I: [MERGE] Merging: split_smartcropnative
+06.195 I: [MERGE] Merging: split_heliumcore
+06.200 I: [MERGE] Merging: split_maplibre
+06.558 I: [MERGE] Sanitizing manifest ...
+06.821 I: [MERGE] Applying: extractNativeLibs=true
+06.821 I: [MERGE] Writing apk ...
+06.906 I: [MERGE] Buffering compress changed files ...
+36.147 I: [MERGE] Writing files: 44204
+36.755 I: [MERGE] Writing signature block ...
+37.092 I: [MERGE] Saved to: temp/Facebook/raw.apk
+
+=== Fin APKEditor merge ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 591.1.0.61.56
+Candidatos (tras filtro): 5
+  - Clone install under another package name
+  - AMOLED black theme
+  - Material You theme
+  - GmsCore support
+  - Disable Play Store updates
+=== Fin filtro ===
+
+
+--- Argumentos de parches (5) ---
+  -d=Clone install under another package name
+  -e=AMOLED black theme
+  -e=Material You theme
+  -e=GmsCore support
+  -e=Disable Play Store updates
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/SysAdminDoc/Hushfacebook/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v0.29.0 @ https://github.com/SysAdminDoc/Hushfacebook/releases/download/v0.29.0/patches-0.29.0.mpp
+INFO: Latest stable via patches-bundle.json: v0.29.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-Hushfacebook/v0.29.0__patches-0.29.0.mpp (12879848 bytes)
+INFO: Resolved patches (v0.29.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-Hushfacebook/v0.29.0__patches-0.29.0.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.facebook.katana v591.1.0.61.56...
+INFO: Skipping disabled: Clone install under another package name
+INFO: Applying 138 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 44386 files can be decoded
+INFO: Building instruction indexes for 287231 classes...
+INFO: Applied: AMOLED black theme
+INFO: Applied: Allow screenshots
+INFO: Applied: Appear offline
+INFO: Applied: Ask before a like
+INFO: Applied: Audio delay
+INFO: Applied: Block Instant Games ads
+INFO: Applied: Block ad telemetry
+INFO: Applied: Block background ad prefetch
+INFO: Applied: Block background-return feed refresh
+INFO: Applied: Block promotional notifications
+INFO: Applied: Block screenshot detection
+INFO: Applied: Chat background
+INFO: Applied: Clean up Facebook's chat list
+Dec 23, 2026 9:47:34 PM app.morphe.patches.facebook.reels.CleanUpReelsPatchKt cleanUpReelsPatch$lambda$0$0
+INFO: Clean up Reels: this Facebook draws no post date under a reel's author, so Show the post date on reels dates the caption
+INFO: Applied: Clean up Reels
+INFO: Applied: Clean up the story viewer
+INFO: Applied: Comment sheet options
+INFO: Applied: Default comment order
+INFO: Applied: Default group order
+INFO: Applied: Default playback quality
+INFO: Applied: Delete your posts
+INFO: Applied: Disable Audience Network
+INFO: Applied: Don't save search history
+INFO: Applied: Don't send reel watch history
+INFO: Applied: Double tap to skip
+INFO: Applied: Download any photo
+INFO: Applied: Download any reel
+INFO: Applied: Download any story
+INFO: Applied: Download any video
+INFO: Applied: Fold long text
+INFO: Applied: Following feed on Home
+INFO: Applied: Force dark mode
+INFO: Applied: Frame step
+INFO: Applied: Friends no longer on your list
+INFO: Applied: GmsCore support
+INFO: Applied: Hide AI-detected posts
+Dec 23, 2026 9:47:45 PM app.morphe.patches.facebook.menu.MenuSubpagesPatchKt menuSubpages
+INFO: Keep Menu pages in step: LX/0BKG; keeps every Menu on the page stack, so Facebook keeps them in step itself.
+INFO: Applied: Hide Menu promotions
+INFO: Applied: Hide Meta AI comment summaries
+INFO: Applied: Hide Meta AI in search
+INFO: Applied: Hide Meta AI questions under posts
+INFO: Applied: Hide Meta upsells
+INFO: Applied: Hide Reels in the feed
+INFO: Applied: Hide Stories tray
+INFO: Applied: Hide affiliate product links
+INFO: Applied: Hide carrier data banners
+INFO: Applied: Hide post prompts
+INFO: Applied: Hide posts by words
+INFO: Applied: Hide profile notes
+INFO: Applied: Hide profile pictures
+INFO: Applied: Hide read receipts
+INFO: Applied: Hide reel interest prompts
+INFO: Applied: Hide seen posts
+INFO: Applied: Hide sponsored Marketplace listings
+INFO: Applied: Hide sponsored posts
+INFO: Applied: Hide sponsored profile posts
+INFO: Applied: Hide sponsored reels
+INFO: Applied: Hide sponsored search results
+INFO: Applied: Hide sponsored stories
+INFO: Applied: Hide story rings
+Dec 23, 2026 9:47:50 PM app.morphe.patches.facebook.misc.extension.PartialTargetsKt handleTargets
+INFO: Hide suggested and promoted posts: 6 of the 15 suggested feed unit classes left Facebook before 591.1.0.61.56, which is expected. The patch goes on with the 9 it found.
+INFO: Applied: Hide suggested and promoted posts
+INFO: Applied: Hide suggested stories
+INFO: Applied: Hide tab badges
+INFO: Applied: Hide tabs
+INFO: Applied: Hide the Feeds header
+INFO: Applied: Hide the Get Messenger card
+INFO: Applied: Hide the Reels tab
+INFO: Applied: Hide the Reels tab dot
+INFO: Applied: Hide typing indicator
+INFO: Applied: Hold a reel for 2x
+Dec 23, 2026 9:47:52 PM app.morphe.patches.facebook.misc.analytics.HoldAnalyticsUploadsPatchKt holdAnalyticsUploadsPatch$lambda$0$0
+INFO: Hold back analytics uploads: a native event logger moved. Debug reports may omit its group counts.
+INFO: Applied: Hold back analytics uploads
+INFO: Applied: Home header text
+INFO: Applied: Hushfacebook in the Menu
+INFO: Applied: Hushfacebook settings
+INFO: Applied: Install beside Meta's apps
+INFO: Applied: Keep feed videos muted
+INFO: Applied: Keep playing in the background
+INFO: Applied: Keep post dates
+INFO: Applied: Keep the progress bar
+INFO: Applied: Keep the reel speed
+INFO: Applied: Local profile counts
+INFO: Applied: Longer music on photo stories
+INFO: Applied: Marketplace only
+INFO: Applied: Newest reels first
+INFO: Applied: Open Messenger from the top bar
+INFO: Applied: Open comments at full height
+INFO: Applied: Open comments with a gesture
+INFO: Applied: Open in Facebook from the share menu
+INFO: Applied: Open links in external browser
+INFO: Applied: Open on a chosen tab
+INFO: Applied: Photo carousel
+INFO: Applied: Pick the app icon
+INFO: Applied: Picture-in-picture
+INFO: Applied: Pinch to zoom
+INFO: Applied: Post action buttons
+INFO: Applied: Post menu items
+INFO: Applied: Remove the gap above Marketplace listings
+INFO: Applied: Restore screens on re-signed builds
+INFO: Applied: Resume long videos
+INFO: Applied: Round stories tray
+INFO: Applied: Sanitize sharing links
+INFO: Applied: Save files to Downloads
+INFO: Applied: Saved button in search
+INFO: Applied: Search date range
+INFO: Applied: Search inside profiles
+INFO: Applied: Search posts tab
+INFO: Applied: See who shared
+INFO: Applied: Send chat photos and videos at original quality
+INFO: Applied: Share sheet items
+INFO: Applied: Share to Facebook chats
+INFO: Applied: Show View profile on Marketplace sellers
+INFO: Applied: Show full post text
+INFO: Applied: Skip location prompts
+INFO: Applied: Skip sensitive content covers
+INFO: Applied: Skip silent parts
+INFO: Applied: Sort group search results
+INFO: Applied: Start on x86 devices
+INFO: Applied: Stop Story auto-advance
+INFO: Applied: Stop update prompts
+INFO: Applied: Story viewer taps
+INFO: Applied: Tab bar at the bottom
+INFO: Applied: Tag suggestions only after @
+INFO: Applied: Tap shows the controls
+INFO: Applied: Tap to play
+INFO: Applied: Translate posts
+INFO: Applied: Turn off HDR brightness
+INFO: Applied: Turn off auto-translation
+INFO: Applied: Turn off double tap to like
+INFO: Applied: Turn off haptics
+INFO: Applied: Turn off screen transitions
+INFO: Applied: Upload Stories in HD
+INFO: Applied: Upload photos in HD
+INFO: Applied: Use the phone's emoji
+INFO: Applied: Use the system font
+INFO: Applied: Video buffer
+INFO: Applied: View stories anonymously
+INFO: Applied: Material You theme
+INFO: Applied: Disable Play Store updates
+INFO: Applied: Badge and logo colors
+INFO: Applied: Accent color
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 4515 unchanged extension classes to 2 DEX files
+INFO: Changed 3595 of 291836 classes to mutable
+INFO: Writing 3595 new classes to new DEX files
+INFO: Processing 3595 classes in parallel (4 threads)
+INFO: Wrote 4 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798062437560/patcher/patched/newDex
+INFO: Stripped 3505 modified and 0 removed classes from 25 original DEX files
+INFO: Carried the baseline profile over to 38 DEX files
+INFO: Compiling modified resources
+INFO: Decoded 15 of 44386 files on request
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 3285 of 4115 values in 7 files, 29 resource files and 0 configurations of patches for com.facebook.katana
+INFO: Reusing 44172 unchanged archive entries, rebuilding 31 entries, dropping 0 entries, leaving out 30 replaced entries
+INFO: Resource APK scan: 600ms write: 1.6s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Facebook-v591.1.0.61.56-HushFacebook-v0.29.0-arm64-v8a.apk
+INFO: Patching took 64.0 seconds
+
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Facebook  (8m47s)
-     Revisa logs/Facebook.log para detalles
+  ✅ ÉXITO: Facebook  (2m45s)
+     APK:      Facebook-v591.1.0.61.56-HushFacebook-v0.29.0-arm64-v8a.apk
+     APK ver:  591.1.0.61.56
+     Parches:  v0.29.0
+     Hash:     ...
 ═══════════════════════════════════════════════════════════════
 
+
+--- Fin del parcheo ---
+APK final: build/Facebook-v591.1.0.61.56-HushFacebook-v0.29.0-arm64-v8a.apk
+Fecha de fin: 2026-12-23T21:48:23Z
