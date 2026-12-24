@@ -63,9 +63,9 @@ https://github.com/joelmzj/autopatcher
 
 ### Messenger (`com.facebook.orca`)
 
-- **App:** v590.0.0.61.199
-- **Parches:** v0.33.0 (stable) · [SysAdminDoc/HushMessenger](https://github.com/SysAdminDoc/HushMessenger)
-- **Actualizado:** 2026-12-14 18:31 UTC
+- **App:** v591.1.0.72.94
+- **Parches:** v0.34.0 (stable) · [SysAdminDoc/HushMessenger](https://github.com/SysAdminDoc/HushMessenger)
+- **Actualizado:** 2026-12-24 02:10 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.facebook.orca%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Messenger%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EMessenger-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
