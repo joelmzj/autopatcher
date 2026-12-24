@@ -4,28 +4,28 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.spotify.music
      Canal:   dev  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-24T02:11:55Z
+     Inicio:  2026-12-24T09:43:48Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.163.0-dev.40 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.163.0-dev.40/patches-1.163.0-dev.40.mpp
-INFO: Latest dev via patches-bundle.json: v1.163.0-dev.40
-INFO: GitHub: downloading patches-1.163.0-dev.40.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.163.0-dev.40/patches-1.163.0-dev.40.mpp
-INFO: GitHub: wrote 13790901 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.163.0-dev.40__patches-1.163.0-dev.40.mpp
-INFO: Resolved patches (v1.163.0-dev.40) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.163.0-dev.40__patches-1.163.0-dev.40.mpp
-WARN: No compatible patches found in: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.163.0-dev.40__patches-1.163.0-dev.40.mpp
+INFO: GitHub: bundle (dev) → v1.163.0-dev.51 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.163.0-dev.51/patches-1.163.0-dev.51.mpp
+INFO: Latest dev via patches-bundle.json: v1.163.0-dev.51
+INFO: GitHub: downloading patches-1.163.0-dev.51.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.163.0-dev.51/patches-1.163.0-dev.51.mpp
+INFO: GitHub: wrote 13971825 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.163.0-dev.51__patches-1.163.0-dev.51.mpp
+INFO: Resolved patches (v1.163.0-dev.51) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.163.0-dev.51__patches-1.163.0-dev.51.mpp
+WARN: No compatible patches found in: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.163.0-dev.51__patches-1.163.0-dev.51.mpp
 
 === CLI list-patches (stderr) ===
 === Fin CLI list-patches ===
 
 === Parcheo: Spotify ===
-Fecha: 2026-12-24T02:12:13Z
+Fecha: 2026-12-24T09:44:01Z
 APK version (inicial): 9.2.14.22
 Versiones candidatas: 9.2.14.22
-Patches version: v1.163.0-dev.40
+Patches version: v1.163.0-dev.51
 Patches source: k4z3x0r/kazexor-patches
 Channel: dev
 Brand: k4z3x0r
@@ -49,16 +49,16 @@ INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-mus
 [0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
 [0;32m[+]   Versiones candidatas (1): 9.2.14.22[0m
 [0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
-DEBUG: HTML de uploads = 404979 bytes
-DEBUG: content tras filtro primary = 359841 bytes
-DEBUG: 232 anchors totales
-DEBUG: versiones únicas = 68
+DEBUG: HTML de uploads = 406825 bytes
+DEBUG: content tras filtro primary = 361687 bytes
+DEBUG: 234 anchors totales
+DEBUG: versiones únicas = 66
 DEBUG   9.2.14.22	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/
 DEBUG   9.2.12.2992	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-2992-release/
 DEBUG   9.2.10.3040	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-10-3040-release/
 DEBUG   9.2.12.2071	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-2071-release/
 DEBUG   9.2.12.1356	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-1356-release/
-[0;32m[+]     [page 1] max=2026.1223.1 min=1.0.287 total=68[0m
+[0;32m[+]     [page 1] max=2026.52.0 min=2.2.458 total=66[0m
 [0;32m[+]     [page 1] cacheado en: temp/Spotify/pages/page_1.txt[0m
 [0;32m[+]   🔎 Candidata #1: 9.2.14.22[0m
 [0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
@@ -76,11 +76,11 @@ INFO: elegida BUNDLE arch=arm64-v8a dpi=480-640dpi splits=4 vc=150208666
 [0;32m[+] --- fin diagnóstico ---[0m
 [0;32m[+] Variante elegida: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/[0m
 [0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=dc94c582c1a765ef69da3edf77cd5be6273abca8
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=dc94c582c1a765ef69da3edf77cd5be6273abca8[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=ecb4b38f2fa834926be6e34c5cab99ec75b6973b
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=ecb4b38f2fa834926be6e34c5cab99ec75b6973b[0m
 [0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=4f14dce2276f2a98b7724198ebe7c48e7df6efef
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=4f14dce2276f2a98b7724198ebe7c48e7df6efef[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=01a8c237c64a21cd29ab49d20c05ebb925ba7704
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=01a8c237c64a21cd29ab49d20c05ebb925ba7704[0m
 [0;32m[+] Descargando APK final...[0m
 [0;32m[+]   [descarga] ciclo 1/3[0m
 curl: (22) The requested URL returned error: 403
@@ -98,37 +98,37 @@ curl: (22) The requested URL returned error: 403
       -i = temp/Spotify/raw.apkm
       -o = temp/Spotify/raw.apk 
  ______________________________ 
-00.011 I: [MERGE] Extracting to: temp/Spotify/tmp_1b4923d7
-00.684 I: [MERGE] Searching apk files ...
-00.697 I: [MERGE] Found apk files: 6
-00.821 I: [MERGE] Found modules: 6
-00.925 I: [MERGE] Merging: base
-00.928 I: [MERGE] Added [base] classes.dex -> classes.dex
-00.928 I: [MERGE] Added [base] classes2.dex -> classes2.dex
-00.928 I: [MERGE] Added [base] classes3.dex -> classes3.dex
-00.928 I: [MERGE] Added [base] classes4.dex -> classes4.dex
-00.928 I: [MERGE] Added [base] classes5.dex -> classes5.dex
-00.929 I: [MERGE] Added [base] classes6.dex -> classes6.dex
-00.929 I: [MERGE] Added [base] classes7.dex -> classes7.dex
-00.929 I: [MERGE] Added [base] classes8.dex -> classes8.dex
-00.929 I: [MERGE] Added [base] classes9.dex -> classes9.dex
-00.929 I: [MERGE] Added [base] classes10.dex -> classes10.dex
-00.929 I: [MERGE] Added [base] classes11.dex -> classes11.dex
-00.929 I: [MERGE] Added [base] classes12.dex -> classes12.dex
-00.929 I: [MERGE] Added [base] classes13.dex -> classes13.dex
-00.930 I: [MERGE] Added [base] classes14.dex -> classes14.dex
-02.038 I: [MERGE] Merging: split_config.ru
-02.534 I: [MERGE] Merging: split_config.xxhdpi
-02.623 I: [MERGE] Merging: split_config.arm64_v8a
-02.626 I: [MERGE] Merging: split_config.xxxhdpi
-02.711 I: [MERGE] Merging: split_config.en
-03.313 I: [MERGE] Sanitizing manifest ...
-03.431 I: [MERGE] Applying: extractNativeLibs=false
-03.432 I: [MERGE] Writing apk ...
-03.448 I: [MERGE] Buffering compress changed files ...
-08.659 I: [MERGE] Writing files: 4190
-08.730 I: [MERGE] Writing signature block ...
-08.769 I: [MERGE] Saved to: temp/Spotify/raw.apk
+00.009 I: [MERGE] Extracting to: temp/Spotify/tmp_1b4923d7
+00.527 I: [MERGE] Searching apk files ...
+00.537 I: [MERGE] Found apk files: 6
+00.609 I: [MERGE] Found modules: 6
+00.685 I: [MERGE] Merging: base
+00.687 I: [MERGE] Added [base] classes.dex -> classes.dex
+00.687 I: [MERGE] Added [base] classes2.dex -> classes2.dex
+00.687 I: [MERGE] Added [base] classes3.dex -> classes3.dex
+00.687 I: [MERGE] Added [base] classes4.dex -> classes4.dex
+00.687 I: [MERGE] Added [base] classes5.dex -> classes5.dex
+00.687 I: [MERGE] Added [base] classes6.dex -> classes6.dex
+00.687 I: [MERGE] Added [base] classes7.dex -> classes7.dex
+00.688 I: [MERGE] Added [base] classes8.dex -> classes8.dex
+00.688 I: [MERGE] Added [base] classes9.dex -> classes9.dex
+00.688 I: [MERGE] Added [base] classes10.dex -> classes10.dex
+00.688 I: [MERGE] Added [base] classes11.dex -> classes11.dex
+00.688 I: [MERGE] Added [base] classes12.dex -> classes12.dex
+00.688 I: [MERGE] Added [base] classes13.dex -> classes13.dex
+00.688 I: [MERGE] Added [base] classes14.dex -> classes14.dex
+01.465 I: [MERGE] Merging: split_config.ru
+01.786 I: [MERGE] Merging: split_config.xxhdpi
+01.867 I: [MERGE] Merging: split_config.arm64_v8a
+01.869 I: [MERGE] Merging: split_config.xxxhdpi
+01.939 I: [MERGE] Merging: split_config.en
+02.411 I: [MERGE] Sanitizing manifest ...
+02.541 I: [MERGE] Applying: extractNativeLibs=false
+02.542 I: [MERGE] Writing apk ...
+02.563 I: [MERGE] Buffering compress changed files ...
+07.077 I: [MERGE] Writing files: 4190
+07.154 I: [MERGE] Writing signature block ...
+07.496 I: [MERGE] Saved to: temp/Spotify/raw.apk
 
 === Fin APKEditor merge ===
 
@@ -141,10 +141,10 @@ curl: (22) The requested URL returned error: 403
 
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.163.0-dev.40 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.163.0-dev.40/patches-1.163.0-dev.40.mpp
-INFO: Latest dev via patches-bundle.json: v1.163.0-dev.40
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.163.0-dev.40__patches-1.163.0-dev.40.mpp (13790901 bytes)
-INFO: Resolved patches (v1.163.0-dev.40) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.163.0-dev.40__patches-1.163.0-dev.40.mpp
+INFO: GitHub: bundle (dev) → v1.163.0-dev.51 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.163.0-dev.51/patches-1.163.0-dev.51.mpp
+INFO: Latest dev via patches-bundle.json: v1.163.0-dev.51
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.163.0-dev.51__patches-1.163.0-dev.51.mpp (13971825 bytes)
+INFO: Resolved patches (v1.163.0-dev.51) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.163.0-dev.51__patches-1.163.0-dev.51.mpp
 INFO: Initializing patcher...
 INFO: Loading patches from 1 bundle(s)...
 INFO: Filtering patches for com.spotify.music v9.2.14.22...
@@ -154,11 +154,11 @@ INFO: Executing patches
 INFO: Rebuilding APK...
 INFO: Compiling patched dex files
 INFO: Signing APK
-INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Spotify-v9.2.14.22-k4z3x0r-v1.163.0-dev.40-arm64-v8a.apk
-INFO: Patching took 1.5 seconds
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Spotify-v9.2.14.22-k4z3x0r-v1.163.0-dev.51-arm64-v8a.apk
+INFO: Patching took 1.4 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Spotify  (1m13s)
+  ❌ FALLÓ: Spotify  (58s)
      Revisa logs/Spotify.log para detalles
 ═══════════════════════════════════════════════════════════════
 

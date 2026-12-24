@@ -340,15 +340,15 @@
   "Linkedin": {
     "patches_source": "amfakh/fakh-patches",
     "channel": "stable",
-    "patches_version": "v2.34.0",
-    "patches_hash": "73507e09d9741ba491639098750e1a96e265839f48fad08813e8e31e5ac743a9",
-    "apk_version": "4.1.1287",
+    "patches_version": "v2.35.1",
+    "patches_hash": "0d313db21dd76b5c7cd876eeebae2e5116454ba3273d5a14d0a1b6eb32977e13",
+    "apk_version": "4.1.1288",
     "final_pkg_name": "com.linkedin.android",
     "brand": "amfakh",
     "arch": "arm64-v8a",
-    "stable_file": "Linkedin-v4.1.1287-amfakh-v2.34.0-arm64-v8a.apk",
+    "stable_file": "Linkedin-v4.1.1288-amfakh-v2.35.1-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-22T22:08:03Z"
+    "timestamp": "2026-12-24T09:43:45Z"
   },
   "Deezer": {
     "patches_source": "https://gitlab.com/johninnld/nl-morphe-patches",
