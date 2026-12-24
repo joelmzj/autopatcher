@@ -1,7 +1,27 @@
 {
   "Spotify": {
     "first_failed_at": "2026-12-19T18:31:55Z",
-    "last_attempt_at": "2026-12-24T09:44:46Z",
-    "attempts": 21
+    "last_attempt_at": "2026-12-24T18:10:16Z",
+    "attempts": 22
+  },
+  "YouTubeMusic-Morphe": {
+    "first_failed_at": "2026-12-24T17:13:30Z",
+    "last_attempt_at": "2026-12-24T17:13:30Z",
+    "attempts": 1
+  },
+  "YouTube-Morphe": {
+    "first_failed_at": "2026-12-24T17:27:36Z",
+    "last_attempt_at": "2026-12-24T17:27:36Z",
+    "attempts": 1
+  },
+  "YouTube-Tablet-Morphe": {
+    "first_failed_at": "2026-12-24T17:41:21Z",
+    "last_attempt_at": "2026-12-24T17:41:21Z",
+    "attempts": 1
+  },
+  "X": {
+    "first_failed_at": "2026-12-24T17:55:20Z",
+    "last_attempt_at": "2026-12-24T17:55:20Z",
+    "attempts": 1
   }
 }

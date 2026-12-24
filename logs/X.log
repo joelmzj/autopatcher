@@ -4,6 +4,1666 @@
      Repo:    crimera/piko
      Pkg:     com.twitter.android
      Canal:   stable  |  Brand: piko-newx  |  Arch: arm64-v8a
-     Inicio:  2026-12-24T09:42:27Z
+     Inicio:  2026-12-24T17:41:29Z
+═══════════════════════════════════════════════════════════════
+
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/crimera/piko/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v3.13.0 @ https://github.com/crimera/piko/releases/download/v3.13.0/patches-3.13.0.mpp
+INFO: Latest stable via patches-bundle.json: v3.13.0
+INFO: GitHub: downloading patches-3.13.0.mpp from https://github.com/crimera/piko/releases/download/v3.13.0/patches-3.13.0.mpp
+INFO: GitHub: wrote 12738214 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/crimera-piko/v3.13.0__patches-3.13.0.mpp
+INFO: Resolved patches (v3.13.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/crimera-piko/v3.13.0__patches-3.13.0.mpp
+INFO: Index: 72
+Name: NewX: Remove ads
+Description: Filters promoted posts and modules from NewX timelines.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 73
+Name: NewX: Disable blur effects
+Description: Disables Haze blur in NewX Compose UI while preserving configured fallback tint and scrim effects.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 74
+Name: NewX: Client-side bookmark folders
+Description: Organize posts into local bookmark folders by long-pressing the bookmark icon, without X Premium.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 75
+Name: NewX: Restore Twitter branding
+Description: Bring back old Twitter icons and name
+Enabled: false
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 76
+Name: NewX: Browse tweet object
+Description: Adds a debug option to browse the tweet object in NewX post menus.
+Enabled: false
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 77
+Name: NewX: Open canonical URLs
+Description: Opens the expanded (canonical) URL directly when clicking links instead of the shortened t.co link.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 78
+Name: NewX: Clone
+Description: Changes the package name and the app name. This allows you to install the patched X alongside the original X or other patched X.
+Enabled: false
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 79
+Name: NewX: Crash logs
+Description: Saves crash logs and shows a notification with share and copy actions.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 80
+Name: NewX: Custom font
+Description: Customise font style
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 81
+Name: NewX: Custom sharing domain
+Description: Allows for using domains like fxtwitter when sharing tweets/posts.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 82
+Name: NewX: Permanent share links
+Description: Uses stable account and post IDs in shared links when enabled.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 83
+Name: NewX: Remove share tracking parameters
+Description: Adds a Links setting to remove the a= and s= attribution parameters from shared X URLs.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 84
+Name: NewX: Customize drawer items
+Description: Lets you hide selected items from the NewX navigation drawer, and optionally add Messages and Grok shortcuts.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 85
+Name: NewX: Theme
+Description: Chooses between the original NewX colors and the Material You, high-contrast, and Dim themes.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 86
+Name: NewX: Feature switch overrides
+Description: Adds searchable, typed NewX feature switch overrides.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 87
+Name: NewX: Enable quality-of-life feature flags
+Description: Enables profile Photos and Videos tabs and sharing post screenshots.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 88
+Name: NewX: Customize inline actions
+Description: Lets you hide selected actions from NewX post action bars.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 89
+Name: NewX: Inline download button
+Description: Adds a Download button below NewX posts and saves media to a folder you choose, with a customizable filename template.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 90
+Name: NewX: Redirect downloads to chosen folder
+Description: Saves media downloaded with NewX's own download buttons, including the gallery viewer's Save button, into the folders chosen for the download feature, using the configured filename template.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 91
+Name: NewX: Customize media menu items
+Description: Lets you hide selected items from the NewX photo and video long-press menu.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 92
+Name: NewX: Set default media tab
+Description: Lets you choose the default sub-tab (Photos or Videos) for the NewX profile media tab.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 93
+Name: NewX: Gallery profile Photos tab
+Description: Replaces the profile Photos timeline with a three-column media gallery.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 94
+Name: NewX: Customize navigation bar
+Description: Reorder, hide, and replace NewX bottom navigation bar items.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 95
+Name: NewX: Hide post author actions
+Description: Hides the Follow and Message buttons for post authors on post details.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 96
+Name: NewX: Hide post reply bar
+Description: Hides the persistent post-detail reply bar while keeping the compose button available.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 97
+Name: NewX: Customize post menu items
+Description: Lets you hide selected items from the NewX post menu.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 98
+Name: NewX: Hide profile Grok button
+Description: Hides the Grok button from NewX profile headers.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 99
+Name: NewX: Set default profile post sorting
+Description: Lets you choose whether profile posts open sorted by the most recent or popular posts.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 100
+Name: NewX: Customize profile tabs
+Description: Reorder and hide the tabs shown on profile screens.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 101
+Name: NewX: Set default reply sorting
+Description: Lets you choose the default reply sorting order for NewX post detail.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 102
+Name: NewX: Server error logging
+Description: Captures parsed NewX server errors in memory and exports them on demand.
+Enabled: false
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 103
+Name: NewX: Native text selection menu
+Description: Restores Android's native floating text selection menu with Share and standard PROCESS_TEXT actions.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 104
+Name: NewX: Disable video player scrolling
+Description: Disables vertical swipes in the NewX video player while keeping playback controls and other gestures available.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 105
+Name: NewX: Hide premium upsell
+Description: Hides the premium upsell chip from the NewX home top bar.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 106
+Name: NewX: Unlock color customization
+Description: Unlocks the built-in app color selector for non-Premium users.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 107
+Name: NewX: Unlock downloads
+Description: Unlocks media downloads and offline video saving in NewX.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 108
+Name: NewX: Customize timeline tabs
+Description: Lets you hide the For You or Following tab from the NewX home timeline.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 109
+Name: NewX: Disable automatic timeline refresh
+Description: Prevents automatic timeline jumps on startup and foregrounding.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 110
+Name: NewX: Filter For You by topic
+Description: Restricts the NewX For You timeline to selected topics.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 111
+Name: NewX: Hide AI-generated posts
+Description: Hides selected AI-generated posts from NewX timelines.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 112
+Name: NewX: Hide Discover more
+Description: Removes the Discover more module from post-detail timelines.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 113
+Name: NewX: Hide compose button
+Description: Hides the floating compose button on NewX timelines.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 114
+Name: NewX: Hide new posts pill
+Description: Hides the new posts pill in NewX timelines.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 115
+Name: NewX: Hide post dividers
+Description: Removes post and reply dividers shown in NewX timelines.
+Enabled: false
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 116
+Name: NewX: Hide Spaces bar
+Description: Hides the Spaces bar above NewX timelines.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 117
+Name: NewX: Hide timeline tabs bar
+Description: Removes the For You and Following tabs bar from NewX home timelines, with an option to hide the add-tab (+) button.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 118
+Name: NewX: Hide Videos for you
+Description: Removes the Videos for you carousel from NewX timelines.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 119
+Name: NewX: Hide who to follow
+Description: Hides recommended-user sections ("Who to follow") from NewX timelines and profile pages.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 120
+Name: NewX: Restore pinned home tab
+Description: Reopens the pinned list, topic or community tab you last viewed when the app starts.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 121
+Name: NewX: Restore timeline position
+Description: Persists supported timeline positions, then restores them after the app process restarts.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 122
+Name: NewX: Show poll results
+Description: Adds an option to show NewX poll results without voting.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 123
+Name: NewX: Show sensitive media
+Description: Shows sensitive and age-restricted media without confirmation in NewX.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 124
+Name: NewX: Hide posts by verified account type
+Description: Hides posts and replies authored by selected timeline-reported verification types.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 125
+Name: NewX: Filter posts by keyword
+Description: Filters NewX posts using user-defined words and phrases.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 126
+Name: NewX: Translator
+Description: Adds a Translate post-menu option and optional inline translation with free or custom translators (Google, FxTwitter, OpenAI-compatible, DeepL, LibreTranslate).
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+
+Index: 127
+Name: Remove Ads
+Description: Removed promoted posts, trends and google ads
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 128
+Name: Hide recommendation items
+Description: Adds options to hide recommendation items such as "Who to follow" and "Today's news" in timeline, search, and replies.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 129
+Name: Disable chirp font
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 130
+Name: Hide bookmark icon in timeline
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 131
+Name: Hide FAB Menu Buttons
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 132
+Name: Hide immersive player
+Description: Removes swipe up for more videos in video player
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 133
+Name: Remove view count
+Description: Removes the view count from the bottom of tweets
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 134
+Name: Restore legacy follower lists
+Description: Restores the legacy follower and following list screen.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 135
+Name: Hook feature flag
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 136
+Name: Custom download folder
+Description: Change the download directory for video downloads
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 137
+Name: Add ability to copy media link
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 138
+Name: Clear tracking params
+Description: Removes tracking parameters when sharing links
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 139
+Name: Handle custom twitter links
+Description: Adds support for opening custom twitter links such as vxtwitter, fxtwitter, and fixupx within the app. These will have to be manually enabled under the "Open by default" section in the app info!
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 140
+Name: Custom sharing domain
+Description: Allows for using domains like fxtwitter when sharing tweets/posts.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 141
+Name: Legacy share links
+Description: Brings back username on post share links. Works post 11.4x.xx
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 142
+Name: No shortened URL
+Description: Get rid of t.co short urls.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 143
+Name: Log server response
+Description: Log json responses received from server
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 144
+Name: Change app icon
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 145
+Name: Block redirecting to X Lite
+Description: Blocks redirecting to the new X Android UI on launch
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 146
+Name: Block update screen
+Description: Blocks the 'This app is out of date' update screen from being shown on launch
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 147
+Name: Bring back twitter
+Description: Bring back old twitter logo and name
+Enabled: false
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 148
+Name: Spoof client version
+Description: Reports a newer app version to XChat's servers, which refuse old versions with "Update Required" (ClientRequiresUpdate). The rest of the app keeps reporting its real version.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 149
+Name: Customize explore tabs
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 150
+Name: Custom emoji font
+Description: Customise emoji font style
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 151
+Name: Custom font
+Description: Customise font style
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 152
+Name: Customize Inline action Bar items
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 153
+Name: Customize Navigation Bar items
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 154
+Name: Customize notification tabs
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 155
+Name: Customise post font size
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 156
+Name: Customize profile tabs
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 157
+Name: Customize default reply sorting
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 158
+Name: Customize search tab items
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 159
+Name: Customize side bar items
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 160
+Name: Customize timeline top bar
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 161
+Name: Customize search suggestions
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 162
+Name: Dynamic color
+Description: Replaces the default Twitter Blue with the user's Material You palette.
+Enabled: false
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 163
+Name: Hide FAB
+Description: Adds an option to hide Floating action button
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 164
+Name: Fix 20 photos support
+Description: Fix the issue where photos turn black in gallery for posts containing more than 4 images. This patch does not increase the limit for posting.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 165
+Name: Import/Export login token
+Description: Adds an feature to export and import the token of accounts. This is useful when logging in on your second device or when re-installing piko.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 166
+Name: More information on profile
+Description: Adds more details on the profile page
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 167
+Name: Hide Recommended Users
+Description: Hide recommended users that pops up when you follow someone
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 168
+Name: Round off numbers
+Description: Enable or disable rounding off numbers
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 169
+Name: Pause search suggestions
+Description: Search suggestions will not be saved locally
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 170
+Name: Remove search suggestions
+Description: Hide/Remove search suggestion in explore section
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 171
+Name: Selectable Text
+Description: Makes bio and username selectable
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 172
+Name: Enable debug menu for posts
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 173
+Name: Support external downloader
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 174
+Name: Native downloader
+Description: Requires X 11.0.0-release.0 or higher.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 175
+Name: Native reader mode
+Description: Requires X 11.0.0-release.0 or higher.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 176
+Name: Share Tweet as Image
+Description: Share tweets as rendered image. Requires X 11.0.0-release.0 or higher.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 177
+Name: Custom share menu
+Description: Overrides existing share menu and adds a new one
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 178
+Name: Native translator
+Description: Requires X 11.0.0-release.0 or higher.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 179
+Name: Show changelogs
+Description: Shows changelogs when new a patch is installed.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 180
+Name: Enable PiP mode automatically
+Description: Enables PiP mode when you close the app
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 181
+Name: Enable Undo Posts
+Description: Enables ability to undo posts before posting
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 182
+Name: Download patch
+Description: Unlocks the ability to download videos and gifs from Twitter
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 183
+Name: Hide Banner
+Description: Hide new post banner
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 184
+Name: Delete from database
+Description: Delete entries from database(cache)
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 185
+Name: Disable auto timeline scroll on launch
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 186
+Name: Control video auto scroll
+Description: Control video auto scroll in immersive view
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 187
+Name: Enable force HD videos
+Description: Videos will be played in highest quality always
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 188
+Name: Hide community badges
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 189
+Name: Hide hidden replies
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 190
+Name: Hide badges from navigation bar icons
+Description: Hides notification nudges & counts from navigation bar icons
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 191
+Name: Hide nudge button
+Description: Hides follow/subscribe/follow back buttons on posts
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 192
+Name: Hide post metrics
+Description: Hides like, reposts etc counts.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 193
+Name: Hide followed by context
+Description: Hides followed by context under profile
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 194
+Name: Hide Live Threads
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 195
+Name: Remove premium upsell
+Description: Removes premium upsells
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 196
+Name: Show sensitive media
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 197
+Name: Show post source label
+Description: Source label will be shown only on public posts
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 198
+Name: Show poll results
+Description: Adds an option to show poll results without voting
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 199
+Name: Force enable translate
+Description: Get translate option for all posts
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 200
+Name: Hide Community Notes
+Description: null
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 201
+Name: Hide promote button
+Description: Hides promote button under self posts
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+Index: 202
+Name: Disable Play Store updates
+Description: Prevents the patched app from being listed in Play Store updates by setting the version code to the maximum allowed. This also allows downgrading an existing app install to an older app version.
+Enabled: true
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+	Package name: com.twitter.android
+	Compatible versions:
+		12.48.1-prod.01
+		12.49.0-prod.01
+		12.50.0-prod.01
+		12.53.0-prod.01
+	Package name: com.instagram.android
+	Compatible versions:
+		458.0.0.58.163
+	Version codes:
+		458.0.0.58.163: ARM64_V8A=386421780
+
+Index: 203
+Name: Export all activities
+Description: Makes all app activities exportable.
+Enabled: false
+Compatible packages:
+	Package name: com.twitter.android
+	Compatible versions:
+		12.19.1-release.0
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
+
+=== Parcheo: X ===
+Fecha: 2026-12-24T17:41:33Z
+APK version (inicial): 12.53.0-prod.01
+Versiones candidatas: 12.53.0-prod.01,12.50.0-prod.01,12.49.0-prod.01,12.48.1-prod.01,12.19.1-release.0
+Patches version: v3.13.0
+Patches source: crimera/piko
+Channel: stable
+Brand: piko-newx
+Arch: arm64-v8a
+TV version: false
+Build mode: apk
+Force patch: false
+Inclusive patches: true
+Filter by version: true
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: true
+Patches hash: 
+DL URL: —
+
+
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/x-corp/twitter/[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=twitter
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=twitter[0m
+[0;32m[+]   Versiones candidatas (5): 12.53.0-prod.01 12.50.0-prod.01 12.49.0-prod.01 12.48.1-prod.01 12.19.1-release.0[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=twitter[0m
+DEBUG: HTML de uploads = 403843 bytes
+DEBUG: content tras filtro primary = 359094 bytes
+DEBUG: 247 anchors totales
+DEBUG: versiones únicas = 63
+DEBUG   12.54.2-prod.01	https://www.apkmirror.com/apk/x-corp/twitter/x-12-54-2-prod-01-release/
+DEBUG   12.55.0-alpha.01	https://www.apkmirror.com/apk/x-corp/twitter/x-12-55-0-alpha-01-release/
+DEBUG   12.54.0-prod.01	https://www.apkmirror.com/apk/x-corp/twitter/x-12-54-0-prod-01-release/
+DEBUG   12.54.0-beta.01	https://www.apkmirror.com/apk/x-corp/twitter/x-12-54-0-beta-01-release/
+DEBUG   12.53.0-prod.01	https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/
+[0;32m[+]     [page 1] max=591.1.0.72.94 min=1.0.9023 total=63[0m
+[0;32m[+]     [page 1] cacheado en: temp/X/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 12.53.0-prod.01[0m
+[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
+[0;32m[+]   → Versión seleccionada: 12.53.0-prod.01[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+]   (sin whitelist para 12.53.0-prod.01)[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 3 variantes encontradas
+  - BUNDLE arch=arm64-v8a + armeabi-v7a dpi=120-480dpi     splits=32 vc=312530001    https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/x-12-53-0-prod-01-3-android-apk-download/
+  - BUNDLE arch=arm64-v8a + armeabi-v7a dpi=480-640dpi     splits=28 vc=312530001    https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/x-12-53-0-prod-01-2-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits=27 vc=312530001    https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/x-12-53-0-prod-01-android-apk-download/
+INFO: sin whitelist, sin filtro por versionCode
+INFO: elegida BUNDLE arch=arm64-v8a dpi=480-640dpi splits=27 vc=312530001
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/x-12-53-0-prod-01-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/x-12-53-0-prod-01-android-apk-download/download/?key=ac6529233b394f54473c76ebab794c1b1a1bc26b
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/x-12-53-0-prod-01-android-apk-download/download/?key=ac6529233b394f54473c76ebab794c1b1a1bc26b[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18075907&key=27e9a5a6b916952a6066848d0c12268729052517
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18075907&key=27e9a5a6b916952a6066848d0c12268729052517[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;33m[!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...[0m
+::warning::utils.sh [!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...
+
+[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18075907&k...[0m
+[0;32m[+]   [descarga] ciclo 2/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;33m[!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...[0m
+::warning::utils.sh [!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...
+
+[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18075907&k...[0m
+[0;32m[+]   [descarga] ciclo 3/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;31m[-] No se pudo descargar la APK tras 3 ciclos (CF/403)[0m
+::error::utils.sh [-] No se pudo descargar la APK tras 3 ciclos (CF/403)
+
+
+═══════════════════════════════════════════════════════════════
+  ❌ FALLÓ: X  (13m51s)
+     Revisa logs/X.log para detalles
 ═══════════════════════════════════════════════════════════════
 
