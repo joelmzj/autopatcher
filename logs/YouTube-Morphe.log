@@ -4,7 +4,7 @@
      Repo:    MorpheApp/morphe-patches
      Pkg:     com.google.android.youtube
      Canal:   dev  |  Brand: Morphe  |  Arch: arm64-v8a
-     Inicio:  2026-12-24T17:13:31Z
+     Inicio:  2026-12-24T21:48:39Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -1808,7 +1808,7 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: YouTube-Morphe ===
-Fecha: 2026-12-24T17:13:34Z
+Fecha: 2026-12-24T21:48:43Z
 APK version (inicial): 21.35.448
 Versiones candidatas: 21.35.448,21.28.208,21.23.492,20.26.46
 Patches version: v2.8.0-dev.5
@@ -1835,45 +1835,45 @@ INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=youtube
 [0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=youtube[0m
 [0;32m[+]   Versiones candidatas (4): 21.35.448 21.28.208 21.23.492 20.26.46[0m
 [0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=youtube[0m
-DEBUG: HTML de uploads = 404997 bytes
-DEBUG: content tras filtro primary = 360057 bytes
-DEBUG: 251 anchors totales
-DEBUG: versiones únicas = 62
+DEBUG: HTML de uploads = 407548 bytes
+DEBUG: content tras filtro primary = 362608 bytes
+DEBUG: 253 anchors totales
+DEBUG: versiones únicas = 63
 DEBUG   21.50.524-EXTENDED	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-50-524-extended-release/
 DEBUG   21.51.370-BETA	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-51-370-beta-release/
 DEBUG   21.51.370	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-51-370-release/
 DEBUG   21.50.524-SECONDARY	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-50-524-secondary-release/
 DEBUG   21.51.370-SECONDARY	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-51-370-secondary-release/
-[0;32m[+]     [page 1] max=591.1.0.72.94 min=1.101.68 total=62[0m
+[0;32m[+]     [page 1] max=591.1.0.72.94 min=1.101.68 total=63[0m
 [0;32m[+]     [page 1] cacheado en: temp/YouTube-Morphe/pages/page_1.txt[0m
 [0;32m[+]   🔎 Candidata #1: 21.35.448[0m
 [0;32m[+]     [page 2] fetch: https://www.apkmirror.com/uploads/page/2/?appcategory=youtube[0m
-DEBUG: HTML de uploads = 404865 bytes
-DEBUG: content tras filtro primary = 359979 bytes
-DEBUG: 252 anchors totales
-DEBUG: versiones únicas = 65
+DEBUG: HTML de uploads = 407415 bytes
+DEBUG: content tras filtro primary = 362529 bytes
+DEBUG: 254 anchors totales
+DEBUG: versiones únicas = 66
 DEBUG   21.49.124-SECONDARY	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-49-124-secondary-release/
 DEBUG   21.49.124	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-49-124-release/
 DEBUG   21.47.484-EXTENDED	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-47-484-extended-release/
 DEBUG   21.47.484	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-47-484-release/
 DEBUG   21.49.124-BETA	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-49-124-beta-release/
-[0;32m[+]     [page 2] max=591.1.0.72.94 min=1.101.68 total=65[0m
+[0;32m[+]     [page 2] max=591.1.0.72.94 min=1.101.68 total=66[0m
 [0;32m[+]     [page 2] cacheado en: temp/YouTube-Morphe/pages/page_2.txt[0m
 [0;32m[+]     [page 3] fetch: https://www.apkmirror.com/uploads/page/3/?appcategory=youtube[0m
-DEBUG: HTML de uploads = 404154 bytes
-DEBUG: content tras filtro primary = 359389 bytes
-DEBUG: 252 anchors totales
-DEBUG: versiones únicas = 65
+DEBUG: HTML de uploads = 406704 bytes
+DEBUG: content tras filtro primary = 361939 bytes
+DEBUG: 254 anchors totales
+DEBUG: versiones únicas = 66
 DEBUG   21.45.90	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-45-90-release/
 DEBUG   21.45.88	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-45-88-release/
 DEBUG   21.46.520-BETA	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-46-520-beta-release/
 DEBUG   21.44.539	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-44-539-release/
 DEBUG   21.45.82	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-45-82-release/
-[0;32m[+]     [page 3] max=591.1.0.72.94 min=1.101.68 total=65[0m
+[0;32m[+]     [page 3] max=591.1.0.72.94 min=1.101.68 total=66[0m
 [0;32m[+]     [page 3] cacheado en: temp/YouTube-Morphe/pages/page_3.txt[0m
 [0;32m[+]     [page 4] fetch: https://www.apkmirror.com/uploads/page/4/?appcategory=youtube[0m
-DEBUG: HTML de uploads = 406065 bytes
-DEBUG: content tras filtro primary = 361179 bytes
+DEBUG: HTML de uploads = 406565 bytes
+DEBUG: content tras filtro primary = 361679 bytes
 DEBUG: 254 anchors totales
 DEBUG: versiones únicas = 66
 DEBUG   21.42.243-SECONDARY	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-42-243-secondary-release/
@@ -1884,16 +1884,16 @@ DEBUG   21.42.241	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-42
 [0;32m[+]     [page 4] max=591.1.0.72.94 min=1.101.68 total=66[0m
 [0;32m[+]     [page 4] cacheado en: temp/YouTube-Morphe/pages/page_4.txt[0m
 [0;32m[+]     [page 5] fetch: https://www.apkmirror.com/uploads/page/5/?appcategory=youtube[0m
-DEBUG: HTML de uploads = 403991 bytes
-DEBUG: content tras filtro primary = 359105 bytes
-DEBUG: 252 anchors totales
-DEBUG: versiones únicas = 65
+DEBUG: HTML de uploads = 406541 bytes
+DEBUG: content tras filtro primary = 361655 bytes
+DEBUG: 254 anchors totales
+DEBUG: versiones únicas = 66
 DEBUG   21.38.130-SECONDARY	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-38-130-secondary-release/
 DEBUG   21.37.46	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-37-46-release/
 DEBUG   21.39.521	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-39-521-release/
 DEBUG   21.39.520	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-39-520-release/
 DEBUG   21.38.130	https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-38-130-release/
-[0;32m[+]     [page 5] max=591.1.0.72.94 min=1.101.68 total=65[0m
+[0;32m[+]     [page 5] max=591.1.0.72.94 min=1.101.68 total=66[0m
 [0;32m[+]     [page 5] cacheado en: temp/YouTube-Morphe/pages/page_5.txt[0m
 [0;32m[+]   ✓ Encontrada en página 5[0m
 [0;32m[+]   → Versión seleccionada: 21.35.448[0m
@@ -1912,230 +1912,241 @@ INFO: elegida APK arch=universal dpi=nodpi splits=0 vc=1561295329
 [0;32m[+] --- fin diagnóstico ---[0m
 [0;32m[+] Variante elegida: https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-35-448-release/youtube-21-35-448-android-apk-download/[0m
 [0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-35-448-release/youtube-21-35-448-android-apk-download/download/?key=ae2cf61181bcd190bea906a4fe68063616d0c7cd&forcebaseapk=true
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-35-448-release/youtube-21-35-448-android-apk-download/download/?key=ae2cf61181bcd190bea906a4fe68063616d0c7cd&forcebaseapk=true[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-35-448-release/youtube-21-35-448-android-apk-download/download/?key=ae6e59d10885f63ad55faef779a70aaec3c4145d&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-35-448-release/youtube-21-35-448-android-apk-download/download/?key=ae6e59d10885f63ad55faef779a70aaec3c4145d&forcebaseapk=true[0m
 [0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15878135&key=058c943fd04e1fcc084e2abb2e5a8bbaeab8df7b&forcebaseapk=true
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15878135&key=058c943fd04e1fcc084e2abb2e5a8bbaeab8df7b&forcebaseapk=true[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15878135&key=68907ebd725ccb93915ebe3da2a079e307791da2&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15878135&key=68907ebd725ccb93915ebe3da2a079e307791da2&forcebaseapk=true[0m
 [0;32m[+] Descargando APK final...[0m
 [0;32m[+]   [descarga] ciclo 1/3[0m
 curl: (22) The requested URL returned error: 403
 [0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
 [cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...[0m
-::warning::utils.sh [!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...
+[cf_get] chrome → descarga OK (203387308 bytes)
+[0;32m[+] APK descargada y verificada: temp/YouTube-Morphe/raw.apk[0m
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15878135&k...[0m
-[0;32m[+]   [descarga] ciclo 2/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...[0m
-::warning::utils.sh [!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...
+=== Fin dl_apkmirror ===
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=15878135&k...[0m
-[0;32m[+]   [descarga] ciclo 3/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;31m[-] No se pudo descargar la APK tras 3 ciclos (CF/403)[0m
-::error::utils.sh [-] No se pudo descargar la APK tras 3 ciclos (CF/403)
 
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 21.35.448
+Candidatos (tras filtro): 3
+  - Shorts seekbar position
+  - Open shared links
+  - Network proxy
+=== Fin filtro ===
+
+
+--- Argumentos de parches (3) ---
+  -e=Shorts seekbar position
+  -e=Open shared links
+  -e=Network proxy
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/MorpheApp/morphe-patches/dev/patches-bundle.json
+INFO: GitHub: bundle (dev) → v2.8.0-dev.5 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.8.0-dev.5/patches-2.8.0-dev.5.mpp
+INFO: Latest dev via patches-bundle.json: v2.8.0-dev.5
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.8.0-dev.5__patches-2.8.0-dev.5.mpp (24248658 bytes)
+INFO: Resolved patches (v2.8.0-dev.5) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.8.0-dev.5__patches-2.8.0-dev.5.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.google.android.youtube v21.35.448...
+INFO: Skipping disabled: Clone app (default)
+INFO: Skipping disabled: Change installer source (default)
+INFO: Skipping disabled: Override certificate pinning (default)
+INFO: Skipping disabled: Spoof signature (default)
+INFO: Skipping disabled: Disable Play Store updates (default)
+INFO: Applying 147 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+INFO: Building instruction indexes for 54777 classes...
+INFO: Extracting raw resources on request
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 17143 files can be decoded
+INFO: Applied: AI channel filter
+INFO: Applied: Add to queue
+INFO: Applied: Ambient mode
+INFO: Applied: App refresh rate
+INFO: Applied: Ask flyout menu
+INFO: Applied: Autoplay control
+INFO: Applied: Bypass image region restrictions
+INFO: Applied: Bypass link redirects
+INFO: Applied: Captions
+INFO: Applied: Casting
+INFO: Applied: Change form factor
+INFO: Applied: Change header
+INFO: Applied: Change picture-in-picture actions
+INFO: Applied: Change start page
+INFO: Applied: Channel search
+INFO: Applied: Channel whitelist
+INFO: Applied: Check watch history domain name resolution
+INFO: Applied: Comment search
+INFO: Applied: Copy text
+INFO: Applied: Copy video link
+INFO: Applied: Custom branding
+INFO: Applied: Custom font
+INFO: Applied: Custom player overlay opacity
+INFO: Applied: Daily video limit
+INFO: Applied: DeArrow
+INFO: Applied: Disable DRC audio
+INFO: Applied: Disable QUIC protocol
+INFO: Applied: Disable Shorts resuming on startup
+INFO: Applied: Disable auto feed refresh
+INFO: Applied: Disable continue watching prompt
+INFO: Applied: Disable double tap actions
+INFO: Applied: Disable fullscreen gestures
+INFO: Applied: Disable haptic feedback
+INFO: Applied: Disable layout updates
+INFO: Applied: Disable player popup panels
+INFO: Applied: Disable playlist autoplay
+INFO: Applied: Disable post history
+INFO: Applied: Disable rolling number animations
+INFO: Applied: Disable scrolling speed limit
+INFO: Applied: Disable sign in to TV popup
+INFO: Applied: Disable video codecs
+INFO: Applied: Discord Rich Presence
+INFO: Applied: Double tap to seek
+INFO: Applied: Download post images
+INFO: Applied: Downloads
+INFO: Applied: Enable Shorts scrolling in incognito
+INFO: Applied: Exit fullscreen mode
+INFO: Applied: Feed card layout
+INFO: Applied: Feed video actions
+INFO: Applied: Feed view count
+INFO: Applied: Force animations
+INFO: Applied: Force fullscreen landscape
+INFO: Applied: Force original audio
+INFO: Applied: Fullscreen playlist panel
+INFO: Applied: Fullscreen video scale
+INFO: Applied: Ghost mode
+INFO: Applied: Glass menus
+INFO: Applied: Glass player control buttons
+INFO: Applied: Glass thumbnail badges
+INFO: Applied: GmsCore support
+INFO: Applied: Hide Shorts components
+INFO: Applied: Hide ads
+INFO: Applied: Hide autoplay preview
+INFO: Applied: Hide end screen cards
+INFO: Applied: Hide end screen suggested video
+INFO: Applied: Hide info cards
+INFO: Applied: Hide layout components
+INFO: Applied: Hide music playlists
+INFO: Applied: Hide player flyout menu components
+INFO: Applied: Hide player overlay buttons
+INFO: Applied: Hide related video overlay
+INFO: Applied: Hide related videos
+INFO: Applied: Hide status bar
+INFO: Applied: Hide timestamp
+INFO: Applied: Hide video action buttons
+INFO: Applied: Hold gesture
+INFO: Applied: Keyboard shortcuts
+INFO: Applied: Liquid glass
+INFO: Applied: Loop count
+INFO: Applied: Loop video
+INFO: Applied: Mark as watched
+INFO: Applied: Media notification controls
+INFO: Applied: Miniplayer
+INFO: Applied: Mute button
+INFO: Applied: Network proxy
+INFO: Applied: Niconico comments
+INFO: Applied: On-the-go player
+INFO: Applied: Open Shorts in regular player
+INFO: Applied: Open channel of live avatar
+INFO: Applied: Open links externally
+INFO: Applied: Open post images in fullscreen
+INFO: Applied: Open shared links
+INFO: Applied: Open system share sheet
+INFO: Applied: Open videos fullscreen
+INFO: Applied: Override YouTube Music buttons
+INFO: Applied: Picture-in-picture button
+INFO: Applied: Play all
+INFO: Applied: Playback buffer
+INFO: Applied: Playback in feeds
+INFO: Applied: Playback speed
+INFO: Applied: Playlist button
+INFO: Applied: Playlist cleanup
+INFO: Applied: Playlist improvements
+INFO: Applied: Playlist search
+INFO: Applied: Reload video
+INFO: Applied: Remember live stream playback position
+INFO: Applied: Remove background playback restrictions
+INFO: Applied: Remove viewer discretion dialog
+INFO: Applied: Replay slower button
+INFO: Applied: Restore home feed
+INFO: Applied: Restore old YouTube font
+INFO: Applied: Restore original titles
+INFO: Applied: Return YouTube Dislike
+INFO: Applied: Return YouTube Username
+INFO: Applied: Reverse playlist autoplay
+INFO: Applied: Sanitize sharing links
+INFO: Applied: Save to Watch later
+INFO: Applied: Seekbar
+INFO: Applied: Series tracking
+INFO: Applied: Settings assistant
+INFO: Applied: Settings menu filter
+INFO: Applied: Shorts action buttons
+INFO: Applied: Shorts autoplay
+INFO: Applied: Shorts seekbar position
+INFO: Applied: Skip silence
+INFO: Applied: Sleep timer button
+INFO: Applied: Snackbar
+INFO: Applied: SponsorBlock
+INFO: Applied: Spoof app version
+INFO: Applied: Spoof device dimensions
+INFO: Applied: Spoof video streams
+INFO: Applied: Swipe controls
+INFO: Applied: Theme
+INFO: Applied: Translate live chat
+INFO: Applied: Translate posts
+INFO: Applied: Ungroup notifications
+INFO: Applied: Video bookmarks
+INFO: Applied: Video delay
+INFO: Applied: Video effects
+INFO: Applied: Video quality
+INFO: Applied: Voice over translation
+INFO: Applied: Wide search bar
+INFO: Applied: Shorts icon style
+INFO: Applied: Player icon style
+INFO: Applied: Navigation bar
+INFO: Applied: Enable debugging
+INFO: Applied: Android Auto parked app mode
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 12839 unchanged extension classes to 4 DEX files
+INFO: Changed 1587 of 67803 classes to mutable
+INFO: Writing 1587 new classes to new DEX files
+INFO: Processing 1587 classes in parallel (4 threads)
+INFO: Wrote 4 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798148936013/patcher/patched/newDex
+INFO: Stripped 1400 modified and 0 removed classes from 7 original DEX files
+INFO: Carried the baseline profile over to 12 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 111 lib files
+INFO: Decoded 140 of 17143 files on request
+INFO: Unescaping strings
+INFO: Post-processing package name change
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 4293 of 4293 values in 87 files, 1315 resource files and 541 configurations of patches for com.google.android.youtube
+INFO: Reusing 16669 unchanged archive entries, rebuilding 1317 entries, dropping 111 entries, leaving out 9 replaced entries
+INFO: Resource APK scan: 700ms write: 2.1s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/YouTube-Morphe-v21.35.448-Morphe-v2.8.0-dev.5-arm64-v8a.apk
+INFO: Patching took 18.1 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: YouTube-Morphe  (14m6s)
-     Revisa logs/YouTube-Morphe.log para detalles
+  ✅ ÉXITO: YouTube-Morphe  (37s)
+     APK:      YouTube-Morphe-v21.35.448-Morphe-v2.8.0-dev.5-arm64-v8a.apk
+     APK ver:  21.35.448
+     Parches:  v2.8.0-dev.5
+     Hash:     ...
 ═══════════════════════════════════════════════════════════════
 
+
+--- Fin del parcheo ---
+APK final: build/YouTube-Morphe-v21.35.448-Morphe-v2.8.0-dev.5-arm64-v8a.apk
+Fecha de fin: 2026-12-24T21:49:16Z

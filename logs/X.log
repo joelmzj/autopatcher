@@ -4,7 +4,7 @@
      Repo:    crimera/piko
      Pkg:     com.twitter.android
      Canal:   stable  |  Brand: piko-newx  |  Arch: arm64-v8a
-     Inicio:  2026-12-24T17:41:29Z
+     Inicio:  2026-12-24T21:49:55Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -1384,7 +1384,7 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: X ===
-Fecha: 2026-12-24T17:41:33Z
+Fecha: 2026-12-24T21:49:59Z
 APK version (inicial): 12.53.0-prod.01
 Versiones candidatas: 12.53.0-prod.01,12.50.0-prod.01,12.49.0-prod.01,12.48.1-prod.01,12.19.1-release.0
 Patches version: v3.13.0
@@ -1411,8 +1411,8 @@ INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=twitter
 [0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=twitter[0m
 [0;32m[+]   Versiones candidatas (5): 12.53.0-prod.01 12.50.0-prod.01 12.49.0-prod.01 12.48.1-prod.01 12.19.1-release.0[0m
 [0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=twitter[0m
-DEBUG: HTML de uploads = 403843 bytes
-DEBUG: content tras filtro primary = 359094 bytes
+DEBUG: HTML de uploads = 403388 bytes
+DEBUG: content tras filtro primary = 358639 bytes
 DEBUG: 247 anchors totales
 DEBUG: versiones únicas = 63
 DEBUG   12.54.2-prod.01	https://www.apkmirror.com/apk/x-corp/twitter/x-12-54-2-prod-01-release/
@@ -1420,7 +1420,7 @@ DEBUG   12.55.0-alpha.01	https://www.apkmirror.com/apk/x-corp/twitter/x-12-55-0-
 DEBUG   12.54.0-prod.01	https://www.apkmirror.com/apk/x-corp/twitter/x-12-54-0-prod-01-release/
 DEBUG   12.54.0-beta.01	https://www.apkmirror.com/apk/x-corp/twitter/x-12-54-0-beta-01-release/
 DEBUG   12.53.0-prod.01	https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/
-[0;32m[+]     [page 1] max=591.1.0.72.94 min=1.0.9023 total=63[0m
+[0;32m[+]     [page 1] max=591.1.0.72.94 min=1.101.68 total=63[0m
 [0;32m[+]     [page 1] cacheado en: temp/X/pages/page_1.txt[0m
 [0;32m[+]   🔎 Candidata #1: 12.53.0-prod.01[0m
 [0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
@@ -1440,230 +1440,286 @@ INFO: elegida BUNDLE arch=arm64-v8a dpi=480-640dpi splits=27 vc=312530001
 [0;32m[+] --- fin diagnóstico ---[0m
 [0;32m[+] Variante elegida: https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/x-12-53-0-prod-01-android-apk-download/[0m
 [0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/x-12-53-0-prod-01-android-apk-download/download/?key=ac6529233b394f54473c76ebab794c1b1a1bc26b
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/x-12-53-0-prod-01-android-apk-download/download/?key=ac6529233b394f54473c76ebab794c1b1a1bc26b[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/x-12-53-0-prod-01-android-apk-download/download/?key=5df78b16c9388e24ae32e76477773a734413a458
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/x-corp/twitter/x-12-53-0-prod-01-release/x-12-53-0-prod-01-android-apk-download/download/?key=5df78b16c9388e24ae32e76477773a734413a458[0m
 [0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18075907&key=27e9a5a6b916952a6066848d0c12268729052517
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18075907&key=27e9a5a6b916952a6066848d0c12268729052517[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18075907&key=24b2335b489bb4ae3633c086eab48ffe4a271807
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18075907&key=24b2335b489bb4ae3633c086eab48ffe4a271807[0m
 [0;32m[+] Descargando APK final...[0m
 [0;32m[+]   [descarga] ciclo 1/3[0m
 curl: (22) The requested URL returned error: 403
 [0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
 [cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...[0m
-::warning::utils.sh [!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...
+[cf_get] chrome → descarga OK (112312370 bytes)
+[0;32m[+] APK descargada y verificada: temp/X/raw.apk[0m
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18075907&k...[0m
-[0;32m[+]   [descarga] ciclo 2/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...[0m
-::warning::utils.sh [!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...
+=== Fin dl_apkmirror ===
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18075907&k...[0m
-[0;32m[+]   [descarga] ciclo 3/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;31m[-] No se pudo descargar la APK tras 3 ciclos (CF/403)[0m
-::error::utils.sh [-] No se pudo descargar la APK tras 3 ciclos (CF/403)
 
+=== APKEditor merge (anti-split) ===
+
+00.000 I: [MERGE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+      -i = temp/X/raw.apkm
+      -o = temp/X/raw.apk 
+ ________________________ 
+00.013 I: [MERGE] Extracting to: temp/X/tmp_1b4923d7
+01.111 I: [MERGE] Searching apk files ...
+01.126 I: [MERGE] Found apk files: 28
+01.329 I: [MERGE] Found modules: 28
+01.461 I: [MERGE] Merging: base
+01.464 I: [MERGE] Added [base] classes.dex -> classes.dex
+01.464 I: [MERGE] Added [base] classes2.dex -> classes2.dex
+01.464 I: [MERGE] Added [base] classes3.dex -> classes3.dex
+01.465 I: [MERGE] Added [base] classes4.dex -> classes4.dex
+01.465 I: [MERGE] Added [base] classes5.dex -> classes5.dex
+01.465 I: [MERGE] Added [base] classes6.dex -> classes6.dex
+01.465 I: [MERGE] Added [base] classes7.dex -> classes7.dex
+01.465 I: [MERGE] Added [base] classes8.dex -> classes8.dex
+01.465 I: [MERGE] Added [base] classes9.dex -> classes9.dex
+01.465 I: [MERGE] Added [base] classes10.dex -> classes10.dex
+01.465 I: [MERGE] Added [base] classes11.dex -> classes11.dex
+01.466 I: [MERGE] Added [base] classes12.dex -> classes12.dex
+01.466 I: [MERGE] Added [base] classes13.dex -> classes13.dex
+01.466 I: [MERGE] Added [base] classes14.dex -> classes14.dex
+01.466 I: [MERGE] Added [base] classes15.dex -> classes15.dex
+01.466 I: [MERGE] Added [base] classes16.dex -> classes16.dex
+02.822 I: [MERGE] Merging: split_config.sv
+03.539 I: [MERGE] Merging: split_config.ko
+04.240 I: [MERGE] Merging: split_config.in
+04.927 I: [MERGE] Merging: split_config.arm64_v8a
+04.930 I: [MERGE] Merging: split_config.ms
+05.795 I: [MERGE] Merging: split_config.vi
+06.620 I: [MERGE] Merging: split_config.th
+07.498 I: [MERGE] Merging: split_config.ar
+08.874 I: [MERGE] Merging: split_config.ja
+09.769 I: [MERGE] Merging: split_config.xxhdpi
+10.061 I: [MERGE] Merging: split_config.xxxhdpi
+10.323 I: [MERGE] Merging: split_config.it
+11.351 I: [MERGE] Merging: split_config.en
+12.602 I: [MERGE] Merging: split_config.et
+13.039 I: [MERGE] Merging: split_config.zh
+15.086 I: [MERGE] Merging: split_config.es
+16.590 I: [MERGE] Merging: split_config.fi
+17.899 I: [MERGE] Merging: split_config.ru
+19.201 I: [MERGE] Merging: split_config.pt
+20.966 I: [MERGE] Merging: split_config.de
+22.482 I: [MERGE] Merging: split_config.hi
+24.110 I: [MERGE] Merging: split_config.pl
+25.715 I: [MERGE] Merging: split_config.tr
+27.599 I: [MERGE] Merging: split_config.nl
+29.284 I: [MERGE] Merging: split_config.uk
+31.150 I: [MERGE] Merging: split_config.fr
+33.261 I: [MERGE] Merging: split_config.hu
+35.632 I: [MERGE] Sanitizing manifest ...
+36.494 I: [MERGE] Applying: extractNativeLibs=false
+36.494 I: [MERGE] Writing apk ...
+36.511 I: [MERGE] Buffering compress changed files ...
+50.784 I: [MERGE] Writing files: 6142
+50.965 I: [MERGE] Writing signature block ...
+51.054 I: [MERGE] Saved to: temp/X/raw.apk
+
+=== Fin APKEditor merge ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: true
+target_apk_ver: 12.53.0-prod.01
+Candidatos (tras filtro): 5
+  - NewX: Restore Twitter branding
+  - NewX: Browse tweet object
+  - NewX: Clone
+  - NewX: Server error logging
+  - NewX: Hide post dividers
+=== Fin filtro ===
+
+
+--- Argumentos de parches (5) ---
+  -d=NewX: Clone
+  -d=NewX: Restore Twitter branding
+  -e=NewX: Browse tweet object
+  -e=NewX: Server error logging
+  -e=NewX: Hide post dividers
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/crimera/piko/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v3.13.0 @ https://github.com/crimera/piko/releases/download/v3.13.0/patches-3.13.0.mpp
+INFO: Latest stable via patches-bundle.json: v3.13.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/crimera-piko/v3.13.0__patches-3.13.0.mpp (12738214 bytes)
+INFO: Resolved patches (v3.13.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/crimera-piko/v3.13.0__patches-3.13.0.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.twitter.android v12.53.0-prod.01...
+INFO: Skipping disabled: NewX: Restore Twitter branding
+INFO: Skipping disabled: NewX: Clone
+INFO: Skipping "Remove Ads": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide recommendation items": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Disable chirp font": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide bookmark icon in timeline": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide FAB Menu Buttons": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide immersive player": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Remove view count": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Restore legacy follower lists": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hook feature flag": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Custom download folder": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Add ability to copy media link": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Clear tracking params": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Handle custom twitter links": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Custom sharing domain": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Legacy share links": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "No shortened URL": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Log server response": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Change app icon": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Block redirecting to X Lite": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Block update screen": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Bring back twitter": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Spoof client version": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Customize explore tabs": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Custom emoji font": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Custom font": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Customize Inline action Bar items": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Customize Navigation Bar items": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Customize notification tabs": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Customise post font size": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Customize profile tabs": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Customize default reply sorting": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Customize search tab items": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Customize side bar items": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Customize timeline top bar": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Customize search suggestions": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Dynamic color": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide FAB": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Fix 20 photos support": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Import/Export login token": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "More information on profile": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide Recommended Users": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Round off numbers": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Pause search suggestions": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Remove search suggestions": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Selectable Text": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Enable debug menu for posts": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Support external downloader": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Native downloader": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Native reader mode": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Share Tweet as Image": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Custom share menu": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Native translator": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Show changelogs": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Enable PiP mode automatically": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Enable Undo Posts": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Download patch": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide Banner": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Delete from database": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Disable auto timeline scroll on launch": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Control video auto scroll": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Enable force HD videos": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide community badges": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide hidden replies": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide badges from navigation bar icons": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide nudge button": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide post metrics": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide followed by context": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide Live Threads": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Remove premium upsell": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Show sensitive media": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Show post source label": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Show poll results": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Force enable translate": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide Community Notes": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Hide promote button": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Skipping "Export all activities": incompatible with com.twitter.android 12.53.0-prod.01
+INFO: Applying 54 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+INFO: Building instruction indexes for 157983 classes...
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 6294 files can be decoded
+INFO: Applied: NewX: Browse tweet object
+INFO: Applied: NewX: Client-side bookmark folders
+INFO: Applied: NewX: Crash logs
+INFO: Applied: NewX: Custom font
+INFO: Applied: NewX: Custom sharing domain
+INFO: Applied: NewX: Customize drawer items
+INFO: Applied: NewX: Customize inline actions
+INFO: Applied: NewX: Customize media menu items
+INFO: Applied: NewX: Customize navigation bar
+INFO: Applied: NewX: Customize post menu items
+INFO: Applied: NewX: Customize profile tabs
+INFO: Applied: NewX: Customize timeline tabs
+INFO: Applied: NewX: Disable automatic timeline refresh
+INFO: Applied: NewX: Disable blur effects
+INFO: Applied: NewX: Disable video player scrolling
+INFO: Applied: NewX: Enable quality-of-life feature flags
+INFO: Applied: NewX: Feature switch overrides
+INFO: Applied: NewX: Filter For You by topic
+INFO: Applied: NewX: Filter posts by keyword
+INFO: Applied: NewX: Gallery profile Photos tab
+INFO: Applied: NewX: Hide AI-generated posts
+INFO: Applied: NewX: Hide Discover more
+INFO: Applied: NewX: Hide Spaces bar
+INFO: Applied: NewX: Hide Videos for you
+INFO: Applied: NewX: Hide compose button
+INFO: Applied: NewX: Hide new posts pill
+INFO: Applied: NewX: Hide post author actions
+INFO: Applied: NewX: Hide post dividers
+INFO: Applied: NewX: Hide post reply bar
+INFO: Applied: NewX: Hide posts by verified account type
+INFO: Applied: NewX: Hide premium upsell
+INFO: Applied: NewX: Hide profile Grok button
+INFO: Applied: NewX: Hide timeline tabs bar
+INFO: Applied: NewX: Hide who to follow
+INFO: Applied: NewX: Inline download button
+INFO: Applied: NewX: Native text selection menu
+INFO: Applied: NewX: Open canonical URLs
+INFO: Applied: NewX: Permanent share links
+INFO: Applied: NewX: Redirect downloads to chosen folder
+INFO: Applied: NewX: Remove ads
+INFO: Applied: NewX: Remove share tracking parameters
+INFO: Applied: NewX: Restore pinned home tab
+INFO: Applied: NewX: Restore timeline position
+INFO: Applied: NewX: Server error logging
+INFO: Applied: NewX: Set default media tab
+INFO: Applied: NewX: Set default profile post sorting
+INFO: Applied: NewX: Set default reply sorting
+INFO: Applied: NewX: Show poll results
+INFO: Applied: NewX: Show sensitive media
+INFO: Applied: NewX: Theme
+INFO: Applied: NewX: Translator
+INFO: Applied: NewX: Unlock color customization
+INFO: Applied: NewX: Unlock downloads
+INFO: Applied: Disable Play Store updates
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 4637 unchanged extension classes to 3 DEX files
+INFO: Changed 397 of 162640 classes to mutable
+INFO: Writing 397 new classes to new DEX files
+INFO: Processing 397 classes (single threaded mode)
+INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798149060688/patcher/patched/newDex
+INFO: Stripped 377 modified and 0 removed classes from 13 original DEX files
+INFO: Carried the baseline profile over to 16 DEX files
+INFO: Compiling modified resources
+INFO: Decoded 29 of 6294 files on request
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 7341 of 294207 values in 36 files, 1 resource files and 0 configurations of patches for com.twitter.android
+INFO: Reusing 6125 unchanged archive entries, rebuilding 3 entries, dropping 0 entries, leaving out 15 replaced entries
+INFO: Resource APK scan: 1.5s write: 500ms
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/X-v12.53.0-prod.01-piko-newx-v3.13.0-arm64-v8a.apk
+INFO: Patching took 19.4 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: X  (13m51s)
-     Revisa logs/X.log para detalles
+  ✅ ÉXITO: X  (1m27s)
+     APK:      X-v12.53.0-prod.01-piko-newx-v3.13.0-arm64-v8a.apk
+     APK ver:  12.53.0-prod.01
+     Parches:  v3.13.0
+     Hash:     ...
 ═══════════════════════════════════════════════════════════════
 
+
+--- Fin del parcheo ---
+APK final: build/X-v12.53.0-prod.01-piko-newx-v3.13.0-arm64-v8a.apk
+Fecha de fin: 2026-12-24T21:51:22Z
