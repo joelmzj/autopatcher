@@ -41,15 +41,15 @@
   "Messenger": {
     "patches_source": "SysAdminDoc/HushMessenger",
     "channel": "stable",
-    "patches_version": "v0.33.0",
+    "patches_version": "v0.34.0",
     "patches_hash": "",
-    "apk_version": "590.0.0.61.199",
+    "apk_version": "591.1.0.72.94",
     "final_pkg_name": "com.facebook.orca",
     "brand": "HushMessenger",
     "arch": "arm64-v8a",
-    "stable_file": "Messenger-v590.0.0.61.199-HushMessenger-v0.33.0-arm64-v8a.apk",
+    "stable_file": "Messenger-v591.1.0.72.94-HushMessenger-v0.34.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-14T18:31:59Z"
+    "timestamp": "2026-12-24T02:10:14Z"
   },
   "Facebook": {
     "patches_source": "SysAdminDoc/Hushfacebook",
