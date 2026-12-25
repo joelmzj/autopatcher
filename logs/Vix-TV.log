@@ -4,14 +4,13 @@
      Repo:    ajstrick81/morphe-androidtv-patches
      Pkg:     com.univision.prendetv
      Canal:   stable  |  Brand: ajstrick81  |  Arch: armeabi-v7a
-     Inicio:  2026-12-25T08:51:10Z
+     Inicio:  2026-12-25T16:12:11Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/ajstrick81/morphe-androidtv-patches/main/patches-bundle.json
-WARN: request https://raw.githubusercontent.com/ajstrick81/morphe-androidtv-patches/main/patches-bundle.json attempt 1: retryable HTTP error: HTTP request failed with status 503 Backend.max_conn reached for https://raw.githubusercontent.com/ajstrick81/morphe-androidtv-patches/main/patches-bundle.json: 503 Backend.max_conn reached
 INFO: GitHub: bundle (main) → v1.72.5 @ https://github.com/ajstrick81/morphe-androidtv-patches/releases/download/v1.72.5/patches-1.72.5.mpp
 INFO: Latest stable via patches-bundle.json: v1.72.5
 INFO: GitHub: downloading patches-1.72.5.mpp from https://github.com/ajstrick81/morphe-androidtv-patches/releases/download/v1.72.5/patches-1.72.5.mpp
