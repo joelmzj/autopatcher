@@ -158,28 +158,28 @@
   "GoogleMaps": {
     "patches_source": "bearinmindcat/morphe-patches",
     "channel": "stable",
-    "patches_version": "v2.10.6",
-    "patches_hash": "9829458b49583f053ab161fe360266e4a2ea4e5a08340253d8a31f5958a4fb8b",
+    "patches_version": "v2.10.7",
+    "patches_hash": "e853d19735fbdd3969470aa57bcc542b5df7b21a91d1d079186802001a1ad983",
     "apk_version": "26.44.06.1006895251",
     "final_pkg_name": "com.google.android.apps.maps",
     "brand": "bearinmindcat",
     "arch": "arm64-v8a",
     "stable_file": null,
-    "stable_zip": "GoogleMaps-v26.44.06.1006895251-bearinmindcat-v2.10.6-arm64-v8a.zip",
-    "timestamp": "2026-12-22T16:28:05Z"
+    "stable_zip": "GoogleMaps-v26.44.06.1006895251-bearinmindcat-v2.10.7-arm64-v8a.zip",
+    "timestamp": "2026-12-25T02:03:28Z"
   },
   "Waze": {
     "patches_source": "bearinmindcat/morphe-patches",
     "channel": "stable",
-    "patches_version": "v2.10.5",
-    "patches_hash": "a567c7a2a8e355518eb5cc7c069b8b41269c11c373bd93b2584efa67b6313573",
+    "patches_version": "v2.10.7",
+    "patches_hash": "5603d507ece99dc3acfab331c5a3edf4045ef7565151854007f0ba5462e9abee",
     "apk_version": "5.27.5.0",
     "final_pkg_name": "com.waze",
     "brand": "bearinmindcat",
     "arch": "arm64-v8a",
     "stable_file": null,
-    "stable_zip": "Waze-v5.27.5.0-bearinmindcat-v2.10.5-arm64-v8a.zip",
-    "timestamp": "2026-12-18T18:31:09Z"
+    "stable_zip": "Waze-v5.27.5.0-bearinmindcat-v2.10.7-arm64-v8a.zip",
+    "timestamp": "2026-12-25T02:04:09Z"
   },
   "X": {
     "patches_source": "crimera/piko",
@@ -405,14 +405,14 @@
   "Vk": {
     "patches_source": "PerfLite/VK-Zen",
     "channel": "stable",
-    "patches_version": "v1.2.4",
+    "patches_version": "v1.3.0",
     "patches_hash": "",
     "apk_version": "8.200",
     "final_pkg_name": "com.vkontakte.android",
     "brand": "PerfLite",
     "arch": "arm64-v8a",
-    "stable_file": "Vk-v8.200-PerfLite-v1.2.4-arm64-v8a.apk",
+    "stable_file": "Vk-v8.200-PerfLite-v1.3.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-17T23:58:23Z"
+    "timestamp": "2026-12-25T02:07:20Z"
   }
 }
