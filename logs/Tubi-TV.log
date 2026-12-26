@@ -4,19 +4,18 @@
      Repo:    semicoloncolonel/tv-morphe-patches
      Pkg:     com.tubi.tv
      Canal:   dev  |  Brand: semicoloncolonel  |  Arch: armeabi-v7a
-     Inicio:  2026-12-26T08:08:20Z
+     Inicio:  2026-12-26T16:39:00Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/semicoloncolonel/tv-morphe-patches/dev/patches-bundle.json
-WARN: request https://raw.githubusercontent.com/semicoloncolonel/tv-morphe-patches/dev/patches-bundle.json attempt 1: retryable HTTP error: HTTP request failed with status 503 Backend.max_conn reached for https://raw.githubusercontent.com/semicoloncolonel/tv-morphe-patches/dev/patches-bundle.json: 503 Backend.max_conn reached
-INFO: GitHub: bundle (dev) → v1.4.0-dev.1 @ https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.4.0-dev.1/patches-1.4.0-dev.1.mpp
-INFO: Latest dev via patches-bundle.json: v1.4.0-dev.1
-INFO: GitHub: downloading patches-1.4.0-dev.1.mpp from https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.4.0-dev.1/patches-1.4.0-dev.1.mpp
-INFO: GitHub: wrote 1385998 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.4.0-dev.1__patches-1.4.0-dev.1.mpp
-INFO: Resolved patches (v1.4.0-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.4.0-dev.1__patches-1.4.0-dev.1.mpp
+INFO: GitHub: bundle (dev) → v1.4.0-dev.3 @ https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.4.0-dev.3/patches-1.4.0-dev.3.mpp
+INFO: Latest dev via patches-bundle.json: v1.4.0-dev.3
+INFO: GitHub: downloading patches-1.4.0-dev.3.mpp from https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.4.0-dev.3/patches-1.4.0-dev.3.mpp
+INFO: GitHub: wrote 1388344 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.4.0-dev.3__patches-1.4.0-dev.3.mpp
+INFO: Resolved patches (v1.4.0-dev.3) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.4.0-dev.3__patches-1.4.0-dev.3.mpp
 INFO: Index: 89
 Name: Hide device identifiers
 Description: Hides details about your device from the app. Choose which ones in the patch options. Works on any app.
