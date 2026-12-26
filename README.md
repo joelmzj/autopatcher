@@ -30,9 +30,9 @@ https://github.com/joelmzj/autopatcher
 
 ### Instagram (`com.instagram.android`)
 
-- **App:** v459.0.0.47.68
-- **Parches:** v0.0.26 (stable) · [SysAdminDoc/HushGram](https://github.com/SysAdminDoc/HushGram)
-- **Actualizado:** 2026-12-16 01:56 UTC
+- **App:** v460.0.0.45.74
+- **Parches:** v0.0.27 (stable) · [SysAdminDoc/HushGram](https://github.com/SysAdminDoc/HushGram)
+- **Actualizado:** 2026-12-26 08:07 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.instagram.android%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Instagram%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EInstagram-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -284,8 +284,8 @@ https://github.com/joelmzj/autopatcher
 ### Pluto-TV (`tv.pluto.android`)
 
 - **App:** v17.6.0
-- **Parches:** v1.3.0-dev.31 (dev) · [semicoloncolonel/tv-morphe-patches](https://github.com/semicoloncolonel/tv-morphe-patches)
-- **Actualizado:** 2026-12-23 22:56 UTC
+- **Parches:** v1.4.0-dev.1 (dev) · [semicoloncolonel/tv-morphe-patches](https://github.com/semicoloncolonel/tv-morphe-patches)
+- **Actualizado:** 2026-12-26 08:09 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522tv.pluto.android%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Pluto-TV%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EPluto-TV-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
