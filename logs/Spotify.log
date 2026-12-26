@@ -4,28 +4,28 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.spotify.music
      Canal:   dev  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-25T21:48:58Z
+     Inicio:  2026-12-26T02:14:37Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.164.0-dev.22 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.164.0-dev.22/patches-1.164.0-dev.22.mpp
-INFO: Latest dev via patches-bundle.json: v1.164.0-dev.22
-INFO: GitHub: downloading patches-1.164.0-dev.22.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.164.0-dev.22/patches-1.164.0-dev.22.mpp
-INFO: GitHub: wrote 14113527 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.164.0-dev.22__patches-1.164.0-dev.22.mpp
-INFO: Resolved patches (v1.164.0-dev.22) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.164.0-dev.22__patches-1.164.0-dev.22.mpp
-WARN: No compatible patches found in: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.164.0-dev.22__patches-1.164.0-dev.22.mpp
+INFO: GitHub: bundle (dev) → v1.164.0-dev.25 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.164.0-dev.25/patches-1.164.0-dev.25.mpp
+INFO: Latest dev via patches-bundle.json: v1.164.0-dev.25
+INFO: GitHub: downloading patches-1.164.0-dev.25.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.164.0-dev.25/patches-1.164.0-dev.25.mpp
+INFO: GitHub: wrote 15322218 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.164.0-dev.25__patches-1.164.0-dev.25.mpp
+INFO: Resolved patches (v1.164.0-dev.25) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.164.0-dev.25__patches-1.164.0-dev.25.mpp
+WARN: No compatible patches found in: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.164.0-dev.25__patches-1.164.0-dev.25.mpp
 
 === CLI list-patches (stderr) ===
 === Fin CLI list-patches ===
 
 === Parcheo: Spotify ===
-Fecha: 2026-12-25T21:49:10Z
+Fecha: 2026-12-26T02:14:49Z
 APK version (inicial): 9.2.14.22
 Versiones candidatas: 9.2.14.22
-Patches version: v1.164.0-dev.22
+Patches version: v1.164.0-dev.25
 Patches source: k4z3x0r/kazexor-patches
 Channel: dev
 Brand: k4z3x0r
@@ -49,8 +49,8 @@ INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-mus
 [0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
 [0;32m[+]   Versiones candidatas (1): 9.2.14.22[0m
 [0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
-DEBUG: HTML de uploads = 406302 bytes
-DEBUG: content tras filtro primary = 361164 bytes
+DEBUG: HTML de uploads = 406669 bytes
+DEBUG: content tras filtro primary = 361531 bytes
 DEBUG: 234 anchors totales
 DEBUG: versiones únicas = 66
 DEBUG   9.2.14.22	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/
@@ -58,7 +58,7 @@ DEBUG   9.2.12.2992	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podca
 DEBUG   9.2.10.3040	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-10-3040-release/
 DEBUG   9.2.12.2071	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-2071-release/
 DEBUG   9.2.12.1356	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-1356-release/
-[0;32m[+]     [page 1] max=591.1.0.61.56 min=1.4.00.16 total=66[0m
+[0;32m[+]     [page 1] max=591.1.0.61.56 min=1.2.10 total=66[0m
 [0;32m[+]     [page 1] cacheado en: temp/Spotify/pages/page_1.txt[0m
 [0;32m[+]   🔎 Candidata #1: 9.2.14.22[0m
 [0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
@@ -76,89 +76,230 @@ INFO: elegida BUNDLE arch=arm64-v8a dpi=480-640dpi splits=4 vc=150208666
 [0;32m[+] --- fin diagnóstico ---[0m
 [0;32m[+] Variante elegida: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/[0m
 [0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=45e62503c5c6f7720996c381a2b5d52058d1c338
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=45e62503c5c6f7720996c381a2b5d52058d1c338[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=61707b45c480e93f13a7552041f7e9699f90171a
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=61707b45c480e93f13a7552041f7e9699f90171a[0m
 [0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=fb8b41bf96d9c07dd48cc0f59ee6a71ca7dab12b
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=fb8b41bf96d9c07dd48cc0f59ee6a71ca7dab12b[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=13192bfc8f5b0b36f802448d776d5fbc2ba79ab3
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=13192bfc8f5b0b36f802448d776d5fbc2ba79ab3[0m
 [0;32m[+] Descargando APK final...[0m
 [0;32m[+]   [descarga] ciclo 1/3[0m
 curl: (22) The requested URL returned error: 403
 [0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
 [cf_get] download: probando impersonate=chrome
-[cf_get] chrome → descarga OK (61669483 bytes)
-[0;32m[+] APK descargada y verificada: temp/Spotify/raw.apk[0m
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;33m[!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...[0m
+::warning::utils.sh [!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...
 
-=== Fin dl_apkmirror ===
+[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&k...[0m
+[0;32m[+]   [descarga] ciclo 2/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;33m[!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...[0m
+::warning::utils.sh [!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...
 
+[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&k...[0m
+[0;32m[+]   [descarga] ciclo 3/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;31m[-] No se pudo descargar la APK tras 3 ciclos (CF/403)[0m
+::error::utils.sh [-] No se pudo descargar la APK tras 3 ciclos (CF/403)
 
-=== APKEditor merge (anti-split) ===
-
-00.000 I: [MERGE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
-      -i = temp/Spotify/raw.apkm
-      -o = temp/Spotify/raw.apk 
- ______________________________ 
-00.017 I: [MERGE] Extracting to: temp/Spotify/tmp_1b4923d7
-00.556 I: [MERGE] Searching apk files ...
-00.565 I: [MERGE] Found apk files: 6
-00.649 I: [MERGE] Found modules: 6
-00.718 I: [MERGE] Merging: base
-00.720 I: [MERGE] Added [base] classes.dex -> classes.dex
-00.720 I: [MERGE] Added [base] classes2.dex -> classes2.dex
-00.721 I: [MERGE] Added [base] classes3.dex -> classes3.dex
-00.721 I: [MERGE] Added [base] classes4.dex -> classes4.dex
-00.721 I: [MERGE] Added [base] classes5.dex -> classes5.dex
-00.721 I: [MERGE] Added [base] classes6.dex -> classes6.dex
-00.721 I: [MERGE] Added [base] classes7.dex -> classes7.dex
-00.721 I: [MERGE] Added [base] classes8.dex -> classes8.dex
-00.721 I: [MERGE] Added [base] classes9.dex -> classes9.dex
-00.721 I: [MERGE] Added [base] classes10.dex -> classes10.dex
-00.721 I: [MERGE] Added [base] classes11.dex -> classes11.dex
-00.721 I: [MERGE] Added [base] classes12.dex -> classes12.dex
-00.721 I: [MERGE] Added [base] classes13.dex -> classes13.dex
-00.721 I: [MERGE] Added [base] classes14.dex -> classes14.dex
-01.554 I: [MERGE] Merging: split_config.ru
-01.842 I: [MERGE] Merging: split_config.xxhdpi
-01.917 I: [MERGE] Merging: split_config.arm64_v8a
-01.919 I: [MERGE] Merging: split_config.xxxhdpi
-02.017 I: [MERGE] Merging: split_config.en
-02.438 I: [MERGE] Sanitizing manifest ...
-02.574 I: [MERGE] Applying: extractNativeLibs=false
-02.574 I: [MERGE] Writing apk ...
-02.593 I: [MERGE] Buffering compress changed files ...
-07.083 I: [MERGE] Writing files: 4190
-07.162 I: [MERGE] Writing signature block ...
-07.488 I: [MERGE] Saved to: temp/Spotify/raw.apk
-
-=== Fin APKEditor merge ===
-
-
---- Argumentos de parches (2) ---
-  -d=Custom Spotify app name
-  -d=Spotify clone package
-
---- Salida de Morphe CLI (APK principal) ---
-
-INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
-INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.164.0-dev.22 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.164.0-dev.22/patches-1.164.0-dev.22.mpp
-INFO: Latest dev via patches-bundle.json: v1.164.0-dev.22
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.164.0-dev.22__patches-1.164.0-dev.22.mpp (14113527 bytes)
-INFO: Resolved patches (v1.164.0-dev.22) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.164.0-dev.22__patches-1.164.0-dev.22.mpp
-INFO: Initializing patcher...
-INFO: Loading patches from 1 bundle(s)...
-INFO: Filtering patches for com.spotify.music v9.2.14.22...
-INFO: Applying 0 patches...
-INFO: Deleting existing temporary files directory
-INFO: Executing patches
-INFO: Rebuilding APK...
-INFO: Compiling patched dex files
-INFO: Signing APK
-INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Spotify-v9.2.14.22-k4z3x0r-v1.164.0-dev.22-arm64-v8a.apk
-INFO: Patching took 1.4 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Spotify  (55s)
+  ❌ FALLÓ: Spotify  (13m58s)
      Revisa logs/Spotify.log para detalles
 ═══════════════════════════════════════════════════════════════
 

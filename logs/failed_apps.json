@@ -1,7 +1,12 @@
 {
   "Spotify": {
     "first_failed_at": "2026-12-19T18:31:55Z",
-    "last_attempt_at": "2026-12-25T21:49:53Z",
-    "attempts": 27
+    "last_attempt_at": "2026-12-26T02:28:35Z",
+    "attempts": 28
+  },
+  "Pluto-TV": {
+    "first_failed_at": "2026-12-26T02:14:29Z",
+    "last_attempt_at": "2026-12-26T02:14:29Z",
+    "attempts": 1
   }
 }
