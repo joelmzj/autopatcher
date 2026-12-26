@@ -2,15 +2,15 @@
   "Instagram": {
     "patches_source": "SysAdminDoc/HushGram",
     "channel": "stable",
-    "patches_version": "v0.0.26",
+    "patches_version": "v0.0.27",
     "patches_hash": "",
-    "apk_version": "459.0.0.47.68",
+    "apk_version": "460.0.0.45.74",
     "final_pkg_name": "com.instagram.android",
     "brand": "HushGram",
     "arch": "arm64-v8a",
-    "stable_file": "Instagram-v459.0.0.47.68-HushGram-v0.0.26-arm64-v8a.apk",
+    "stable_file": "Instagram-v460.0.0.45.74-HushGram-v0.0.27-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-16T01:56:00Z"
+    "timestamp": "2026-12-26T08:07:27Z"
   },
   "Telegram": {
     "patches_source": "SysAdminDoc/HushTelegram",
@@ -314,15 +314,15 @@
   "Pluto-TV": {
     "patches_source": "semicoloncolonel/tv-morphe-patches",
     "channel": "dev",
-    "patches_version": "v1.3.0-dev.31",
-    "patches_hash": "03b178e3d283183ecfe8b5ab5978e78a23bb55e533b4c9efddb412db6ef6ed16",
+    "patches_version": "v1.4.0-dev.1",
+    "patches_hash": "f2c22939a7210858af69d83a15af98c4f3f4781823786d8c5c5313b8dad2f4b7",
     "apk_version": "17.6.0",
     "final_pkg_name": "tv.pluto.android",
     "brand": "semicoloncolonel",
     "arch": "armeabi-v7a",
-    "stable_file": "Pluto-TV-v17.6.0-semicoloncolonel-v1.3.0-dev.31-armeabi-v7a.apk",
+    "stable_file": "Pluto-TV-v17.6.0-semicoloncolonel-v1.4.0-dev.1-armeabi-v7a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-23T22:56:34Z"
+    "timestamp": "2026-12-26T08:09:58Z"
   },
   "Tubi-Phone": {
     "patches_source": "semicoloncolonel/mobile-morphe-patches",

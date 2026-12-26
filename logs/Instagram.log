@@ -4,6 +4,2847 @@
      Repo:    SysAdminDoc/HushGram
      Pkg:     com.instagram.android
      Canal:   stable  |  Brand: HushGram  |  Arch: arm64-v8a
-     Inicio:  2026-12-26T01:59:30Z
+     Inicio:  2026-12-26T08:04:53Z
 ═══════════════════════════════════════════════════════════════
 
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/SysAdminDoc/HushGram/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v0.0.27 @ https://github.com/SysAdminDoc/HushGram/releases/download/v0.0.27/patches-0.0.27.mpp
+INFO: Latest stable via patches-bundle.json: v0.0.27
+INFO: GitHub: downloading patches-0.0.27.mpp from https://github.com/SysAdminDoc/HushGram/releases/download/v0.0.27/patches-0.0.27.mpp
+INFO: GitHub: wrote 15633408 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushGram/v0.0.27__patches-0.0.27.mpp
+INFO: Resolved patches (v0.0.27) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushGram/v0.0.27__patches-0.0.27.mpp
+INFO: Index: 0
+Name: Hide ads
+Description: Hides sponsored posts, reels, stories and the ad in comments, and leaves no gap where an ad would have been. On by default. Turn it off in HushGram settings > Ads and privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 1
+Name: Hide Instagram Plus prompts
+Description: Takes Instagram's offers to try Plus out of chats, stories and menus. Nothing that comes with Plus is turned on. Starts off. Turn it on in HushGram settings > Ads and privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 2
+Name: Install next to Instagram
+Description: Installs this build as a second Instagram beside your normal one, with its own data and sign-in. Pick its package name and app name in the patch's options, and whether its icon gets a HushGram badge. Works as soon as you patch it in, with no switch.
+Enabled: false
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 3
+Name: Don't report Blend visits
+Description: Stops Instagram from telling a chat that you opened its Blend. Ghost mode, at the top of Ads and privacy, turns it on with the others. Starts off. Turn it on in HushGram settings > Messages. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 4
+Name: Chat bubbles
+Description: Lets a chat's message notification open as an Android bubble that floats over other apps (Android 11 or newer). Hidden and locked chats never get one. Starts off. Turn it on in HushGram settings > Notifications.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 5
+Name: Copy links from chat buttons
+Description: Adds Copy link to the menu you get when you hold a chat message with link buttons, like the ones automated accounts send. It copies where a button goes without opening it. Starts off. Turn it on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 6
+Name: Ask before a call
+Description: Asks you to confirm before a call starts from a chat, so a stray tap on the call button doesn't ring anyone, and can take the call buttons, Blend and the back arrow off the top of a chat. All start off. Turn them on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 7
+Name: Call blocker
+Description: Lets you choose who can ring your phone with an Instagram call: everyone, nobody, only people on your list, or everyone except them. A stopped call just goes unanswered for the caller. Everyone to start. Change it in HushGram settings > Messages. Meta can see Decline calls that don't ring.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 8
+Name: Record calls
+Description: Adds a record button to the call screen that saves the call's sound, both sides, to your phone. Starts off. Turn it on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 9
+Name: Block likes, replies and posts in Ghost mode
+Description: While Ghost mode is on, liking, commenting, replying to a story, posting a story or post and copying or sharing a link do nothing, and a message says why. Starts off. Turn it on in HushGram settings > Ads and privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 10
+Name: Glass in chats
+Description: Gives a chat's top bar and message bar frosted glass that blurs the messages under them (Android 12 and newer) and puts the back, call and video buttons on round glass circles. `Glass top bar in chats` under it leaves the top bar plain while the buttons and message bar keep their glass. Another switch gives the reply box on other people's stories the same glass, and `Chat background` shows a picture, GIF or short muted video of your own behind a chat's messages. Starts off. Turn them on in HushGram settings > Messages and Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 11
+Name: Center names in chats
+Description: Puts the name and username at the top of a chat in the middle of the bar, or as near the middle as the call buttons leave room for. Starts off. Turn it on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 12
+Name: Chat history tools
+Description: Tap the clock button at the top of a chat, or long press its name, to jump to its first message or to a date, or to save the chat as a text file. Select messages there ticks messages to copy, share or save. The chat loads its older messages on its own, with a count and a Cancel button. Both start off. Turn them on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 13
+Name: Primary and General tabs
+Description: Adds the Primary and General tabs professional accounts get to your messages, for any account. Experimental. It takes a restart. Starts off. Turn it on in HushGram settings > Messages. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 14
+Name: Hide Instants
+Description: Takes the stack of Instants out of your messages. Instants is Instagram's no-edit camera for sharing quick photos with friends. Starts off. Turn it on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 15
+Name: Keep in chat
+Description: Keeps view once and replayable photos and videos in your chats after you open them, so they don't disappear. A photo or video you send stays Instagram's own sent bubble. Starts off. Turn it on in HushGram settings > Messages. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 16
+Name: Lock your messages
+Description: Covers your inbox and chats, all of Instagram, or just the single chats you pick under Locked chats, until your fingerprint, face or screen lock says it's you. Message notifications only say that a message came. Chats you pick under Hidden chats leave your inbox and their notifications don't post. Starts off. Turn it on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 17
+Name: Swipe through a chat's photos and posts
+Description: Open a photo, video or shared post from a chat and swipe up through the chat's other photos, videos and shared posts, in chat order. Starts off. Turn it on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 18
+Name: Message box buttons
+Description: Lets you take the gallery, sticker and voice message buttons off the message box of a chat, and keep the text box and Send. Starts with every button showing. Pick which to hide in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 19
+Name: Hide New message button and suggestions
+Description: Takes the New message button off the top of your messages, and the Suggested people off the New message screen. Search still works. Both start off. Turn them on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 20
+Name: Hide the notes row
+Description: Takes the row of notes, and the Map bubble in it, off the top of your messages. Your chats stay. A second switch takes only the Map bubble, and a third skips Instagram's introduction to the map. All three start off. Turn them on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 21
+Name: Chat plus menu
+Description: Lets you take Saved, AI images and Draw off the plus menu in a chat's message bar, and move the gallery and microphone buttons into that menu. Starts with every switch off. Turn them on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 22
+Name: Hide your active status
+Description: Stops people from seeing Active now for you while you use Instagram. You still see when they're active. Ghost mode, at the top of Ads and privacy, turns it on with the others. Starts off. Turn it on in HushGram settings > Messages. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 23
+Name: Keep online history
+Description: Keeps a list on your phone of when people in your messages came online and went offline, from the active status Instagram already shows. Nothing extra is asked of Instagram. Starts off. Turn it on in HushGram settings > Profiles.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 24
+Name: Shorter Active now
+Description: Someone shows as Active now for one minute after they leave, like on the website, instead of six and a half. Starts off. Turn it on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 25
+Name: Show when someone was last active
+Description: Shows the exact time someone was last on, like Active at 3:42 PM, in your messages and in a chat, instead of Active 3h ago. Active now stays. Starts off. Turn it on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 26
+Name: Preview chats
+Description: Long press a chat in your messages and tap Preview to read its newest messages without opening it, so nobody sees Seen. You can reply from there too. Starts off. Turn it on in HushGram settings > Messages. Either way, a chat's menu opens above the chat when it wouldn't fit between the chat and the tab bar.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 27
+Name: Swipe through a chat's reels
+Description: Swiping up on a reel you opened from a chat goes through the other reels shared in that chat before any suggested reels, can stop after them and can leave out the ones you sent. Reels shared in chats can also stay closed when tapped. All start off. Turn them on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 28
+Name: Hide the Community Standards reminder
+Description: Takes the banner reminding you to be respectful off the bottom of a chat. Starts off. Turn it on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 29
+Name: Allow screenshots
+Description: Lets you take screenshots and record your screen where Instagram normally blocks it, such as disappearing photos and videos in chats. Starts off. Turn it on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 30
+Name: Don't report screenshots
+Description: Stops Instagram from telling people when you take a screenshot of their disappearing photo or video. Ghost mode, at the top of Ads and privacy, turns it on with the others. Starts off. Turn it on in HushGram settings > Messages. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 31
+Name: Hide the search bar in Messages
+Description: Takes the search bar and its Filter button off the top of your messages, the Meta AI bar too. Your chats and notes stay. Starts off. Turn it on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 32
+Name: Read messages without the seen receipt
+Description: Opening a chat no longer tells people you've seen their messages. You still see when they've seen yours. Mark as read, or the check mark at the top of a chat, still tells them. With `Choose Seen in each chat` on, an eye at the top of each chat holds or sends Seen in that chat alone, whichever way the main switch is. Ghost mode turns it on too. Starts off. Turn it on in HushGram settings > Messages. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 33
+Name: View DM photos and videos anonymously
+Description: Holds back the Opened notice for view once photos and videos in messages, so the sender doesn't see you opened them. Ghost mode turns it on too. Starts off. Turn it on in HushGram settings > Ads and privacy. Meta can see this one.
+Enabled: false
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 34
+Name: Hide suggested accounts in DMs
+Description: Takes the Accounts to follow section off the bottom of your messages, and More suggestions out of Messages search. Your chats and follow requests stay. Starts off. Turn it on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 35
+Name: Split the notes row
+Description: Splits the row of notes at the top of your messages into three stacks, Instants, Notes and Stories, the layout Instagram is trying out. It takes a restart. Starts off. Turn it on in HushGram settings > Messages. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 36
+Name: Hide that you're typing
+Description: Stops the people you're chatting with from seeing when you're typing. You still see when they type. Ghost mode, at the top of Ads and privacy, turns it on with the others. Starts off. Turn it on in HushGram settings > Messages. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 37
+Name: Mark one-time photos and videos
+Description: Puts a border and Instagram's own view once icon on a one-time photo or video in a chat, so you can tell it before you open it. Only how the chat looks changes. Nothing is saved, replayed, marked seen or sent. Starts off. Turn it on in HushGram settings > Messages.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 38
+Name: Save chat photos and videos
+Description: Adds Save to the menu you get when you hold a photo or video in a chat. One sent to be viewed once or replayed never gets it. Starts off. Turn it on in HushGram settings > Downloads.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 39
+Name: Save profile picture
+Description: Adds Save profile picture, View profile picture, Copy username, Copy full name and Copy bio to the menu on someone's profile. View opens the picture full screen and lets you zoom. Starts off. Turn it on in HushGram settings > Downloads.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 40
+Name: Download any reel
+Description: Adds Download to the menu of every reel and saves it without Instagram's watermark. You choose the quality, and best is the default. A separate Download cover switch also saves the reel's cover picture, the largest one the post carries, and Download audio saves just its sound. Download full song grabs the whole track when a reel uses a song from Instagram's music, and from a Download icon on that song's own page. Download as video on a carousel with music saves every page, in order. A separate switch under Downloads puts a download icon under Save beside each reel, and others add a Lens icon for copying a reel's text, a speed icon, a Full screen icon and a speaker icon, or put Playback speed in a reel's menu. On by default. Turn it off in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 41
+Name: Download any story
+Description: Adds Download to the menu of anyone's story. Videos save at the quality you choose and photos at their largest size, and Download as photo saves a still from a video story. A Download button at the top of a story is a separate switch, off to start, and so is a Copy text button that opens Google Lens on the story. Another switch puts Copy text in the menu, copying the words Instagram read in the picture. Turn them on or off in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 42
+Name: Ask for VP9 instead of AV1
+Description: Tells Instagram your phone has no AV1 decoder, which takes a restart. A post or reel that still comes as AV1 is saved as VP9 from Instagram's website when it offers one. Stories can still be AV1, and Convert to keep the full size turns those into H.264. Starts off. Turn it on in HushGram settings > Downloads. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 43
+Name: Download any video
+Description: Adds Download to video posts in your feed, saving the video without Instagram's watermark. Other switches add Download for photos, Download cover, a Details row with the post's time and poster, a download icon beside Save under each post, and Hold to download, which saves a post or reel you hold two fingers on. Download all waits its turn, with up to sixty posts queued, so two posts' pages never mix in your gallery. Starts off. Turn it on in HushGram settings > Downloads.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 44
+Name: Download voice messages
+Description: Adds Save to the menu you get when you hold a voice message in a chat. It saves the recording as an audio file. Starts off. Turn it on in HushGram settings > Downloads.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 45
+Name: Explore without personalization
+Description: Opens Explore on the grid that isn't personalized every time, without the toast that says so, and keeps it from switching back after ten minutes. Instagram only promises that grid in the EU. A second switch hides the EU menu button for it. Both start off. Turn them on in HushGram settings > Explore.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 46
+Name: Hide the Explore grid
+Description: Empties the grid of posts and reels on the Search tab. Search, recent searches and results stay. Two more switches hide the suggested accounts that show when you tap the search bar and the You may also like posts below search results. Another keeps the grid but leaves out its tall reels, and another keeps only the search results posted between two days you pick. One more opens search results on Accounts. Starts off. Turn it on in HushGram settings > Explore.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 47
+Name: Map button on Search
+Description: Adds a map button to the Search tab's top bar. It opens Instagram's own map, where you can search for a place and see posts from around it. Starts off. Turn it on in HushGram settings > Explore.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 48
+Name: Don't save recent searches
+Description: Keeps the accounts and tags you open from search out of your Recent list. Searches already in Recent stay until you clear them. Starts off. Turn it on in HushGram settings > Explore. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 49
+Name: Show all recent searches
+Description: Lists every recent search under the search bar instead of the first few. See all and the x on each row work as before. Starts off. Turn it on in HushGram settings > Explore.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 50
+Name: Ambient light
+Description: Puts a soft glow in a post's own colors around its photo or video in Home and Following, and in the bands around a reel that doesn't fill the screen. The glow follows a video as it plays, and you pick how far it spreads and how fast it changes. A second switch fills the bands above and below a story that doesn't fill the screen. Both start off. Turn them on in HushGram settings > Feed and Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 51
+Name: Hide the audio icon on posts
+Description: Takes the speaker icon off videos in your feed. Tapping the video still turns the sound on or off. A second switch takes the tagged people icon off posts too. Both start off. Turn them on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 52
+Name: Auto scroll in Home
+Description: Moves Home on to the next post by itself. A video moves on when it ends, a photo or carousel after the time you pick. Touching the screen holds it. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 53
+Name: Back leaves Home
+Description: Makes Back on Home leave Instagram at once, instead of first scrolling the feed to the top and reloading it or saying "Tap again to exit". Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 54
+Name: Hide posts when you block someone
+Description: Takes the posts of someone you block out of Home right away, instead of after you refresh it, and can skip the message Instagram shows after a block. Both start off. Turn them on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 55
+Name: Hide activity bubbles
+Description: Takes the little round pictures off posts and reels that show a friend liked, commented on or reshared them. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 56
+Name: Expand captions
+Description: Shows the whole caption on posts in your feed and on reels, or as many lines as you pick, before "more", and can take the hashtags out of captions. Stories stay as they are. Starts off. Turn them on in HushGram settings > Feed and Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 57
+Name: Hide captions
+Description: Takes the caption off posts in your feed and off reels. The post stays, and the comments sheet still shows it. A second switch takes it off reels alone, and a third starts a reel's comments with its caption. All start off. Turn them on in HushGram settings > Feed and Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 58
+Name: Carousel arrows
+Description: Puts a back and a next arrow on a post's carousel in Home and Following, so a tap moves to the next photo or video without a swipe, can move its page dots onto a round pill over the photo, and can take away the page number like 3/5. The next arrow can sit on the left for a left thumb. The pill can be solid, see-through or frosted glass. All of them start off. Turn them on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 59
+Name: Hide GIFs in comments
+Description: Takes GIFs and stickers out of comments, and the GIF button off the comment box. A comment with words keeps them. One that's only a GIF goes, along with its replies. Starts off. Turn it on in HushGram settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 60
+Name: Open comments without the keyboard
+Description: Comments open with the keyboard down. A tap in the comment box, or on Reply, still brings it up. Starts off. Turn it on in HushGram settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 61
+Name: Back closes the comment photo
+Description: Back on a photo you opened from a comment closes the photo and leaves the comments where they were, instead of closing the comments under it. Starts on. Turn it off in HushGram settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 62
+Name: Zoom comment photos
+Description: Tapping a photo in a comment opens it full screen, where you can zoom in. Starts off. Turn it on in HushGram settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 63
+Name: Hide comments
+Description: Takes the Comment button and the comment count off posts in your feed. Other switches take Reply, the heart and like count, or AI labels off each comment, and the comment box, its gift button, the Meta AI search suggestion, the (i) button or the row of comments from Facebook off the comments. All start off. Turn them on in HushGram settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 64
+Name: Open comment GIFs full screen
+Description: Tapping a GIF in a comment opens it full screen instead of starting a reply. It can show the GIF's name there, with a button to copy it. Starts off. Turn it on in HushGram settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 65
+Name: Don't reply on comment tap
+Description: Tapping a comment no longer opens the reply bar and the keyboard. Reply under the comment still does. Starts off. Turn it on in HushGram settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 66
+Name: Translate comments automatically
+Description: Comments and post captions Instagram offers to translate are translated as they show, as if you'd tapped See translation, one a second. You can list languages to leave alone. Starts off. Turn it on in HushGram settings > Comments. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 67
+Name: Ask before a like
+Description: Asks you to confirm before the Like button under a post, on a reel or on a comment likes or unlikes it, so a stray tap doesn't do it for you. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 68
+Name: Ask before a refresh
+Description: Asks you to confirm before pulling down, or tapping the tab you're on again, refreshes Home, Reels or another list, so an accidental pull or tap doesn't replace what you were reading. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 69
+Name: Hide Made with Edits
+Description: Takes the "Made with Edits" label out of the line under the author of posts in your feed. The song, the place and the other labels keep taking turns there. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 70
+Name: Hide the comment emoji row
+Description: Takes the row of quick emoji off above the comment box. The box itself stays. Starts off. Turn it on in HushGram settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 71
+Name: Hide Follow on feed posts
+Description: Takes the Follow and Subscribe buttons off the top of posts in your feed. The name, time and menu stay. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 72
+Name: Start Home on Following
+Description: Opens Home on posts from accounts you follow instead of For you. A second switch removes For you from Home, and a third keeps Instagram's logo at the top of Home in place of the feed's name. A fourth, Fall back to Following, opens Home on Following for an account whose For you brings only suggested posts, unless you picked a feed. A fifth, Mix in Following, shows a page of posts from accounts you follow after each page of For you. Restart Instagram to see the change. Start Home on Favorites opens Home on your Favorites instead, with the stories row kept. Keep the tab bar on Favorites leaves Search and Messages a tap away there, and a tab you choose can open Favorites with a long press. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 73
+Name: Hide the line under names
+Description: Takes the song, the place, suggestions and the other labels off the line under the name on posts in your feed and on reels, and `What to hide under names` picks which of them go. Sponsored and Paid partnership stay, and a label you leave shows by itself. `Hide AI labels under names` takes only the AI labels off, on posts and reels. Starts off. Turn it on in HushGram settings > Feed and Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 74
+Name: Hold for 2x on feed videos
+Description: Press and hold a video in a feed to play it at 2x with Instagram's own speed-up, and let go for normal speed, or keep it at 2x until you hold it again (every hold, or only one of about 3 seconds). The name over the video can stay put while you hold. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 75
+Name: Hide the home feed
+Description: Empties your home feed on purpose, so Home shows only the stories row. Profiles, Explore and Reels still show posts. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 76
+Name: Reels on Home below the name
+Description: Shows reels on Home like other posts, with the name and the three-dot menu above the whole video instead of on top of it. Starts off. Turn it on in HushGram settings > Feed and Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 77
+Name: Change the like animation
+Description: Lets you pick the animation that plays when you double tap a post to like it. The choices are animations Instagram made for its Rings creators, or a picture or GIF from your phone. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 78
+Name: Show hidden like counts
+Description: Shows how many likes a post or reel has when its owner hid the count, as long as Instagram's server still sends the number. If it doesn't, nothing changes. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 79
+Name: Three-dot menu items
+Description: Lets you leave Report, Mute and other items out of the menus behind the three dots on posts, reels and stories. Every item shows until you untick it in HushGram settings > Feed. A switch there also adds Interested to the menus that leave it out, like reels from accounts you follow. It starts off. Meta can see Interested on every post and reel.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 80
+Name: Full resolution photos
+Description: Loads photos in the largest size Instagram sends instead of one picked for your screen. A second switch asks for a larger size on screens under 1440 pixels wide, and a third gets reel covers and grid pictures at full size. Uses more data. Starts off. Turn it on in HushGram settings > Feed. Meta can see Ask for larger photos and Full size covers.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 81
+Name: Keep your place in Home
+Description: Coming back to Instagram leaves Home on the post you were on, however long you were away, instead of reloading it and jumping to the top. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 82
+Name: Hide Reels in the feed
+Description: Removes the rows of suggested reels from your home feed. A reel posted by someone you follow stays. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 83
+Name: Rounded post corners
+Description: Rounds the corners of a post's photo, video and carousel pages in Home and Following, and of reels and stories if you like, at a small or large size. Profiles and Explore stay as Instagram draws them. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 84
+Name: Save in the post menu
+Description: Adds Save to the menu behind the three dots on posts in your feed, and switches that take the Save button, the Like button, the counts or the "Liked by" line off them. Starts off. Turn them on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 85
+Name: Skip the collections tray
+Description: Saving a post or reel shows Instagram's Saved message instead of the tray that asks you to start a collection. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 86
+Name: Seek bar on feed videos
+Description: Shows a bar along the bottom of the video playing in your feed that you can drag to jump to any point in it. Starts off. Turn it on in HushGram settings > Feed. Another switch there adds a small button on the video that shows or hides the bar, and a choice under it makes the bar see-through or puts it on frosted glass. Another puts the bar right on the video's bottom edge, where a scroll is less likely to catch it. One more lets a double tap on the left or right side of the video go back or ahead 10 seconds, while the middle still likes the post, and the arrows it flashes can be turned off. Two more choose a shape for every seek bar, story progress segments and videos in chats included, and show a preview above your finger while you drag one. Feed videos can also get a shape of their own, and the time over the bar, which a tap flips to the time left. The time can sit in the video's top corner instead, under Instagram's countdown, and Instagram's countdown can be hidden. Photo posts that play a song can be left without a bar.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 87
+Name: Start feed videos with sound
+Description: Starts videos on Home with their sound on, the same as tapping a video's speaker, and a photo post's song too, or keeps videos muted while reels play with sound. Your phone's ringer and volume still count, unless `Even on silent` under it is on. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 88
+Name: Hide suggested posts
+Description: Removes posts from accounts you don't follow, suggested accounts, surveys and shopping rows from Home. It also takes shop tiles out of Explore and the shopping bag off posts with tagged products. Posts from accounts you follow stay. Extra switches can also hide the 'Are you interested in this post?' question on Home and Reels, the caught up card, the Join bar on channel posts, rows of stories about to expire, all videos, photos, carousels, posts you've liked, posts from business and creator accounts or posts from accounts you pick. A post's menu has Hide posts from this account to add one to that list, and those posts leave Home on the next refresh. On by default. Turn it off in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 89
+Name: Stop swipe to create
+Description: Stops a sideways swipe on Home from opening the camera, or from opening Messages. The + and Messages buttons still work. It can also open Messages when you swipe left on Home, like Instagram used to. All start off. Turn them on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 90
+Name: Stop swiping between tabs
+Description: Stops a sideways swipe from moving between Home, Reels and the other main tabs. Tapping the tab bar still works. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 91
+Name: Tap a feed video to pause it
+Description: A tap on the video playing in a feed pauses it in place instead of opening it in Reels, and another tap plays it again. Ads keep Instagram's own tap. Starts off. Turn it on in HushGram settings > Feed. Another switch there stops any tap on a feed video from opening Reels, with or without the pause.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 92
+Name: Show a post's exact time
+Description: Shows the date and time a post went up, like Oct 2, 3:45 PM, instead of how long ago. It does the same for comments. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 93
+Name: Keep Home's top bar
+Description: Keeps the Instagram logo and the buttons beside it at the top of Home while you scroll. A second switch shows your feed blurred under them. Both start off. Turn them on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 94
+Name: Don't send feed view history
+Description: Stops Instagram from learning which posts in Home you looked at and for how long. Posts you've already seen may come back. Ghost mode, at the top of Ads and privacy, turns it on with the others. Starts off. Turn it on in HushGram settings > Feed. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 95
+Name: Watch again in the feed
+Description: When a reel in your feed ends, Watch again plays it over right there instead of opening it in Reels, and Hide Watch more reels takes the other button off that card. Both start off. Turn them on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 96
+Name: Long press to zoom
+Description: Press and hold a photo in a feed to see it twice as big around your finger, and let go to close it. Pinch to zoom still works. Keep the zoom open leaves it up after you let go, to drag and pinch from 1x to 4x until a tap or Back closes it. Long press a post for full screen opens any photo or video on black instead, a video with a slider. While its switch is on, each takes the place of Instagram's own long press. Starts off. Turn it on in HushGram settings > Feed.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 97
+Name: Keep playing in the background
+Description: A video or reel playing with sound keeps going when you leave Instagram or turn the screen off, with a notification to pause or stop it. Two more switches play reels or stories in a small window when you leave instead, and another keeps that window playing with the screen off. All start off. Turn them on in HushGram settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 98
+Name: Keep HDR on photo uploads
+Description: Lets an Ultra HDR photo you post keep its HDR gain map on Android 14 and newer. Experimental. Starts off. Turn it on in HushGram settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 99
+Name: Keep HDR on video uploads
+Description: Encodes an HDR video you post in HDR on Android 13 and newer, on phones where Instagram would make it SDR. Experimental. Starts off. Turn it on in HushGram settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 100
+Name: Turn off HDR brightness boosts
+Description: Stops HDR photos and reels from making the screen brighter than everything else. Starts off. Turn it on in HushGram settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 101
+Name: Stop videos looping
+Description: Feed videos and reels stop at their last frame instead of playing again. Reels still loop while auto scroll is on, so it can move on. Loop this video in a video's menu loops that one anyway. Starts off. Turn it on in HushGram settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 102
+Name: Data saver
+Description: Saves mobile data by loading smaller photos and starting videos at the lowest quality. It uses Full resolution photos and Default playback quality, so it turns both on. It starts with mobile data only. Starts off. Turn it on in HushGram settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 103
+Name: Default playback quality
+Description: Plays videos, reels and video stories at the quality you choose, instead of the one Instagram picks as it plays. When your connection can't keep up, a video drops to the next lower quality instead of stalling, unless you turn off Drop quality to keep playing. Nothing changes until you pick a quality. On by default. Turn it off in HushGram settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 104
+Name: Resume long videos
+Description: A video or reel longer than two minutes picks up where you left off the next time you play it on the same account. Live videos and ads start as usual. A second switch, Keep your place in feed videos, picks up any feed video you scroll back to until you close Instagram. Starts off. Turn them on in HushGram settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 105
+Name: Tap to play
+Description: Makes videos, reels and stories wait for your tap instead of starting by themselves, like Instagram does when it saves mobile data. A choice under the switch picks where: Reels, Explore, both, or everything but them. Starts off. Turn it on in HushGram settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 106
+Name: Hide Meta AI
+Description: Removes Meta AI from Instagram's search bars, messages, home top bar, reels menus, share sheet, stories and feed, and its restyle credits from stories and reels. Each part has its own switch. The search one and the Meta AI posts one start on, the rest start off. Change them in HushGram settings > Meta AI.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 107
+Name: Remove the advertising ID
+Description: Stops Instagram from reading your phone's advertising ID, which ad companies use to follow you between apps. Instagram gets a string of zeros instead. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 108
+Name: Search blocked accounts
+Description: Adds a search box above your blocked accounts that finds them by username or name. While you type, the rest of your list loads page by page, and a line under the box says how many matched out of how many loaded. Starts off. Turn it on in HushGram settings > Ads and privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 109
+Name: Remove the empty space at the bottom
+Description: Takes away the empty gap Instagram leaves under its tab bar for a navigation bar that isn't there. Restart Instagram to see the change. Starts off. Turn it on in HushGram settings > Layout.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 110
+Name: Remove build expired popup
+Description: Stops Instagram from locking you out with a screen that says this version is too old. A patched build can't update itself, so it would stop working after a few weeks. On by default. Turn it off in HushGram settings > Version warnings.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 111
+Name: Clear the media cache
+Description: Frees storage by deleting Instagram's saved copies of photos and videos once they pass a size you pick, 500 MB to start. Your sign-in, drafts and settings stay. A row shows how much they take up and clears them right away. Starts off. Turn it on in HushGram settings > Storage.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 112
+Name: Copy comment
+Description: Adds Copy and Copy username to the menu you get on a comment, so you can copy its text or the commenter's username. It can also add View profile, and Translate where Instagram offers it. Starts off. Turn it on in HushGram settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 113
+Name: Save comment photo
+Description: Adds Save to the menu you get by pressing and holding a comment that has its own photo, GIF or sticker, saving the largest size Instagram sent. A GIF or sticker is saved as a .gif in Pictures/Instagram, taken from Instagram's own copy, not Giphy. If Instagram lists only an animated WebP or an MP4 for it, you get that file instead, and an MP4 goes in Movies/Instagram like a video. It can also add a GIF reply to a comment with a GIF, sending that same GIF back as your reply, or show a comment GIF's or sticker's name in that menu. A GIF it saved, picked again from your gallery in a comment, goes up animated instead of as a still. Favorite comment GIFs keeps GIFs you like in a list on your phone, to send again as a reply from any comment's menu. Starts off. Turn it on in HushGram settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 114
+Name: Search comments
+Description: Adds a search box above a post's comments. Type a word or a name and the comments scroll to the next one that has it, loading more as they go. The arrows step forward and back through the matches. Replies you haven't opened aren't searched. A second switch opens the same post's or reel's comments where you left off. Both start off. Turn them on in HushGram settings > Comments.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 115
+Name: Skip the ad data reminder
+Description: Stops Instagram's reminder to review whether it can process your data for ads from opening by itself. Your ad choice doesn't change and nothing is answered for you. Starts off. Turn it on in HushGram settings > Ads and privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 116
+Name: Emoji style
+Description: Shows every emoji in Google's style instead of your phone's own, or in a free emoji pack (Twemoji, OpenMoji, Blobmoji) or a color emoji font file you pick. The full change shows after you restart Instagram. Starts off. Turn it on in HushGram settings > Layout.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 117
+Name: Open links in external browser
+Description: Opens web links you tap in your usual browser instead of Instagram's built-in one, without Instagram's click tracker. Ads and Meta's own sites (Instagram, Facebook, Messenger, Threads) still open in the app. On by default. Turn it off in HushGram settings > Ads and privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 118
+Name: Font
+Description: Lets you pick the font Instagram's text uses: Instagram's own, your phone's, or a .ttf or .otf file. Restart Instagram to see a change. Starts on Instagram's font. Pick one in HushGram settings > Layout.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 119
+Name: Glass tab bar
+Description: Draws the tab bar as a floating, rounded pill of frosted glass that blurs what's behind it (Android 12 and newer), with a highlight on the tab you're on. Content can optionally run down behind it. `Tint color` makes the glass light, dark, AMOLED black, your wallpaper's accent or a color you type. With the liquid look on, `Keep Search in the pill` keeps Search with the other tabs. With it off, `Shrink the pill as you scroll` makes the pill smaller while you scroll down, and `Material look` makes it a solid pill in your phone's colors. Starts off. Turn it on in HushGram settings > Tab bar, then restart Instagram.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 120
+Name: GmsCore support
+Description: For a phone that runs microG-RE in place of Google Play services. Instagram asks microG-RE for push notifications and everything else it wanted from Play services, so pick it only if microG-RE is installed. It isn't selected by default and works as soon as you patch it in, with no switch.
+Enabled: false
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 121
+Name: Stop background wake-ups
+Description: Stops seven things that keep Instagram busy while it's in the background. One alarm goes off every minute or two only to note that Instagram is still running, another wakes it five minutes later to upload usage events, and a job about every half hour downloads your feed ahead of time. About ten minutes after you leave, another job scans the photos on your phone for suggestions, and each time you leave, one more downloads your feed before you come back. When your phone checks its accounts, Instagram never answers, which keeps it running for up to 15 minutes. And two helpers of its own keep it running after you leave. Messages and notifications still arrive. Starts off. Turn it on in HushGram settings > Battery.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 122
+Name: Pick the app icon
+Description: Lets you pick the icon Instagram shows on your home screen: Instagram's own, HushGram's, Instagram's glyph on black, on plum, or in black on white, a hand-drawn Instagram glyph on white, Instagram's gradient glyph on dark, the old retro camera icon, Instagram's glyph in pink on pale pink, or Instagram's glyph as frosted glass on its own gradient. The new icon shows once you leave Instagram, and you may need to add it to your home screen again from the app drawer. Starts on Instagram's own. Pick one in HushGram settings > Layout.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 123
+Name: Spoof location
+Description: Tells Instagram your phone is at a place you pick, for the location sticker, nearby places and maps. Photos keep their own places. You need to pick a place too. Starts off. Turn it on in HushGram settings > Ads and privacy. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 124
+Name: Group Instagram's notifications
+Description: Puts Instagram's notifications in one group, or in a group for each type, so they don't fill your notification shade. Tapping one still opens it. You can also mute the types you pick, like promo pushes. Starts off. Turn it on in HushGram settings > Notifications.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 125
+Name: Phone layout on big screens
+Description: On a foldable or tablet, Instagram keeps its phone layout across the whole screen, with the tab bar at the bottom instead of down the side. Restart Instagram to see the change. Starts off. Turn it on in HushGram settings > Layout.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 126
+Name: Keep photo locations from Instagram
+Description: Stops Instagram from reading where the photos and videos in your gallery were taken. Starts off. Turn it on in HushGram settings > Ads and privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 127
+Name: Run without Play services
+Description: Keeps Instagram from closing right after you sign in on a phone without Google Play services, such as one with microG. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 128
+Name: Saved on your profile
+Description: Adds a bookmark to the tabs on your own profile, beside posts, reels and tagged, that opens Saved on All, a handle to drag through Saved and your collections, and switches that hide the + for a new collection, Saved's Reels tab and the Saved bookmark on the Search tab. The same handle can run down Home and your chats, and a Likes row can sit at the top of the screen your profile's three lines open. All start off. Turn them on in HushGram settings > Profiles, Feed and Messages. The bookmarks need an Instagram restart.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 129
+Name: App-only proxy
+Description: Sends Instagram through an HTTP proxy you set, without changing the proxy for other apps or the phone. You need to set a server too. Starts off. Turn it on in HushGram settings > Ads and privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 130
+Name: Use the highest refresh rate
+Description: Asks Android to run Instagram at your screen's fastest refresh rate, at the same resolution, so scrolling looks smoother on a 90 or 120 Hz phone. Some phones keep their own limit for apps. On Android 15 and up, a second switch tells Android a playing video's frame rate and asks for a refresh rate that frame rate divides into, like 60 Hz for a 30 fps reel. A third, Smoother video playback, plays reels and feed videos on a layer the screen times itself. All three start off. Turn them on in HushGram settings > Layout.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 131
+Name: Restore trust on re-signed builds
+Description: Lets Instagram's own checks of who signed the app pass on a patched build, so the parts that need them keep working. Threads, Facebook and Messenger patched with the same key work too. Facebook login goes through your browser instead of the Facebook app, which turns a patched Instagram away. Play's "Download features" pop-up stops coming back, since Play can't add Meta's downloads to a patched build. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 132
+Name: HushGram settings
+Description: Adds a HushGram settings page to Instagram. Open it by long-pressing the Instagram logo at the top of your feed or Instagram's icon, or from the top of Settings and activity. Turn features on or off there, pause HushGram and save diagnostics. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 133
+Name: Hide rows in Instagram's settings
+Description: Lets you take the rows you don't use off Instagram's own Settings and activity screen. Open that screen once, then untick rows in HushGram settings > Layout > Rows in Instagram's settings. Every row shows to start.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 134
+Name: Skip the contacts and location popups
+Description: Stops the screens asking you to sync your contacts and turn on location services from opening each time Instagram starts. Nothing else is skipped. Starts off. Turn it on in HushGram settings > Ads and privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 135
+Name: Sanitize sharing links
+Description: Removes tracking tags from the links you copy or share, and opens bio links without Instagram's click tracker. The link still opens the same post, reel, story or profile. On by default. Turn it off in HushGram settings > Ads and privacy.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 136
+Name: Accent color
+Description: Swaps Instagram's blue on Follow buttons, links and other highlights for purple, pink, red, orange, green, teal or your wallpaper's colors (Material You, on Android 12 and newer). Its `Classic colors` switch brings back Instagram's older look, with a navy dark mode, charcoal gray panels and an off-white light mode, and it works with the accent off too. Restart Instagram to see a change. Starts off. Turn it on in HushGram settings > Layout.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 137
+Name: Home header text
+Description: Puts words of your own, or a picture, at the top of Home in place of Instagram's logo. Nothing changes until you set one in HushGram settings > Layout.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 138
+Name: HushGram launch screen
+Description: Shows HushGram's logo instead of Instagram's on the screen you see while Instagram starts, on Android 13 and newer, and can fill that screen with your accent color. Starts off. Turn it on in HushGram settings > Layout.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 139
+Name: Pure black dark mode
+Description: Makes Instagram's dark mode pure black instead of dark gray, on the menus that slide up from the bottom, the one you get by holding a message or a chat, the one the + in a chat opens, and the notes above your chats too. It looks deeper and can save battery on an OLED screen. Buttons keep their grays so they stay easy to see. Works as soon as you patch it in, with no switch.
+Enabled: false
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 140
+Name: Start on x86 devices
+Description: Stops Instagram from crashing or freezing on x86 devices that run its code through a translator, such as some Chromebooks and emulators. Phones and tablets with arm chips run it as before. Works as soon as you patch it in, with no switch.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 141
+Name: Change version code
+Description: Stops Google Play from offering Meta's updates over your patched Instagram. Going back to the normal Instagram later means uninstalling first, which deletes its data. Later HushGram builds need this patch too. Works as soon as you patch it in, with no switch.
+Enabled: false
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 142
+Name: Select all in Your activity
+Description: Adds Select all beside Select on the photo and video grids in Your activity, so you can tick every post, reel or like at once. Starts off. Turn it on in HushGram settings > Profiles.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 143
+Name: Hide profile banners
+Description: Adds switches that take the Threads badge, Facebook and WhatsApp links, the profile song, interests, channel invites, the row of links and other banners from under the bio on other people's profiles. Each starts off. Turn them on in HushGram settings > Profiles.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 144
+Name: Ask before a follow
+Description: Asks you to confirm before a Follow or Follow back button follows someone or sends them a request, so a stray tap on a profile or in a Followers or Following list doesn't do it for you. A second switch skips Instagram's "Review this account before following" sheet, so one tap follows. Both start off. Turn them on in HushGram settings > Profiles.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 145
+Name: Sent follow requests
+Description: Keeps a list of the accounts you've asked to follow that haven't let you in yet, with their pictures and names. A tap opens the profile, where Instagram's own Requested button cancels the request. It lists the requests a follow button shows while it's on. Starts off. Turn it on in HushGram settings > Profiles.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 146
+Name: Hide Followers and Following on profiles
+Description: Takes the Followers and Following buttons, or just their numbers, off the top of profiles. Starts off. Turn it on in HushGram settings > Profiles.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 147
+Name: Show if a profile follows you
+Description: Adds Follows you or Doesn't follow you beside the name on someone's profile. Other switches add a chip and mark accounts on your Following list that don't follow you back, in words or as a red cross on the profile picture with a green check for those that do, and Recent unfollowers shows who left your Followers list, with a Follower history of who left, came back or is new. Holding a follow list's tabs can show only its public or private accounts, and your own lists can show since when each follow started, counted from when you turn that on. The chip is blue for Follows you, green for Following each other and red for Doesn't follow you, and it can go small under the profile picture. Tap the chip to see the rest of what Instagram says about you two, like Close Friends, Favorites, mutes, restrictions and pending follow requests. On by default. Turn it off in HushGram settings > Profiles. Meta can see Mark who doesn't follow you back.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 148
+Name: Jump a profile's posts to a date
+Description: Puts a calendar on a profile's top bar. Pick a day and the posts grid goes back to that day, with older posts as you scroll. On the Reels tab it scrolls down to that day's reels. Pull down for the newest again. Starts off. Turn it on in HushGram settings > Profiles. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 149
+Name: Hide highlights
+Description: Takes the row of story highlights off profiles, yours and other people's. Bios, counts and posts stay. Starts off. Turn it on in HushGram settings > Profiles.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 150
+Name: Hide Notes on profile pictures
+Description: Takes the Notes bubble off profile pictures, yours included. Notes in Messages stay. Starts off. Turn it on in HushGram settings > Profiles.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 151
+Name: Profile posts as a list
+Description: Opening someone's profile takes you on to their posts as a scrolling list of full posts. Back shows the grid. Your own profile keeps its grid. Starts off. Turn it on in HushGram settings > Profiles.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 152
+Name: Sort reels on profiles
+Description: Brings back the arrow next to Reels on a profile, with Latest and Most viewed, on profiles where Instagram took it away. Starts off. Turn it on in HushGram settings > Profiles. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 153
+Name: Hide suggested people on profiles
+Description: Takes Suggested for you and the Discover people button off profiles. Bios, counts and posts stay. More switches take Suggested for you off the follow lists, their Suggested tab and the Follow requests screen, Suggested subscriptions and the Discover people button off your own follow lists, the Complete your profile cards off your own profile, and People you don't follow back, suggested threads and people, and the Featured section off your notifications. One more hides the heart's badge. Starts off. Turn it on in HushGram settings > Profiles.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 154
+Name: Hide profile tabs
+Description: Lets you take the Subscriptions, Reels, Reposts and Tagged tabs off profiles, yours and other people's, and keep the grid. Starts with every tab showing. Pick which to hide in HushGram settings > Profiles.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 155
+Name: Hide the Threads button
+Description: Takes the Threads button off the top of profiles, with switches for the Create button, Share profile and the empty profile prompt on your own, and Subscribe and the arrow after the buttons on creators' profiles. The menu and the other buttons stay. Each starts off. Turn them on in HushGram settings > Profiles.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 156
+Name: Control the reel above comments
+Description: With a reel's comments open, a tap on the reel above them pauses or plays it and a hold plays it at 2x, and the comments stay open. The sound button can sit on the reel's corner, and the comments can move up to a landscape reel. Likes, Share and the More menu can open part way up too, with the reel above them. All start off. Turn them on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 157
+Name: Hide AI-labeled reels
+Description: Leaves out reels that carry Instagram's own AI label. A reel without that label stays. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 158
+Name: Keep Reels auto scroll on
+Description: Keeps Instagram's auto scroll in Reels turned on after you leave Reels or restart Instagram, until you turn it off yourself. It can also move on to the next reel when one ends on accounts where Instagram doesn't offer auto scroll. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 159
+Name: Blur the bars around Reels
+Description: Shows a blurred copy of a reel above and below it, or beside it, where Instagram would leave black bars. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 160
+Name: Hide reels by caption words
+Description: Leaves out reels whose caption holds a word or phrase from your list, or is in a language you don't keep. Also on Home does the same for Home's posts, Also in comments hides matching comments, and Also in search takes matching rows out of the Explore grid and search results. Starts off. Turn it on and type the words or languages in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 161
+Name: Clean up Reels
+Description: Hides extra buttons and prompts on reels, such as Follow, Edits, templates, Meta AI, Ray-Ban Meta glasses, friends' activity, the Add a comment bar, the reply bar on reels from chats, the Like, Comment, Save and More buttons, the count under any of the buttons beside a reel, the pause icon on a paused reel, the author's photo, the Create and Your algorithm buttons, the Friends tab and the Reels tab's top bar. Each one has its own switch, and Burn-in guard can dim a reel's buttons, and a story's, while you aren't touching the screen. Keep clear mode on carries Instagram's clear mode to the next reels, and can start every reel in it. Pinch for clear mode turns clear mode on and off with two fingers, and can hide the button that leaves it. Reel buttons in a row moves the buttons beside a reel into a row next to the author's name. Show view counts on reels adds how many times a reel was played under its comment count. Start Reels on Following opens the Reels tab on Following. Starts off. Turn it on in HushGram settings > Reels. Meta can see Show the Friends tab on Reels and Start Reels on Following.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 162
+Name: Turn off double tap to like
+Description: Stops a double tap on a post or reel from liking it, and the heart doesn't show. The Like button still works. Separate switches cover posts, reels, comments and chat messages. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 163
+Name: Hide the 2x popup on Reels
+Description: Takes the 2x label off a reel while you hold it to play faster. A second switch hides the message Instagram shows when you lock a reel's speed. The speed-up and the lock still work. Starts off. Turn them on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 164
+Name: Full screen Reels and Home
+Description: Hides the status bar and the navigation bar while Reels shows, and optionally on Home, your messages, stories, Explore or your profile. Swipe in from the edge to bring them back for a moment. Back and the keyboard work as usual. It can also show stories over the whole screen on tall phones. Starts off. Turn it on in HushGram settings > Reels (Full screen Reels), Feed (Full screen Home), Messages (Full screen Messages), Stories (Full screen stories, Stories fill the screen), Explore (Full screen Explore) and Profiles (Full screen profile).
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 165
+Name: Swipe through liked reels
+Description: A reel you open from Likes in Your activity swipes through the reels you liked, in the order Likes shows them, instead of ones Instagram picks, and stops at the last one it has loaded. Photos and carousels open as before. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 166
+Name: Open reel links on that reel
+Description: A reel link opens on the reel it points to, instead of another reel Instagram kept on your phone playing first. Starts on. Turn it off in HushGram settings > Reels. The Hide who shared a link switch beside it starts off and drops the card naming whoever sent you the link.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 167
+Name: Keep the tab bar on reel links
+Description: A reel link you open from another app plays on the tab you were on, with the tab bar under it. Back goes back to that tab. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 168
+Name: Hide lives in Reels
+Description: Leaves out the live broadcasts Instagram puts between reels in the Reels tab and when you swipe through reels from Explore. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 169
+Name: Hide reels with few views
+Description: Leaves out reels in the Reels tab outside numbers you pick: views, likes, comments, shares, saves, likes and comments per 1,000 views, video length and age. Can put reels newest first. Accounts you follow stay. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 170
+Name: Find the reel you came from
+Description: Open a creator's profile from a reel, then their Reels tab, and it scrolls to that reel and labels it You just watched for a few seconds. A photo reel is found in their posts. Stop looking ends the search, and Wait for a tap to find it holds it until you tap Find the reel. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 171
+Name: Hide paid partnership Reels
+Description: Leaves out reels with a Paid partnership label, and reels Instagram marks as boosted. Ads have their own switch. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 172
+Name: Keep the tab bar on a reel's profile
+Description: A profile you open from a reel stays on the tab you're on, with the tab bar under it. Back goes back to the reel. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 173
+Name: Swipe through saved reels
+Description: A reel you open in Reels from your saved posts or a collection, with Watch more reels or a tap, swipes through the reels you saved there instead of ones Instagram picks, and stops at the last one. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 174
+Name: Stop Reels scrolling
+Description: Stops a swipe in Reels from moving to the next reel, so you stay on the one you opened, with switches that leave reels from a profile, Search and Explore or a song page free to scroll. Play only the reel you opened does the same, auto scroll included, for reels you open from a post on Home, a suggested reels row or a message, and leaves the Reels tab alone. Another switch stops swiping after as many reels as you pick, for as long as you pick, and Take a scroll break covers Home, Reels and Explore for 5 minutes after the time you pick. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 175
+Name: Keep a seek bar on Reels
+Description: Keeps a seek bar under every reel, short ones too, with the time played and the reel's length above it, like 0:10 / 0:55. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 176
+Name: Hide reels you've seen
+Description: Leaves reels you've already watched out of the Reels tab when Instagram shows them again. Reels you open from a profile or a chat still play. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 177
+Name: Double tap to skip on Reels
+Description: A double tap on the left side of a reel goes back 10 seconds and on the right side goes ahead 10 seconds, with Instagram's own skip. A double tap in the middle still likes it. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 178
+Name: Let the screen sleep when a reel stops
+Description: Instagram keeps the screen on while Reels is open, even with a reel paused. With this on, a paused reel lets your phone's screen timeout run, and a playing one keeps the screen on. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 179
+Name: Start reels with sound
+Description: A reel you open from the Reels tab, a profile, a chat or a post on Home plays with sound, and Home is muted again when you go back. Your phone's ringer and volume still count. A separate switch, Start reels muted, starts every reel silent instead. Both start off. Turn them on in HushGram settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 180
+Name: Keep the reel speed
+Description: Keeps the 2x speed on for the next reels after you lock a reel at 2x (hold its edge, then slide down), until you slide the lock off. On by default. Turn it off in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 181
+Name: Hide suggested accounts in Reels
+Description: Leaves out the cards of accounts to follow that Instagram puts between reels, and on switches of their own its Catch up with friends pages of stories and its Threads cards. Every reel still plays. Starts off. Turn them on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 182
+Name: Swipe left to open the profile
+Description: Makes a left swipe on a reel open the profile of the person who posted it, like Instagram used to. Tap Friends at the top to reach your friends' reels. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 183
+Name: Hide the Reels tab
+Description: Takes the Reels tab off the tab bar and brings Tab order, which puts your tabs in the order you pick. It also brings Show the Activity tab, which puts Activity on the bar, and the buttons for Home's header. Reels in your feed and reels people send you still open. A second switch, Show the Reels tab, puts it back after Home when Instagram built your bar without one, and Hide wins if both are on. Restart Instagram to see the change. Starts off. Turn it on in HushGram settings > Tab bar. Under Tab bar, switches do the same for Home, Search, Create, Messages and Profile, one takes the unread count off the Messages button, one puts Messages on the bar when Instagram left it off, switches take the Create and notifications buttons off Home's header, others add a Search, Messages, Ghost mode or menu button to it or put Instagram's logo in its middle, two center the name at the top of profiles and the title on other screens, and another picks the tab Instagram opens on.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 184
+Name: Tab bar layout
+Description: Lets you keep the newer tab bar, where you swipe between every tab, or the classic one, instead of the one Instagram picks for your account. Starts on Instagram's choice. Pick one in HushGram settings > Tab bar.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 185
+Name: Control taps and volume on Reels
+Description: Lets you choose what a single tap on a reel does: Instagram's default, pause, mute, or keep playing. Can also keep a reel muted when you press volume up. Both start at Instagram's behavior. Choose them in HushGram settings > Playback.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 186
+Name: Show a reel's exact time
+Description: Adds the date and time a reel was posted under the author's name, like Oct 2, 3:45 PM, with the seconds or how long ago (1d 2h 5m ago) if you want them. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 187
+Name: Keep the Reels top bar
+Description: Keeps the Reels title, the Friends tab and the buttons beside them at the top while you swipe through reels. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 188
+Name: Don't send reel watch history
+Description: Stops Instagram from learning which reels you watched and how far you got. Reels you've already watched may come back. Starts off. Turn it on in HushGram settings > Reels. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 189
+Name: Pinch to zoom on Reels
+Description: Lets you zoom into a playing reel with two fingers, the way a photo zooms. Lift your fingers and it goes back. Restart Instagram to see the change. Starts off. Turn it on in HushGram settings > Reels.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 190
+Name: Hide the Repost button
+Description: Takes the Repost button and its count off posts and reels, so nothing gets reposted by mistake. Share still works. Starts off. Turn it on in HushGram settings > Sharing.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 191
+Name: Hide the Share button
+Description: Takes the Share button and its count off posts in your feed and off reels. Starts off. Turn it on in HushGram settings > Sharing.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 192
+Name: Hide group buttons on the share sheet
+Description: Takes the New group button and the button that sends to several people as a group off the share sheet, and lets you pick which of the round buttons under the people it shows and hide its search bar, or the people until you search. It can also turn on the row of people a long press on Share opens, and fill it. You can still start a group from your messages. All start off. Find them in HushGram settings > Sharing.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 193
+Name: Stop Story auto-advance
+Description: Keeps each story on screen until you tap or swipe. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 194
+Name: Keep story buttons below the story
+Description: With a large font or display size, the reply box and buttons along the bottom of a story move down into the empty space under it instead of covering the story. Starts on. A second switch moves the name and progress bar up into the black space above a story and the reply box down to the bottom, and starts off. Both are in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 195
+Name: Hide Follow on stories
+Description: Takes the Follow button off the top of stories from accounts you don't follow. The name, time and menu stay. Two more switches take the camera credit (like Layout or Boomerang) and See translation out from under a story's name. All start off. Turn them on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 196
+Name: Story text fonts
+Description: Adds fonts you pick from your phone (.ttf or .otf files) to the story text editor alongside Instagram's own fonts, and can draw the emoji in story text from an emoji font file you pick. Starts off. Set both up in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 197
+Name: View live anonymously
+Description: Keeps you off the viewer list of the lives you watch, so the host isn't told you're there. Your own lives still count their viewers. An optional eye button at the top of a live puts you on that one's list. Ghost mode turns it on too. Starts off. Turn it on in HushGram settings > Stories. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 198
+Name: Loop a story
+Description: Plays a story again from the start when it ends, instead of moving on to the next one. Tap or swipe to move on. With it off, Loop this story in a story's menu loops just that one. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 199
+Name: See who a story mentions
+Description: Adds a small label in a story's header showing how many accounts it mentions. Tap it for a list and tap an account to open their profile. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 200
+Name: Smooth story opening
+Description: Opens a story from the stories row with a slower, gentler zoom instead of Instagram's quick spring. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 201
+Name: Stories priority
+Description: Puts the accounts on your list first in the stories row at the top of Home while they have a story you haven't watched. Starts off. Turn it on and type the accounts in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 202
+Name: Thicker story progress bar
+Description: Draws the progress bar along the top of a story twice or three times as thick. Its segments and timing stay as they were. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 203
+Name: Upload stories at full quality
+Description: Sends the video stories you post at 1080p and a higher bitrate, as Instagram does with its own Upload at highest quality setting on. Choices under it can cover posts and reels too and ask for a bitrate up to 50 Mbps, up to 2160p and 120 fps where your phone's video encoder can take them, or a higher photo quality and size. Instagram still shrinks story videos to 720p on its servers, so viewers see a small difference. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 204
+Name: Hide the reply box on stories
+Description: Takes the Send message box off the bottom of other people's stories. The like and share buttons next to it stay where they are. Switches of their own take the Like, Comment and Share buttons off too, with no empty space left behind, and the comments floating over stories. A choice lifts the line for writing a comment. All start off. Set them in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 205
+Name: Story ring size
+Description: Draws the rings in the stories row at the top of Home smaller, so more fit on screen, or larger, the ring of a story you haven't watched in a color you pick, and story rings thinner or thicker. Another switch takes the rings off profile pictures everywhere else, like posts, comments, reels and profiles. Nothing changes until you pick a size, a color or a thickness or turn that switch on. On by default. Turn it off in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 206
+Name: Story rings on saved posts
+Description: Shows the story ring around the author's picture on posts you saved, as Home does, and a tap on it opens their story. It only uses stories Instagram has already loaded. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 207
+Name: Seek bar on stories
+Description: Shows a bar near the bottom of a video story that you can drag to jump to any point in the video. Photos don't get one. A choice under it makes the bar see-through or puts it on frosted glass, and another moves it into the space under the Send message box. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 208
+Name: View stories anonymously
+Description: Keeps you off the viewer list of the stories you watch. Replying or reacting still shows you. An optional Mark as seen button lets you choose. Ghost mode turns it on too. Starts off. Turn it on in HushGram settings > Stories. Meta can see this one.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 209
+Name: iOS look for shared posts
+Description: A post you share to your story gets a bigger card with a soft shadow and a semibold name, the way the iPhone app draws it. Tapping the sticker still cycles its styles. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 210
+Name: Start stories with sound
+Description: Opens stories with their sound on, the same as tapping Instagram's speaker. Your phone's ringer and volume still count, unless `Even on silent` under it is on. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 211
+Name: Speed button on stories
+Description: Puts a speed button at the top of a video story. Tap it to play the story at 1.5x or 2x, and later video stories keep that speed. Photos and ads play as usual. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 212
+Name: Stop swipe up to reply
+Description: Stops a swipe up on someone's story from opening the reply box and its reactions. Tapping Send message still replies. More switches stop a tap on the left or right of a story from moving to the one before or after, pause a story with a tap in the middle, skip through a video story with a double tap and add previous and next story buttons. The last three need Seek bar on stories. All start off. Turn them on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 213
+Name: Show a story's exact time
+Description: Shows the date and time a story was posted, like Oct 2, 3:45 PM, instead of how long ago. A choice under the switch can show the time left instead. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 214
+Name: Hide suggested stories
+Description: Removes stories from accounts you don't follow from the row at the top of Home. More switches hide rewinds, memories and stories you've watched, keep only verified or unverified accounts, or hide the whole row. Starts on. Turn it off in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 215
+Name: Keep story viewers
+Description: Keeps a list on your phone of who viewed each of your stories, from the viewer list Instagram already shows you, and sets it beside your followers. It can also put a search bar back on that viewer list. Nothing extra is asked of Instagram. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+Index: 216
+Name: Keep stories playing while zooming
+Description: Keeps a story playing while you pinch to zoom it, instead of pausing it. A story you hold still first stays paused. Starts off. Turn it on in HushGram settings > Stories.
+Enabled: true
+Compatible packages:
+	Package name: com.instagram.android
+	Compatible versions:
+		460.0.0.45.74
+	Version codes:
+		460.0.0.45.74: ARM64_V8A=386614099, ARMEABI_V7A=386614098, X86=386614100
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
+
+=== Parcheo: Instagram ===
+Fecha: 2026-12-26T08:04:59Z
+APK version (inicial): 460.0.0.45.74
+Versiones candidatas: 460.0.0.45.74
+Patches version: v0.0.27
+Patches source: SysAdminDoc/HushGram
+Channel: stable
+Brand: HushGram
+Arch: arm64-v8a
+TV version: false
+Build mode: apk
+Force patch: false
+Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: true
+Patches hash: 
+DL URL: —
+
+
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/instagram/instagram-instagram[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=instagram-instagram
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=instagram-instagram[0m
+[0;32m[+]   Versiones candidatas (1): 460.0.0.45.74[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=instagram-instagram[0m
+DEBUG: HTML de uploads = 402993 bytes
+DEBUG: content tras filtro primary = 357422 bytes
+DEBUG: 238 anchors totales
+DEBUG: versiones únicas = 62
+DEBUG   460.0.0.45.74	https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/
+DEBUG   461.0.0.0.65	https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-461-0-0-0-65-release/
+DEBUG   459.1.0.56.68	https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-459-1-0-56-68-release/
+DEBUG   460.0.0.30.74	https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-30-74-release/
+DEBUG   461.0.0.0.22	https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-461-0-0-0-22-release/
+[0;32m[+]     [page 1] max=beta min=1.13.11-nightly.6ac7746 total=62[0m
+[0;32m[+]     [page 1] cacheado en: temp/Instagram/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 460.0.0.45.74[0m
+[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
+[0;32m[+]   → Versión seleccionada: 460.0.0.45.74[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+]   Whitelist por candidata (460.0.0.45.74): 386614099[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 15 variantes encontradas
+  - BUNDLE arch=arm64-v8a              dpi=480dpi         splits=10 vc=386614042    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-12-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=640dpi         splits= 1 vc=386614042    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-4-android-apk-download/
+  - BUNDLE arch=x86                    dpi=480dpi         splits= 1 vc=386614043    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-2-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=480dpi         splits= 1 vc=386614048    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-9-android-apk-download/
+  - BUNDLE arch=x86                    dpi=480dpi         splits= 1 vc=386614050    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-11-android-apk-download/
+  - BUNDLE arch=x86_64                 dpi=480dpi         splits= 1 vc=386614051    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-14-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=480dpi         splits= 1 vc=386614054    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-3-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480dpi         splits= 1 vc=386614055    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-7-android-apk-download/
+  - BUNDLE arch=x86                    dpi=480dpi         splits= 1 vc=386614056    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-13-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits= 1 vc=386614084    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-10-android-apk-download/
+  - BUNDLE arch=x86                    dpi=480dpi         splits= 1 vc=386614085    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-15-android-apk-download/
+  - BUNDLE arch=armeabi-v7a            dpi=480dpi         splits= 1 vc=386614098    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-8-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=320-640dpi     splits=12 vc=386614099    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-android-apk-download/
+  - BUNDLE arch=x86                    dpi=480dpi         splits= 1 vc=386614100    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-6-android-apk-download/
+  - BUNDLE arch=x86_64                 dpi=480dpi         splits= 1 vc=386614101    https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-5-android-apk-download/
+INFO: 1 variantes con vc permitido
+INFO: elegida BUNDLE arch=arm64-v8a dpi=320-640dpi splits=12 vc=386614099
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-android-apk-download/download/?key=c955efcb52b07d3ae734b24250e5996c3b2e2512
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/instagram/instagram-instagram/instagram-460-0-0-45-74-release/instagram-460-0-0-45-74-android-apk-download/download/?key=c955efcb52b07d3ae734b24250e5996c3b2e2512[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18149387&key=5df8ad93fef2d1814dc18d08f75472c9d1fd6d71
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18149387&key=5df8ad93fef2d1814dc18d08f75472c9d1fd6d71[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → descarga OK (327313618 bytes)
+[0;32m[+] APK descargada y verificada: temp/Instagram/raw.apk[0m
+
+=== Fin dl_apkmirror ===
+
+
+=== APKEditor merge (anti-split) ===
+
+00.000 I: [MERGE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+      -i = temp/Instagram/raw.apkm
+      -o = temp/Instagram/raw.apk 
+ ________________________________ 
+00.011 I: [MERGE] Extracting to: temp/Instagram/tmp_1b4923d7
+02.868 I: [MERGE] Searching apk files ...
+02.885 I: [MERGE] Found apk files: 16
+03.185 I: [MERGE] Found modules: 16
+03.322 I: [MERGE] Merging: base
+03.325 I: [MERGE] Added [base] classes.dex -> classes.dex
+03.326 I: [MERGE] Added [base] classes2.dex -> classes2.dex
+03.326 I: [MERGE] Added [base] classes3.dex -> classes3.dex
+03.327 I: [MERGE] Added [base] classes4.dex -> classes4.dex
+03.327 I: [MERGE] Added [base] classes5.dex -> classes5.dex
+03.328 I: [MERGE] Added [base] classes6.dex -> classes6.dex
+03.328 I: [MERGE] Added [base] classes7.dex -> classes7.dex
+03.328 I: [MERGE] Added [base] classes8.dex -> classes8.dex
+03.328 I: [MERGE] Added [base] classes9.dex -> classes9.dex
+03.328 I: [MERGE] Added [base] classes10.dex -> classes10.dex
+03.328 I: [MERGE] Added [base] classes11.dex -> classes11.dex
+03.328 I: [MERGE] Added [base] classes12.dex -> classes12.dex
+03.328 I: [MERGE] Added [base] classes13.dex -> classes13.dex
+03.328 I: [MERGE] Added [base] classes14.dex -> classes14.dex
+03.328 I: [MERGE] Added [base] classes15.dex -> classes15.dex
+03.328 I: [MERGE] Added [base] classes16.dex -> classes16.dex
+03.329 I: [MERGE] Added [base] classes17.dex -> classes17.dex
+03.329 I: [MERGE] Added [base] classes18.dex -> classes18.dex
+03.329 I: [MERGE] Added [base] classes19.dex -> classes19.dex
+03.329 I: [MERGE] Added [base] classes20.dex -> classes20.dex
+03.329 I: [MERGE] Added [base] classes21.dex -> classes21.dex
+03.329 I: [MERGE] Added [base] classes22.dex -> classes22.dex
+03.329 I: [MERGE] Added [base] classes23.dex -> classes23.dex
+03.329 I: [MERGE] Added [base] classes24.dex -> classes24.dex
+03.329 I: [MERGE] Added [base] classes25.dex -> classes25.dex
+03.329 I: [MERGE] Added [base] classes26.dex -> classes26.dex
+03.329 I: [MERGE] Added [base] classes27.dex -> classes27.dex
+03.329 I: [MERGE] Added [base] classes28.dex -> classes28.dex
+03.330 I: [MERGE] Added [base] classes29.dex -> classes29.dex
+03.330 I: [MERGE] Added [base] classes30.dex -> classes30.dex
+03.330 I: [MERGE] Added [base] classes31.dex -> classes31.dex
+03.330 I: [MERGE] Added [base] classes32.dex -> classes32.dex
+03.330 I: [MERGE] Added [base] classes33.dex -> classes33.dex
+05.345 I: [MERGE] Merging: split_executorch
+05.351 I: [MERGE] Merging: split_pytorch
+05.355 I: [MERGE] Merging: split_heliumiab
+05.360 I: [MERGE] Merging: split_arservicesforpersonsegmentation
+05.363 I: [MERGE] Merging: split_i18n_ru_RU
+05.366 I: [MERGE] Merging: split_config.xhdpi
+05.562 I: [MERGE] Merging: split_slam
+05.566 I: [MERGE] Merging: split_spm
+05.569 I: [MERGE] Merging: split_config.xxhdpi
+05.790 I: [MERGE] Merging: split_config.xxxhdpi
+05.996 I: [MERGE] Merging: split_i18n_pt_BR
+06.001 I: [MERGE] Merging: split_heliumiabexp
+06.004 I: [MERGE] Merging: split_supmediastreamcontroller
+06.008 I: [MERGE] Merging: split_horizon
+06.012 I: [MERGE] Merging: split_heliumcore
+06.193 I: [MERGE] Sanitizing manifest ...
+06.444 I: [MERGE] Applying: extractNativeLibs=true
+06.444 I: [MERGE] Writing apk ...
+06.478 I: [MERGE] Buffering compress changed files ...
+33.029 I: [MERGE] Writing files: 18608
+33.421 I: [MERGE] Writing signature block ...
+33.650 I: [MERGE] Saved to: temp/Instagram/raw.apk
+
+=== Fin APKEditor merge ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 460.0.0.45.74
+Candidatos (tras filtro): 5
+  - Install next to Instagram
+  - View DM photos and videos anonymously
+  - GmsCore support
+  - Pure black dark mode
+  - Change version code
+=== Fin filtro ===
+
+
+--- Argumentos de parches (5) ---
+  -d=Install next to Instagram
+  -e=View DM photos and videos anonymously
+  -e=GmsCore support
+  -e=Pure black dark mode
+  -e=Change version code
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/SysAdminDoc/HushGram/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v0.0.27 @ https://github.com/SysAdminDoc/HushGram/releases/download/v0.0.27/patches-0.0.27.mpp
+INFO: Latest stable via patches-bundle.json: v0.0.27
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushGram/v0.0.27__patches-0.0.27.mpp (15633408 bytes)
+INFO: Resolved patches (v0.0.27) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/SysAdminDoc-HushGram/v0.0.27__patches-0.0.27.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.instagram.android v460.0.0.45.74...
+INFO: Skipping disabled: Install next to Instagram
+INFO: Applying 216 patches...
+INFO: Deleting existing temporary files directory
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 18830 files can be decoded
+INFO: Executing patches
+INFO: Building instruction indexes for 251928 classes...
+INFO: Applied: Accent color
+INFO: Applied: Allow screenshots
+INFO: Applied: Ambient light
+INFO: Applied: App-only proxy
+INFO: Applied: Ask before a call
+INFO: Applied: Ask before a follow
+INFO: Applied: Ask before a like
+INFO: Applied: Ask before a refresh
+INFO: Applied: Ask for VP9 instead of AV1
+INFO: Applied: Auto scroll in Home
+INFO: Applied: Back closes the comment photo
+INFO: Applied: Back leaves Home
+INFO: Applied: Block likes, replies and posts in Ghost mode
+INFO: Applied: Blur the bars around Reels
+INFO: Applied: Call blocker
+INFO: Applied: Carousel arrows
+INFO: Applied: Center names in chats
+INFO: Applied: Change the like animation
+INFO: Applied: Change version code
+INFO: Applied: Chat bubbles
+INFO: Applied: Chat history tools
+INFO: Applied: Chat plus menu
+INFO: Applied: Clean up Reels
+INFO: Applied: Clear the media cache
+INFO: Applied: Control taps and volume on Reels
+INFO: Applied: Control the reel above comments
+INFO: Applied: Copy comment
+INFO: Applied: Copy links from chat buttons
+INFO: Applied: Data saver
+INFO: Applied: Default playback quality
+INFO: Applied: Don't reply on comment tap
+INFO: Applied: Don't report Blend visits
+INFO: Applied: Don't report screenshots
+INFO: Applied: Don't save recent searches
+INFO: Applied: Don't send feed view history
+INFO: Applied: Don't send reel watch history
+INFO: Applied: Double tap to skip on Reels
+INFO: Applied: Download any reel
+INFO: Applied: Download any story
+INFO: Applied: Download any video
+INFO: Applied: Download voice messages
+INFO: Applied: Emoji style
+INFO: Applied: Expand captions
+INFO: Applied: Explore without personalization
+INFO: Applied: Find the reel you came from
+INFO: Applied: Font
+INFO: Applied: Full resolution photos
+INFO: Applied: Full screen Reels and Home
+INFO: Applied: Glass in chats
+INFO: Applied: Glass tab bar
+INFO: Applied: GmsCore support
+INFO: Applied: Group Instagram's notifications
+INFO: Applied: Hide AI-labeled reels
+INFO: Applied: Hide Follow on feed posts
+INFO: Applied: Hide Follow on stories
+INFO: Applied: Hide Followers and Following on profiles
+INFO: Applied: Hide GIFs in comments
+INFO: Applied: Hide Instagram Plus prompts
+INFO: Applied: Hide Instants
+INFO: Applied: Hide Made with Edits
+INFO: Applied: Hide Meta AI
+INFO: Applied: Hide New message button and suggestions
+INFO: Applied: Hide Notes on profile pictures
+INFO: Applied: Hide Reels in the feed
+INFO: Applied: Hide activity bubbles
+INFO: Applied: Hide ads
+INFO: Applied: Hide captions
+INFO: Applied: Hide comments
+INFO: Applied: Hide group buttons on the share sheet
+INFO: Applied: Hide highlights
+INFO: Applied: Hide lives in Reels
+INFO: Applied: Hide paid partnership Reels
+INFO: Applied: Hide posts when you block someone
+INFO: Applied: Hide profile banners
+INFO: Applied: Hide profile tabs
+INFO: Applied: Hide reels by caption words
+INFO: Applied: Hide reels with few views
+INFO: Applied: Hide reels you've seen
+INFO: Applied: Hide rows in Instagram's settings
+INFO: Applied: Hide suggested accounts in DMs
+INFO: Applied: Hide suggested accounts in Reels
+INFO: Applied: Hide suggested people on profiles
+INFO: Applied: Hide suggested posts
+INFO: Applied: Hide suggested stories
+INFO: Applied: Hide that you're typing
+INFO: Applied: Hide the 2x popup on Reels
+INFO: Applied: Hide the Community Standards reminder
+INFO: Applied: Hide the Explore grid
+INFO: Applied: Hide the Reels tab
+INFO: Applied: Hide the Repost button
+INFO: Applied: Hide the Share button
+INFO: Applied: Hide the Threads button
+INFO: Applied: Hide the audio icon on posts
+INFO: Applied: Hide the comment emoji row
+INFO: Applied: Hide the home feed
+INFO: Applied: Hide the line under names
+INFO: Applied: Hide the notes row
+INFO: Applied: Hide the reply box on stories
+INFO: Applied: Hide the search bar in Messages
+INFO: Applied: Hide your active status
+INFO: Applied: Hold for 2x on feed videos
+INFO: Applied: Home header text
+INFO: Applied: HushGram launch screen
+INFO: Applied: HushGram settings
+INFO: Applied: Jump a profile's posts to a date
+INFO: Applied: Keep HDR on photo uploads
+INFO: Applied: Keep HDR on video uploads
+INFO: Applied: Keep Home's top bar
+INFO: Applied: Keep Reels auto scroll on
+INFO: Applied: Keep a seek bar on Reels
+INFO: Applied: Keep in chat
+INFO: Applied: Keep online history
+INFO: Applied: Keep photo locations from Instagram
+INFO: Applied: Keep playing in the background
+INFO: Applied: Keep stories playing while zooming
+INFO: Applied: Keep story buttons below the story
+INFO: Applied: Keep story viewers
+INFO: Applied: Keep the Reels top bar
+INFO: Applied: Keep the reel speed
+INFO: Applied: Keep the tab bar on a reel's profile
+INFO: Applied: Keep the tab bar on reel links
+INFO: Applied: Keep your place in Home
+INFO: Applied: Let the screen sleep when a reel stops
+INFO: Applied: Lock your messages
+INFO: Applied: Long press to zoom
+INFO: Applied: Loop a story
+INFO: Applied: Map button on Search
+INFO: Applied: Mark one-time photos and videos
+INFO: Applied: Message box buttons
+INFO: Applied: Open comment GIFs full screen
+INFO: Applied: Open comments without the keyboard
+INFO: Applied: Open links in external browser
+INFO: Applied: Open reel links on that reel
+INFO: Applied: Phone layout on big screens
+INFO: Applied: Pick the app icon
+INFO: Applied: Pinch to zoom on Reels
+INFO: Applied: Preview chats
+INFO: Applied: Primary and General tabs
+INFO: Applied: Profile posts as a list
+INFO: Applied: Pure black dark mode
+INFO: Applied: Read messages without the seen receipt
+INFO: Applied: Record calls
+INFO: Applied: Reels on Home below the name
+INFO: Applied: Remove build expired popup
+INFO: Applied: Remove the advertising ID
+INFO: Applied: Remove the empty space at the bottom
+INFO: Applied: Restore trust on re-signed builds
+INFO: Applied: Resume long videos
+INFO: Applied: Rounded post corners
+INFO: Applied: Run without Play services
+INFO: Applied: Sanitize sharing links
+INFO: Applied: Save chat photos and videos
+INFO: Applied: Save comment photo
+INFO: Applied: Save in the post menu
+INFO: Applied: Save profile picture
+INFO: Applied: Saved on your profile
+INFO: Applied: Search blocked accounts
+INFO: Applied: Search comments
+INFO: Applied: See who a story mentions
+INFO: Applied: Seek bar on feed videos
+INFO: Applied: Seek bar on stories
+INFO: Applied: Select all in Your activity
+INFO: Applied: Sent follow requests
+INFO: Applied: Shorter Active now
+INFO: Applied: Show a post's exact time
+INFO: Applied: Show a reel's exact time
+INFO: Applied: Show a story's exact time
+INFO: Applied: Show all recent searches
+INFO: Applied: Show hidden like counts
+INFO: Applied: Show if a profile follows you
+INFO: Applied: Show when someone was last active
+INFO: Applied: Skip the ad data reminder
+INFO: Applied: Skip the collections tray
+INFO: Applied: Skip the contacts and location popups
+INFO: Applied: Smooth story opening
+INFO: Applied: Sort reels on profiles
+INFO: Applied: Speed button on stories
+INFO: Applied: Split the notes row
+INFO: Applied: Spoof location
+INFO: Applied: Start Home on Following
+INFO: Applied: Start feed videos with sound
+INFO: Applied: Start on x86 devices
+INFO: Applied: Start reels with sound
+INFO: Applied: Start stories with sound
+INFO: Applied: Stop Reels scrolling
+INFO: Applied: Stop Story auto-advance
+INFO: Applied: Stop background wake-ups
+INFO: Applied: Stop swipe to create
+INFO: Applied: Stop swipe up to reply
+INFO: Applied: Stop swiping between tabs
+INFO: Applied: Stop videos looping
+INFO: Applied: Stories priority
+INFO: Applied: Story ring size
+INFO: Applied: Story rings on saved posts
+INFO: Applied: Story text fonts
+INFO: Applied: Swipe left to open the profile
+INFO: Applied: Swipe through a chat's photos and posts
+INFO: Applied: Swipe through a chat's reels
+INFO: Applied: Swipe through liked reels
+INFO: Applied: Swipe through saved reels
+INFO: Applied: Tab bar layout
+INFO: Applied: Tap a feed video to pause it
+INFO: Applied: Tap to play
+INFO: Applied: Thicker story progress bar
+INFO: Applied: Translate comments automatically
+INFO: Applied: Turn off HDR brightness boosts
+INFO: Applied: Turn off double tap to like
+INFO: Applied: Upload stories at full quality
+INFO: Applied: Use the highest refresh rate
+INFO: Applied: View DM photos and videos anonymously
+INFO: Applied: View live anonymously
+INFO: Applied: View stories anonymously
+INFO: Applied: Watch again in the feed
+INFO: Applied: Zoom comment photos
+INFO: Applied: iOS look for shared posts
+INFO: Applied: Three-dot menu items
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 5308 unchanged extension classes to 2 DEX files
+INFO: Changed 1360 of 257397 classes to mutable
+INFO: Writing 1360 new classes to new DEX files
+INFO: Processing 1360 classes in parallel (4 threads)
+INFO: Wrote 4 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798272387834/patcher/patched/newDex
+INFO: Stripped 1199 modified and 0 removed classes from 31 original DEX files
+INFO: Carried the baseline profile over to 37 DEX files
+INFO: Compiling modified resources
+INFO: Decoded 14 of 18830 files on request
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 6221 of 6221 values in 6 files, 28 resource files and 0 configurations of patches for com.instagram.android
+INFO: Reusing 18569 unchanged archive entries, rebuilding 30 entries, dropping 0 entries, leaving out 36 replaced entries
+INFO: Resource APK scan: 400ms write: 1.3s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Instagram-v460.0.0.45.74-HushGram-v0.0.27-arm64-v8a.apk
+INFO: Patching took 57.9 seconds
+
+═══════════════════════════════════════════════════════════════
+  ✅ ÉXITO: Instagram  (2m34s)
+     APK:      Instagram-v460.0.0.45.74-HushGram-v0.0.27-arm64-v8a.apk
+     APK ver:  460.0.0.45.74
+     Parches:  v0.0.27
+     Hash:     ...
+═══════════════════════════════════════════════════════════════
+
+
+--- Fin del parcheo ---
+APK final: build/Instagram-v460.0.0.45.74-HushGram-v0.0.27-arm64-v8a.apk
+Fecha de fin: 2026-12-26T08:07:27Z
