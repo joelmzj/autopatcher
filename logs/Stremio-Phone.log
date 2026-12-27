@@ -4,7 +4,7 @@
      Repo:    tikkamasalla/stremio-morphe-patches
      Pkg:     com.stremio.one
      Canal:   stable  |  Brand: tikkamasalla  |  Arch: arm64-v8a
-     Inicio:  2026-12-27T11:50:36Z
+     Inicio:  2026-12-27T17:16:58Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -300,7 +300,7 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: Stremio-Phone ===
-Fecha: 2026-12-27T11:50:39Z
+Fecha: 2026-12-27T17:17:01Z
 APK version (inicial): 2.5.0
 Versiones candidatas: 2.5.0,2.4.0,1.14.1,1.14.0,1.13.1,1.12.0,1.10.4,1.6.12
 Patches version: v1.10.0
@@ -327,8 +327,8 @@ INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=stremio-2
 [0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=stremio-2[0m
 [0;32m[+]   Versiones candidatas (8): 2.5.0 2.4.0 1.14.1 1.14.0 1.13.1 1.12.0 1.10.4 1.6.12[0m
 [0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=stremio-2[0m
-DEBUG: HTML de uploads = 398344 bytes
-DEBUG: content tras filtro primary = 353599 bytes
+DEBUG: HTML de uploads = 397845 bytes
+DEBUG: content tras filtro primary = 352458 bytes
 DEBUG: 234 anchors totales
 DEBUG: versiones únicas = 65
 DEBUG   2.7.0	https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-7-0-release/
@@ -356,230 +356,271 @@ INFO: elegida BUNDLE arch=universal dpi=120-480dpi splits=8 vc=20500000
 [0;32m[+] --- fin diagnóstico ---[0m
 [0;32m[+] Variante elegida: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-android-apk-download/[0m
 [0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-android-apk-download/download/?key=bd1cc30cb66ae7b85d62a013b0782381d3da4717
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-android-apk-download/download/?key=bd1cc30cb66ae7b85d62a013b0782381d3da4717[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-android-apk-download/download/?key=a3dfa5f1b9bc9ebcc6151685fea147f3a508876e
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-android-apk-download/download/?key=a3dfa5f1b9bc9ebcc6151685fea147f3a508876e[0m
 [0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16854927&key=908b6638dbe06772c3040d83a7f613e43c7a55e1
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16854927&key=908b6638dbe06772c3040d83a7f613e43c7a55e1[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16854927&key=9374567615d06d2eea4fc67c9bba2b8085da0922
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16854927&key=9374567615d06d2eea4fc67c9bba2b8085da0922[0m
 [0;32m[+] Descargando APK final...[0m
 [0;32m[+]   [descarga] ciclo 1/3[0m
 curl: (22) The requested URL returned error: 403
 [0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
 [cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...[0m
-::warning::utils.sh [!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...
+[cf_get] chrome → descarga OK (261254052 bytes)
+[0;32m[+] APK descargada y verificada: temp/Stremio-Phone/raw.apk[0m
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16854927&k...[0m
-[0;32m[+]   [descarga] ciclo 2/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...[0m
-::warning::utils.sh [!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...
+=== Fin dl_apkmirror ===
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16854927&k...[0m
-[0;32m[+]   [descarga] ciclo 3/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;31m[-] No se pudo descargar la APK tras 3 ciclos (CF/403)[0m
-::error::utils.sh [-] No se pudo descargar la APK tras 3 ciclos (CF/403)
 
+=== APKEditor merge (anti-split) ===
+
+00.000 I: [MERGE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+      -i = temp/Stremio-Phone/raw.apkm
+      -o = temp/Stremio-Phone/raw.apk 
+ ____________________________________ 
+00.012 I: [MERGE] Extracting to: temp/Stremio-Phone/tmp_1b4923d7
+00.599 I: [MERGE] Searching apk files ...
+00.610 I: [MERGE] Found apk files: 35
+00.677 I: [MERGE] Found modules: 35
+00.776 I: [MERGE] Merging: base
+00.777 I: [MERGE] Added [base] classes.dex -> classes.dex
+00.777 I: [MERGE] Added [base] classes2.dex -> classes2.dex
+00.777 I: [MERGE] Added [base] classes3.dex -> classes3.dex
+00.932 I: [MERGE] Merging: split_config.sv
+00.950 I: [MERGE] Merging: split_config.ko
+00.961 I: [MERGE] Merging: split_config.in
+00.972 I: [MERGE] Merging: split_config.arm64_v8a
+00.974 I: [MERGE] Merging: split_config.ms
+00.983 I: [MERGE] Merging: split_config.vi
+00.994 I: [MERGE] Merging: split_config.th
+01.003 I: [MERGE] Merging: split_config.ar
+01.013 I: [MERGE] Merging: split_config.ja
+01.020 I: [MERGE] Merging: split_config.xxhdpi
+01.028 I: [MERGE] Merging: split_config.it
+01.038 I: [MERGE] Merging: split_config.en
+01.051 I: [MERGE] Merging: split_config.et
+01.059 I: [MERGE] Merging: split_config.mdpi
+01.064 I: [MERGE] Merging: split_config.zh
+01.078 I: [MERGE] Merging: split_config.es
+01.091 I: [MERGE] Merging: split_config.fi
+01.101 I: [MERGE] Merging: split_config.ru
+01.113 I: [MERGE] Merging: split_config.x86
+01.114 I: [MERGE] Merging: split_config.pt
+01.129 I: [MERGE] Merging: split_config.de
+01.141 I: [MERGE] Merging: split_config.x86_64
+01.142 I: [MERGE] Merging: split_config.hi
+01.156 I: [MERGE] Merging: split_config.pl
+01.170 I: [MERGE] Merging: split_config.tr
+01.189 I: [MERGE] Merging: split_config.nl
+01.210 I: [MERGE] Merging: split_config.ldpi
+01.220 I: [MERGE] Merging: split_config.tvdpi
+01.230 I: [MERGE] Merging: split_config.xhdpi
+01.239 I: [MERGE] Merging: split_config.uk
+01.257 I: [MERGE] Merging: split_config.fr
+01.276 I: [MERGE] Merging: split_config.hdpi
+01.283 I: [MERGE] Merging: split_config.armeabi_v7a
+01.284 I: [MERGE] Merging: split_config.hu
+01.321 I: [MERGE] Sanitizing manifest ...
+01.355 I: [MERGE] Applying: extractNativeLibs=true
+01.356 I: [MERGE] Writing apk ...
+01.367 I: [MERGE] Buffering compress changed files ...
+02.340 I: [MERGE] Writing files: 731
+02.480 I: [MERGE] Writing signature block ...
+02.669 I: [MERGE] Saved to: temp/Stremio-Phone/raw.apk
+
+=== Fin APKEditor merge ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 2.5.0
+Candidatos (tras filtro): 2
+  - Side-by-side install
+  - Hide spoilers
+=== Fin filtro ===
+
+
+--- Argumentos de parches (2) ---
+  -d=Side-by-side install
+  -e=Hide spoilers
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/tikkamasalla/stremio-morphe-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v1.10.0 @ https://github.com/tikkamasalla/stremio-morphe-patches/releases/download/v1.10.0/patches-1.10.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.10.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/tikkamasalla-stremio-morphe-patches/v1.10.0__patches-1.10.0.mpp (2848244 bytes)
+INFO: Resolved patches (v1.10.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/tikkamasalla-stremio-morphe-patches/v1.10.0__patches-1.10.0.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.stremio.one v2.5.0...
+INFO: Skipping disabled: Side-by-side install
+INFO: Applying 16 patches...
+INFO: Deleting existing temporary files directory
+INFO: Decoding all resources
+INFO: Leaving 107 native library files in the input APK
+INFO: Sanitizing unpatched strings
+INFO: Escaping strings
+INFO: Executing patches
+INFO: Building instruction indexes for 13201 classes...
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.introskip.AutoPickPatchKt autoPickPatch$lambda$0$0
+INFO: hook not in this Stremio version: stream list screen of 1.6.12 / 1.10.x (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.StreamsObserverFingerprint@f618c9b)
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.introskip.AutoPickPatchKt autoPickPatch$lambda$0$0
+INFO: hook not in this Stremio version: main activity (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.MainActivityOnCreateFingerprint@367dff47)
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.introskip.AutoPickPatchKt autoPickPatch$lambda$0$0
+INFO: hook not in this Stremio version: episode list of 1.6.12 / 1.10.x (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.EpisodeSelectedFingerprint@10d586a5)
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.introskip.AutoPickPatchKt autoPickPatch$lambda$0$0
+INFO: hook not in this Stremio version: rows in the 1.6.12 settings screens (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.AutoPrefsFingerprint@316c4b7b)
+INFO: Applied: Auto-pick best stream
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.subs.SdhAvoidPatchKt avoidSdhPatch$lambda$0$0
+INFO: hook not in this Stremio version: Media3 PlayerView.setPlayer (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.PlayerViewSetPlayerFingerprint@349581a6)
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.subs.SdhAvoidPatchKt avoidSdhPatch$lambda$0$0
+INFO: hook not in this Stremio version: PlayerFragment.startStreamPlayback of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.StartStreamPlaybackFingerprint@4313de4)
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.subs.SdhAvoidPatchKt avoidSdhPatch$lambda$0$0
+INFO: hook not in this Stremio version: CuesWithTimingSubtitle (Failed to match the fingerprint: app.tikkamasalla.stremio.subs.CuesWithTimingSubtitleFingerprint@35b15036)
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Overlapping lines in addon subtitles
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.subs.SdhAvoidPatchKt avoidSdhPatch$lambda$0$0
+INFO: hook not in this Stremio version: rows in the 1.6.12 settings screens (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.PreferencesFragmentOnCreatePreferencesFingerprint@32ef440a)
+INFO: Applied: Avoid SDH subtitles
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.progress.ExternalProgressPatchKt externalPlayerProgressPatch$lambda$0$0
+INFO: hook not in this Stremio version: PlayerFragment.openInExternalPlayer of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.progress.OpenInExternalPlayerFingerprint@55cd6ffe)
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: External player: passing the chosen subtitle along
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: External player: saving progress after both apps were closed
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.progress.ExternalProgressPatchKt externalPlayerProgressPatch$lambda$0$0
+INFO: hook not in this Stremio version: PlayerFragment.onExternalPlayerResult of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.progress.ExternalPlayerResultFingerprint@4b42d6a8)
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.progress.ExternalProgressPatchKt externalPlayerProgressPatch$lambda$0$0
+INFO: hook not in this Stremio version: StremioApi.playerTimeChanged (log only) (Failed to match the fingerprint: app.tikkamasalla.stremio.progress.PlayerTimeChangedFingerprint@67b67dc6)
+Dec 27, 2026 5:17:52 PM app.tikkamasalla.stremio.progress.BingePatchKt bingeExternalPatch$lambda$0$0
+INFO: hook not in this Stremio version: rows in the 1.6.12 settings screens (Failed to match the fingerprint: app.tikkamasalla.stremio.progress.BingePrefsFingerprint@4217b96b)
+INFO: Applied: Binge with external players
+INFO: Applied: Block tracking
+INFO: Applied: External player progress
+INFO: Applied: External player progress manifest
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: episode card of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.CardVideoItemBindFingerprint@5bd5f608)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: details header of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.MetaDetailsBindFingerprint@67f50724)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: episode list resume (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.VideosListOnResumeFingerprint@1874e9b)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: episode list observer (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.VideosListOnCreateObserverFingerprint@36d8574a)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: Video label (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.VideoLabelFingerprint@4249822f)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: Video label with date (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.VideoLabelWithDateFingerprint@d4a7165)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: rows in the 1.6.12 settings screens (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.PreferencesFragmentOnCreatePreferencesFingerprint@32ef440a)
+INFO: Applied: Hide spoilers
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.IntroSkipPatchKt introSkipPatch$lambda$0$0
+INFO: hook not in this Stremio version: player screen (Could not find class: Lcom/stremio/tv/views/player/PlayerFragment;)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.IntroSkipPatchKt introSkipPatch$lambda$0$0
+INFO: hook not in this Stremio version: TV main activity (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.MainActivityOnCreateFingerprint@367dff47)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.IntroSkipPatchKt introSkipPatch$lambda$0$0
+INFO: hook not in this Stremio version: Media3 PlayerView.setPlayer (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.PlayerViewSetPlayerFingerprint@349581a6)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.IntroSkipPatchKt introSkipPatch$lambda$0$0
+INFO: hook not in this Stremio version: Media3 ExoPlayerImpl.setVideoSurfaceView (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.ExoPlayerSetVideoSurfaceViewFingerprint@33ec6adf)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.IntroSkipPatchKt introSkipPatch$lambda$0$0
+INFO: hook not in this Stremio version: PlayerFragment.startStreamPlayback of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.StartStreamPlaybackFingerprint@4313de4)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.IntroSkipPatchKt introSkipPatch$lambda$0$0
+INFO: hook not in this Stremio version: rows in the 1.6.12 settings screens (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.PreferencesFragmentOnCreatePreferencesFingerprint@32ef440a)
+INFO: Applied: Intro Skip
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: SampleQueue.format (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarFormatFingerprint@26d1d14b)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Fingerprint Lookahead: listening during playback
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: SampleQueue.sampleData(DataReader) (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarDataReaderOffsetFingerprint@acbfefc)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: SampleQueue.sampleData(ParsableByteArray) (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarParsableOffsetFingerprint@561fd007)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: SampleQueue.sampleMetadata (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarMetadataFingerprint@c6ef7be)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: ExoPlayerImpl.stop (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarPlayerStopFingerprint@241d24f1)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: ExoPlayerImpl.release (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarPlayerReleaseFingerprint@71f40290)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: SampleQueue.release (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarReleaseFingerprint@59c36b41)
+INFO: Applied: LiveEar tap
+INFO: Applied: Mod settings
+INFO: Applied: Mod settings manifest
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.PlayerClockPatchKt playerClockPatch$lambda$0$0
+INFO: hook not in this Stremio version: PlayerFragment.startStreamPlayback of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.StartStreamPlaybackFingerprint@4313de4)
+INFO: Applied: Player clock
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.TrackMemoryPatchKt trackMemoryPatch$lambda$0$0
+INFO: hook not in this Stremio version: track dialog of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.TrackSelectFingerprint@59d0ea7e)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.TrackMemoryPatchKt trackMemoryPatch$lambda$0$0
+INFO: hook not in this Stremio version: player listener of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.TracksChangedFingerprint@10c9b596)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.TrackMemoryPatchKt trackMemoryPatch$lambda$0$0
+INFO: hook not in this Stremio version: PlayerFragment.startStreamPlayback of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.StartStreamPlaybackFingerprint@4313de4)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Remember tracks: subtitles off, and the choice before playback starts
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.introskip.TrackMemoryPatchKt trackMemoryPatch$lambda$0$0
+INFO: hook not in this Stremio version: rows in the 1.6.12 settings screens (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.TrackPrefsFingerprint@35b95081)
+INFO: Applied: Remember tracks per show
+INFO: Applied: Remove unneeded permissions
+ERROR: Failed: Skip broken styled subtitle lines
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: Media3 audio renderer (Landroidx/media3/common/Format; not found)
+Dec 27, 2026 5:17:53 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: FLAC audio with large frames
+Dec 27, 2026 5:17:54 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: ExoPlayer wrapper (Failed to match the fingerprint: app.tikkamasalla.stremio.tuning.ExoWrapperConstructorFingerprint@4b05114d)
+Dec 27, 2026 5:17:54 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Larger playback buffer
+Dec 27, 2026 5:17:54 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: subtitle transcoding of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.tuning.MediaPlayerFingerprint@17823b49)
+Dec 27, 2026 5:17:54 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Overlapping subtitle lines inside the video file
+Dec 27, 2026 5:17:54 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: frame-rate hint of ExoPlayer (Failed to match the fingerprint: app.tikkamasalla.stremio.tuning.CreatePlayerFingerprint@4f25cee7)
+Dec 27, 2026 5:17:54 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: subtitle re-open gate of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.StartStreamPlaybackFingerprint@4313de4)
+Dec 27, 2026 5:17:54 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Arriving subtitles without a re-open of the stream
+Dec 27, 2026 5:17:54 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: silent frame-rate switch of 1.12.0 (Failed to match the fingerprint: app.tikkamasalla.stremio.tuning.PlayerEffects112Fingerprint@57a971bd)
+Dec 27, 2026 5:17:54 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: silent frame-rate switch of 1.10.4 (Failed to match the fingerprint: app.tikkamasalla.stremio.tuning.MediaPlayer110Fingerprint@9e9ecc6)
+Dec 27, 2026 5:17:54 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: silent frame-rate switch of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.tuning.MediaPlayerFingerprint@17823b49)
+Dec 27, 2026 5:17:54 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Match frame rate: silent switch behind the loading screen
+INFO: Applied: Smoother playback
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 2663 unchanged extension classes to 1 DEX files
+INFO: Changed 30 of 15870 classes to mutable
+INFO: Writing 30 new classes to new DEX files
+INFO: Processing 30 classes (single threaded mode)
+INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798391870829/patcher/patched/newDex
+INFO: Stripped 24 modified and 0 removed classes from 2 original DEX files
+INFO: Carried the baseline profile over to 3 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 78 lib files
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Reusing 647 unchanged archive entries, rebuilding 2 entries, dropping 78 entries, leaving out 4 replaced entries
+INFO: Resource APK scan: 100ms write: 200ms
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Stremio-Phone-v2.5.0-tikkamasalla-v1.10.0-arm64-v8a.apk
+INFO: Patching took 4.7 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Stremio-Phone  (13m51s)
-     Revisa logs/Stremio-Phone.log para detalles
+  ✅ ÉXITO: Stremio-Phone  (58s)
+     APK:      Stremio-Phone-v2.5.0-tikkamasalla-v1.10.0-arm64-v8a.apk
+     APK ver:  2.5.0
+     Parches:  v1.10.0
+     Hash:     ...
 ═══════════════════════════════════════════════════════════════
 
+
+--- Fin del parcheo ---
+APK final: build/Stremio-Phone-v2.5.0-tikkamasalla-v1.10.0-arm64-v8a.apk
+Fecha de fin: 2026-12-27T17:17:56Z

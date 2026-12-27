@@ -4,17 +4,17 @@
      Repo:    MorpheApp/morphe-patches
      Pkg:     com.google.android.youtube
      Canal:   dev  |  Brand: Morphe  |  Arch: arm64-v8a
-     Inicio:  2026-12-27T11:22:42Z
+     Inicio:  2026-12-27T17:15:01Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/MorpheApp/morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v2.9.0-dev.2 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.9.0-dev.2/patches-2.9.0-dev.2.mpp
-INFO: Latest dev via patches-bundle.json: v2.9.0-dev.2
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.9.0-dev.2__patches-2.9.0-dev.2.mpp (25256555 bytes)
-INFO: Resolved patches (v2.9.0-dev.2) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.9.0-dev.2__patches-2.9.0-dev.2.mpp
+INFO: GitHub: bundle (dev) → v2.9.0-dev.3 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.9.0-dev.3/patches-2.9.0-dev.3.mpp
+INFO: Latest dev via patches-bundle.json: v2.9.0-dev.3
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.9.0-dev.3__patches-2.9.0-dev.3.mpp (25278259 bytes)
+INFO: Resolved patches (v2.9.0-dev.3) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.9.0-dev.3__patches-2.9.0-dev.3.mpp
 INFO: Index: 0
 Name: Clone app
 Description: Changes the app package name to allow installing the same app multiple times. By default ".morphe" is appended to the package name. Each cloned install must use a unique package name. Cloning does not work with all apps and using this patch may cause app crashes or other unexpected behavior.
@@ -47,8 +47,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -61,8 +63,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -75,8 +79,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -89,8 +95,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -103,8 +111,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -117,8 +127,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -131,8 +143,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -145,8 +159,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -159,8 +175,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -173,8 +191,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -187,8 +207,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -201,8 +223,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -215,8 +239,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -229,8 +255,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -243,8 +271,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -257,8 +287,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -271,8 +303,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -285,8 +319,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -299,8 +335,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -313,8 +351,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -327,8 +367,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -341,8 +383,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -355,8 +399,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -369,8 +415,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -383,8 +431,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -397,8 +447,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -411,8 +463,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -425,8 +479,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -439,8 +495,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -453,8 +511,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -467,8 +527,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -481,8 +543,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -495,8 +559,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -509,8 +575,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -523,8 +591,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -537,8 +607,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -551,8 +623,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -565,8 +639,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -579,8 +655,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -593,8 +671,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -607,8 +687,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -621,8 +703,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -635,8 +719,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -649,8 +735,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -663,8 +751,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -677,8 +767,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -691,8 +783,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -705,8 +799,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -719,8 +815,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -733,8 +831,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -747,8 +847,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -761,8 +863,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -775,8 +879,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -789,8 +895,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -803,8 +911,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -817,8 +927,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -831,8 +943,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -845,8 +959,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -859,8 +975,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -873,8 +991,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -887,8 +1007,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -901,8 +1023,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -915,8 +1039,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -929,8 +1055,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -943,8 +1071,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -957,8 +1087,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -971,8 +1103,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -985,8 +1119,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -999,8 +1135,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1013,8 +1151,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1027,8 +1167,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1041,8 +1183,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1055,8 +1199,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1069,8 +1215,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1083,8 +1231,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1097,8 +1247,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1111,8 +1263,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1125,8 +1279,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1139,8 +1295,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1153,8 +1311,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1167,8 +1327,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1181,8 +1343,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1195,8 +1359,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1209,8 +1375,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1223,8 +1391,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1237,8 +1407,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1251,8 +1423,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1265,8 +1439,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1279,8 +1455,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1293,8 +1471,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1307,8 +1487,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1321,8 +1503,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1335,8 +1519,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1349,8 +1535,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1363,8 +1551,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1377,8 +1567,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1391,8 +1583,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1405,8 +1599,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1419,8 +1615,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1433,8 +1631,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1447,8 +1647,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1461,8 +1663,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1475,8 +1679,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1489,8 +1695,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1503,8 +1711,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1517,8 +1727,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1531,8 +1743,10 @@ Enabled: false
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1545,8 +1759,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1559,8 +1775,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1573,8 +1791,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1587,8 +1807,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1601,8 +1823,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1615,8 +1839,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1629,8 +1855,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1643,8 +1871,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1657,8 +1887,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1671,8 +1903,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1685,8 +1919,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1699,8 +1935,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1713,8 +1951,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1727,8 +1967,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1741,8 +1983,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1755,8 +1999,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1769,8 +2015,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1783,8 +2031,10 @@ Enabled: false
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1797,8 +2047,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1811,8 +2063,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1825,8 +2079,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1839,8 +2095,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1853,8 +2111,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1867,8 +2127,10 @@ Enabled: false
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1881,8 +2143,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1895,8 +2159,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1909,8 +2175,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1923,8 +2191,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1937,8 +2207,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1951,8 +2223,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1965,8 +2239,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1979,8 +2255,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -1993,8 +2271,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -2007,8 +2287,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -2021,8 +2303,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -2035,8 +2319,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -2049,8 +2335,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -2063,8 +2351,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -2077,8 +2367,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -2091,8 +2383,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -2105,8 +2399,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -2119,8 +2415,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -2133,8 +2431,10 @@ Enabled: true
 Compatible packages:
 	Package name: com.google.android.youtube
 	Compatible versions:
+		21.51.370
 		21.50.524
 		21.49.128
+		21.40.166
 		21.35.448
 		21.28.208
 		21.23.492
@@ -2144,10 +2444,10 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: YouTube-Tablet-Morphe ===
-Fecha: 2026-12-27T11:22:45Z
+Fecha: 2026-12-27T17:15:05Z
 APK version (inicial): 20.26.46
 Versiones candidatas: 20.26.46
-Patches version: v2.9.0-dev.2
+Patches version: v2.9.0-dev.3
 Patches source: MorpheApp/morphe-patches
 Channel: dev
 Brand: Morphe
@@ -2180,230 +2480,256 @@ INFO: elegida APK arch=universal dpi=nodpi splits=0 vc=1555445184
 [0;32m[+] --- fin diagnóstico ---[0m
 [0;32m[+] Variante elegida: https://www.apkmirror.com/apk/google-inc/youtube/youtube-20-26-46-release/youtube-20-26-46-2-android-apk-download/[0m
 [0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube/youtube-20-26-46-release/youtube-20-26-46-2-android-apk-download/download/?key=5684eba0f63ae8a20e68d0b34206bd124fb9efb0&forcebaseapk=true
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube/youtube-20-26-46-release/youtube-20-26-46-2-android-apk-download/download/?key=5684eba0f63ae8a20e68d0b34206bd124fb9efb0&forcebaseapk=true[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube/youtube-20-26-46-release/youtube-20-26-46-2-android-apk-download/download/?key=5772ec222c6c99e4c0d55ac79d1cc69956cc3501&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube/youtube-20-26-46-release/youtube-20-26-46-2-android-apk-download/download/?key=5772ec222c6c99e4c0d55ac79d1cc69956cc3501&forcebaseapk=true[0m
 [0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=10021183&key=39bfda1633f6cc3129fbb49653212b31033e79ce&forcebaseapk=true
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=10021183&key=39bfda1633f6cc3129fbb49653212b31033e79ce&forcebaseapk=true[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=10021183&key=529ed313602930e485624a23db43a40136e0afbf&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=10021183&key=529ed313602930e485624a23db43a40136e0afbf&forcebaseapk=true[0m
 [0;32m[+] Descargando APK final...[0m
 [0;32m[+]   [descarga] ciclo 1/3[0m
 curl: (22) The requested URL returned error: 403
 [0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
 [cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...[0m
-::warning::utils.sh [!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...
+[cf_get] chrome → descarga OK (163647804 bytes)
+[0;32m[+] APK descargada y verificada: temp/YouTube-Tablet-Morphe/raw.apk[0m
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=10021183&k...[0m
-[0;32m[+]   [descarga] ciclo 2/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...[0m
-::warning::utils.sh [!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...
+=== Fin dl_apkmirror ===
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=10021183&k...[0m
-[0;32m[+]   [descarga] ciclo 3/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;31m[-] No se pudo descargar la APK tras 3 ciclos (CF/403)[0m
-::error::utils.sh [-] No se pudo descargar la APK tras 3 ciclos (CF/403)
 
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 20.26.46
+Candidatos (tras filtro): 3
+  - Shorts seekbar position
+  - Open shared links
+  - Network proxy
+=== Fin filtro ===
+
+
+--- Argumentos de parches (4) ---
+  -d=Custom double tap length
+  -e=Shorts seekbar position
+  -e=Open shared links
+  -e=Network proxy
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/MorpheApp/morphe-patches/dev/patches-bundle.json
+INFO: GitHub: bundle (dev) → v2.9.0-dev.3 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.9.0-dev.3/patches-2.9.0-dev.3.mpp
+INFO: Latest dev via patches-bundle.json: v2.9.0-dev.3
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.9.0-dev.3__patches-2.9.0-dev.3.mpp (25278259 bytes)
+INFO: Resolved patches (v2.9.0-dev.3) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.9.0-dev.3__patches-2.9.0-dev.3.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.google.android.youtube v20.26.46...
+INFO: Skipping disabled: Clone app (default)
+INFO: Skipping disabled: Change installer source (default)
+INFO: Skipping disabled: Override certificate pinning (default)
+INFO: Skipping disabled: Spoof signature (default)
+INFO: Skipping disabled: Disable Play Store updates (default)
+INFO: Applying 150 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+INFO: Building instruction indexes for 46608 classes...
+INFO: Extracting raw resources on request
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 13355 files can be decoded
+INFO: Applied: AI channel filter
+INFO: Applied: Add to queue
+INFO: Applied: Ambient mode
+INFO: Applied: App refresh rate
+INFO: 'Ask flyout menu' requires YouTube 21.16+
+INFO: Applied: Ask flyout menu
+INFO: Applied: Autoplay control
+INFO: Applied: Bypass image region restrictions
+INFO: Applied: Bypass link redirects
+INFO: Caption track capture requires YouTube 21.15+
+INFO: Stable caption blocks requires YouTube 21.15+
+INFO: Caption viewport requires YouTube 21.10+
+INFO: Publisher caption formatting requires YouTube 21.15+
+INFO: Applied: Captions
+INFO: Cast without ads requires YouTube 21.23 or newer
+INFO: Applied: Casting
+INFO: Applied: Change form factor
+INFO: Applied: Change header
+INFO: Applied: Change picture-in-picture actions
+INFO: Applied: Change start page
+INFO: Applied: Channel search
+INFO: Applied: Channel whitelist
+INFO: Applied: Check watch history domain name resolution
+INFO: Applied: Comment search
+INFO: Applied: Copy text
+INFO: Applied: Copy video link
+INFO: Applied: Custom branding
+INFO: Applied: Custom font
+INFO: Applied: Custom player overlay opacity
+INFO: Applied: Daily video limit
+INFO: Applied: DeArrow
+INFO: Applied: Disable DRC audio
+INFO: Applied: Disable QUIC protocol
+INFO: Applied: Disable Shorts resuming on startup
+INFO: Applied: Disable auto feed refresh
+INFO: Applied: Disable continue watching prompt
+INFO: Applied: Disable double tap actions
+INFO: Applied: Disable fullscreen gestures
+INFO: Applied: Disable haptic feedback
+INFO: Applied: Disable layout updates
+INFO: Applied: Disable player popup panels
+INFO: Applied: Disable playlist autoplay
+INFO: Applied: Disable post history
+INFO: Applied: Disable rolling number animations
+INFO: Applied: Disable scrolling speed limit
+INFO: Applied: Disable sign in to TV popup
+INFO: Applied: Disable video codecs
+INFO: Applied: Discord Rich Presence
+INFO: Applied: Double tap to seek
+INFO: Applied: Download post images
+INFO: Applied: Downloads
+INFO: Applied: Enable Shorts scrolling in incognito
+INFO: Applied: Exit fullscreen mode
+INFO: Applied: Feed card layout
+INFO: Applied: Feed video actions
+INFO: Applied: Feed view count
+INFO: Applied: Force animations
+INFO: Applied: Force fullscreen landscape
+INFO: Applied: Force original audio
+INFO: Applied: Fullscreen playlist panel
+INFO: Applied: Fullscreen video scale
+INFO: Applied: Ghost mode
+INFO: Applied: Glass menus
+INFO: Applied: Glass player control buttons
+INFO: Applied: Glass thumbnail badges
+INFO: Applied: Hide Shorts components
+INFO: Applied: Hide ads
+INFO: Applied: Hide autoplay preview
+INFO: Applied: Hide end screen cards
+INFO: Applied: Hide end screen suggested video
+INFO: Applied: Hide info cards
+INFO: Applied: Hide layout components
+INFO: Applied: Hide music playlists
+INFO: Applied: Hide player flyout menu components
+INFO: Applied: Hide player overlay buttons
+INFO: Applied: Hide related video overlay
+INFO: Applied: Hide related videos
+INFO: Applied: Hide status bar
+INFO: Applied: Hide timestamp
+INFO: Applied: Hide video action buttons
+INFO: Applied: Hold gesture
+INFO: Applied: Keyboard shortcuts
+INFO: Applied: Liquid glass
+INFO: Applied: Live stream calendar
+INFO: Applied: Loop count
+INFO: Applied: Loop video
+INFO: Applied: Mark as watched
+INFO: Applied: Media notification controls
+INFO: Applied: MicroG support
+INFO: Applied: Miniplayer
+INFO: Applied: Mute button
+INFO: Network proxy requires YouTube 20.47.62 or newer.
+INFO: Applied: Network proxy
+INFO: Applied: Niconico comments
+INFO: Applied: On-the-go player
+INFO: Applied: Open Shorts in regular player
+INFO: Applied: Open channel of live avatar
+INFO: Applied: Open links externally
+INFO: Applied: Open post images in fullscreen
+INFO: Applied: Open shared links
+INFO: Applied: Open system share sheet
+INFO: Applied: Open videos fullscreen
+INFO: Applied: Override YouTube Music buttons
+INFO: Applied: Picture-in-picture button
+INFO: Applied: Play all
+INFO: Applied: Playback buffer
+INFO: Applied: Playback in feeds
+INFO: Applied: Playback speed
+INFO: Applied: Playlist button
+INFO: Applied: Playlist cleanup
+INFO: Applied: Playlist improvements
+INFO: Applied: Playlist search
+INFO: Applied: Reload video
+INFO: Applied: Remember live stream playback position
+INFO: Applied: Remove background playback restrictions
+INFO: Applied: Remove viewer discretion dialog
+INFO: Applied: Replay slower button
+INFO: Applied: Restore home feed
+INFO: 'Restore old YouTube font' requires YouTube 21.32+
+INFO: Applied: Restore old YouTube font
+INFO: Applied: Restore original titles
+INFO: Applied: Return YouTube Dislike
+INFO: Applied: Return YouTube Username
+INFO: Applied: Reverse playlist autoplay
+INFO: Applied: Sanitize sharing links
+INFO: Applied: Save to Watch later
+INFO: Applied: Seekbar
+INFO: 'Series tracking' requires YouTube 21.02+
+INFO: Applied: Series tracking
+INFO: Applied: Settings assistant
+INFO: Applied: Settings menu filter
+INFO: Applied: Shorts action buttons
+INFO: Applied: Shorts autoplay
+INFO: Applied: Shorts seekbar position
+INFO: 'Skip silence' does not support older legacy app targets.
+INFO: Applied: Skip silence
+INFO: Applied: Sleep timer button
+INFO: Applied: Snackbar
+INFO: Applied: SponsorBlock
+INFO: Applied: Spoof app version
+INFO: Applied: Spoof device dimensions
+INFO: Applied: Spoof video streams
+INFO: Applied: Swipe controls
+INFO: Applied: Theme
+INFO: Applied: Translate comments
+INFO: Applied: Translate live chat
+INFO: Applied: Translate posts
+INFO: Applied: Uncensor thumbnails
+INFO: Applied: Ungroup notifications
+INFO: Applied: Video bookmarks
+INFO: Applied: Video delay
+INFO: 'Video effects' does not support older legacy app targets.
+INFO: Applied: Video effects
+INFO: Applied: Video quality
+INFO: Applied: Voice over translation
+INFO: Applied: Wide search bar
+INFO: Applied: Shorts icon style
+INFO: Applied: Player icon style
+INFO: Applied: Navigation bar
+INFO: Applied: Enable debugging
+INFO: Applied: Android Auto parked app mode
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 15941 unchanged extension classes to 4 DEX files
+INFO: Changed 1276 of 62730 classes to mutable
+INFO: Writing 1276 new classes to new DEX files
+INFO: Processing 1276 classes in parallel (4 threads)
+INFO: Wrote 4 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798391714691/patcher/patched/newDex
+INFO: Stripped 1095 modified and 0 removed classes from 6 original DEX files
+INFO: Carried the baseline profile over to 10 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 81 lib files
+INFO: Decoded 60 of 13355 files on request
+INFO: Unescaping strings
+INFO: Post-processing package name change
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 4409 of 4409 values in 89 files, 1228 resource files and 541 configurations of patches for com.google.android.youtube
+INFO: Reusing 12959 unchanged archive entries, rebuilding 1230 entries, dropping 81 entries, leaving out 8 replaced entries
+INFO: Resource APK scan: 800ms write: 1.4s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.9.0-dev.3-arm64-v8a.apk
+INFO: Patching took 16.1 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: YouTube-Tablet-Morphe  (13m44s)
-     Revisa logs/YouTube-Tablet-Morphe.log para detalles
+  ✅ ÉXITO: YouTube-Tablet-Morphe  (31s)
+     APK:      YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.9.0-dev.3-arm64-v8a.apk
+     APK ver:  20.26.46
+     Parches:  v2.9.0-dev.3
+     Hash:     ...
 ═══════════════════════════════════════════════════════════════
 
+
+--- Fin del parcheo ---
+APK final: build/YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.9.0-dev.3-arm64-v8a.apk
+Fecha de fin: 2026-12-27T17:15:32Z
