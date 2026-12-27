@@ -4,18 +4,18 @@
      Repo:    semicoloncolonel/mobile-morphe-patches
      Pkg:     com.tubi.tv
      Canal:   dev  |  Brand: semicoloncolonel  |  Arch: arm64-v8a
-     Inicio:  2026-12-26T23:22:35Z
+     Inicio:  2026-12-27T03:38:29Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/semicoloncolonel/mobile-morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.5.0-dev.12 @ https://github.com/semicoloncolonel/mobile-enhancement-patches/releases/download/v1.5.0-dev.12/patches-1.5.0-dev.12.mpp
-INFO: Latest dev via patches-bundle.json: v1.5.0-dev.12
-INFO: GitHub: downloading patches-1.5.0-dev.12.mpp from https://github.com/semicoloncolonel/mobile-enhancement-patches/releases/download/v1.5.0-dev.12/patches-1.5.0-dev.12.mpp
-INFO: GitHub: wrote 5088079 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-mobile-morphe-patches/v1.5.0-dev.12__patches-1.5.0-dev.12.mpp
-INFO: Resolved patches (v1.5.0-dev.12) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-mobile-morphe-patches/v1.5.0-dev.12__patches-1.5.0-dev.12.mpp
+INFO: GitHub: bundle (dev) → v1.5.0-dev.13 @ https://github.com/semicoloncolonel/mobile-enhancement-patches/releases/download/v1.5.0-dev.13/patches-1.5.0-dev.13.mpp
+INFO: Latest dev via patches-bundle.json: v1.5.0-dev.13
+INFO: GitHub: downloading patches-1.5.0-dev.13.mpp from https://github.com/semicoloncolonel/mobile-enhancement-patches/releases/download/v1.5.0-dev.13/patches-1.5.0-dev.13.mpp
+INFO: GitHub: wrote 5085779 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-mobile-morphe-patches/v1.5.0-dev.13__patches-1.5.0-dev.13.mpp
+INFO: Resolved patches (v1.5.0-dev.13) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-mobile-morphe-patches/v1.5.0-dev.13__patches-1.5.0-dev.13.mpp
 INFO: Index: 373
 Name: Hide device identifiers
 Description: Hides details about your phone from the app. Choose which ones in the patch options. Works on any app.
@@ -23,17 +23,17 @@ Enabled: false
 
 Index: 435
 Name: Hide marketing pop-ups
-Description: Hides the marketing pop-ups that apps show through Braze or Airship. Push notifications still arrive. Apps without them are left unchanged.
+Description: Hides the marketing pop-ups that apps show through Braze or Airship. Push notifications still arrive.
 Enabled: false
 
 Index: 436
 Name: Spoof signature
-Description: Reports the app's original signing certificate to its own signature checks, so a self tamper check that expects the stock certificate still passes. It does not change the app's identity to Google or any server, so on its own it does not restore push on a de-Googled phone.
+Description: Shows the app its original signature when it checks its own, so a self-check that closes a patched app passes. Servers still see the new signature.
 Enabled: false
 
 Index: 437
 Name: Reject cookie consent
-Description: Answers the cookie and privacy banner with "Reject all" before it is shown, in apps that use OneTrust or Sourcepoint. Choices made later in the app's privacy settings are kept. Apps without them are left unchanged.
+Description: Answers the OneTrust or Sourcepoint cookie banner with "Reject all" before it is shown. Later choices in the privacy settings are kept.
 Enabled: false
 
 === CLI list-patches (stderr) ===
