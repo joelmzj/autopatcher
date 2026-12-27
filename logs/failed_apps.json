@@ -1,7 +1,37 @@
 {
   "Spotify": {
     "first_failed_at": "2026-12-19T18:31:55Z",
-    "last_attempt_at": "2026-12-27T03:40:14Z",
-    "attempts": 33
+    "last_attempt_at": "2026-12-27T12:34:12Z",
+    "attempts": 34
+  },
+  "YouTubeMusic-Morphe": {
+    "first_failed_at": "2026-12-27T11:08:34Z",
+    "last_attempt_at": "2026-12-27T11:08:34Z",
+    "attempts": 1
+  },
+  "YouTube-Morphe": {
+    "first_failed_at": "2026-12-27T11:22:41Z",
+    "last_attempt_at": "2026-12-27T11:22:41Z",
+    "attempts": 1
+  },
+  "YouTube-Tablet-Morphe": {
+    "first_failed_at": "2026-12-27T11:36:25Z",
+    "last_attempt_at": "2026-12-27T11:36:25Z",
+    "attempts": 1
+  },
+  "Stremio-TV": {
+    "first_failed_at": "2026-12-27T11:50:36Z",
+    "last_attempt_at": "2026-12-27T11:50:36Z",
+    "attempts": 1
+  },
+  "Stremio-Phone": {
+    "first_failed_at": "2026-12-27T12:04:27Z",
+    "last_attempt_at": "2026-12-27T12:04:27Z",
+    "attempts": 1
+  },
+  "Linkedin": {
+    "first_failed_at": "2026-12-27T12:19:35Z",
+    "last_attempt_at": "2026-12-27T12:19:35Z",
+    "attempts": 1
   }
 }
