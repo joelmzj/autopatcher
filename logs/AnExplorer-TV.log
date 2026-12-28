@@ -4,17 +4,17 @@
      Repo:    rushiranpise/morphe-patches
      Pkg:     dev.dworks.apps.anexplorer
      Canal:   stable  |  Brand: rushiranpise  |  Arch: armeabi-v7a
-     Inicio:  2026-12-27T21:45:27Z
+     Inicio:  2026-12-28T01:54:01Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/rushiranpise/morphe-patches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v1.24.0 @ https://github.com/rushiforai/morphe-patches/releases/download/v1.24.0/patches-1.24.0.mpp
-INFO: Latest stable via patches-bundle.json: v1.24.0
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.24.0__patches-1.24.0.mpp (3148971 bytes)
-INFO: Resolved patches (v1.24.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.24.0__patches-1.24.0.mpp
+INFO: GitHub: bundle (main) → v1.25.0 @ https://github.com/rushiforai/morphe-patches/releases/download/v1.25.0/patches-1.25.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.25.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.25.0__patches-1.25.0.mpp (3149016 bytes)
+INFO: Resolved patches (v1.25.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/rushiranpise-morphe-patches/v1.25.0__patches-1.25.0.mpp
 INFO: Index: 24
 Name: Unlock Premium
 Description: Unlocks AnExplorer Pro: hides paywall and removes all purchase gates.
@@ -53,14 +53,14 @@ Apply with Original app certificate patch — no other config needed.
 Enabled: false
 
 Index: 209
-Name: GmsCore support (MicroG)
+Name: MicroG support (universal)
 Description: Routes Google Play Services calls through MicroG instead of real GPS.
 
 Works for: Google apps (YouTube, Maps, News, Photos) and third-party apps using classic Google Sign-In (Android 13 and below).
 
 Does not work for: Android 14+ Credential Manager sign-in (most modern third-party apps), Play Integrity / SafetyNet checks, or apps with custom auth.
 
-Requires MicroG RE installed. Apply with Original app certificate patch.
+Requires Morphe MicroG 8.0 or newer installed. Apply with Original app certificate patch.
 Enabled: false
 
 Index: 210
