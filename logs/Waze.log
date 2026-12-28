@@ -4,18 +4,18 @@
      Repo:    bearinmindcat/morphe-patches
      Pkg:     com.waze
      Canal:   stable  |  Brand: bearinmindcat  |  Arch: arm64-v8a
-     Inicio:  2026-12-28T09:08:25Z
+     Inicio:  2026-12-28T20:33:46Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/bearinmindcat/morphe-patches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v2.10.8 @ https://github.com/bearinmindcat/morphe-patches/releases/download/v2.10.8/patches-2.10.8.mpp
-INFO: Latest stable via patches-bundle.json: v2.10.8
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.10.8__patches-2.10.8.mpp (12019394 bytes)
-INFO: Resolved patches (v2.10.8) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.10.8__patches-2.10.8.mpp
-INFO: Index: 257
+INFO: GitHub: bundle (main) → v2.11.0 @ https://github.com/bearinmindcat/morphe-patches/releases/download/v2.11.0/patches-2.11.0.mpp
+INFO: Latest stable via patches-bundle.json: v2.11.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.11.0__patches-2.11.0.mpp (12161918 bytes)
+INFO: Resolved patches (v2.11.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.11.0__patches-2.11.0.mpp
+INFO: Index: 266
 Name: Any media app
 Description: Lets Waze's audio player use any music app that works with Android Auto, and Spotify.
 Enabled: true
@@ -28,7 +28,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 258
+Index: 267
 Name: Change app name
 Description: Renames Waze.
 Enabled: true
@@ -41,7 +41,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 259
+Index: 268
 Name: Full black
 Description: True black dark mode for AMOLED screens.
 Enabled: true
@@ -54,7 +54,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 260
+Index: 269
 Name: Hide ads
 Description: Removes sponsored pins, stop ads and ad tracking.
 Enabled: true
@@ -67,7 +67,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 261
+Index: 270
 Name: No Google Assistant
 Description: Removes Google Assistant from Waze.
 Enabled: false
@@ -80,7 +80,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 262
+Index: 271
 Name: No AI reporting
 Description: Turns off Gemini voice reporting.
 Enabled: false
@@ -93,7 +93,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 263
+Index: 272
 Name: All moods
 Description: Unlocks every mood, beta ones too.
 Enabled: false
@@ -106,7 +106,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 264
+Index: 273
 Name: Report speed limit
 Description: Lets you correct speed limits from the speedometer (unverified).
 Enabled: false
@@ -119,7 +119,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 265
+Index: 274
 Name: Speed cameras everywhere
 Description: Camera and police alerts in every country. Camera warnings are illegal in some.
 Enabled: false
@@ -132,7 +132,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 266
+Index: 275
 Name: Speed camera sound at any speed
 Description: Plays the camera sound even when you are not speeding.
 Enabled: true
@@ -145,7 +145,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 267
+Index: 276
 Name: Alert distances
 Description: How early each alert is announced.
 Enabled: true
@@ -158,7 +158,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 268
+Index: 277
 Name: Speed limit sign
 Description: One speed limit sign style in every country.
 Enabled: false
@@ -171,7 +171,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 269
+Index: 278
 Name: Navigation distances
 Description: Android Auto heads-up distances and the traffic bar threshold.
 Enabled: false
@@ -184,7 +184,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 270
+Index: 279
 Name: Open without device location
 Description: Opens Waze with location off and uses it once it is on. Still needs the location permission.
 Enabled: false
@@ -197,7 +197,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 271
+Index: 280
 Name: Flock cameras
 Description: Chime when a Flock camera is ahead, from OpenStreetMap. No map pins or routing. Off until switched on.
 Enabled: true
@@ -210,7 +210,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 272
+Index: 281
 Name: Hide Work shortcut
 Description: Removes the Work button when choosing a destination.
 Enabled: false
@@ -223,7 +223,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 273
+Index: 282
 Name: Custom icon
 Description: Replaces the launcher icon, on the phone and in Android Auto, with your own image.
 Enabled: false
@@ -236,7 +236,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 274
+Index: 283
 Name: Map skin
 Description: Bigger map labels, a wider arrow and a warm day background.
 Enabled: true
@@ -249,7 +249,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 275
+Index: 284
 Name: Bigger alert pins
 Description: Bigger alert pins on the map.
 Enabled: false
@@ -262,7 +262,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 276
+Index: 285
 Name: Map theme
 Description: Black or dark grey map by day and night. Menus keep their colours.
 Enabled: false
@@ -275,7 +275,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 277
+Index: 286
 Name: Patched YouTube Music
 Description: Lets Waze's audio player use YouTube Music patched with Morphe or ReVanced.
 Enabled: true
@@ -288,7 +288,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 278
+Index: 287
 Name: Remove permissions
 Description: Removes contacts, calendar, phone, camera and advertising ID access.
 Enabled: true
@@ -301,7 +301,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 279
+Index: 288
 Name: Remove sign-in prompts
 Description: Stops Waze's own reminder to register your account.
 Enabled: true
@@ -314,7 +314,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 280
+Index: 289
 Name: Remove telemetry
 Description: No crash reports, usage stats or performance data. Traffic reporting stays.
 Enabled: true
@@ -327,7 +327,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 281
+Index: 290
 Name: Share alerts with Maps
 Description: Shows Waze alerts in Ungoogled Maps on this phone, which can start Waze for them. Waze must be signed in.
 Enabled: true
@@ -340,7 +340,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 282
+Index: 291
 Name: Stay awake in the background
 Description: Keeps Waze running without a route so its alerts keep reaching Maps. Uses more battery.
 Enabled: false
@@ -353,7 +353,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 283
+Index: 292
 Name: Speed camera alerts
 Description: Chime when a speed camera is ahead, from OpenStreetMap, in any country. No map pins or routing. Off until switched on.
 Enabled: true
@@ -366,7 +366,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 284
+Index: 293
 Name: Bigger speedometer
 Description: Bigger speedometer and speed limit digits.
 Enabled: true
@@ -379,7 +379,7 @@ Compatible packages:
 		5.26.5.0
 		5.24.5.0
 
-Index: 285
+Index: 294
 Name: Average speed zone bar
 Description: Bar with progress and your average speed in an average speed zone, Android Auto too. Off until switched on.
 Enabled: true
