@@ -3,16 +3,16 @@
   🚀 PROCESANDO: Spotify
      Repo:    CasketPizza/MorphePatches
      Pkg:     com.spotify.music
-     Canal:   dev  |  Brand: CasketPizza  |  Arch: arm64-v8a
-     Inicio:  2026-12-29T18:30:15Z
+     Canal:   stable  |  Brand: CasketPizza  |  Arch: arm64-v8a
+     Inicio:  2026-12-29T18:38:23Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
-INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/CasketPizza/MorphePatches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.4.0 @ https://github.com/CasketPizza/MorphePatches/releases/download/v1.4.0/patches-1.4.0.mpp
-INFO: Latest dev via patches-bundle.json: v1.4.0
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/CasketPizza/MorphePatches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v1.4.0 @ https://github.com/CasketPizza/MorphePatches/releases/download/v1.4.0/patches-1.4.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.4.0
 INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/CasketPizza-MorphePatches/v1.4.0__patches-1.4.0.mpp (12554441 bytes)
 INFO: Resolved patches (v1.4.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/CasketPizza-MorphePatches/v1.4.0__patches-1.4.0.mpp
 INFO: Index: 111
@@ -228,12 +228,12 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: Spotify ===
-Fecha: 2026-12-29T18:30:18Z
+Fecha: 2026-12-29T18:38:27Z
 APK version (inicial): 9.2.0.2053
 Versiones candidatas: 9.2.0.2053,9.1.94.1929
-Patches version: unknown
+Patches version: v1.4.0
 Patches source: CasketPizza/MorphePatches
-Channel: dev
+Channel: stable
 Brand: CasketPizza
 Arch: arm64-v8a
 TV version: false
@@ -255,8 +255,8 @@ INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-mus
 [0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
 [0;32m[+]   Versiones candidatas (2): 9.2.0.2053 9.1.94.1929[0m
 [0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
-DEBUG: HTML de uploads = 407097 bytes
-DEBUG: content tras filtro primary = 361959 bytes
+DEBUG: HTML de uploads = 406875 bytes
+DEBUG: content tras filtro primary = 361737 bytes
 DEBUG: 234 anchors totales
 DEBUG: versiones únicas = 68
 DEBUG   9.2.14.22	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/
@@ -268,8 +268,8 @@ DEBUG   9.2.12.1356	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podca
 [0;32m[+]     [page 1] cacheado en: temp/Spotify/pages/page_1.txt[0m
 [0;32m[+]   🔎 Candidata #1: 9.2.0.2053[0m
 [0;32m[+]     [page 2] fetch: https://www.apkmirror.com/uploads/page/2/?appcategory=spotify-music-podcasts[0m
-DEBUG: HTML de uploads = 405795 bytes
-DEBUG: content tras filtro primary = 360753 bytes
+DEBUG: HTML de uploads = 405574 bytes
+DEBUG: content tras filtro primary = 360532 bytes
 DEBUG: 230 anchors totales
 DEBUG: versiones únicas = 68
 DEBUG   9.2.6.26	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-6-26-release/
@@ -331,9 +331,9 @@ Candidatos (tras filtro): 4
 --- Salida de Morphe CLI (APK principal) ---
 
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
-INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/CasketPizza/MorphePatches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.4.0 @ https://github.com/CasketPizza/MorphePatches/releases/download/v1.4.0/patches-1.4.0.mpp
-INFO: Latest dev via patches-bundle.json: v1.4.0
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/CasketPizza/MorphePatches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v1.4.0 @ https://github.com/CasketPizza/MorphePatches/releases/download/v1.4.0/patches-1.4.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.4.0
 INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/CasketPizza-MorphePatches/v1.4.0__patches-1.4.0.mpp (12554441 bytes)
 INFO: Resolved patches (v1.4.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/CasketPizza-MorphePatches/v1.4.0__patches-1.4.0.mpp
 INFO: Initializing patcher...
@@ -370,7 +370,7 @@ INFO: Copied 26 unchanged extension classes to 1 DEX files
 INFO: Changed 28 of 108752 classes to mutable
 INFO: Writing 28 new classes to new DEX files
 INFO: Processing 28 classes (single threaded mode)
-INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798569072558/patcher/patched/newDex
+INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798569557797/patcher/patched/newDex
 INFO: Stripped 28 modified and 0 removed classes from 9 original DEX files
 INFO: Carried the baseline profile over to 13 DEX files
 INFO: Compiling modified resources
@@ -382,20 +382,20 @@ INFO: Processing aapt macros
 INFO: Generating new resource IDs
 INFO: Writing resource APK
 INFO: Reusing 4674 unchanged archive entries, rebuilding 2 entries, dropping 36 entries, leaving out 11 replaced entries
-INFO: Resource APK scan: 300ms write: 900ms
+INFO: Resource APK scan: 400ms write: 1.3s
 INFO: Signing APK
-INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Spotify-v9.2.0.2053-CasketPizza-vunknown-arm64-v8a.apk
-INFO: Patching took 9.3 seconds
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Spotify-v9.2.0.2053-CasketPizza-v1.4.0-arm64-v8a.apk
+INFO: Patching took 10.4 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ✅ ÉXITO: Spotify  (1m9s)
-     APK:      Spotify-v9.2.0.2053-CasketPizza-vunknown-arm64-v8a.apk
+  ✅ ÉXITO: Spotify  (1m8s)
+     APK:      Spotify-v9.2.0.2053-CasketPizza-v1.4.0-arm64-v8a.apk
      APK ver:  9.2.0.2053
-     Parches:  unknown
+     Parches:  v1.4.0
      Hash:     4c86e8e822c994b68317f026e67a4f6c...
 ═══════════════════════════════════════════════════════════════
 
 
 --- Fin del parcheo ---
-APK final: build/Spotify-v9.2.0.2053-CasketPizza-vunknown-arm64-v8a.apk
-Fecha de fin: 2026-12-29T18:31:24Z
+APK final: build/Spotify-v9.2.0.2053-CasketPizza-v1.4.0-arm64-v8a.apk
+Fecha de fin: 2026-12-29T18:39:31Z

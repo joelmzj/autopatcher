@@ -365,16 +365,16 @@
   },
   "Spotify": {
     "patches_source": "CasketPizza/MorphePatches",
-    "channel": "dev",
-    "patches_version": "unknown",
+    "channel": "stable",
+    "patches_version": "v1.4.0",
     "patches_hash": "4c86e8e822c994b68317f026e67a4f6c08276c2fb9a6a995cebd266d4ec5eff6",
     "apk_version": "9.2.0.2053",
     "final_pkg_name": "com.spotify.music",
     "brand": "CasketPizza",
     "arch": "arm64-v8a",
-    "stable_file": "Spotify-v9.2.0.2053-CasketPizza-vunknown-arm64-v8a.apk",
+    "stable_file": "Spotify-v9.2.0.2053-CasketPizza-v1.4.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-29T18:31:24Z"
+    "timestamp": "2026-12-29T18:39:31Z"
   },
   "YouTube-lavinhoque33": {
     "patches_source": "lavinhoque33/revanced-patches",

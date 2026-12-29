@@ -4,7 +4,7 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.google.android.apps.photos
      Canal:   stable  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-29T18:27:49Z
+     Inicio:  2026-12-29T18:36:53Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -17,8 +17,8 @@ INFO: GitHub: downloading patches-1.166.2.mpp from https://github.com/k4z3x0r/ka
 INFO: GitHub: wrote 16726750 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.166.2__patches-1.166.2.mpp
 INFO: Resolved patches (v1.166.2) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.166.2__patches-1.166.2.mpp
 INFO: Index: 271
-Name: Hide Memories nags & top stories carousel
-Description: Suppresses 'Try this' launch cards, Creations promo tips, and optionally hides the top Memories stories carousel on the main photo grid.
+Name: Hide AI & Gemini tools
+Description: [6 Features] • Live Toggleable Hiding of Ask Photos • Gemini Integration • Help Me Edit • Magic Editor • Remix & Photo-to-Video • Generative Create Tools
 Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
@@ -28,28 +28,6 @@ Compatible packages:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
 Index: 272
-Name: Customize bottom nav, floating dock & Story fonts
-Description: [5 Tabs + Dock + Fonts] • Selectively Hide Ask, Create, Updates, Collections, or Search Tabs • Native FloatingTabBarLayout pill styling & StoryViewActivity custom typography live
-Enabled: true
-Compatible packages:
-	Package name: com.google.android.apps.photos
-	Compatible versions:
-		8.4.0.1038368332
-	Version codes:
-		8.4.0.1038368332: ARM64_V8A=52841733
-
-Index: 273
-Name: Photos zero-telemetry privacy shield
-Description: [5 Features] • Deregister Clearcut/Primes/Surveys Phenotype • Disable Cronet & Firebase Analytics • Remove AD_ID Permission • Null-Route HaTS Survey Hosts • Neutralize GrowthKit Startup
-Enabled: true
-Compatible packages:
-	Package name: com.google.android.apps.photos
-	Compatible versions:
-		8.4.0.1038368332
-	Version codes:
-		8.4.0.1038368332: ARM64_V8A=52841733
-
-Index: 274
 Name: Hide Google One, storage & print store promos
 Description: Hides Google One upgrade banners, backup nags, winback offers, account storage upsells, and photo-book/print store promotional cards while preserving real storage-full and legal notices.
 Enabled: true
@@ -60,9 +38,31 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
+Index: 273
+Name: Hide Memories nags & top stories carousel
+Description: Suppresses 'Try this' launch cards, Creations promo tips, and optionally hides the top Memories stories carousel on the main photo grid.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		8.4.0.1038368332
+	Version codes:
+		8.4.0.1038368332: ARM64_V8A=52841733
+
+Index: 274
+Name: Customize bottom nav, floating dock & Story fonts
+Description: [5 Tabs + Dock + Fonts] • Selectively Hide Ask, Create, Updates, Collections, or Search Tabs • Native FloatingTabBarLayout pill styling & StoryViewActivity custom typography live
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		8.4.0.1038368332
+	Version codes:
+		8.4.0.1038368332: ARM64_V8A=52841733
+
 Index: 275
-Name: Hide AI & Gemini tools
-Description: [6 Features] • Live Toggleable Hiding of Ask Photos • Gemini Integration • Help Me Edit • Magic Editor • Remix & Photo-to-Video • Generative Create Tools
+Name: Photos zero-telemetry privacy shield
+Description: [5 Features] • Deregister Clearcut/Primes/Surveys Phenotype • Disable Cronet & Firebase Analytics • Remove AD_ID Permission • Null-Route HaTS Survey Hosts • Neutralize GrowthKit Startup
 Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
@@ -358,17 +358,6 @@ Compatible packages:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
 Index: 302
-Name: Viewer brightness, OLED night dimmer & Ultra HDR SDR
-Description: Auto-boosts brightness in full-screen viewer, applies a 0–65% warm amber OLED night dimmer, locks viewer windows to anti-glare SDR (1.0x HDR headroom), plus orientation lock & monochrome viewing.
-Enabled: true
-Compatible packages:
-	Package name: com.google.android.apps.photos
-	Compatible versions:
-		8.4.0.1038368332
-	Version codes:
-		8.4.0.1038368332: ARM64_V8A=52841733
-
-Index: 303
 Name: TV Cast 2-tap guard & double-back exit
 Description: Hides or requires 2-tap confirmation on the TV Cast button and requires pressing Back twice within 2s on Home and viewer so accidental gestures never cast or exit Photos.
 Enabled: true
@@ -379,9 +368,9 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 304
-Name: MX-style edge brightness & volume viewer gestures
-Description: Vertical drag along the outer-left edge adjusts brightness and outer-right edge adjusts volume in full-screen viewer without conflicting with zoom or swipe.
+Index: 303
+Name: Viewer brightness, OLED night dimmer & Ultra HDR SDR
+Description: Auto-boosts brightness in full-screen viewer, applies a 0–65% warm amber OLED night dimmer, locks viewer windows to anti-glare SDR (1.0x HDR headroom), plus orientation lock & monochrome viewing.
 Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
@@ -390,7 +379,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 305
+Index: 304
 Name: Live EXIF & camera info viewer HUD
 Description: Adds a compact viewer EXIF chip showing resolution, megapixels, camera lens, aperture, ISO, shutter speed, GPS risk, and 1-tap Clean Share.
 Enabled: true
@@ -401,9 +390,20 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 306
+Index: 305
 Name: Video speed, loop, autoplay & grid preview guard
 Description: Persistent video speed presets (0.5x–2.0x), outer-edge hold-to-2x boost, auto-loop, start muted, headphone-disconnect auto-pause, loudness normalizer, and stops muted grid video autoplay previews.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		8.4.0.1038368332
+	Version codes:
+		8.4.0.1038368332: ARM64_V8A=52841733
+
+Index: 306
+Name: MX-style edge brightness & volume viewer gestures
+Description: Vertical drag along the outer-left edge adjusts brightness and outer-right edge adjusts volume in full-screen viewer without conflicting with zoom or swipe.
 Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
