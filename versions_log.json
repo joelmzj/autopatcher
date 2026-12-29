@@ -314,15 +314,15 @@
   "Pluto-TV": {
     "patches_source": "semicoloncolonel/tv-morphe-patches",
     "channel": "dev",
-    "patches_version": "v1.4.0-dev.1",
-    "patches_hash": "f2c22939a7210858af69d83a15af98c4f3f4781823786d8c5c5313b8dad2f4b7",
+    "patches_version": "v1.4.0-dev.4",
+    "patches_hash": "f759210497f49067725d79439811ec2ee881734511a59a0f4dd52ed5089e8811",
     "apk_version": "17.6.0",
     "final_pkg_name": "tv.pluto.android",
     "brand": "semicoloncolonel",
     "arch": "armeabi-v7a",
-    "stable_file": "Pluto-TV-v17.6.0-semicoloncolonel-v1.4.0-dev.1-armeabi-v7a.apk",
+    "stable_file": "Pluto-TV-v17.6.0-semicoloncolonel-v1.4.0-dev.4-armeabi-v7a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-26T08:09:58Z"
+    "timestamp": "2026-12-29T03:24:43Z"
   },
   "Tubi-Phone": {
     "patches_source": "semicoloncolonel/mobile-morphe-patches",

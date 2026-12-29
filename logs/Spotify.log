@@ -4,7 +4,7 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.spotify.music
      Canal:   dev  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-28T20:35:38Z
+     Inicio:  2026-12-29T03:24:53Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -22,7 +22,7 @@ WARN: No compatible patches found in: /home/runner/work/autopatcher/autopatcher/
 === Fin CLI list-patches ===
 
 === Parcheo: Spotify ===
-Fecha: 2026-12-28T20:35:54Z
+Fecha: 2026-12-29T03:25:08Z
 APK version (inicial): 9.2.14.22
 Versiones candidatas: 9.2.14.22
 Patches version: v1.166.0-dev.2
@@ -49,16 +49,16 @@ INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-mus
 [0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
 [0;32m[+]   Versiones candidatas (1): 9.2.14.22[0m
 [0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
-DEBUG: HTML de uploads = 404325 bytes
-DEBUG: content tras filtro primary = 359187 bytes
-DEBUG: 232 anchors totales
-DEBUG: versiones únicas = 64
+DEBUG: HTML de uploads = 406903 bytes
+DEBUG: content tras filtro primary = 361765 bytes
+DEBUG: 234 anchors totales
+DEBUG: versiones únicas = 67
 DEBUG   9.2.14.22	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/
 DEBUG   9.2.12.2992	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-2992-release/
 DEBUG   9.2.10.3040	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-10-3040-release/
 DEBUG   9.2.12.2071	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-2071-release/
 DEBUG   9.2.12.1356	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-1356-release/
-[0;32m[+]     [page 1] max=Early Access min=1.65.0 total=64[0m
+[0;32m[+]     [page 1] max=aml_380300320 min=1.80.29 total=67[0m
 [0;32m[+]     [page 1] cacheado en: temp/Spotify/pages/page_1.txt[0m
 [0;32m[+]   🔎 Candidata #1: 9.2.14.22[0m
 [0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
@@ -78,11 +78,11 @@ INFO: elegida BUNDLE arch=arm64-v8a dpi=480-640dpi splits=4 vc=150208666
 [0;32m[+] --- fin diagnóstico ---[0m
 [0;32m[+] Variante elegida: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/[0m
 [0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=7186f1ade5ea41085768318e8f950d090cd5dfbc
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=7186f1ade5ea41085768318e8f950d090cd5dfbc[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=d7f63a6a076029036ba12c30848be7c2c4216ea6
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=d7f63a6a076029036ba12c30848be7c2c4216ea6[0m
 [0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=4ede494b1d7c565fdedb6805013cc48ef4ed6de0
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=4ede494b1d7c565fdedb6805013cc48ef4ed6de0[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=a8661025692c429343b4e1a63d63ccc96ea74e40
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=a8661025692c429343b4e1a63d63ccc96ea74e40[0m
 [0;32m[+] Descargando APK final...[0m
 [0;32m[+]   [descarga] ciclo 1/3[0m
 curl: (22) The requested URL returned error: 403
@@ -100,37 +100,37 @@ curl: (22) The requested URL returned error: 403
       -i = temp/Spotify/raw.apkm
       -o = temp/Spotify/raw.apk 
  ______________________________ 
-00.017 I: [MERGE] Extracting to: temp/Spotify/tmp_1b4923d7
-00.685 I: [MERGE] Searching apk files ...
-00.698 I: [MERGE] Found apk files: 6
-00.838 I: [MERGE] Found modules: 6
-00.947 I: [MERGE] Merging: base
-00.950 I: [MERGE] Added [base] classes.dex -> classes.dex
-00.950 I: [MERGE] Added [base] classes2.dex -> classes2.dex
-00.950 I: [MERGE] Added [base] classes3.dex -> classes3.dex
-00.950 I: [MERGE] Added [base] classes4.dex -> classes4.dex
-00.951 I: [MERGE] Added [base] classes5.dex -> classes5.dex
-00.951 I: [MERGE] Added [base] classes6.dex -> classes6.dex
-00.951 I: [MERGE] Added [base] classes7.dex -> classes7.dex
-00.951 I: [MERGE] Added [base] classes8.dex -> classes8.dex
-00.951 I: [MERGE] Added [base] classes9.dex -> classes9.dex
-00.951 I: [MERGE] Added [base] classes10.dex -> classes10.dex
-00.951 I: [MERGE] Added [base] classes11.dex -> classes11.dex
-00.951 I: [MERGE] Added [base] classes12.dex -> classes12.dex
-00.952 I: [MERGE] Added [base] classes13.dex -> classes13.dex
-00.952 I: [MERGE] Added [base] classes14.dex -> classes14.dex
-02.242 I: [MERGE] Merging: split_config.ru
-02.694 I: [MERGE] Merging: split_config.xxhdpi
-02.795 I: [MERGE] Merging: split_config.arm64_v8a
-02.798 I: [MERGE] Merging: split_config.xxxhdpi
-02.888 I: [MERGE] Merging: split_config.en
-03.461 I: [MERGE] Sanitizing manifest ...
-03.629 I: [MERGE] Applying: extractNativeLibs=false
-03.630 I: [MERGE] Writing apk ...
-03.650 I: [MERGE] Buffering compress changed files ...
-09.747 I: [MERGE] Writing files: 4190
-09.846 I: [MERGE] Writing signature block ...
-09.890 I: [MERGE] Saved to: temp/Spotify/raw.apk
+00.008 I: [MERGE] Extracting to: temp/Spotify/tmp_1b4923d7
+00.534 I: [MERGE] Searching apk files ...
+00.544 I: [MERGE] Found apk files: 6
+00.643 I: [MERGE] Found modules: 6
+00.719 I: [MERGE] Merging: base
+00.721 I: [MERGE] Added [base] classes.dex -> classes.dex
+00.721 I: [MERGE] Added [base] classes2.dex -> classes2.dex
+00.722 I: [MERGE] Added [base] classes3.dex -> classes3.dex
+00.722 I: [MERGE] Added [base] classes4.dex -> classes4.dex
+00.722 I: [MERGE] Added [base] classes5.dex -> classes5.dex
+00.722 I: [MERGE] Added [base] classes6.dex -> classes6.dex
+00.722 I: [MERGE] Added [base] classes7.dex -> classes7.dex
+00.722 I: [MERGE] Added [base] classes8.dex -> classes8.dex
+00.722 I: [MERGE] Added [base] classes9.dex -> classes9.dex
+00.722 I: [MERGE] Added [base] classes10.dex -> classes10.dex
+00.722 I: [MERGE] Added [base] classes11.dex -> classes11.dex
+00.722 I: [MERGE] Added [base] classes12.dex -> classes12.dex
+00.722 I: [MERGE] Added [base] classes13.dex -> classes13.dex
+00.723 I: [MERGE] Added [base] classes14.dex -> classes14.dex
+01.701 I: [MERGE] Merging: split_config.ru
+02.162 I: [MERGE] Merging: split_config.xxhdpi
+02.243 I: [MERGE] Merging: split_config.arm64_v8a
+02.245 I: [MERGE] Merging: split_config.xxxhdpi
+02.337 I: [MERGE] Merging: split_config.en
+02.918 I: [MERGE] Sanitizing manifest ...
+03.084 I: [MERGE] Applying: extractNativeLibs=false
+03.084 I: [MERGE] Writing apk ...
+03.099 I: [MERGE] Buffering compress changed files ...
+08.565 I: [MERGE] Writing files: 4190
+08.665 I: [MERGE] Writing signature block ...
+08.994 I: [MERGE] Saved to: temp/Spotify/raw.apk
 
 === Fin APKEditor merge ===
 
@@ -160,7 +160,7 @@ INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Spotify-v9.2.14.2
 INFO: Patching took 1.6 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Spotify  (1m49s)
+  ❌ FALLÓ: Spotify  (1m7s)
      Revisa logs/Spotify.log para detalles
 ═══════════════════════════════════════════════════════════════
 
