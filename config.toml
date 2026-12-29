@@ -723,6 +723,7 @@ channel = "dev"
 build-mode = "apk"
 version = "auto"
 force-patch = true
+inclusive-patches = true
 enable-patches = []
 exclude-patches = []
 apkmirror-dlurl = "https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/"
