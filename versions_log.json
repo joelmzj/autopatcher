@@ -257,7 +257,7 @@
     "arch": "arm64-v8a",
     "stable_file": "Stremio-Phone-v2.5.0-tikkamasalla-v1.11.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-29T17:58:38Z"
+    "timestamp": "2026-12-29T19:03:41Z"
   },
   "Vix-TV": {
     "patches_source": "ajstrick81/morphe-androidtv-patches",

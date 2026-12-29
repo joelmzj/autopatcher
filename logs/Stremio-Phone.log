@@ -4,6 +4,647 @@
      Repo:    tikkamasalla/stremio-morphe-patches
      Pkg:     com.stremio.one
      Canal:   stable  |  Brand: tikkamasalla  |  Arch: arm64-v8a
-     Inicio:  2026-12-29T18:37:11Z
+     Inicio:  2026-12-29T19:02:48Z
 ═══════════════════════════════════════════════════════════════
 
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/tikkamasalla/stremio-morphe-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v1.11.0 @ https://github.com/tikkamasalla/stremio-morphe-patches/releases/download/v1.11.0/patches-1.11.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.11.0
+INFO: GitHub: downloading patches-1.11.0.mpp from https://github.com/tikkamasalla/stremio-morphe-patches/releases/download/v1.11.0/patches-1.11.0.mpp
+INFO: GitHub: wrote 2871427 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/tikkamasalla-stremio-morphe-patches/v1.11.0__patches-1.11.0.mpp
+INFO: Resolved patches (v1.11.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/tikkamasalla-stremio-morphe-patches/v1.11.0__patches-1.11.0.mpp
+INFO: Index: 0
+Name: Mod settings manifest
+Description: Declares the Mod settings screen in the manifest. Runs with Mod settings.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 1
+Name: Mod settings
+Description: Adds one Mod settings screen with every setting of these patches: from the top of Stremio Settings or by holding Back on TV 1.10.4 and newer, and from the top of Stremio Settings, the launcher shortcut, or App info on phone 2.x.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 2
+Name: Side-by-side install
+Description: Installs the patched app separately as Stremio Morphe (package com.stremio.one.morphe) so it can sit next to the normal Stremio instead of replacing it. Off by default.
+Enabled: false
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 3
+Name: Auto-pick best stream
+Description: Skips the stream list and plays the top ranked stream. Enable Always show stream list to see every stream.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 4
+Name: Intro Skip
+Description: Adds intro and recap skip controls for TV shows and anime in Stremio.
+
+Intro Skip v1.0.0
+Repository: https://github.com/tikkamasalla/stremio-morphe-patches
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 5
+Name: Player clock
+Description: Shows the current time and estimated finish time ('Ends at') in the player overlay on Stremio 1.6.12, matching the player clock built into newer Stremio TV versions.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 6
+Name: Hide spoilers
+Description: Hides thumbnails and synopses for unwatched episodes in Stremio.
+
+Hide spoilers v1.0.0
+Repository: https://github.com/tikkamasalla/stremio-morphe-patches
+Enabled: false
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 7
+Name: Remember tracks per show
+Description: Remembers the last audio and subtitle choice for each series and applies it to other episodes.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 8
+Name: LiveEar tap
+Description: Copies the player's buffered audio ahead of playback so the detector can build features with no extra download. Runs only while Fingerprint Lookahead is on.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 9
+Name: Remove unneeded permissions
+Description: Removes permissions that only serve ads: the advertising ID, Android's ad services, and the Play install referrer.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 10
+Name: Block tracking
+Description: Turns off Google Analytics for Firebase and the Facebook SDK's automatic events.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 11
+Name: Binge with external players
+Description: Auto-plays the next episode in the same external player when an episode finishes in Vimu, MX Player, VLC or mpv.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 12
+Name: External player progress
+Description: Saves watch progress in Stremio when playing in an external player, and starts the player at the saved position.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 13
+Name: External player progress manifest
+Description: Declares the keep-alive service for External player progress. Runs with that patch.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 14
+Name: Avoid SDH subtitles
+Description: Prefers full dialogue subtitles over SDH/CC tracks and strips sound notes when none remain.
+
+Avoid SDH v1.0.0
+Repository: https://github.com/tikkamasalla/stremio-morphe-patches
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 15
+Name: Skip broken styled subtitle lines
+Description: A styled (ASS/SSA) subtitle entry with a single time is skipped instead of stopping the video.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 16
+Name: Smoother playback
+Description: Frame-rate matching (Seamless only / Always / Off), a larger, debrid-friendly playback buffer, and no stream re-open freeze when arriving addon subtitles would not change what is on screen, for Stremio's own player.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
+
+=== Parcheo: Stremio-Phone ===
+Fecha: 2026-12-29T19:02:50Z
+APK version (inicial): 2.7.1
+Versiones candidatas: 2.7.1,2.5.0,2.4.0,1.14.1,1.14.0,1.13.1,1.12.0,1.10.4,1.6.12
+Patches version: v1.11.0
+Patches source: tikkamasalla/stremio-morphe-patches
+Channel: stable
+Brand: tikkamasalla
+Arch: arm64-v8a
+TV version: false
+Build mode: apk
+Force patch: true
+Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: true
+Patches hash: 
+DL URL: —
+
+
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/stremio/stremio-2/[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=stremio-2
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=stremio-2[0m
+[0;32m[+]   app_slug detectado: stremio-2[0m
+[0;32m[+]   Versiones candidatas (9): 2.7.1 2.5.0 2.4.0 1.14.1 1.14.0 1.13.1 1.12.0 1.10.4 1.6.12[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=stremio-2[0m
+DEBUG: HTML de uploads = 399133 bytes
+DEBUG: content tras filtro primary = 354388 bytes
+DEBUG: 234 anchors totales
+DEBUG: slugs detectados (top3): stremio-2=30, capcut=4, instagram-instagram=3
+DEBUG: slug objetivo: stremio-2 (fuente: arg)
+DEBUG: anchors descartados por slug distinto = 40
+DEBUG: versiones únicas = 30
+DEBUG   2.7.0	https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-7-0-release/
+DEBUG   2.6.1	https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-6-1-release/
+DEBUG   2.6.0	https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-6-0-release/
+DEBUG   2.5.1	https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-1-release/
+DEBUG   2.5.0	https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/
+[0;32m[+]     [page 1] max=2.7.0 min=1.3.2 total=30[0m
+[0;32m[+]     [page 1] cacheado en: temp/Stremio-Phone/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 2.7.1[0m
+[0;32m[+]   ✗ Fail-fast: 2.7.1 > max_p1=2.7.0 (ausente de APKMirror)[0m
+[0;32m[+]   🔎 Candidata #2: 2.5.0[0m
+[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
+[0;32m[+]   → Versión seleccionada: 2.5.0[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+]   (sin whitelist para 2.5.0)[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 3 variantes encontradas
+  - BUNDLE arch=universal              dpi=160-640dpi     splits=31 vc=20500000     https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-3-android-apk-download/
+  - BUNDLE arch=universal              dpi=120-480dpi     splits= 8 vc=20500000     https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits=27 vc=20500000     https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-2-android-apk-download/
+INFO: sin whitelist, sin filtro por versionCode
+INFO: elegida BUNDLE arch=universal dpi=120-480dpi splits=8 vc=20500000
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-android-apk-download/download/?key=d2f60ca7d2b71d32c50d62788eae562c3689cb8c
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-android-apk-download/download/?key=d2f60ca7d2b71d32c50d62788eae562c3689cb8c[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16854927&key=ae076623686bc0b2fdde9792285bc4f23ed300e9
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16854927&key=ae076623686bc0b2fdde9792285bc4f23ed300e9[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → descarga OK (261254052 bytes)
+[0;32m[+] APK descargada y verificada: temp/Stremio-Phone/raw.apk[0m
+
+=== Fin dl_apkmirror ===
+
+
+=== APKEditor merge (anti-split) ===
+
+00.000 I: [MERGE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+      -i = temp/Stremio-Phone/raw.apkm
+      -o = temp/Stremio-Phone/raw.apk 
+ ____________________________________ 
+00.011 I: [MERGE] Extracting to: temp/Stremio-Phone/tmp_1b4923d7
+00.505 I: [MERGE] Searching apk files ...
+00.515 I: [MERGE] Found apk files: 35
+00.573 I: [MERGE] Found modules: 35
+00.642 I: [MERGE] Merging: base
+00.642 I: [MERGE] Added [base] classes.dex -> classes.dex
+00.642 I: [MERGE] Added [base] classes2.dex -> classes2.dex
+00.642 I: [MERGE] Added [base] classes3.dex -> classes3.dex
+00.758 I: [MERGE] Merging: split_config.sv
+00.769 I: [MERGE] Merging: split_config.ko
+00.777 I: [MERGE] Merging: split_config.in
+00.784 I: [MERGE] Merging: split_config.arm64_v8a
+00.785 I: [MERGE] Merging: split_config.ms
+00.792 I: [MERGE] Merging: split_config.vi
+00.800 I: [MERGE] Merging: split_config.th
+00.806 I: [MERGE] Merging: split_config.ar
+00.812 I: [MERGE] Merging: split_config.ja
+00.817 I: [MERGE] Merging: split_config.xxhdpi
+00.822 I: [MERGE] Merging: split_config.it
+00.829 I: [MERGE] Merging: split_config.en
+00.838 I: [MERGE] Merging: split_config.et
+00.844 I: [MERGE] Merging: split_config.mdpi
+00.848 I: [MERGE] Merging: split_config.zh
+00.859 I: [MERGE] Merging: split_config.es
+00.869 I: [MERGE] Merging: split_config.fi
+00.882 I: [MERGE] Merging: split_config.ru
+00.895 I: [MERGE] Merging: split_config.x86
+00.895 I: [MERGE] Merging: split_config.pt
+00.910 I: [MERGE] Merging: split_config.de
+00.921 I: [MERGE] Merging: split_config.x86_64
+00.922 I: [MERGE] Merging: split_config.hi
+00.935 I: [MERGE] Merging: split_config.pl
+00.947 I: [MERGE] Merging: split_config.tr
+00.959 I: [MERGE] Merging: split_config.nl
+00.968 I: [MERGE] Merging: split_config.ldpi
+00.975 I: [MERGE] Merging: split_config.tvdpi
+00.984 I: [MERGE] Merging: split_config.xhdpi
+00.996 I: [MERGE] Merging: split_config.uk
+01.012 I: [MERGE] Merging: split_config.fr
+01.028 I: [MERGE] Merging: split_config.hdpi
+01.036 I: [MERGE] Merging: split_config.armeabi_v7a
+01.036 I: [MERGE] Merging: split_config.hu
+01.074 I: [MERGE] Sanitizing manifest ...
+01.100 I: [MERGE] Applying: extractNativeLibs=true
+01.100 I: [MERGE] Writing apk ...
+01.109 I: [MERGE] Buffering compress changed files ...
+02.009 I: [MERGE] Writing files: 731
+02.118 I: [MERGE] Writing signature block ...
+03.431 I: [MERGE] Saved to: temp/Stremio-Phone/raw.apk
+
+=== Fin APKEditor merge ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 2.5.0
+Candidatos (tras filtro): 2
+  - Side-by-side install
+  - Hide spoilers
+=== Fin filtro ===
+
+
+--- Argumentos de parches (2) ---
+  -d=Side-by-side install
+  -e=Hide spoilers
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/tikkamasalla/stremio-morphe-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v1.11.0 @ https://github.com/tikkamasalla/stremio-morphe-patches/releases/download/v1.11.0/patches-1.11.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.11.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/tikkamasalla-stremio-morphe-patches/v1.11.0__patches-1.11.0.mpp (2871427 bytes)
+INFO: Resolved patches (v1.11.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/tikkamasalla-stremio-morphe-patches/v1.11.0__patches-1.11.0.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.stremio.one v2.5.0...
+INFO: Skipping disabled: Side-by-side install
+INFO: Applying 16 patches...
+INFO: Deleting existing temporary files directory
+INFO: Decoding all resources
+INFO: Leaving 107 native library files in the input APK
+INFO: Sanitizing unpatched strings
+INFO: Escaping strings
+INFO: Executing patches
+INFO: Building instruction indexes for 13201 classes...
+Dec 29, 2026 7:03:36 PM app.tikkamasalla.stremio.introskip.AutoPickPatchKt autoPickPatch$lambda$0$0
+INFO: hook not in this Stremio version: stream list screen of 1.6.12 / 1.10.x (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.StreamsObserverFingerprint@267482af)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.AutoPickPatchKt autoPickPatch$lambda$0$0
+INFO: hook not in this Stremio version: main activity (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.MainActivityOnCreateFingerprint@2b749aa8)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.AutoPickPatchKt autoPickPatch$lambda$0$0
+INFO: hook not in this Stremio version: episode list of 1.6.12 / 1.10.x (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.EpisodeSelectedFingerprint@130dbe60)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.AutoPickPatchKt autoPickPatch$lambda$0$0
+INFO: hook not in this Stremio version: rows in the 1.6.12 settings screens (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.AutoPrefsFingerprint@300ef9bf)
+INFO: Applied: Auto-pick best stream
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.subs.SdhAvoidPatchKt avoidSdhPatch$lambda$0$0
+INFO: hook not in this Stremio version: Media3 PlayerView.setPlayer (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.PlayerViewSetPlayerFingerprint@34ef8a81)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.subs.SdhAvoidPatchKt avoidSdhPatch$lambda$0$0
+INFO: hook not in this Stremio version: PlayerFragment.startStreamPlayback of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.StartStreamPlaybackFingerprint@6678a6d8)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.subs.SdhAvoidPatchKt avoidSdhPatch$lambda$0$0
+INFO: hook not in this Stremio version: CuesWithTimingSubtitle (Failed to match the fingerprint: app.tikkamasalla.stremio.subs.CuesWithTimingSubtitleFingerprint@1303fb71)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Overlapping lines in addon subtitles
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.subs.SdhAvoidPatchKt avoidSdhPatch$lambda$0$0
+INFO: hook not in this Stremio version: rows in the 1.6.12 settings screens (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.PreferencesFragmentOnCreatePreferencesFingerprint@36921ad0)
+INFO: Applied: Avoid SDH subtitles
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.progress.ExternalProgressPatchKt externalPlayerProgressPatch$lambda$0$0
+INFO: hook not in this Stremio version: PlayerFragment.openInExternalPlayer of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.progress.OpenInExternalPlayerFingerprint@67aa63eb)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: External player: passing the chosen subtitle along
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: External player: saving progress after both apps were closed
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.progress.ExternalProgressPatchKt externalPlayerProgressPatch$lambda$0$0
+INFO: hook not in this Stremio version: PlayerFragment.onExternalPlayerResult of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.progress.ExternalPlayerResultFingerprint@310ac507)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.progress.ExternalProgressPatchKt externalPlayerProgressPatch$lambda$0$0
+INFO: hook not in this Stremio version: StremioApi.playerTimeChanged (log only) (Failed to match the fingerprint: app.tikkamasalla.stremio.progress.PlayerTimeChangedFingerprint@35173566)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.progress.BingePatchKt bingeExternalPatch$lambda$0$0
+INFO: hook not in this Stremio version: rows in the 1.6.12 settings screens (Failed to match the fingerprint: app.tikkamasalla.stremio.progress.BingePrefsFingerprint@3a767b44)
+INFO: Applied: Binge with external players
+INFO: Applied: Block tracking
+INFO: Applied: External player progress
+INFO: Applied: External player progress manifest
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: episode card of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.CardVideoItemBindFingerprint@54d51396)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: details header of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.MetaDetailsBindFingerprint@5befc6a9)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: episode list resume (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.VideosListOnResumeFingerprint@7c6dba37)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: episode list observer (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.VideosListOnCreateObserverFingerprint@2990626d)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: Video label (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.VideoLabelFingerprint@55258d6a)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: Video label with date (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.VideoLabelWithDateFingerprint@705ac3e9)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.SpoilerPatchKt hideSpoilersPatch$lambda$0$0
+INFO: hook not in this Stremio version: rows in the 1.6.12 settings screens (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.PreferencesFragmentOnCreatePreferencesFingerprint@36921ad0)
+INFO: Applied: Hide spoilers
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.IntroSkipPatchKt introSkipPatch$lambda$0$0
+INFO: hook not in this Stremio version: player screen (Could not find class: Lcom/stremio/tv/views/player/PlayerFragment;)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.IntroSkipPatchKt introSkipPatch$lambda$0$0
+INFO: hook not in this Stremio version: TV main activity (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.MainActivityOnCreateFingerprint@2b749aa8)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.IntroSkipPatchKt introSkipPatch$lambda$0$0
+INFO: hook not in this Stremio version: Media3 PlayerView.setPlayer (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.PlayerViewSetPlayerFingerprint@34ef8a81)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.IntroSkipPatchKt introSkipPatch$lambda$0$0
+INFO: hook not in this Stremio version: Media3 ExoPlayerImpl.setVideoSurfaceView (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.ExoPlayerSetVideoSurfaceViewFingerprint@7053afb4)
+Dec 29, 2026 7:03:37 PM app.tikkamasalla.stremio.introskip.IntroSkipPatchKt introSkipPatch$lambda$0$0
+INFO: hook not in this Stremio version: PlayerFragment.startStreamPlayback of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.StartStreamPlaybackFingerprint@6678a6d8)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.introskip.IntroSkipPatchKt introSkipPatch$lambda$0$0
+INFO: hook not in this Stremio version: rows in the 1.6.12 settings screens (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.PreferencesFragmentOnCreatePreferencesFingerprint@36921ad0)
+INFO: Applied: Intro Skip
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: SampleQueue.format (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarFormatFingerprint@3c33855)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Fingerprint Lookahead: listening during playback
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: SampleQueue.sampleData(DataReader) (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarDataReaderOffsetFingerprint@31bc03a8)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: SampleQueue.sampleData(ParsableByteArray) (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarParsableOffsetFingerprint@621643f3)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: SampleQueue.sampleMetadata (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarMetadataFingerprint@7eec5369)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: ExoPlayerImpl.stop (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarPlayerStopFingerprint@6477cd71)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: ExoPlayerImpl.release (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarPlayerReleaseFingerprint@35073314)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.liveear.LiveEarPatchKt liveEarPatch$lambda$0$0
+INFO: hook not in this Stremio version: SampleQueue.release (Failed to match the fingerprint: app.tikkamasalla.stremio.liveear.LiveEarReleaseFingerprint@655ee79c)
+INFO: Applied: LiveEar tap
+INFO: Applied: Mod settings
+INFO: Applied: Mod settings manifest
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.introskip.PlayerClockPatchKt playerClockPatch$lambda$0$0
+INFO: hook not in this Stremio version: PlayerFragment.startStreamPlayback of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.StartStreamPlaybackFingerprint@6678a6d8)
+INFO: Applied: Player clock
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.introskip.TrackMemoryPatchKt trackMemoryPatch$lambda$0$0
+INFO: hook not in this Stremio version: track dialog of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.TrackSelectFingerprint@62eb45ab)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.introskip.TrackMemoryPatchKt trackMemoryPatch$lambda$0$0
+INFO: hook not in this Stremio version: player listener of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.TracksChangedFingerprint@60091cb9)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.introskip.TrackMemoryPatchKt trackMemoryPatch$lambda$0$0
+INFO: hook not in this Stremio version: PlayerFragment.startStreamPlayback of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.StartStreamPlaybackFingerprint@6678a6d8)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Remember tracks: subtitles off, and the choice before playback starts
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.introskip.TrackMemoryPatchKt trackMemoryPatch$lambda$0$0
+INFO: hook not in this Stremio version: rows in the 1.6.12 settings screens (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.TrackPrefsFingerprint@523a57c2)
+INFO: Applied: Remember tracks per show
+INFO: Applied: Remove unneeded permissions
+ERROR: Failed: Skip broken styled subtitle lines
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: Media3 audio renderer (Landroidx/media3/common/Format; not found)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: FLAC audio with large frames
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: ExoPlayer wrapper (Failed to match the fingerprint: app.tikkamasalla.stremio.tuning.ExoWrapperConstructorFingerprint@390c52b5)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Larger playback buffer
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: subtitle transcoding of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.tuning.MediaPlayerFingerprint@2799a198)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Overlapping subtitle lines inside the video file
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: frame-rate hint of ExoPlayer (Failed to match the fingerprint: app.tikkamasalla.stremio.tuning.CreatePlayerFingerprint@1814d866)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: subtitle re-open gate of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.introskip.StartStreamPlaybackFingerprint@6678a6d8)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Arriving subtitles without a re-open of the stream
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: silent frame-rate switch of 1.12.0 (Failed to match the fingerprint: app.tikkamasalla.stremio.tuning.PlayerEffects112Fingerprint@5df8f04e)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: silent frame-rate switch of 1.10.4 (Failed to match the fingerprint: app.tikkamasalla.stremio.tuning.MediaPlayer110Fingerprint@74a00e61)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.tuning.PlayerTuningPatchKt playerTuningPatch$lambda$0$0
+INFO: hook not in this Stremio version: silent frame-rate switch of 1.6.12 (Failed to match the fingerprint: app.tikkamasalla.stremio.tuning.MediaPlayerFingerprint@2799a198)
+Dec 29, 2026 7:03:38 PM app.tikkamasalla.stremio.HookReportKt inactive
+WARNING: NOT AVAILABLE on Stremio 2.5.0: Match frame rate: silent switch behind the loading screen
+INFO: Applied: Smoother playback
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 2663 unchanged extension classes to 1 DEX files
+INFO: Changed 44 of 15874 classes to mutable
+INFO: Writing 44 new classes to new DEX files
+INFO: Processing 44 classes (single threaded mode)
+INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798571015766/patcher/patched/newDex
+INFO: Stripped 34 modified and 0 removed classes from 2 original DEX files
+INFO: Carried the baseline profile over to 3 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 78 lib files
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Reusing 647 unchanged archive entries, rebuilding 2 entries, dropping 78 entries, leaving out 4 replaced entries
+INFO: Resource APK scan: 100ms write: 500ms
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Stremio-Phone-v2.5.0-tikkamasalla-v1.11.0-arm64-v8a.apk
+INFO: Patching took 4.5 seconds
+
+═══════════════════════════════════════════════════════════════
+  ✅ ÉXITO: Stremio-Phone  (54s)
+     APK:      Stremio-Phone-v2.5.0-tikkamasalla-v1.11.0-arm64-v8a.apk
+     APK ver:  2.5.0
+     Parches:  v1.11.0
+     Hash:     ...
+═══════════════════════════════════════════════════════════════
+
+
+--- Fin del parcheo ---
+APK final: build/Stremio-Phone-v2.5.0-tikkamasalla-v1.11.0-arm64-v8a.apk
+Fecha de fin: 2026-12-29T19:03:41Z
