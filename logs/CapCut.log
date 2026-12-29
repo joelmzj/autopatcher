@@ -4,7 +4,7 @@
      Repo:    durgesh0505/chiggi_morphe_patches
      Pkg:     com.lemon.lvoverseas
      Canal:   stable  |  Brand: durgesh0505  |  Arch: arm64-v8a
-     Inicio:  2026-12-29T19:32:28Z
+     Inicio:  2026-12-29T22:00:43Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -125,8 +125,8 @@ Compatible packages:
 		20.7.0
 
 Index: 21
-Name: Block All Login Screens
-Description: Stops the central login action and reports cancellation to its callback. Server-session features become unavailable instead of opening login.
+Name: Remove Login Prompts
+Description: Suppresses export login prompts. Cloud, AI and social server features still require a real session.
 Enabled: true
 Compatible packages:
 	Package name: com.lemon.lvoverseas
@@ -134,8 +134,8 @@ Compatible packages:
 		20.7.0
 
 Index: 22
-Name: Remove Login Prompts
-Description: Suppresses export login prompts. Cloud, AI and social server features still require a real session.
+Name: Block All Login Screens
+Description: Stops the central login action and reports cancellation to its callback. Server-session features become unavailable instead of opening login.
 Enabled: true
 Compatible packages:
 	Package name: com.lemon.lvoverseas

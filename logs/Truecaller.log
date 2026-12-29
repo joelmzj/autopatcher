@@ -4,18 +4,18 @@
      Repo:    heval99/Heval-Morphe-Patches
      Pkg:     com.truecaller
      Canal:   dev  |  Brand: heval99  |  Arch: arm64-v8a
-     Inicio:  2026-12-29T19:32:24Z
+     Inicio:  2026-12-29T22:00:38Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v4.0.0 @ https://github.com/heval99/Heval-Morphe-Patches/releases/download/v4.0.0/patches-4.0.0.mpp
-INFO: Latest dev via patches-bundle.json: v4.0.0
-INFO: GitHub: downloading patches-4.0.0.mpp from https://github.com/heval99/Heval-Morphe-Patches/releases/download/v4.0.0/patches-4.0.0.mpp
-INFO: GitHub: wrote 10316195 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/heval99-Heval-Morphe-Patches/v4.0.0__patches-4.0.0.mpp
-INFO: Resolved patches (v4.0.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/heval99-Heval-Morphe-Patches/v4.0.0__patches-4.0.0.mpp
+INFO: GitHub: bundle (dev) → v4.1.0-dev.1 @ https://github.com/heval99/Heval-Morphe-Patches/releases/download/v4.1.0-dev.1/patches-4.1.0-dev.1.mpp
+INFO: Latest dev via patches-bundle.json: v4.1.0-dev.1
+INFO: GitHub: downloading patches-4.1.0-dev.1.mpp from https://github.com/heval99/Heval-Morphe-Patches/releases/download/v4.1.0-dev.1/patches-4.1.0-dev.1.mpp
+INFO: GitHub: wrote 10377694 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/heval99-Heval-Morphe-Patches/v4.1.0-dev.1__patches-4.1.0-dev.1.mpp
+INFO: Resolved patches (v4.1.0-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/heval99-Heval-Morphe-Patches/v4.1.0-dev.1__patches-4.1.0-dev.1.mpp
 INFO: Index: 19
 Name: Remove screenshot restriction
 Description: Allows screenshots and screen recording in apps that block them, also on password screens. The app's own setting for this then has no effect.
@@ -26,7 +26,7 @@ Name: Change version code
 Description: Raises the app's version code so the Play Store stops offering updates. Use it in every later build too, or the update will not install.
 Enabled: false
 
-Index: 635
+Index: 633
 Name: Disable ads
 Description: Removes all ads.
 Enabled: true
@@ -37,7 +37,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 636
+Index: 634
 Name: Patch settings
 Description: Adds a screen to turn supported features on or off.
 Enabled: true
@@ -48,7 +48,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 637
+Index: 635
 Name: Group calls
 Description: Lets you choose how the new call log groups calls.
 Enabled: true
@@ -59,7 +59,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 638
+Index: 636
 Name: Hide after-call screen for contacts
 Description: Hides the after-call screen for saved contacts.
 Enabled: true
@@ -70,7 +70,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 639
+Index: 637
 Name: Hide Assistant tab
 Description: Turns off Call Assistant and hides its tab.
 Enabled: true
@@ -81,7 +81,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 640
+Index: 638
 Name: Hide Blocking tab
 Description: Hides the Blocking tab from the bottom navigation bar.
 Enabled: true
@@ -92,7 +92,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 641
+Index: 639
 Name: Hide business media
 Description: Hides brand images, videos and campaign cards on business contacts.
 Enabled: true
@@ -103,7 +103,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 642
+Index: 640
 Name: Hide call log filters
 Description: Hides the filter bar above the call log.
 Enabled: true
@@ -114,7 +114,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 643
+Index: 641
 Name: Hide family button
 Description: Turns off Family Protection and the Family plan and hides their button.
 Enabled: true
@@ -125,7 +125,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 644
+Index: 642
 Name: Hide frequently called contacts
 Description: Hides the row of frequently called contacts above the call log.
 Enabled: true
@@ -136,7 +136,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 645
+Index: 643
 Name: Hide important senders
 Description: Hides the Important senders section in the Messages tab.
 Enabled: true
@@ -147,7 +147,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 646
+Index: 644
 Name: Hide inbox cards
 Description: Hides the info and promo cards above the Messages inbox.
 Enabled: true
@@ -158,7 +158,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 647
+Index: 645
 Name: Hide inbox categories
 Description: Hides the Categories section in the Messages tab.
 Enabled: true
@@ -169,7 +169,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 648
+Index: 646
 Name: Hide Verify on LinkedIn
 Description: Hides the Verify on LinkedIn promo on your profile.
 Enabled: true
@@ -180,7 +180,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 649
+Index: 647
 Name: Hide Messages tab
 Description: Hides the Messages tab from the bottom navigation bar.
 Enabled: true
@@ -191,7 +191,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 650
+Index: 648
 Name: Hide Premium tab
 Description: Hides the Premium tab and the Premium entry in settings.
 Enabled: true
@@ -202,7 +202,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 651
+Index: 649
 Name: Hide profile menu items
 Description: Adds switches to hide items in the profile menu.
 Enabled: true
@@ -213,7 +213,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 652
+Index: 650
 Name: Hide promotions
 Description: Hides promo banners, referral offers, share and invite cards and the Who viewed me banner after calls.
 Enabled: true
@@ -224,7 +224,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 653
+Index: 651
 Name: Hide Scam feed
 Description: Turns off the Scam feed, its tab and its notifications.
 Enabled: true
@@ -235,7 +235,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 654
+Index: 652
 Name: Hide subscription offers
 Description: Hides the plan purchase buttons in Settings > Premium.
 Enabled: true
@@ -246,7 +246,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 655
+Index: 653
 Name: Hide surveys
 Description: Hides Truecaller's feedback surveys, such as "Did we show the right name?".
 Enabled: true
@@ -257,7 +257,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 656
+Index: 654
 Name: Hide Wear OS settings
 Description: Hides the Wear OS entry in settings.
 Enabled: true
@@ -268,7 +268,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 657
+Index: 655
 Name: Hide You tab
 Description: Hides the You tab and puts the profile button back in the search bar.
 Enabled: true
@@ -279,7 +279,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 658
+Index: 656
 Name: Restore classic call log
 Description: Shows the classic call log. The switches that change the new call log then do nothing.
 Enabled: true
@@ -290,7 +290,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 659
+Index: 657
 Name: Return to call log after calls
 Description: Stops the contact page from opening after calls you make in Truecaller.
 Enabled: true
@@ -301,7 +301,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 660
+Index: 658
 Name: Show caller number in call log
 Description: Shows the caller's number in the new call log for callers who aren't in your contacts.
 Enabled: true
@@ -312,7 +312,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 661
+Index: 659
 Name: Show the time on older calls
 Description: Shows the time next to the day on older calls in the new call log.
 Enabled: true
@@ -323,7 +323,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 662
+Index: 660
 Name: Swap call answer and decline buttons
 Description: Puts the answer button on the left and the decline button on the right for incoming calls.
 Enabled: true
@@ -334,7 +334,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 663
+Index: 661
 Name: Tap call history to call
 Description: Tapping a call in the new call log calls the number instead of opening the profile.
 Enabled: true
@@ -345,7 +345,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 664
+Index: 662
 Name: Floating navigation bar
 Description: Turns the bottom bar into a floating glass bar.
 Enabled: true
@@ -356,7 +356,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 665
+Index: 663
 Name: Plain caller announcement
 Description: Announce caller ID says "Call from <name>" without mentioning Truecaller.
 Enabled: true
@@ -367,7 +367,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 666
+Index: 664
 Name: Disable auto-launch
 Description: Stops Truecaller from opening itself in the background.
 Enabled: true
@@ -378,7 +378,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 667
+Index: 665
 Name: Block number patterns
 Description: Blocks calls from numbers that match your patterns of 3 or more digits, like +1800555#### or 0140*, but never contacts.
 Enabled: true
@@ -389,7 +389,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 668
+Index: 666
 Name: Hide poor network warning
 Description: Hides the "Your network is poor" tooltip on the in-call screen.
 Enabled: true
@@ -400,7 +400,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 669
+Index: 667
 Name: Disable contact upload
 Description: Stops uploading your contacts. Chat can no longer find which contacts use it, and Call Assistant no longer knows your contacts.
 Enabled: true
@@ -411,7 +411,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 670
+Index: 668
 Name: GmsCore support
 Description: Makes Google sign-in and Google services work. Requires MicroG 8. Needed for Google Drive backup.
 Enabled: true
@@ -422,7 +422,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 671
+Index: 669
 Name: Disable call button haptics
 Description: Stops the vibration when you answer or decline a call.
 Enabled: true
@@ -433,7 +433,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 672
+Index: 670
 Name: Disable nags
 Description: Hides default app, permission, survey and profile reminders and the call log promo cards.
 Enabled: true
@@ -444,7 +444,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 673
+Index: 671
 Name: Private read receipts
 Description: Stops sending read receipts but still shows when others read yours.
 Enabled: true
@@ -455,7 +455,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 674
+Index: 672
 Name: Hide typing status
 Description: Stops chats showing others that you are typing.
 Enabled: true
@@ -466,7 +466,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 675
+Index: 673
 Name: Disable Who viewed me
 Description: Stops Truecaller telling others you viewed their profile. You no longer see who viewed yours.
 Enabled: true
@@ -477,7 +477,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 676
+Index: 674
 Name: Hide ad controls in Privacy Center
 Description: Hides the "Control how ads appear to you" row in Privacy Center.
 Enabled: true
@@ -488,7 +488,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 677
+Index: 675
 Name: Hide in recent apps
 Description: Hides what Truecaller shows in the recent apps screen. Needs Android 13 or newer.
 Enabled: true
@@ -499,7 +499,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 678
+Index: 676
 Name: Privacy defaults
 Description: Turns the Privacy Center sharing options off unless you opt in.
 Enabled: true
@@ -510,7 +510,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 679
+Index: 677
 Name: Turn off Ad Campaign Analytics
 Description: Turns Ad Campaign Analytics off unless you turn it on in Privacy Center.
 Enabled: true
@@ -521,7 +521,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 680
+Index: 678
 Name: Hide Search in Truecaller
 Description: Removes "Search in Truecaller" from the text selection menu.
 Enabled: true
@@ -532,7 +532,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 681
+Index: 679
 Name: Spoof signature
 Description: Fixes Google features that check the app's original signature.
 Enabled: true
@@ -543,7 +543,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 682
+Index: 680
 Name: Fix T9 contact search
 Description: Fixes T9 search not finding new contacts.
 Enabled: true
@@ -554,7 +554,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 683
+Index: 681
 Name: Disable telemetry
 Description: Disables analytics, tracking and crash reporting.
 Enabled: true
@@ -565,7 +565,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 684
+Index: 682
 Name: Disable update prompts
 Description: Disables the update prompts.
 Enabled: true
@@ -576,7 +576,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 685
+Index: 683
 Name: Use SMS for verification codes
 Description: Reads the verification code from SMS instead of Google Play services.
 Enabled: true
@@ -587,7 +587,7 @@ Compatible packages:
 	Version codes:
 		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
 
-Index: 686
+Index: 684
 Name: Enable Premium
 Description: Unlocks premium features. Server features like Who viewed me stay locked.
 Enabled: true
