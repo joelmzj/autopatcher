@@ -97,8 +97,8 @@ https://github.com/joelmzj/autopatcher
 ### YouTubeMusic-Morphe (`app.morphe.android.apps.youtube.music`)
 
 - **App:** v9.40.51
-- **Parches:** v2.9.0-dev.4 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
-- **Actualizado:** 2026-12-28 20:31 UTC
+- **Parches:** v2.9.0-dev.6 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+- **Actualizado:** 2026-12-29 17:54 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.apps.youtube.music%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTubeMusic-Morphe%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTubeMusic-Morphe-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -119,8 +119,8 @@ https://github.com/joelmzj/autopatcher
 ### YouTube-Morphe (`app.morphe.android.youtube`)
 
 - **App:** v21.40.166
-- **Parches:** v2.9.0-dev.4 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
-- **Actualizado:** 2026-12-28 20:31 UTC
+- **Parches:** v2.9.0-dev.6 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+- **Actualizado:** 2026-12-29 17:54 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.youtube%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTube-Morphe%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTube-Morphe-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -141,8 +141,8 @@ https://github.com/joelmzj/autopatcher
 ### YouTube-Tablet-Morphe (`app.morphe.android.youtube`)
 
 - **App:** v20.26.46
-- **Parches:** v2.9.0-dev.4 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
-- **Actualizado:** 2026-12-28 20:32 UTC
+- **Parches:** v2.9.0-dev.6 (dev) · [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches)
+- **Actualizado:** 2026-12-29 17:55 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.youtube%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTube-Tablet-Morphe%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTube-Tablet-Morphe-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -171,12 +171,12 @@ https://github.com/joelmzj/autopatcher
 ^X-
 ```
 
-### Google-Photos (`app.morphe.android.apps.photos`)
+### Google-Photos (`com.google.android.apps.photos.x0r`)
 
-- **App:** v7.98.0.1007591100
-- **Parches:** v1.25.0 (stable) · [rushiranpise/morphe-patches](https://github.com/rushiranpise/morphe-patches)
-- **Actualizado:** 2026-12-28 01:53 UTC
-- **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522app.morphe.android.apps.photos%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Google-Photos%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EGoogle-Photos-%255C%2522%257D%2522%257D)
+- **App:** v8.4.0.1038368332
+- **Parches:** v1.166.2 (stable) · [k4z3x0r/kazexor-patches](https://github.com/k4z3x0r/kazexor-patches)
+- **Actualizado:** 2026-12-29 17:56 UTC
+- **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.google.android.apps.photos.x0r%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Google-Photos%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EGoogle-Photos-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
 ^Google-Photos-
@@ -207,8 +207,8 @@ https://github.com/joelmzj/autopatcher
 ### Stremio-TV (`com.stremio.one`)
 
 - **App:** v1.14.1
-- **Parches:** v1.10.0 (stable) · [tikkamasalla/stremio-morphe-patches](https://github.com/tikkamasalla/stremio-morphe-patches)
-- **Actualizado:** 2026-12-27 17:16 UTC
+- **Parches:** v1.11.0 (stable) · [tikkamasalla/stremio-morphe-patches](https://github.com/tikkamasalla/stremio-morphe-patches)
+- **Actualizado:** 2026-12-29 17:57 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.stremio.one%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Stremio-TV%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EStremio-TV-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -218,8 +218,8 @@ https://github.com/joelmzj/autopatcher
 ### Stremio-Phone (`com.stremio.one`)
 
 - **App:** v2.5.0
-- **Parches:** v1.10.0 (stable) · [tikkamasalla/stremio-morphe-patches](https://github.com/tikkamasalla/stremio-morphe-patches)
-- **Actualizado:** 2026-12-27 17:17 UTC
+- **Parches:** v1.11.0 (stable) · [tikkamasalla/stremio-morphe-patches](https://github.com/tikkamasalla/stremio-morphe-patches)
+- **Actualizado:** 2026-12-29 17:58 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.stremio.one%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Stremio-Phone%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EStremio-Phone-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -316,9 +316,9 @@ https://github.com/joelmzj/autopatcher
 
 ### Spotify (`com.spotify.music`)
 
-- **App:** v9.2.8.2987
-- **Parches:** v1.159.0-dev.2 (dev) · [k4z3x0r/kazexor-patches](https://github.com/k4z3x0r/kazexor-patches)
-- **Actualizado:** 2026-12-18 18:33 UTC
+- **App:** v9.2.0.2053
+- **Parches:** unknown (dev) · [CasketPizza/MorphePatches](https://github.com/CasketPizza/MorphePatches)
+- **Actualizado:** 2026-12-29 18:01 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.spotify.music%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Spotify%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ESpotify-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -356,6 +356,28 @@ https://github.com/joelmzj/autopatcher
 - **Cadena regex (manual):**
 ```text
 ^Vk-
+```
+
+### Truecaller (`com.truecaller`)
+
+- **App:** v26.49.9
+- **Parches:** v4.0.0-dev.12 (dev) · [heval99/Heval-Morphe-Patches](https://github.com/heval99/Heval-Morphe-Patches)
+- **Actualizado:** 2026-12-29 18:02 UTC
+- **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.truecaller%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Truecaller%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ETruecaller-%255C%2522%257D%2522%257D)
+- **Cadena regex (manual):**
+```text
+^Truecaller-
+```
+
+### CapCut (`com.lemon.lvoverseas`)
+
+- **App:** v20.7.0
+- **Parches:** v1.28.0 (stable) · [durgesh0505/chiggi_morphe_patches](https://github.com/durgesh0505/chiggi_morphe_patches)
+- **Actualizado:** 2026-12-29 18:02 UTC
+- **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.lemon.lvoverseas%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522CapCut%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ECapCut-%255C%2522%257D%2522%257D)
+- **Cadena regex (manual):**
+```text
+^CapCut-
 ```
 
 ---
