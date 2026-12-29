@@ -53,7 +53,6 @@ declare -g __APKMIRROR_CAT__=""
 declare -g __APKMIRROR_EXAMPLE_URL__=""
 
 # 🔧 FALLBACK VERSIONES: contexto para whitelist por candidata
-# Seteadas por build.sh antes de llamar a dl_apkmirror.
 declare -g __DL_APKMIRROR_PKG__=""
 declare -g __DL_APKMIRROR_JSON__=""
 declare -g __DL_APKMIRROR_RAW_JSON__=""
@@ -434,16 +433,10 @@ get_apkmirror_resp() {
 # ==============================================================================
 # 🔧 FALLBACK VERSIONES: dl_apkmirror
 # ------------------------------------------------------------------------------
-# Cambios respecto a versión anterior:
-#   - Arg 2 es `versions_csv` (una o varias versiones, orden descendente,
-#     separadas por coma) en lugar de una sola `version`.
-#   - Loop interno sobre candidatas (v1 → v2 → ...) hasta encontrar o agotar.
-#   - Caché de páginas en `temp/$app/pages/page_N.txt` (reutilizada entre
-#     candidatas).
-#   - Fail-fast: si v > max_p1 (demasiado nueva) → skip candidata.
-#   - Whitelist por candidata: se calcula solo cuando la candidata se
-#     encuentra (no se desperdicia en fallidas).
-#   - Escribe la versión encontrada en `temp/$app/found_version.txt`.
+# Cambios aplicados en este archivo:
+#   BUG 1 — found_version.txt se escribe SIEMPRE (ambos paths: URL directa + search)
+#   BUG 2 — app_slug se extrae de uploads_url y se pasa a `list` (filtro de anchors)
+#   BUG 4 — flag pages_exhausted: mensaje "No hay más páginas" solo 1 vez
 #
 # Contexto requerido (variables globales, seteadas por build.sh):
 #   __DL_APKMIRROR_PKG__      - package name (para whitelist)
@@ -508,7 +501,6 @@ dl_apkmirror() {
         pr "URL de release directa detectada en config: $url"
         release_url="$url"
         # Con URL directa, no hay version fallback (la URL fija la versión).
-        # Se asume que el usuario la ha fijado a propósito.
         found_version="${candidates[0]}"
     fi
 
@@ -540,6 +532,18 @@ dl_apkmirror() {
         pr "URL de uploads: $uploads_url"
 
         # --------------------------------------------------------------
+        # 🔧 FIX BUG 2: extraer app_slug de uploads_url (?appcategory=X)
+        # Se pasa a `list` para que filtre anchors por app path.
+        # --------------------------------------------------------------
+        local app_slug=""
+        app_slug=$(echo "$uploads_url" | grep -oE 'appcategory=[^&]+' | cut -d= -f2 || true)
+        if [ -n "$app_slug" ]; then
+            pr "  app_slug detectado: $app_slug"
+        else
+            pr "  (app_slug no detectado — list usará fallback a mayoría)"
+        fi
+
+        # --------------------------------------------------------------
         # Paso 0c: búsqueda de versión con fallback, caché y fail-fast
         # --------------------------------------------------------------
         pr "  Versiones candidatas (${#candidates[@]}): ${candidates[*]}"
@@ -549,6 +553,8 @@ dl_apkmirror() {
         local -A page_next_url     # page_N → next URL (para iterar)
         local last_cached_page=0
         local last_cached_url="$uploads_url"   # URL de la siguiente página a fetchear
+        # 🔧 FIX BUG 4: flag para no repetir "No hay más páginas" por candidata
+        local pages_exhausted=false
 
         # Helper inline: max y min de una página
         _page_max() { echo "$1" | cut -f1 | sort -V | tail -n1; }
@@ -585,8 +591,9 @@ dl_apkmirror() {
                 return 1
             }
 
+            # 🔧 FIX BUG 2: pasar app_slug a `list` (filtro por app path)
             local vers_output
-            vers_output=$(echo "$uploads_html" | python3 "$search_py" list true 2>"$log_stderr")
+            vers_output=$(echo "$uploads_html" | python3 "$search_py" list true "$app_slug" 2>"$log_stderr")
             if [ -s "$log_stderr" ]; then cat "$log_stderr" >&2; fi
 
             if [ -z "$vers_output" ]; then
@@ -662,57 +669,56 @@ dl_apkmirror() {
             local max_p1
             max_p1=$(_page_max "${page_vers_cache[1]}")
             if ! printf '%s\n%s\n' "$candidate" "$max_p1" | sort -V -C >/dev/null 2>&1; then
-                # sort -V -C devuelve != 0 si NO está ordenado asc
-                # → candidate > max_p1 → ausente de APKMirror (demasiado nueva)
                 pr "  ✗ Fail-fast: $candidate > max_p1=$max_p1 (ausente de APKMirror)"
                 candidates_failed_ff=$((candidates_failed_ff + 1))
                 continue
             fi
 
             # ---------- Fase 3: iterar páginas nuevas ----------
+            # 🔧 FIX BUG 4: skip while si ya sabemos que no hay más páginas
             local found_in_new=false
-            while [ "$last_cached_page" -lt "$max_pages" ]; do
-                local next_page=$((last_cached_page + 1))
+            if [ "$pages_exhausted" != "true" ]; then
+                while [ "$last_cached_page" -lt "$max_pages" ]; do
+                    local next_page=$((last_cached_page + 1))
 
-                if [ -z "$last_cached_url" ]; then
-                    pr "  → No hay más páginas (última: $last_cached_page)"
-                    break
-                fi
+                    if [ -z "$last_cached_url" ]; then
+                        pr "  → No hay más páginas (última: $last_cached_page)"
+                        pages_exhausted=true
+                        break
+                    fi
 
-                if ! _fetch_page "$next_page" "$last_cached_url"; then
-                    wpr "  → Fetch falló para página $next_page, agotando búsqueda"
-                    break
-                fi
+                    if ! _fetch_page "$next_page" "$last_cached_url"; then
+                        wpr "  → Fetch falló para página $next_page, agotando búsqueda"
+                        break
+                    fi
 
-                last_cached_page="$next_page"
-                last_cached_url="${page_next_url[$next_page]:-}"
+                    last_cached_page="$next_page"
+                    last_cached_url="${page_next_url[$next_page]:-}"
 
-                local m2
-                m2=$(_grep_ver_in_page "${page_vers_cache[$next_page]}" "$candidate")
-                if [ -n "$m2" ]; then
-                    release_url="$m2"
-                    found_version="$candidate"
-                    found_in_new=true
-                    pr "  ✓ Encontrada en página $next_page"
-                    break
-                fi
+                    local m2
+                    m2=$(_grep_ver_in_page "${page_vers_cache[$next_page]}" "$candidate")
+                    if [ -n "$m2" ]; then
+                        release_url="$m2"
+                        found_version="$candidate"
+                        found_in_new=true
+                        pr "  ✓ Encontrada en página $next_page"
+                        break
+                    fi
 
-                # Fail-fast intra-loop: si candidate > max_pN de esta página
-                # → no estará en páginas posteriores (todas más viejas)
-                local max_pN
-                max_pN=$(_page_max "${page_vers_cache[$next_page]}")
-                if ! printf '%s\n%s\n' "$candidate" "$max_pN" | sort -V -C >/dev/null 2>&1; then
-                    pr "  ✗ Fail-fast: $candidate > max_p$next_page=$max_pN (gap/ausente)"
-                    candidates_failed_ff=$((candidates_failed_ff + 1))
-                    break
-                fi
-            done
+                    local max_pN
+                    max_pN=$(_page_max "${page_vers_cache[$next_page]}")
+                    if ! printf '%s\n%s\n' "$candidate" "$max_pN" | sort -V -C >/dev/null 2>&1; then
+                        pr "  ✗ Fail-fast: $candidate > max_p$next_page=$max_pN (gap/ausente)"
+                        candidates_failed_ff=$((candidates_failed_ff + 1))
+                        break
+                    fi
+                done
+            fi
 
             if [ "$found_in_new" = "true" ]; then
                 break
             fi
 
-            # Si agotó 15 páginas sin encontrar y sin fail-fast → siguiente candidata
             if [ "$last_cached_page" -ge "$max_pages" ]; then
                 wpr "  ⚠️  Candidata $candidate agotó $max_pages páginas sin encontrar"
             fi
@@ -728,8 +734,14 @@ dl_apkmirror() {
 
         pr "  → Versión seleccionada: $found_version"
         pr "  → URL de release: $release_url"
+    fi
 
-        # Escribir found_version.txt (para build.sh)
+    # ------------------------------------------------------------------
+    # 🔧 FIX BUG 1: escribir found_version.txt SIEMPRE (ambos paths:
+    # URL directa + búsqueda normal). Antes estaba dentro del if block,
+    # lo que rompía el path de URL directa (YouTube-Tablet-Morphe, etc.).
+    # ------------------------------------------------------------------
+    if [ -n "$found_version" ]; then
         echo "$found_version" > "$(dirname "$output")/found_version.txt"
     fi
 
@@ -748,19 +760,14 @@ dl_apkmirror() {
     # ----------------------------------------------------------------
     # 🔧 FALLBACK VERSIONES: whitelist POR CANDIDATA
     # Se calcula solo cuando la candidata se encontró (no se desperdicia).
-    # Fuentes:
-    #   1) JSON del CLI (json_ctx) — contiene versionCodes por target
-    #   2) Raw JSON del repo (raw_json_ctx) — fallback FIX B
     # ----------------------------------------------------------------
     local candidate_whitelist=""
     if [ -n "$pkg_ctx" ] && [ -n "$found_version" ]; then
-        # Intento 1: JSON del CLI
         if [ -n "$json_ctx" ] && [ -f "$json_ctx" ]; then
             candidate_whitelist=$(cat "$json_ctx" | \
                 python3 "$search_py" versioncodes "$pkg_ctx" "$found_version" "$arch" 2>/dev/null || echo "")
         fi
 
-        # Intento 2: raw JSON (fallback FIX B)
         if [ -z "$candidate_whitelist" ] && [ -n "$raw_json_ctx" ] && [ -f "$raw_json_ctx" ]; then
             candidate_whitelist=$(cat "$raw_json_ctx" | \
                 python3 "$search_py" versioncodes "$pkg_ctx" "$found_version" "$arch" 2>/dev/null || echo "")
@@ -958,12 +965,17 @@ get_latest_apkmirror_version() {
     uploads_url=$(echo "$base_html" | python3 "$search_py" uploads 2>"$log_stderr")
     if [ -z "$uploads_url" ] || [[ "$uploads_url" != http* ]]; then return 1; fi
 
+    # 🔧 FIX BUG 2: extraer app_slug para filtrar anchors en `list`
+    local app_slug=""
+    app_slug=$(echo "$uploads_url" | grep -oE 'appcategory=[^&]+' | cut -d= -f2 || true)
+
     local uploads_html
     uploads_html=$(python3 "$cf_py" "$uploads_url" 2>/dev/null) || return 1
     if [ -z "$uploads_html" ]; then return 1; fi
 
+    # 🔧 FIX BUG 2: pasar app_slug a `list`
     local latest_ver
-    latest_ver=$(echo "$uploads_html" | python3 "$search_py" list true 2>/dev/null | head -n 1 | cut -f 1)
+    latest_ver=$(echo "$uploads_html" | python3 "$search_py" list true "$app_slug" 2>/dev/null | head -n 1 | cut -f 1)
 
     echo "$latest_ver"
 }
@@ -1072,18 +1084,7 @@ fetch_raw_patches_list() {
 # ------------------------------------------------------------------------------
 # CAMBIO: en lugar de devolver solo `max(pool)`, devuelve TODAS las versiones
 # candidatas, una por línea (sin ordenar). El caller (build.sh) aplica
-# `sort -V -r` para orden descendente y manejo correcto de sufijos
-# (ej. `12.48.1-prod.01` > `12.48.1-beta.01`).
-#
-# Combinación por modo (sin ordenar, solo pool preferred):
-#   mode="auto"         → stable_versions primero, luego exp_versions
-#   mode="experimental" → exp_versions primero, luego stable_versions
-#
-# El orden dentro de cada grupo es el de descubrimiento (arbitrario);
-# el caller (build.sh) hace el sort final con `sort -V -r`.
-#
-# Retorno: exit 0 con versiones separadas por newline (stdout)
-#          exit 1 si no hay versiones
+# `sort -V -r` para orden descendente y manejo correcto de sufijos.
 # ==============================================================================
 resolve_target_version_from_bundle() {
     local json_source="$1"
@@ -1176,9 +1177,6 @@ for patch in patches:
 if not stable_versions and not exp_versions:
     sys.exit(1)
 
-# Combinar según modo (pool preferido primero, el otro como fallback).
-# NO ordenamos: build.sh aplica `sort -V -r` para orden descendente
-# con manejo correcto de sufijos (prod/beta/rc/...).
 if mode == 'experimental':
     preferred = exp_versions
     fallback  = [v for v in stable_versions if v not in exp_versions]

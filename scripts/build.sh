@@ -320,9 +320,8 @@ for table_name in $(toml_get_table_names); do
 			fi
 		fi
 
-		if [ "${app_args[tv_version]}" = "true" ]; then
-			pr "TV version activada: buscando universal primero, fallback a ${app_args[arch]}"
-		fi
+		# BUG 5 FIX: eliminado el pr duplicado de "TV version activada".
+		# El mensaje equivalente ya lo imprime utils.sh (dl_apkmirror) con prefijo [TV].
 
 		app_args[brand]=$(toml_get "$t" brand) || app_args[brand]="Patched"
 		app_args[channel]=$(toml_get "$t" channel) || app_args[channel]="stable"
@@ -604,6 +603,10 @@ for table_name in $(toml_get_table_names); do
 
 		while [ "$retry_attempt" -le "$max_retries" ]; do
 			rm -f "$raw_apk" "${raw_apk%.apk}.apkm" 2>/dev/null || true
+			# BUG 3 FIX: limpiar found_version.txt antes de cada intento
+			# para evitar leer datos stale de un intento anterior o de un run previo
+			# (defensa en profundidad ante BUG 1 en utils.sh)
+			rm -f "$TEMP_DIR/$table_name/found_version.txt" 2>/dev/null || true
 			if [ -n "$patched_apk" ]; then
 				rm -f "$patched_apk" 2>/dev/null || true
 			fi

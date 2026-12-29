@@ -8,6 +8,7 @@ import re
 import json
 import html as html_module
 import urllib.parse
+from collections import Counter
 
 BASE_SITE = "https://www.apkmirror.com"
 WINDOW_BYTES = 2500
@@ -364,6 +365,14 @@ def cmd_uploads():
 
 def cmd_list():
     allow_all = (sys.argv[2].lower() == "true") if len(sys.argv) > 2 else False
+
+    # 🔧 FIX BUG 2: arg opcional 3 = expected_slug (app_slug esperado).
+    # Si se pasa, filtramos anchors por ese slug (determinista).
+    # Si no se pasa (o está vacío), caemos a "slug mayoritario" (robusto).
+    # Los anchors de "related apps" (CapCut, Play Store, Messenger, GSF...) que
+    # APKMirror incluye en las páginas de uploads tienen otro slug y se descartan.
+    expected_slug = sys.argv[3].strip() if len(sys.argv) > 3 else ""
+
     html = sys.stdin.read()
     if not html:
         print("ERROR: HTML vacío en stdin", file=sys.stderr)
@@ -380,8 +389,10 @@ def cmd_list():
     all_anchors = re.findall(r'<a\b([^>]*)>(.*?)</a>', content, re.DOTALL)
     print(f"DEBUG: {len(all_anchors)} anchors totales", file=sys.stderr)
 
-    seen = set()
-    out = []
+    # 🔧 FIX BUG 2 — paso 1: parsear anchors y clasificar por app_slug.
+    # URL típica de release: /apk/{dev}/{slug}/{slug-or-variant}-{ver}-release/
+    anchors_with_slug = []
+    slug_counter = Counter()
     for attrs, text in all_anchors:
         if "fontBlack" not in attrs:
             continue
@@ -389,6 +400,40 @@ def cmd_list():
         if not href_m:
             continue
         href = href_m.group(1)
+        slug_m = re.search(r'/apk/[^/]+/([^/]+)/', href)
+        slug = slug_m.group(1) if slug_m else ""
+        if slug:
+            slug_counter[slug] += 1
+        anchors_with_slug.append((slug, href, text))
+
+    # Elegir target_slug:
+    #   - Si el caller pasó expected_slug → usarlo (determinista)
+    #   - Si no → usar el mayoritario (red de seguridad)
+    if expected_slug:
+        target_slug = expected_slug
+        slug_source = "arg"
+    elif slug_counter:
+        target_slug = slug_counter.most_common(1)[0][0]
+        slug_source = "mayoría"
+    else:
+        target_slug = ""
+        slug_source = "ninguno"
+
+    if slug_counter:
+        top3 = slug_counter.most_common(3)
+        top3_str = ", ".join(f"{s}={c}" for s, c in top3)
+        print(f"DEBUG: slugs detectados (top3): {top3_str}", file=sys.stderr)
+    if target_slug:
+        print(f"DEBUG: slug objetivo: {target_slug} (fuente: {slug_source})", file=sys.stderr)
+
+    # 🔧 FIX BUG 2 — paso 2: filtrar por slug + dedup + extraer versión
+    seen = set()
+    out = []
+    filtered_by_slug = 0
+    for slug, href, text in anchors_with_slug:
+        if target_slug and slug and slug != target_slug:
+            filtered_by_slug += 1
+            continue
 
         clean = _clean_text(text)
         if not clean:
@@ -404,6 +449,8 @@ def cmd_list():
             full_url = _abs_url(_unescape(href))
             out.append(f"{ver}\t{full_url}")
 
+    if filtered_by_slug > 0:
+        print(f"DEBUG: anchors descartados por slug distinto = {filtered_by_slug}", file=sys.stderr)
     print(f"DEBUG: versiones únicas = {len(out)}", file=sys.stderr)
     for line in out[:5]:
         print(f"DEBUG   {line}", file=sys.stderr)
