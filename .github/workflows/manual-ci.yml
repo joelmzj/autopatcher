@@ -49,6 +49,8 @@ on:
           - "YouTube-lavinhoque33"
           - "YouTubeMusic-lavinhoque33"
           - "Vk"
+          - "Truecaller"
+          - "CapCut"
           # END: AUTO-GENERATED-APPS
       rebuild_custom:
         description: "Apps adicionales (coma-separadas). Se combina con el preset."
