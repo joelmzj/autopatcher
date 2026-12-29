@@ -4,7 +4,7 @@
      Repo:    CasketPizza/MorphePatches
      Pkg:     com.spotify.music
      Canal:   dev  |  Brand: CasketPizza  |  Arch: arm64-v8a
-     Inicio:  2026-12-29T17:59:40Z
+     Inicio:  2026-12-29T18:30:15Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -228,7 +228,7 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: Spotify ===
-Fecha: 2026-12-29T17:59:43Z
+Fecha: 2026-12-29T18:30:18Z
 APK version (inicial): 9.2.0.2053
 Versiones candidatas: 9.2.0.2053,9.1.94.1929
 Patches version: unknown
@@ -239,7 +239,7 @@ Arch: arm64-v8a
 TV version: false
 Build mode: apk
 Force patch: true
-Inclusive patches: false
+Inclusive patches: true
 Filter by version: false
 Prefer specific arch: false
 Asset pattern: —
@@ -255,8 +255,8 @@ INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-mus
 [0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
 [0;32m[+]   Versiones candidatas (2): 9.2.0.2053 9.1.94.1929[0m
 [0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
-DEBUG: HTML de uploads = 407062 bytes
-DEBUG: content tras filtro primary = 361924 bytes
+DEBUG: HTML de uploads = 407097 bytes
+DEBUG: content tras filtro primary = 361959 bytes
 DEBUG: 234 anchors totales
 DEBUG: versiones únicas = 68
 DEBUG   9.2.14.22	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/
@@ -268,8 +268,8 @@ DEBUG   9.2.12.1356	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podca
 [0;32m[+]     [page 1] cacheado en: temp/Spotify/pages/page_1.txt[0m
 [0;32m[+]   🔎 Candidata #1: 9.2.0.2053[0m
 [0;32m[+]     [page 2] fetch: https://www.apkmirror.com/uploads/page/2/?appcategory=spotify-music-podcasts[0m
-DEBUG: HTML de uploads = 405760 bytes
-DEBUG: content tras filtro primary = 360718 bytes
+DEBUG: HTML de uploads = 405795 bytes
+DEBUG: content tras filtro primary = 360753 bytes
 DEBUG: 230 anchors totales
 DEBUG: versiones únicas = 68
 DEBUG   9.2.6.26	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-6-26-release/
@@ -311,7 +311,22 @@ curl: (22) The requested URL returned error: 403
 === Fin dl_apkmirror ===
 
 
---- Argumentos de parches (0) ---
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 9.2.0.2053
+Candidatos (tras filtro): 4
+  - Disable ad breaks
+  - Enable debuggable
+  - Android Auto Up next
+  - Force play order
+=== Fin filtro ===
+
+
+--- Argumentos de parches (4) ---
+  -e=Disable ad breaks
+  -e=Enable debuggable
+  -e=Android Auto Up next
+  -e=Force play order
 
 --- Salida de Morphe CLI (APK principal) ---
 
@@ -324,18 +339,17 @@ INFO: Resolved patches (v1.4.0) at /home/runner/work/autopatcher/autopatcher/tem
 INFO: Initializing patcher...
 INFO: Loading patches from 1 bundle(s)...
 INFO: Filtering patches for com.spotify.music v9.2.0.2053...
-INFO: Skipping disabled: Disable ad breaks (default)
-INFO: Skipping disabled: Enable debuggable (default)
-INFO: Skipping disabled: Android Auto Up next (default)
-INFO: Skipping disabled: Force play order (default)
-INFO: Applying 15 patches...
+INFO: Applying 19 patches...
 INFO: Deleting existing temporary files directory
 INFO: Decoding the manifest
 INFO: Decoding resources on request, 4980 files can be decoded
 INFO: Executing patches
 INFO: Building instruction indexes for 108726 classes...
+ERROR: Failed: Android Auto Up next
 INFO: Applied: Android Auto support
 INFO: Applied: Block popup ads
+INFO: Applied: Disable ad breaks
+ERROR: Failed: Force play order
 INFO: Applied: Hide Premium tab
 INFO: Applied: Hide ad sections
 INFO: Applied: Hide download buttons
@@ -349,14 +363,15 @@ INFO: Applied: Remove shuffle restriction
 INFO: Applied: Sanitize sharing links
 ERROR: Failed: Show Premium in the account row
 INFO: Applied: Skip audio ads
+INFO: Applied: Enable debuggable
 INFO: Rebuilding APK...
 INFO: Compiling patched dex files
 INFO: Copied 26 unchanged extension classes to 1 DEX files
-INFO: Changed 25 of 108752 classes to mutable
-INFO: Writing 25 new classes to new DEX files
-INFO: Processing 25 classes (single threaded mode)
-INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798567270305/patcher/patched/newDex
-INFO: Stripped 25 modified and 0 removed classes from 9 original DEX files
+INFO: Changed 28 of 108752 classes to mutable
+INFO: Writing 28 new classes to new DEX files
+INFO: Processing 28 classes (single threaded mode)
+INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798569072558/patcher/patched/newDex
+INFO: Stripped 28 modified and 0 removed classes from 9 original DEX files
 INFO: Carried the baseline profile over to 13 DEX files
 INFO: Compiling modified resources
 INFO: Stripping libs (keeping architectures arm64-v8a)
@@ -367,13 +382,13 @@ INFO: Processing aapt macros
 INFO: Generating new resource IDs
 INFO: Writing resource APK
 INFO: Reusing 4674 unchanged archive entries, rebuilding 2 entries, dropping 36 entries, leaving out 11 replaced entries
-INFO: Resource APK scan: 400ms write: 1.4s
+INFO: Resource APK scan: 300ms write: 900ms
 INFO: Signing APK
 INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Spotify-v9.2.0.2053-CasketPizza-vunknown-arm64-v8a.apk
-INFO: Patching took 8.0 seconds
+INFO: Patching took 9.3 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ✅ ÉXITO: Spotify  (1m40s)
+  ✅ ÉXITO: Spotify  (1m9s)
      APK:      Spotify-v9.2.0.2053-CasketPizza-vunknown-arm64-v8a.apk
      APK ver:  9.2.0.2053
      Parches:  unknown
@@ -383,4 +398,4 @@ INFO: Patching took 8.0 seconds
 
 --- Fin del parcheo ---
 APK final: build/Spotify-v9.2.0.2053-CasketPizza-vunknown-arm64-v8a.apk
-Fecha de fin: 2026-12-29T18:01:20Z
+Fecha de fin: 2026-12-29T18:31:24Z

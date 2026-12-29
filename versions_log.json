@@ -351,17 +351,17 @@
     "timestamp": "2026-12-28T20:35:34Z"
   },
   "Deezer": {
-    "patches_source": "https://gitlab.com/johninnld/nl-morphe-patches",
+    "patches_source": "CasketPizza/MorphePatches",
     "channel": "stable",
-    "patches_version": "v1.108.1",
+    "patches_version": "v1.4.0",
     "patches_hash": "6bc60d09795d99f6eaf5307cc10b1251cc52aa5f4203f132571fe0a82dbc209e",
     "apk_version": "9.0.27.3",
     "final_pkg_name": "deezer.android.app",
-    "brand": "johninnld",
+    "brand": "CasketPizza",
     "arch": "arm64-v8a",
-    "stable_file": "Deezer-v9.0.27.3-johninnld-v1.108.1-arm64-v8a.apk",
+    "stable_file": "Deezer-v9.0.27.3-CasketPizza-v1.4.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-11-30T23:09:09Z"
+    "timestamp": "2026-12-29T18:30:15Z"
   },
   "Spotify": {
     "patches_source": "CasketPizza/MorphePatches",
@@ -374,7 +374,7 @@
     "arch": "arm64-v8a",
     "stable_file": "Spotify-v9.2.0.2053-CasketPizza-vunknown-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-29T18:01:20Z"
+    "timestamp": "2026-12-29T18:31:24Z"
   },
   "YouTube-lavinhoque33": {
     "patches_source": "lavinhoque33/revanced-patches",
