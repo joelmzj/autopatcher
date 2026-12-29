@@ -4,7 +4,7 @@
      Repo:    CasketPizza/MorphePatches
      Pkg:     com.spotify.music
      Canal:   stable  |  Brand: CasketPizza  |  Arch: arm64-v8a
-     Inicio:  2026-12-29T19:04:36Z
+     Inicio:  2026-12-29T19:32:19Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -60,8 +60,8 @@ Compatible packages:
 		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
 
 Index: 115
-Name: Hide video ads
-Description: Disables the video ad plugin of the now playing view.
+Name: Hide playlist ads
+Description: Removes ads embedded into playlists.
 Enabled: true
 Compatible packages:
 	Package name: com.spotify.music
@@ -71,8 +71,8 @@ Compatible packages:
 		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
 
 Index: 116
-Name: Hide playlist ads
-Description: Removes ads embedded into playlists.
+Name: Hide video ads
+Description: Disables the video ad plugin of the now playing view.
 Enabled: true
 Compatible packages:
 	Package name: com.spotify.music
