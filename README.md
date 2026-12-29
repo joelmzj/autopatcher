@@ -328,8 +328,8 @@ https://github.com/joelmzj/autopatcher
 ### YouTube-lavinhoque33 (`lavinhoque33.youtube`)
 
 - **App:** v21.49.128
-- **Parches:** v1.70.0-reseam-preview.1 (dev) · [lavinhoque33/revanced-patches](https://github.com/lavinhoque33/revanced-patches)
-- **Actualizado:** 2026-12-18 18:34 UTC
+- **Parches:** v1.77.0 (stable) · [lavinhoque33/revanced-patches](https://github.com/lavinhoque33/revanced-patches)
+- **Actualizado:** 2026-12-29 21:59 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522lavinhoque33.youtube%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTube-lavinhoque33%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTube-lavinhoque33-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -339,8 +339,8 @@ https://github.com/joelmzj/autopatcher
 ### YouTubeMusic-lavinhoque33 (`lavinhoque33.youtube.music`)
 
 - **App:** v9.50.51
-- **Parches:** v1.70.0-reseam-preview.1 (dev) · [lavinhoque33/revanced-patches](https://github.com/lavinhoque33/revanced-patches)
-- **Actualizado:** 2026-12-18 18:35 UTC
+- **Parches:** v1.77.0 (stable) · [lavinhoque33/revanced-patches](https://github.com/lavinhoque33/revanced-patches)
+- **Actualizado:** 2026-12-29 22:00 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522lavinhoque33.youtube.music%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522YouTubeMusic-lavinhoque33%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EYouTubeMusic-lavinhoque33-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
