@@ -80,15 +80,15 @@
   "YouTubeMusic-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.9.0-dev.4",
+    "patches_version": "v2.9.0-dev.6",
     "patches_hash": "",
     "apk_version": "9.40.51",
     "final_pkg_name": "app.morphe.android.apps.youtube.music",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTubeMusic-Morphe-v9.40.51-Morphe-v2.9.0-dev.4-arm64-v8a.apk",
+    "stable_file": "YouTubeMusic-Morphe-v9.40.51-Morphe-v2.9.0-dev.6-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-28T20:31:03Z"
+    "timestamp": "2026-12-29T17:54:11Z"
   },
   "YouTubeMusic-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -106,15 +106,15 @@
   "YouTube-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.9.0-dev.4",
+    "patches_version": "v2.9.0-dev.6",
     "patches_hash": "",
     "apk_version": "21.40.166",
     "final_pkg_name": "app.morphe.android.youtube",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTube-Morphe-v21.40.166-Morphe-v2.9.0-dev.4-arm64-v8a.apk",
+    "stable_file": "YouTube-Morphe-v21.40.166-Morphe-v2.9.0-dev.6-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-28T20:31:42Z"
+    "timestamp": "2026-12-29T17:54:46Z"
   },
   "YouTube-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -132,15 +132,15 @@
   "YouTube-Tablet-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.9.0-dev.4",
+    "patches_version": "v2.9.0-dev.6",
     "patches_hash": "",
     "apk_version": "20.26.46",
     "final_pkg_name": "app.morphe.android.youtube",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.9.0-dev.4-arm64-v8a.apk",
+    "stable_file": "YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.9.0-dev.6-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-28T20:32:12Z"
+    "timestamp": "2026-12-29T17:55:10Z"
   },
   "YouTube-Tablet-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -195,17 +195,17 @@
     "timestamp": "2026-12-24T21:51:22Z"
   },
   "Google-Photos": {
-    "patches_source": "rushiranpise/morphe-patches",
+    "patches_source": "k4z3x0r/kazexor-patches",
     "channel": "stable",
-    "patches_version": "v1.25.0",
-    "patches_hash": "7080928fce978ec17fbfdfb91bd275c53ad1c7f7db084ac788f214365855909d",
-    "apk_version": "7.98.0.1007591100",
-    "final_pkg_name": "app.morphe.android.apps.photos",
-    "brand": "rushiranpise",
+    "patches_version": "v1.166.2",
+    "patches_hash": "d1344d23a2d3a49e8d56bbfbcffcc56c0334d3170dbd20d6cae19a95ce58c2ba",
+    "apk_version": "8.4.0.1038368332",
+    "final_pkg_name": "com.google.android.apps.photos.x0r",
+    "brand": "k4z3x0r",
     "arch": "arm64-v8a",
-    "stable_file": "Google-Photos-v7.98.0.1007591100-rushiranpise-v1.25.0-arm64-v8a.apk",
+    "stable_file": "Google-Photos-v8.4.0.1038368332-k4z3x0r-v1.166.2-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-28T01:53:43Z"
+    "timestamp": "2026-12-29T17:56:43Z"
   },
   "Projectivy-Launcher": {
     "patches_source": "https://gitlab.com/johninnld/nl-morphe-patches",
@@ -236,28 +236,28 @@
   "Stremio-TV": {
     "patches_source": "tikkamasalla/stremio-morphe-patches",
     "channel": "stable",
-    "patches_version": "v1.10.0",
+    "patches_version": "v1.11.0",
     "patches_hash": "",
     "apk_version": "1.14.1",
     "final_pkg_name": "com.stremio.one",
     "brand": "tikkamasalla",
     "arch": "armeabi-v7a",
-    "stable_file": "Stremio-TV-v1.14.1-tikkamasalla-v1.10.0-armeabi-v7a.apk",
+    "stable_file": "Stremio-TV-v1.14.1-tikkamasalla-v1.11.0-armeabi-v7a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-27T17:16:58Z"
+    "timestamp": "2026-12-29T17:57:44Z"
   },
   "Stremio-Phone": {
     "patches_source": "tikkamasalla/stremio-morphe-patches",
     "channel": "stable",
-    "patches_version": "v1.10.0",
+    "patches_version": "v1.11.0",
     "patches_hash": "",
     "apk_version": "2.5.0",
     "final_pkg_name": "com.stremio.one",
     "brand": "tikkamasalla",
     "arch": "arm64-v8a",
-    "stable_file": "Stremio-Phone-v2.5.0-tikkamasalla-v1.10.0-arm64-v8a.apk",
+    "stable_file": "Stremio-Phone-v2.5.0-tikkamasalla-v1.11.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-27T17:17:56Z"
+    "timestamp": "2026-12-29T17:58:38Z"
   },
   "Vix-TV": {
     "patches_source": "ajstrick81/morphe-androidtv-patches",
@@ -364,17 +364,17 @@
     "timestamp": "2026-11-30T23:09:09Z"
   },
   "Spotify": {
-    "patches_source": "k4z3x0r/kazexor-patches",
+    "patches_source": "CasketPizza/MorphePatches",
     "channel": "dev",
-    "patches_version": "v1.159.0-dev.2",
-    "patches_hash": "168f445273d31582549b838bc12555b53958dce14515dcbe3989d4a4360dd9e2",
-    "apk_version": "9.2.8.2987",
+    "patches_version": "unknown",
+    "patches_hash": "4c86e8e822c994b68317f026e67a4f6c08276c2fb9a6a995cebd266d4ec5eff6",
+    "apk_version": "9.2.0.2053",
     "final_pkg_name": "com.spotify.music",
-    "brand": "k4z3x0r",
+    "brand": "CasketPizza",
     "arch": "arm64-v8a",
-    "stable_file": "Spotify-v9.2.8.2987-k4z3x0r-v1.159.0-dev.2-arm64-v8a.apk",
+    "stable_file": "Spotify-v9.2.0.2053-CasketPizza-vunknown-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-18T18:33:46Z"
+    "timestamp": "2026-12-29T18:01:20Z"
   },
   "YouTube-lavinhoque33": {
     "patches_source": "lavinhoque33/revanced-patches",
@@ -414,5 +414,31 @@
     "stable_file": "Vk-v8.200-PerfLite-v1.3.0-arm64-v8a.apk",
     "stable_zip": null,
     "timestamp": "2026-12-25T02:07:20Z"
+  },
+  "Truecaller": {
+    "patches_source": "heval99/Heval-Morphe-Patches",
+    "channel": "dev",
+    "patches_version": "v4.0.0-dev.12",
+    "patches_hash": "7986f947fc95da26209fdc0424fc62d1782b58e2cf8f753cb47833ea28afaf9c",
+    "apk_version": "26.49.9",
+    "final_pkg_name": "com.truecaller",
+    "brand": "heval99",
+    "arch": "arm64-v8a",
+    "stable_file": "Truecaller-v26.49.9-heval99-v4.0.0-dev.12-arm64-v8a.apk",
+    "stable_zip": null,
+    "timestamp": "2026-12-29T18:02:18Z"
+  },
+  "CapCut": {
+    "patches_source": "durgesh0505/chiggi_morphe_patches",
+    "channel": "stable",
+    "patches_version": "v1.28.0",
+    "patches_hash": "69caef07373aded797420de8b07b876c5c168c507ae7e91a00e1bf23bc0f9e76",
+    "apk_version": "20.7.0",
+    "final_pkg_name": "com.lemon.lvoverseas",
+    "brand": "durgesh0505",
+    "arch": "arm64-v8a",
+    "stable_file": "CapCut-v20.7.0-durgesh0505-v1.28.0-arm64-v8a.apk",
+    "stable_zip": null,
+    "timestamp": "2026-12-29T18:02:54Z"
   }
 }

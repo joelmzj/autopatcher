@@ -1,34 +1,240 @@
 
 ═══════════════════════════════════════════════════════════════
   🚀 PROCESANDO: Spotify
-     Repo:    k4z3x0r/kazexor-patches
+     Repo:    CasketPizza/MorphePatches
      Pkg:     com.spotify.music
-     Canal:   dev  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-29T13:06:23Z
+     Canal:   dev  |  Brand: CasketPizza  |  Arch: arm64-v8a
+     Inicio:  2026-12-29T17:59:40Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
-INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.166.0-dev.2 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.166.0-dev.2/patches-1.166.0-dev.2.mpp
-INFO: Latest dev via patches-bundle.json: v1.166.0-dev.2
-INFO: GitHub: downloading patches-1.166.0-dev.2.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.166.0-dev.2/patches-1.166.0-dev.2.mpp
-INFO: GitHub: wrote 16724108 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.166.0-dev.2__patches-1.166.0-dev.2.mpp
-INFO: Resolved patches (v1.166.0-dev.2) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.166.0-dev.2__patches-1.166.0-dev.2.mpp
-WARN: No compatible patches found in: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.166.0-dev.2__patches-1.166.0-dev.2.mpp
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/CasketPizza/MorphePatches/dev/patches-bundle.json
+INFO: GitHub: bundle (dev) → v1.4.0 @ https://github.com/CasketPizza/MorphePatches/releases/download/v1.4.0/patches-1.4.0.mpp
+INFO: Latest dev via patches-bundle.json: v1.4.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/CasketPizza-MorphePatches/v1.4.0__patches-1.4.0.mpp (12554441 bytes)
+INFO: Resolved patches (v1.4.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/CasketPizza-MorphePatches/v1.4.0__patches-1.4.0.mpp
+INFO: Index: 111
+Name: Android Auto support
+Description: Allows compatible Android Auto hosts to connect to Spotify's native car screen and browse Home, Recently played and Library.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.0.2053
+	Version codes:
+		9.2.0.2053: ARM64_V8A=148387875, ARMEABI_V7A=148387875, X86_64=148387875, X86=148387875
+
+Index: 112
+Name: Block popup ads
+Description: Blocks fullscreen promotions ("Pendragon" messages) shown when opening the app.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 113
+Name: Disable ad breaks
+Description: Disables the ad slots that play ads between songs. Experimental.
+Enabled: false
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 114
+Name: Hide ad sections
+Description: Removes brand ad sections from the home and search page.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 115
+Name: Hide playlist ads
+Description: Removes ads embedded into playlists.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 116
+Name: Hide video ads
+Description: Disables the video ad plugin of the now playing view.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 117
+Name: Skip audio ads
+Description: Asks Spotify's own player to skip an audio ad through its media-session next command, and mutes the stream only when the player refuses. Enabling "Device broadcast status" in the Spotify settings improves the ad detection.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 118
+Name: Hide Premium tab
+Description: Removes the "Premium" tab from the bottom navigation bar.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 119
+Name: Enable debuggable
+Description: Marks the app debuggable so diagnostic tools (for example shell-mode Frida on a non-rooted device) can attach to the process. Does not change any app behaviour.
+Enabled: false
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 120
+Name: Sanitize sharing links
+Description: Removes the tracking parameters (si, utm_source) from shared and copied links.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 121
+Name: Show Premium in the account row
+Description: Displays Premium instead of Free account/Free plan on the account and plan rows. This is a label change only; the account tier and every entitlement stay unchanged.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 122
+Name: Android Auto Up next
+Description: Publishes the player's real upcoming tracks to the media session on accounts whose peek-next restriction would otherwise hide the car's Up next list.
+Enabled: false
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 123
+Name: Force play order
+Description: Sends shuffle=false in the app's SetShuffleState request so albums and playlists play in order. The native player may still apply a server restriction; shuffle-on is sacrificed while this patch is enabled.
+Enabled: false
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 124
+Name: Hide download buttons
+Description: Hides the download button on tracks, albums, playlists and podcasts. Downloads, offline cache and account entitlements are unchanged; only the control is removed.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 125
+Name: Hide premium context-menu rows
+Description: Removes Download and Start a Jam (and the related premium-only Jam rows) from song, album and playlist context menus. Playback, library and sharing actions stay.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 126
+Name: Hide premium settings sections
+Description: Removes Advertising, Download quality, Downloads and streaming, Offline, Storage and DJ sections from Settings. Playback, account, social and car settings stay.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 127
+Name: Hide shuffle controls
+Description: Removes the shuffle and Smart Shuffle buttons. Spotify Free still enforces its shuffled queue, so the controls cannot hold an off state; playback, queue and library actions remain.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 128
+Name: Hide video shelves (safe)
+Description: Drops video/watch sections from Spotify's resolved Home feed, so video podcast and music-video shelves are not shown.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+
+Index: 129
+Name: Remove shuffle restriction
+Description: Stops the Free 'Want to control how you listen?' upsell and lets the app use normal play order/shuffle controls. The account tier and server-side playback rules are unchanged.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.1.94.1929
+	Version codes:
+		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
 
 === CLI list-patches (stderr) ===
 === Fin CLI list-patches ===
 
 === Parcheo: Spotify ===
-Fecha: 2026-12-29T13:06:36Z
-APK version (inicial): 9.2.14.22
-Versiones candidatas: 9.2.14.22
-Patches version: v1.166.0-dev.2
-Patches source: k4z3x0r/kazexor-patches
+Fecha: 2026-12-29T17:59:43Z
+APK version (inicial): 9.2.0.2053
+Versiones candidatas: 9.2.0.2053,9.1.94.1929
+Patches version: unknown
+Patches source: CasketPizza/MorphePatches
 Channel: dev
-Brand: k4z3x0r
+Brand: CasketPizza
 Arch: arm64-v8a
 TV version: false
 Build mode: apk
@@ -38,7 +244,7 @@ Filter by version: false
 Prefer specific arch: false
 Asset pattern: —
 Single-app bundle: false
-Patches hash: 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570
+Patches hash: 4c86e8e822c994b68317f026e67a4f6c08276c2fb9a6a995cebd266d4ec5eff6
 DL URL: —
 
 
@@ -47,261 +253,134 @@ DL URL: —
 [0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/[0m
 INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts
 [0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
-[0;32m[+]   Versiones candidatas (1): 9.2.14.22[0m
+[0;32m[+]   Versiones candidatas (2): 9.2.0.2053 9.1.94.1929[0m
 [0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
-DEBUG: HTML de uploads = 406590 bytes
-DEBUG: content tras filtro primary = 361452 bytes
+DEBUG: HTML de uploads = 407062 bytes
+DEBUG: content tras filtro primary = 361924 bytes
 DEBUG: 234 anchors totales
-DEBUG: versiones únicas = 67
+DEBUG: versiones únicas = 68
 DEBUG   9.2.14.22	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/
 DEBUG   9.2.12.2992	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-2992-release/
 DEBUG   9.2.10.3040	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-10-3040-release/
 DEBUG   9.2.12.2071	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-2071-release/
 DEBUG   9.2.12.1356	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-1356-release/
-[0;32m[+]     [page 1] max=aml_380300320 min=1.9.2 total=67[0m
+[0;32m[+]     [page 1] max=591.1.0.72.94 min=1.10.17 total=68[0m
 [0;32m[+]     [page 1] cacheado en: temp/Spotify/pages/page_1.txt[0m
-[0;32m[+]   🔎 Candidata #1: 9.2.14.22[0m
-[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
-[0;32m[+]   → Versión seleccionada: 9.2.14.22[0m
-[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/[0m
-[0;32m[+] URL de release: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/[0m
+[0;32m[+]   🔎 Candidata #1: 9.2.0.2053[0m
+[0;32m[+]     [page 2] fetch: https://www.apkmirror.com/uploads/page/2/?appcategory=spotify-music-podcasts[0m
+DEBUG: HTML de uploads = 405760 bytes
+DEBUG: content tras filtro primary = 360718 bytes
+DEBUG: 230 anchors totales
+DEBUG: versiones únicas = 68
+DEBUG   9.2.6.26	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-6-26-release/
+DEBUG   9.2.4.2135	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-4-2135-release/
+DEBUG   9.2.2.2589	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-2-2589-release/
+DEBUG   9.2.4.1572	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-4-1572-release/
+DEBUG   9.2.4.1011	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-4-1011-release/
+[0;32m[+]     [page 2] max=591.1.0.72.94 min=1.10.17 total=68[0m
+[0;32m[+]     [page 2] cacheado en: temp/Spotify/pages/page_2.txt[0m
+[0;32m[+]   ✓ Encontrada en página 2[0m
+[0;32m[+]   → Versión seleccionada: 9.2.0.2053[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-0-2053-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-0-2053-release/[0m
 [0;32m[+] Obteniendo página de release...[0m
-[0;32m[+]   Whitelist por candidata (9.2.14.22): 2147483647[0m
+[0;32m[+]   Whitelist por candidata (9.2.0.2053): 148387875[0m
 [0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
 [0;32m[+] --- diagnóstico paso 1 ---[0m
-INFO: 1 variantes encontradas
-  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits= 4 vc=150208666    https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/
-WARN: whitelist de 1 codes no coincide con ninguna variante
-WARN: vcs presentes en el HTML: 150208666
-WARN: whitelist buscada: 2147483647
-INFO: elegida BUNDLE arch=arm64-v8a dpi=480-640dpi splits=4 vc=150208666
+INFO: 2 variantes encontradas
+  - BUNDLE arch=universal              dpi=120-640dpi     splits=35 vc=148387875    https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-0-2053-release/spotify-music-and-podcasts-9-2-0-2053-android-apk-download/
+  - APK    arch=universal              dpi=nodpi          splits= 0 vc=148387875    https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-0-2053-release/spotify-music-and-podcasts-9-2-0-2053-2-android-apk-download/
+INFO: 2 variantes con vc permitido
+INFO: elegida APK arch=universal dpi=nodpi splits=0 vc=148387875
 [0;32m[+] --- fin diagnóstico ---[0m
-[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-0-2053-release/spotify-music-and-podcasts-9-2-0-2053-2-android-apk-download/[0m
 [0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=7555b506c5a7088e09067bce8e0ff730a52d14cf
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/spotify-music-and-podcasts-9-2-14-22-android-apk-download/download/?key=7555b506c5a7088e09067bce8e0ff730a52d14cf[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-0-2053-release/spotify-music-and-podcasts-9-2-0-2053-2-android-apk-download/download/?key=50129b02c3fecd33701fd78accd7d8eac46e3fd8&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-0-2053-release/spotify-music-and-podcasts-9-2-0-2053-2-android-apk-download/download/?key=50129b02c3fecd33701fd78accd7d8eac46e3fd8&forcebaseapk=true[0m
 [0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=d01529d1bf1e8ef5b2080e202739934941161eeb
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&key=d01529d1bf1e8ef5b2080e202739934941161eeb[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17216020&key=fd0f4d1c3a97bf320b122a4808336f8823fc4c30&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17216020&key=fd0f4d1c3a97bf320b122a4808336f8823fc4c30&forcebaseapk=true[0m
 [0;32m[+] Descargando APK final...[0m
 [0;32m[+]   [descarga] ciclo 1/3[0m
 curl: (22) The requested URL returned error: 403
 [0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
 [cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...[0m
-::warning::utils.sh [!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...
+[cf_get] chrome → descarga OK (156168260 bytes)
+[0;32m[+] APK descargada y verificada: temp/Spotify/raw.apk[0m
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&k...[0m
-[0;32m[+]   [descarga] ciclo 2/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...[0m
-::warning::utils.sh [!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...
+=== Fin dl_apkmirror ===
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=18050168&k...[0m
-[0;32m[+]   [descarga] ciclo 3/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;31m[-] No se pudo descargar la APK tras 3 ciclos (CF/403)[0m
-::error::utils.sh [-] No se pudo descargar la APK tras 3 ciclos (CF/403)
 
+--- Argumentos de parches (0) ---
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/CasketPizza/MorphePatches/dev/patches-bundle.json
+INFO: GitHub: bundle (dev) → v1.4.0 @ https://github.com/CasketPizza/MorphePatches/releases/download/v1.4.0/patches-1.4.0.mpp
+INFO: Latest dev via patches-bundle.json: v1.4.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/CasketPizza-MorphePatches/v1.4.0__patches-1.4.0.mpp (12554441 bytes)
+INFO: Resolved patches (v1.4.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/CasketPizza-MorphePatches/v1.4.0__patches-1.4.0.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.spotify.music v9.2.0.2053...
+INFO: Skipping disabled: Disable ad breaks (default)
+INFO: Skipping disabled: Enable debuggable (default)
+INFO: Skipping disabled: Android Auto Up next (default)
+INFO: Skipping disabled: Force play order (default)
+INFO: Applying 15 patches...
+INFO: Deleting existing temporary files directory
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 4980 files can be decoded
+INFO: Executing patches
+INFO: Building instruction indexes for 108726 classes...
+INFO: Applied: Android Auto support
+INFO: Applied: Block popup ads
+INFO: Applied: Hide Premium tab
+INFO: Applied: Hide ad sections
+INFO: Applied: Hide download buttons
+INFO: Applied: Hide playlist ads
+INFO: Applied: Hide premium context-menu rows
+ERROR: Failed: Hide premium settings sections
+INFO: Applied: Hide shuffle controls
+INFO: Applied: Hide video ads
+ERROR: Failed: Hide video shelves (safe)
+INFO: Applied: Remove shuffle restriction
+INFO: Applied: Sanitize sharing links
+ERROR: Failed: Show Premium in the account row
+INFO: Applied: Skip audio ads
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 26 unchanged extension classes to 1 DEX files
+INFO: Changed 25 of 108752 classes to mutable
+INFO: Writing 25 new classes to new DEX files
+INFO: Processing 25 classes (single threaded mode)
+INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798567270305/patcher/patched/newDex
+INFO: Stripped 25 modified and 0 removed classes from 9 original DEX files
+INFO: Carried the baseline profile over to 13 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 36 lib files
+INFO: Decoded 0 of 4980 files on request
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Reusing 4674 unchanged archive entries, rebuilding 2 entries, dropping 36 entries, leaving out 11 replaced entries
+INFO: Resource APK scan: 400ms write: 1.4s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Spotify-v9.2.0.2053-CasketPizza-vunknown-arm64-v8a.apk
+INFO: Patching took 8.0 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: Spotify  (13m58s)
-     Revisa logs/Spotify.log para detalles
+  ✅ ÉXITO: Spotify  (1m40s)
+     APK:      Spotify-v9.2.0.2053-CasketPizza-vunknown-arm64-v8a.apk
+     APK ver:  9.2.0.2053
+     Parches:  unknown
+     Hash:     4c86e8e822c994b68317f026e67a4f6c...
 ═══════════════════════════════════════════════════════════════
 
+
+--- Fin del parcheo ---
+APK final: build/Spotify-v9.2.0.2053-CasketPizza-vunknown-arm64-v8a.apk
+Fecha de fin: 2026-12-29T18:01:20Z

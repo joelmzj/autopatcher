@@ -1,0 +1,827 @@
+
+═══════════════════════════════════════════════════════════════
+  🚀 PROCESANDO: Truecaller
+     Repo:    heval99/Heval-Morphe-Patches
+     Pkg:     com.truecaller
+     Canal:   dev  |  Brand: heval99  |  Arch: arm64-v8a
+     Inicio:  2026-12-29T18:01:23Z
+═══════════════════════════════════════════════════════════════
+
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/patches-bundle.json
+INFO: GitHub: bundle (dev) → v4.0.0 @ https://github.com/heval99/Heval-Morphe-Patches/releases/download/v4.0.0/patches-4.0.0.mpp
+INFO: Latest dev via patches-bundle.json: v4.0.0
+INFO: GitHub: downloading patches-4.0.0.mpp from https://github.com/heval99/Heval-Morphe-Patches/releases/download/v4.0.0/patches-4.0.0.mpp
+INFO: GitHub: wrote 10316195 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/heval99-Heval-Morphe-Patches/v4.0.0__patches-4.0.0.mpp
+INFO: Resolved patches (v4.0.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/heval99-Heval-Morphe-Patches/v4.0.0__patches-4.0.0.mpp
+INFO: Index: 19
+Name: Remove screenshot restriction
+Description: Allows screenshots and screen recording in apps that block them, also on password screens. The app's own setting for this then has no effect.
+Enabled: false
+
+Index: 20
+Name: Change version code
+Description: Raises the app's version code so the Play Store stops offering updates. Use it in every later build too, or the update will not install.
+Enabled: false
+
+Index: 635
+Name: Disable ads
+Description: Removes all ads.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 636
+Name: Patch settings
+Description: Adds a screen to turn supported features on or off.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 637
+Name: Group calls
+Description: Lets you choose how the new call log groups calls.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 638
+Name: Hide after-call screen for contacts
+Description: Hides the after-call screen for saved contacts.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 639
+Name: Hide Assistant tab
+Description: Turns off Call Assistant and hides its tab.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 640
+Name: Hide Blocking tab
+Description: Hides the Blocking tab from the bottom navigation bar.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 641
+Name: Hide business media
+Description: Hides brand images, videos and campaign cards on business contacts.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 642
+Name: Hide call log filters
+Description: Hides the filter bar above the call log.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 643
+Name: Hide family button
+Description: Turns off Family Protection and the Family plan and hides their button.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 644
+Name: Hide frequently called contacts
+Description: Hides the row of frequently called contacts above the call log.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 645
+Name: Hide important senders
+Description: Hides the Important senders section in the Messages tab.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 646
+Name: Hide inbox cards
+Description: Hides the info and promo cards above the Messages inbox.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 647
+Name: Hide inbox categories
+Description: Hides the Categories section in the Messages tab.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 648
+Name: Hide Verify on LinkedIn
+Description: Hides the Verify on LinkedIn promo on your profile.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 649
+Name: Hide Messages tab
+Description: Hides the Messages tab from the bottom navigation bar.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 650
+Name: Hide Premium tab
+Description: Hides the Premium tab and the Premium entry in settings.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 651
+Name: Hide profile menu items
+Description: Adds switches to hide items in the profile menu.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 652
+Name: Hide promotions
+Description: Hides promo banners, referral offers, share and invite cards and the Who viewed me banner after calls.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 653
+Name: Hide Scam feed
+Description: Turns off the Scam feed, its tab and its notifications.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 654
+Name: Hide subscription offers
+Description: Hides the plan purchase buttons in Settings > Premium.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 655
+Name: Hide surveys
+Description: Hides Truecaller's feedback surveys, such as "Did we show the right name?".
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 656
+Name: Hide Wear OS settings
+Description: Hides the Wear OS entry in settings.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 657
+Name: Hide You tab
+Description: Hides the You tab and puts the profile button back in the search bar.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 658
+Name: Restore classic call log
+Description: Shows the classic call log. The switches that change the new call log then do nothing.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 659
+Name: Return to call log after calls
+Description: Stops the contact page from opening after calls you make in Truecaller.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 660
+Name: Show caller number in call log
+Description: Shows the caller's number in the new call log for callers who aren't in your contacts.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 661
+Name: Show the time on older calls
+Description: Shows the time next to the day on older calls in the new call log.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 662
+Name: Swap call answer and decline buttons
+Description: Puts the answer button on the left and the decline button on the right for incoming calls.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 663
+Name: Tap call history to call
+Description: Tapping a call in the new call log calls the number instead of opening the profile.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 664
+Name: Floating navigation bar
+Description: Turns the bottom bar into a floating glass bar.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 665
+Name: Plain caller announcement
+Description: Announce caller ID says "Call from <name>" without mentioning Truecaller.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 666
+Name: Disable auto-launch
+Description: Stops Truecaller from opening itself in the background.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 667
+Name: Block number patterns
+Description: Blocks calls from numbers that match your patterns of 3 or more digits, like +1800555#### or 0140*, but never contacts.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 668
+Name: Hide poor network warning
+Description: Hides the "Your network is poor" tooltip on the in-call screen.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 669
+Name: Disable contact upload
+Description: Stops uploading your contacts. Chat can no longer find which contacts use it, and Call Assistant no longer knows your contacts.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 670
+Name: GmsCore support
+Description: Makes Google sign-in and Google services work. Requires MicroG 8. Needed for Google Drive backup.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 671
+Name: Disable call button haptics
+Description: Stops the vibration when you answer or decline a call.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 672
+Name: Disable nags
+Description: Hides default app, permission, survey and profile reminders and the call log promo cards.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 673
+Name: Private read receipts
+Description: Stops sending read receipts but still shows when others read yours.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 674
+Name: Hide typing status
+Description: Stops chats showing others that you are typing.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 675
+Name: Disable Who viewed me
+Description: Stops Truecaller telling others you viewed their profile. You no longer see who viewed yours.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 676
+Name: Hide ad controls in Privacy Center
+Description: Hides the "Control how ads appear to you" row in Privacy Center.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 677
+Name: Hide in recent apps
+Description: Hides what Truecaller shows in the recent apps screen. Needs Android 13 or newer.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 678
+Name: Privacy defaults
+Description: Turns the Privacy Center sharing options off unless you opt in.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 679
+Name: Turn off Ad Campaign Analytics
+Description: Turns Ad Campaign Analytics off unless you turn it on in Privacy Center.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 680
+Name: Hide Search in Truecaller
+Description: Removes "Search in Truecaller" from the text selection menu.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 681
+Name: Spoof signature
+Description: Fixes Google features that check the app's original signature.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 682
+Name: Fix T9 contact search
+Description: Fixes T9 search not finding new contacts.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 683
+Name: Disable telemetry
+Description: Disables analytics, tracking and crash reporting.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 684
+Name: Disable update prompts
+Description: Disables the update prompts.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 685
+Name: Use SMS for verification codes
+Description: Reads the verification code from SMS instead of Google Play services.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+Index: 686
+Name: Enable Premium
+Description: Unlocks premium features. Server features like Who viewed me stay locked.
+Enabled: true
+Compatible packages:
+	Package name: com.truecaller
+	Compatible versions:
+		26.49.9
+	Version codes:
+		26.49.9: ARM64_V8A=2649009, ARMEABI_V7A=2649009, X86_64=2649009, X86=2649009
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
+
+=== Parcheo: Truecaller ===
+Fecha: 2026-12-29T18:01:29Z
+APK version (inicial): 26.49.9
+Versiones candidatas: 26.49.9
+Patches version: v4.0.0-dev.12
+Patches source: heval99/Heval-Morphe-Patches
+Channel: dev
+Brand: heval99
+Arch: arm64-v8a
+TV version: false
+Build mode: apk
+Force patch: true
+Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: false
+Patches hash: 7986f947fc95da26209fdc0424fc62d1782b58e2cf8f753cb47833ea28afaf9c
+DL URL: —
+
+
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=truecaller-caller-id-block
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=truecaller-caller-id-block[0m
+[0;32m[+]   Versiones candidatas (1): 26.49.9[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=truecaller-caller-id-block[0m
+DEBUG: HTML de uploads = 414928 bytes
+DEBUG: content tras filtro primary = 369448 bytes
+DEBUG: 253 anchors totales
+DEBUG: versiones únicas = 68
+DEBUG   26.51.5	https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/truecaller-spam-call-blocker-26-51-5-release/
+DEBUG   26.50.6	https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/truecaller-spam-call-blocker-26-50-6-release/
+DEBUG   26.49.9	https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/truecaller-spam-call-blocker-26-49-9-release/
+DEBUG   26.49.8	https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/truecaller-spam-call-blocker-26-49-8-release/
+DEBUG   26.49.7	https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/truecaller-spam-call-blocker-26-49-7-release/
+[0;32m[+]     [page 1] max=591.1.0.72.94 min=1.10.17 total=68[0m
+[0;32m[+]     [page 1] cacheado en: temp/Truecaller/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 26.49.9[0m
+[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
+[0;32m[+]   → Versión seleccionada: 26.49.9[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/truecaller-spam-call-blocker-26-49-9-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/truecaller-spam-call-blocker-26-49-9-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+]   Whitelist por candidata (26.49.9): 2649009[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 3 variantes encontradas
+  - BUNDLE arch=arm64-v8a + armeabi-v7a dpi=120-640dpi     splits= 9 vc=2649009      https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/truecaller-spam-call-blocker-26-49-9-release/truecaller-spam-call-blocker-26-49-9-2-android-apk-download/
+  - BUNDLE arch=arm64-v8a + armeabi-v7a dpi=480-640dpi     splits= 5 vc=2649009      https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/truecaller-spam-call-blocker-26-49-9-release/truecaller-spam-call-blocker-26-49-9-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits= 4 vc=2649009      https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/truecaller-spam-call-blocker-26-49-9-release/truecaller-spam-call-blocker-26-49-9-3-android-apk-download/
+INFO: 3 variantes con vc permitido
+INFO: elegida BUNDLE arch=arm64-v8a dpi=480-640dpi splits=4 vc=2649009
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/truecaller-spam-call-blocker-26-49-9-release/truecaller-spam-call-blocker-26-49-9-3-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/truecaller-spam-call-blocker-26-49-9-release/truecaller-spam-call-blocker-26-49-9-3-android-apk-download/download/?key=a64753ee300ac372e9ad5a178c34fadeb645d419
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/true-software-scandinavia-ab/truecaller-caller-id-block/truecaller-spam-call-blocker-26-49-9-release/truecaller-spam-call-blocker-26-49-9-3-android-apk-download/download/?key=a64753ee300ac372e9ad5a178c34fadeb645d419[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17833256&key=b660b8c61b7d3a8d9dc019fe209266ec53bac399
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17833256&key=b660b8c61b7d3a8d9dc019fe209266ec53bac399[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → descarga OK (83204970 bytes)
+[0;32m[+] APK descargada y verificada: temp/Truecaller/raw.apk[0m
+
+=== Fin dl_apkmirror ===
+
+
+=== APKEditor merge (anti-split) ===
+
+00.000 I: [MERGE] Using: APKEditor version 1.4.9, ARSCLib version 1.3.9
+      -i = temp/Truecaller/raw.apkm
+      -o = temp/Truecaller/raw.apk 
+ _________________________________ 
+00.009 I: [MERGE] Extracting to: temp/Truecaller/tmp_1b4923d7
+00.540 I: [MERGE] Searching apk files ...
+00.550 I: [MERGE] Found apk files: 5
+00.736 I: [MERGE] Found modules: 5
+00.822 I: [MERGE] Merging: base
+00.828 I: [MERGE] Added [base] classes.dex -> classes.dex
+00.829 I: [MERGE] Added [base] classes2.dex -> classes2.dex
+00.829 I: [MERGE] Added [base] classes3.dex -> classes3.dex
+00.829 I: [MERGE] Added [base] classes4.dex -> classes4.dex
+00.829 I: [MERGE] Added [base] classes5.dex -> classes5.dex
+00.829 I: [MERGE] Added [base] classes6.dex -> classes6.dex
+00.830 I: [MERGE] Added [base] classes7.dex -> classes7.dex
+00.830 I: [MERGE] Added [base] classes8.dex -> classes8.dex
+00.830 I: [MERGE] Added [base] classes9.dex -> classes9.dex
+00.830 I: [MERGE] Added [base] classes10.dex -> classes10.dex
+08.713 I: [MERGE] Merging: split_config.xxhdpi
+09.294 I: [MERGE] Merging: split_config.arm64_v8a
+09.298 I: [MERGE] Merging: split_config.xxxhdpi
+09.728 I: [MERGE] Merging: split_insights_category_model
+09.887 I: [MERGE] Added as fused module <insights_category_model>
+10.098 I: [MERGE] Sanitizing manifest ...
+10.618 I: [MERGE] Applying: extractNativeLibs=true
+10.618 I: [MERGE] Writing apk ...
+10.633 I: [MERGE] Buffering compress changed files ...
+21.346 I: [MERGE] Writing files: 8839
+21.485 I: [MERGE] Writing signature block ...
+22.055 I: [MERGE] Saved to: temp/Truecaller/raw.apk
+
+=== Fin APKEditor merge ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 26.49.9
+Candidatos (tras filtro): 0
+=== Fin filtro ===
+
+
+--- Argumentos de parches (0) ---
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/heval99/Heval-Morphe-Patches/dev/patches-bundle.json
+INFO: GitHub: bundle (dev) → v4.0.0 @ https://github.com/heval99/Heval-Morphe-Patches/releases/download/v4.0.0/patches-4.0.0.mpp
+INFO: Latest dev via patches-bundle.json: v4.0.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/heval99-Heval-Morphe-Patches/v4.0.0__patches-4.0.0.mpp (10316195 bytes)
+INFO: Resolved patches (v4.0.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/heval99-Heval-Morphe-Patches/v4.0.0__patches-4.0.0.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.truecaller v26.49.9...
+INFO: Skipping disabled: Remove screenshot restriction (default)
+INFO: Skipping disabled: Change version code (default)
+INFO: Applying 52 patches...
+INFO: Deleting existing temporary files directory
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 9231 files can be decoded
+INFO: Executing patches
+INFO: Building instruction indexes for 92098 classes...
+INFO: Applied: Block number patterns
+INFO: Applied: Disable Who viewed me
+INFO: Applied: Disable ads
+INFO: Applied: Disable auto-launch
+INFO: Applied: Disable call button haptics
+INFO: Applied: Disable contact upload
+INFO: Applied: Disable nags
+INFO: Applied: Disable telemetry
+INFO: Applied: Disable update prompts
+INFO: Applied: Enable Premium
+INFO: Applied: Fix T9 contact search
+INFO: Applied: Floating navigation bar
+INFO: Applied: GmsCore support
+INFO: Applied: Group calls
+INFO: Applied: Hide Assistant tab
+INFO: Applied: Hide Blocking tab
+INFO: Applied: Hide Messages tab
+INFO: Applied: Hide Premium tab
+INFO: Applied: Hide Scam feed
+INFO: Applied: Hide Search in Truecaller
+INFO: Applied: Hide Verify on LinkedIn
+INFO: Applied: Hide Wear OS settings
+INFO: Applied: Hide You tab
+INFO: Applied: Hide ad controls in Privacy Center
+INFO: Applied: Hide after-call screen for contacts
+INFO: Applied: Hide business media
+INFO: Applied: Hide call log filters
+INFO: Applied: Hide family button
+INFO: Applied: Hide frequently called contacts
+INFO: Applied: Hide important senders
+INFO: Applied: Hide in recent apps
+INFO: Applied: Hide inbox cards
+INFO: Applied: Hide inbox categories
+INFO: Applied: Hide poor network warning
+INFO: Applied: Hide profile menu items
+INFO: Applied: Hide promotions
+INFO: Applied: Hide subscription offers
+INFO: Applied: Hide surveys
+INFO: Applied: Hide typing status
+INFO: Applied: Plain caller announcement
+INFO: Applied: Privacy defaults
+INFO: Applied: Private read receipts
+INFO: Applied: Restore classic call log
+INFO: Applied: Return to call log after calls
+INFO: Applied: Show caller number in call log
+INFO: Applied: Show the time on older calls
+INFO: Applied: Spoof signature
+INFO: Applied: Swap call answer and decline buttons
+INFO: Applied: Tap call history to call
+INFO: Applied: Turn off Ad Campaign Analytics
+INFO: Applied: Use SMS for verification codes
+INFO: Applied: Patch settings
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 316 unchanged extension classes to 4 DEX files
+INFO: Changed 373 of 92417 classes to mutable
+INFO: Writing 373 new classes to new DEX files
+INFO: Processing 373 classes (single threaded mode)
+INFO: Wrote 1 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798567321915/patcher/patched/newDex
+INFO: Stripped 370 modified and 0 removed classes from 9 original DEX files
+INFO: Carried the baseline profile over to 11 DEX files
+INFO: Compiling modified resources
+INFO: Decoded 9 of 9231 files on request
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 0 of 0 values in 0 files, 9 resource files and 0 configurations of patches for com.truecaller
+INFO: Reusing 8826 unchanged archive entries, rebuilding 11 entries, dropping 0 entries, leaving out 11 replaced entries
+INFO: Resource APK scan: 300ms write: 1.1s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Truecaller-v26.49.9-heval99-v4.0.0-dev.12-arm64-v8a.apk
+INFO: Patching took 15.0 seconds
+
+═══════════════════════════════════════════════════════════════
+  ✅ ÉXITO: Truecaller  (55s)
+     APK:      Truecaller-v26.49.9-heval99-v4.0.0-dev.12-arm64-v8a.apk
+     APK ver:  26.49.9
+     Parches:  v4.0.0-dev.12
+     Hash:     7986f947fc95da26209fdc0424fc62d1...
+═══════════════════════════════════════════════════════════════
+
+
+--- Fin del parcheo ---
+APK final: build/Truecaller-v26.49.9-heval99-v4.0.0-dev.12-arm64-v8a.apk
+Fecha de fin: 2026-12-29T18:02:18Z
