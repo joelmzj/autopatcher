@@ -1,1 +1,12 @@
-{}
+{
+  "Stremio-TV": {
+    "first_failed_at": "2026-12-29T22:22:11Z",
+    "last_attempt_at": "2026-12-29T22:22:11Z",
+    "attempts": 1
+  },
+  "Stremio-Phone": {
+    "first_failed_at": "2026-12-29T22:36:03Z",
+    "last_attempt_at": "2026-12-29T22:36:03Z",
+    "attempts": 1
+  }
+}

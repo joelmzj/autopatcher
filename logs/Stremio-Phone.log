@@ -4,6 +4,605 @@
      Repo:    tikkamasalla/stremio-morphe-patches
      Pkg:     com.stremio.one
      Canal:   dev  |  Brand: tikkamasalla  |  Arch: arm64-v8a
-     Inicio:  2026-12-29T21:57:29Z
+     Inicio:  2026-12-29T22:22:11Z
+═══════════════════════════════════════════════════════════════
+
+
+=== CLI list-patches (stdout) ===
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/tikkamasalla/stremio-morphe-patches/dev/patches-bundle.json
+INFO: GitHub: bundle (dev) → v1.11.1-dev.1 @ https://github.com/tikkamasalla/stremio-morphe-patches/releases/download/v1.11.1-dev.1/patches-1.11.1-dev.1.mpp
+INFO: Latest dev via patches-bundle.json: v1.11.1-dev.1
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/tikkamasalla-stremio-morphe-patches/v1.11.1-dev.1__patches-1.11.1-dev.1.mpp (2871432 bytes)
+INFO: Resolved patches (v1.11.1-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/tikkamasalla-stremio-morphe-patches/v1.11.1-dev.1__patches-1.11.1-dev.1.mpp
+INFO: Index: 0
+Name: Mod settings manifest
+Description: Declares the Mod settings screen in the manifest. Runs with Mod settings.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 1
+Name: Mod settings
+Description: Adds one Mod settings screen with every setting of these patches: from the top of Stremio Settings or by holding Back on TV 1.10.4 and newer, and from the top of Stremio Settings, the launcher shortcut, or App info on phone 2.x.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 2
+Name: Side-by-side install
+Description: Installs the patched app separately as Stremio Morphe (package com.stremio.one.morphe) so it can sit next to the normal Stremio instead of replacing it. Off by default.
+Enabled: false
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 3
+Name: Auto-pick best stream
+Description: Skips the stream list and plays the top ranked stream. Enable Always show stream list to see every stream.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 4
+Name: Intro Skip
+Description: Adds intro and recap skip controls for TV shows and anime in Stremio.
+
+Intro Skip v1.0.0
+Repository: https://github.com/tikkamasalla/stremio-morphe-patches
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 5
+Name: Player clock
+Description: Shows the current time and estimated finish time ('Ends at') in the player overlay on Stremio 1.6.12, matching the player clock built into newer Stremio TV versions.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 6
+Name: Hide spoilers
+Description: Hides thumbnails and synopses for unwatched episodes in Stremio.
+
+Hide spoilers v1.0.0
+Repository: https://github.com/tikkamasalla/stremio-morphe-patches
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 7
+Name: Remember tracks per show
+Description: Remembers the last audio and subtitle choice for each series and applies it to other episodes.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 8
+Name: LiveEar tap
+Description: Copies the player's buffered audio ahead of playback so the detector can build features with no extra download. Runs only while Fingerprint Lookahead is on.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 9
+Name: Remove unneeded permissions
+Description: Removes permissions that only serve ads: the advertising ID, Android's ad services, and the Play install referrer.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 10
+Name: Block tracking
+Description: Turns off Google Analytics for Firebase and the Facebook SDK's automatic events.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 11
+Name: Binge with external players
+Description: Auto-plays the next episode in the same external player when an episode finishes in Vimu, MX Player, VLC or mpv.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 12
+Name: External player progress
+Description: Saves watch progress in Stremio when playing in an external player, and starts the player at the saved position.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 13
+Name: External player progress manifest
+Description: Declares the keep-alive service for External player progress. Runs with that patch.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 14
+Name: Avoid SDH subtitles
+Description: Prefers full dialogue subtitles over SDH/CC tracks and strips sound notes when none remain.
+
+Avoid SDH v1.0.0
+Repository: https://github.com/tikkamasalla/stremio-morphe-patches
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 15
+Name: Skip broken styled subtitle lines
+Description: A styled (ASS/SSA) subtitle entry with a single time is skipped instead of stopping the video.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+Index: 16
+Name: Smoother playback
+Description: Frame-rate matching (Seamless only / Always / Off), a larger, debrid-friendly playback buffer, and no stream re-open freeze when arriving addon subtitles would not change what is on screen, for Stremio's own player.
+Enabled: true
+Compatible packages:
+	Package name: com.stremio.one
+	Compatible versions:
+		1.6.12
+		1.10.4
+		1.12.0
+		1.13.1
+		1.14.0
+		1.14.1
+		2.4.0
+		2.5.0
+		2.7.1
+
+=== CLI list-patches (stderr) ===
+=== Fin CLI list-patches ===
+
+=== Parcheo: Stremio-Phone ===
+Fecha: 2026-12-29T22:22:13Z
+APK version (inicial): 2.7.1
+Versiones candidatas: 2.7.1,2.5.0,2.4.0,1.14.1,1.14.0,1.13.1,1.12.0,1.10.4,1.6.12
+Patches version: v1.11.1-dev.1
+Patches source: tikkamasalla/stremio-morphe-patches
+Channel: dev
+Brand: tikkamasalla
+Arch: arm64-v8a
+TV version: false
+Build mode: apk
+Force patch: true
+Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: true
+Patches hash: 
+DL URL: —
+
+
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/stremio/stremio-2/[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=stremio-2
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=stremio-2[0m
+[0;32m[+]   app_slug detectado: stremio-2[0m
+[0;32m[+]   Versiones candidatas (9): 2.7.1 2.5.0 2.4.0 1.14.1 1.14.0 1.13.1 1.12.0 1.10.4 1.6.12[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=stremio-2[0m
+DEBUG: HTML de uploads = 397508 bytes
+DEBUG: content tras filtro primary = 352121 bytes
+DEBUG: 232 anchors totales
+DEBUG: slugs detectados (top3): stremio-2=30, capcut=4, instagram-instagram=3
+DEBUG: slug objetivo: stremio-2 (fuente: arg)
+DEBUG: anchors descartados por slug distinto = 39
+DEBUG: versiones únicas = 30
+DEBUG   2.7.0	https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-7-0-release/
+DEBUG   2.6.1	https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-6-1-release/
+DEBUG   2.6.0	https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-6-0-release/
+DEBUG   2.5.1	https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-1-release/
+DEBUG   2.5.0	https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/
+[0;32m[+]     [page 1] max=2.7.0 min=1.3.2 total=30[0m
+[0;32m[+]     [page 1] cacheado en: temp/Stremio-Phone/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 2.7.1[0m
+[0;32m[+]   ✗ Fail-fast: 2.7.1 > max_p1=2.7.0 (ausente de APKMirror)[0m
+[0;32m[+]   🔎 Candidata #2: 2.5.0[0m
+[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
+[0;32m[+]   → Versión seleccionada: 2.5.0[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+]   (sin whitelist para 2.5.0)[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 3 variantes encontradas
+  - BUNDLE arch=universal              dpi=160-640dpi     splits=31 vc=20500000     https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-3-android-apk-download/
+  - BUNDLE arch=universal              dpi=120-480dpi     splits= 8 vc=20500000     https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=480-640dpi     splits=27 vc=20500000     https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-2-android-apk-download/
+INFO: sin whitelist, sin filtro por versionCode
+INFO: elegida BUNDLE arch=universal dpi=120-480dpi splits=8 vc=20500000
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-android-apk-download/download/?key=0eecef2b94a32710ee4612f2a181e0064a872acb
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/stremio/stremio-2/stremio-2-5-0-release/stremio-2-5-0-android-apk-download/download/?key=0eecef2b94a32710ee4612f2a181e0064a872acb[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16854927&key=c3b7fb7663513d613a3e1cb0b03dbea431065e50
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16854927&key=c3b7fb7663513d613a3e1cb0b03dbea431065e50[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;33m[!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...[0m
+::warning::utils.sh [!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...
+
+[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16854927&k...[0m
+[0;32m[+]   [descarga] ciclo 2/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;33m[!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...[0m
+::warning::utils.sh [!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...
+
+[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16854927&k...[0m
+[0;32m[+]   [descarga] ciclo 3/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome154
+[cf_get] chrome154 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome154 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152
+[cf_get] chrome152 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome152_macos
+[cf_get] chrome152_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome152_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151
+[cf_get] chrome151 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome151_macos
+[cf_get] chrome151_macos → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome151_macos → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome150
+[cf_get] chrome150 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome150 → HTTP 403, siguiente target
+[cf_get] download: probando impersonate=chrome146
+[cf_get] chrome146 → HTTP 403, intentando solver
+[cf_get] solver intento: POST /cookies
+[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
+[cf_get] solver intento: GET /cookies
+[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
+[cf_get] solver: todos los intentos fallaron
+[cf_get] chrome146 → HTTP 403, siguiente target
+[cf_get] todos los targets fallaron (8 intentos)
+[0;31m[-] No se pudo descargar la APK tras 3 ciclos (CF/403)[0m
+::error::utils.sh [-] No se pudo descargar la APK tras 3 ciclos (CF/403)
+
+
+═══════════════════════════════════════════════════════════════
+  ❌ FALLÓ: Stremio-Phone  (13m52s)
+     Revisa logs/Stremio-Phone.log para detalles
 ═══════════════════════════════════════════════════════════════
 
