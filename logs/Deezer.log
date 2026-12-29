@@ -4,7 +4,7 @@
      Repo:    CasketPizza/MorphePatches
      Pkg:     deezer.android.app
      Canal:   stable  |  Brand: CasketPizza  |  Arch: arm64-v8a
-     Inicio:  2026-12-29T22:36:51Z
+     Inicio:  2026-12-29T23:47:51Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -13,8 +13,7 @@ INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/mo
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/CasketPizza/MorphePatches/main/patches-bundle.json
 INFO: GitHub: bundle (main) → v1.4.0 @ https://github.com/CasketPizza/MorphePatches/releases/download/v1.4.0/patches-1.4.0.mpp
 INFO: Latest stable via patches-bundle.json: v1.4.0
-INFO: GitHub: downloading patches-1.4.0.mpp from https://github.com/CasketPizza/MorphePatches/releases/download/v1.4.0/patches-1.4.0.mpp
-INFO: GitHub: wrote 12554441 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/CasketPizza-MorphePatches/v1.4.0__patches-1.4.0.mpp
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/CasketPizza-MorphePatches/v1.4.0__patches-1.4.0.mpp (12554441 bytes)
 INFO: Resolved patches (v1.4.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/CasketPizza-MorphePatches/v1.4.0__patches-1.4.0.mpp
 INFO: Index: 44
 Name: Android Auto API 9 media surface

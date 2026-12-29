@@ -4,7 +4,7 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.google.android.apps.photos
      Canal:   stable  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-29T22:08:03Z
+     Inicio:  2026-12-29T23:45:12Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -17,6 +17,17 @@ INFO: GitHub: downloading patches-1.166.2.mpp from https://github.com/k4z3x0r/ka
 INFO: GitHub: wrote 16726750 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.166.2__patches-1.166.2.mpp
 INFO: Resolved patches (v1.166.2) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.166.2__patches-1.166.2.mpp
 INFO: Index: 271
+Name: Hide AI & Gemini tools
+Description: [6 Features] • Live Toggleable Hiding of Ask Photos • Gemini Integration • Help Me Edit • Magic Editor • Remix & Photo-to-Video • Generative Create Tools
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		8.4.0.1038368332
+	Version codes:
+		8.4.0.1038368332: ARM64_V8A=52841733
+
+Index: 272
 Name: Hide Google One, storage & print store promos
 Description: Hides Google One upgrade banners, backup nags, winback offers, account storage upsells, and photo-book/print store promotional cards while preserving real storage-full and legal notices.
 Enabled: true
@@ -27,20 +38,9 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 272
+Index: 273
 Name: Hide Memories nags & top stories carousel
 Description: Suppresses 'Try this' launch cards, Creations promo tips, and optionally hides the top Memories stories carousel on the main photo grid.
-Enabled: true
-Compatible packages:
-	Package name: com.google.android.apps.photos
-	Compatible versions:
-		8.4.0.1038368332
-	Version codes:
-		8.4.0.1038368332: ARM64_V8A=52841733
-
-Index: 273
-Name: Hide AI & Gemini tools
-Description: [6 Features] • Live Toggleable Hiding of Ask Photos • Gemini Integration • Help Me Edit • Magic Editor • Remix & Photo-to-Video • Generative Create Tools
 Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
