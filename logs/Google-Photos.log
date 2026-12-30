@@ -4,7 +4,7 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.google.android.apps.photos
      Canal:   stable  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-30T22:31:50Z
+     Inicio:  2026-12-30T22:39:00Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -17,8 +17,8 @@ INFO: GitHub: downloading patches-1.167.1-dev.1.mpp from https://github.com/k4z3
 INFO: GitHub: wrote 27858174 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.1-dev.1__patches-1.167.1-dev.1.mpp
 INFO: Resolved patches (v1.167.1-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.1-dev.1__patches-1.167.1-dev.1.mpp
 INFO: Index: 648
-Name: Hide AI & Gemini tools
-Description: [6 Features] • Live Toggleable Hiding of Ask Photos • Gemini Integration • Help Me Edit • Magic Editor • Remix & Photo-to-Video • Generative Create Tools
+Name: Hide Google One, storage & print store promos
+Description: Hides Google One upgrade banners, backup nags, winback offers, account storage upsells, and photo-book/print store promotional cards while preserving real storage-full and legal notices.
 Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
@@ -28,8 +28,8 @@ Compatible packages:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
 Index: 649
-Name: Hide Google One, storage & print store promos
-Description: Hides Google One upgrade banners, backup nags, winback offers, account storage upsells, and photo-book/print store promotional cards while preserving real storage-full and legal notices.
+Name: Hide AI & Gemini tools
+Description: [6 Features] • Live Toggleable Hiding of Ask Photos • Gemini Integration • Help Me Edit • Magic Editor • Remix & Photo-to-Video • Generative Create Tools
 Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
