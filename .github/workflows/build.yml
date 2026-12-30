@@ -440,6 +440,35 @@ jobs:
           fi
 
       # ============================================================
+      # 🔧 NUEVO: capturar logs del solver antes de pararlo
+      # (siempre, incluso si el build falló)
+      # ============================================================
+      - name: Capture solver container logs
+        if: always()
+        run: |
+          mkdir -p /tmp/solver-logs
+          docker logs cf_solver > /tmp/solver-logs/cf_solver.log 2>&1 || true
+
+          # Mostrar las últimas 200 líneas en el Summary del run
+          # (visible directamente en la página de Actions)
+          {
+            echo "## cf_solver container logs (last 200 lines)"
+            echo ""
+            echo '```'
+            tail -n 200 /tmp/solver-logs/cf_solver.log || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload solver logs as artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: solver-container-logs
+          path: /tmp/solver-logs/cf_solver.log
+          retention-days: 7
+          if-no-files-found: ignore
+
+      # ============================================================
       # 🔧 FIX SOLVER: cleanup del contenedor (siempre, incluso en fallo)
       # ============================================================
       - name: Stop solver container
