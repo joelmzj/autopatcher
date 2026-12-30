@@ -72,7 +72,11 @@ def get_impersonate_targets() -> list:
     if "safari" not in targets:
         targets.append("safari")
 
-    return targets[:8]
+    # 🔧 FIX 1.3 (opcional): reducir de 8 a 4 targets.
+    # Con el solver funcional (v3.0), probar 8 targets es sobrecarga
+    # innecesaria. chrome + chrome154 + safari cubren la mayoría de casos.
+    # Si algún día necesitas más, cambia este número a 8.
+    return targets[:4]
 
 
 def load_cookies(session, cookie_file: str):
@@ -140,29 +144,25 @@ def effective_url(resp, fallback: str) -> str:
 
 
 # ==============================================================================
-# 🔧 FIX B1: solve_challenge con POST /cookies primero (API real de sarperavci)
+# 🔧 FIX 1.1: solve_challenge SOLO con GET /cookies
 # ------------------------------------------------------------------------------
-# Problema anterior: solo usaba GET contra /cookies. Si el solver expone
-# /cookies como POST (que es lo estándar), el GET devuelve 404 y la función
-# fallaba silenciosamente → el solve_challenge "no hacía nada" en el log.
+# El solver (sarperavci/CloudflareBypassForScraping) interpreta *cualquier*
+# POST como request mirroring y exige el header `x-hostname`. Sin ese header,
+# devuelve 400 con {"detail":"x-hostname header is required for request
+# mirroring"}. Solo GET /cookies?url=... funciona para cookie generation.
 #
-# Cambios:
-#   1. POST /cookies primero, GET como fallback por compatibilidad
-#   2. Timeout 120s (antes 60s, corto para download.php)
-#   3. Acepta respuesta {cookies: {...}, user_agent: "..."} Y dict plano
-#   4. Log de cada intento (antes: silencio total)
+# Antes: POST /cookies primero (siempre 400) → luego GET /cookies (el real).
+#        El POST desperdiciaba ~1-2s por intento × 8 targets × 4 endpoints
+#        por cada URL fallida (~64s de overhead en una app que falla).
+# Ahora: solo GET /cookies. Sin desperdicio.
 # ==============================================================================
 def solve_challenge(url: str, session) -> tuple[bool, str]:
     import urllib.parse
 
     solver_url = os.getenv("CF_SOLVER_URL", "http://localhost:8000").rstrip("/")
 
+    # FIX 1.1: solo GET. El POST /cookies era un bug de método (400 garantizado).
     attempts = [
-        ("POST /cookies", lambda: requests.post(
-            f"{solver_url}/cookies",
-            json={"url": url},
-            timeout=120,
-        )),
         ("GET /cookies", lambda: requests.get(
             f"{solver_url}/cookies",
             params={"url": url},
@@ -245,20 +245,16 @@ def write_source_note(cookie_file: str, note: str):
 
 
 # ==============================================================================
-# 🔧 FIX B3 (bonus): fetch_from_solver_html con POST /html primero
+# 🔧 FIX 1.2: fetch_from_solver_html SOLO con GET /html
 # ------------------------------------------------------------------------------
-# Mismo patrón que B1. El endpoint /html también soporta POST con body JSON
-# {url, method}. Si el solver usa POST-only, el GET anterior daba 404/405.
+# Mismo bug de método que solve_challenge: POST /html devuelve 400 (missing
+# x-hostname). Solo GET /html?url=... funciona.
 # ==============================================================================
 def fetch_from_solver_html(url: str) -> tuple[str | None, str]:
     solver_url = os.getenv("CF_SOLVER_URL", "http://localhost:8000").rstrip("/")
 
+    # FIX 1.2: solo GET. El POST /html era un bug de método (400 garantizado).
     attempts = [
-        ("POST /html", lambda: requests.post(
-            f"{solver_url}/html",
-            json={"url": url, "method": "GET"},
-            timeout=120,
-        )),
         ("GET /html", lambda: requests.get(
             f"{solver_url}/html",
             params={"url": url},
@@ -287,16 +283,8 @@ def fetch_from_solver_html(url: str) -> tuple[str | None, str]:
 # ==============================================================================
 # 🔧 FIX B2: download_file con multi-impersonate target
 # ------------------------------------------------------------------------------
-# Problema anterior: solo probaba "chrome". Si APKMirror bloquea Chrome
-# específicamente en download.php (mientras /uploads/ sí pasa), la descarga
-# fallaba siempre. El path HTML ya probaba 8 targets, pero la descarga no.
-#
-# Cambios:
-#   1. Itera get_impersonate_targets() (8 targets) en lugar de solo chrome
-#   2. Por cada target: directo → si 403, solver → si sigue 403, siguiente
-#   3. Valida que la descarga no sea HTML disfrazado (antes solo validaba 200)
-#   4. Limpia .part en cada fallo (antes podía quedar basura)
-#   5. Log de cada target (antes: solo un mensaje si todo fallaba)
+# Itera get_impersonate_targets() en lugar de solo chrome. Por cada target:
+# directo → si 403, solver → si sigue 403, siguiente target.
 # ==============================================================================
 def download_file(url: str, dest_path: str, referer: str = "",
                   cookie_file: str = "") -> bool:
