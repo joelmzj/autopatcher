@@ -69,8 +69,8 @@ https://github.com/joelmzj/autopatcher
 ### Facebook (`com.facebook.katana`)
 
 - **App:** v591.1.0.61.56
-- **Parches:** v0.29.0 (stable) · [SysAdminDoc/Hushfacebook](https://github.com/SysAdminDoc/Hushfacebook)
-- **Actualizado:** 2026-12-23 21:48 UTC
+- **Parches:** v0.30.0 (stable) · [SysAdminDoc/Hushfacebook](https://github.com/SysAdminDoc/Hushfacebook)
+- **Actualizado:** 2026-12-30 17:53 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.facebook.katana%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Facebook%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EFacebook-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -201,8 +201,8 @@ https://github.com/joelmzj/autopatcher
 ### Stremio-TV (`com.stremio.one`)
 
 - **App:** v1.14.1
-- **Parches:** v1.11.1-dev.1 (dev) · [tikkamasalla/stremio-morphe-patches](https://github.com/tikkamasalla/stremio-morphe-patches)
-- **Actualizado:** 2026-12-29 23:46 UTC
+- **Parches:** v1.12.0-dev.2 (dev) · [tikkamasalla/stremio-morphe-patches](https://github.com/tikkamasalla/stremio-morphe-patches)
+- **Actualizado:** 2026-12-30 17:54 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.stremio.one%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Stremio-TV%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EStremio-TV-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -212,8 +212,8 @@ https://github.com/joelmzj/autopatcher
 ### Stremio-Phone (`com.stremio.one`)
 
 - **App:** v2.5.0
-- **Parches:** v1.11.1-dev.1 (dev) · [tikkamasalla/stremio-morphe-patches](https://github.com/tikkamasalla/stremio-morphe-patches)
-- **Actualizado:** 2026-12-29 23:47 UTC
+- **Parches:** v1.12.0-dev.2 (dev) · [tikkamasalla/stremio-morphe-patches](https://github.com/tikkamasalla/stremio-morphe-patches)
+- **Actualizado:** 2026-12-30 17:55 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.stremio.one%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Stremio-Phone%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EStremio-Phone-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -256,8 +256,8 @@ https://github.com/joelmzj/autopatcher
 ### Tubi-TV (`com.tubitv`)
 
 - **App:** v10.50.5001
-- **Parches:** v1.3.0-dev.31 (dev) · [semicoloncolonel/tv-morphe-patches](https://github.com/semicoloncolonel/tv-morphe-patches)
-- **Actualizado:** 2026-12-23 22:55 UTC
+- **Parches:** v1.4.0-dev.4 (dev) · [semicoloncolonel/tv-morphe-patches](https://github.com/semicoloncolonel/tv-morphe-patches)
+- **Actualizado:** 2026-12-30 17:56 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.tubitv%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Tubi-TV%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ETubi-TV-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
@@ -267,8 +267,8 @@ https://github.com/joelmzj/autopatcher
 ### Tubi-Phone (`com.tubitv`)
 
 - **App:** v10.50.1
-- **Parches:** v1.4.0-dev.75 (dev) · [semicoloncolonel/mobile-morphe-patches](https://github.com/semicoloncolonel/mobile-morphe-patches)
-- **Actualizado:** 2026-12-23 22:56 UTC
+- **Parches:** v1.5.0-dev.27 (dev) · [semicoloncolonel/mobile-morphe-patches](https://github.com/semicoloncolonel/mobile-morphe-patches)
+- **Actualizado:** 2026-12-30 17:57 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522com.tubitv%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522Tubi-Phone%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255ETubi-Phone-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
