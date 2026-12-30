@@ -4,7 +4,7 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.google.android.apps.photos
      Canal:   stable  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-29T23:45:12Z
+     Inicio:  2026-12-30T01:05:33Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -193,6 +193,17 @@ Compatible packages:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
 Index: 287
+Name: Clean share, EXIF scrub, link sanitizer & profiles
+Description: Losslessly auto-scrubs GPS/EXIF/XMP/IPTC & Motion trailers on JPEG Share, strips utm_*/fbclid/gclid/igsh tracking params from shared links, adds 1-tap Share Profiles (Original/Privacy/Compact/Copyright), and bridges Auto-Geo upload stamping.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		8.4.0.1038368332
+	Version codes:
+		8.4.0.1038368332: ARM64_V8A=52841733
+
+Index: 288
 Name: Biometric & PBKDF2 PIN app lock
 Description: Protects Google Photos with fail-closed BiometricPrompt (BIOMETRIC_STRONG) and salted PBKDF2-100k PIN lock with exponential lockout and Predictive Back trap.
 Enabled: true
@@ -203,7 +214,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 288
+Index: 289
 Name: Recents thumbnail & capture privacy shield
 Description: Independently blanks Google Photos previews in Android Recents and guards windows with owned FLAG_SECURE protection.
 Enabled: true
@@ -214,20 +225,9 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 289
+Index: 290
 Name: Safe Delete & Cloud-Sync 2-tap warning guard
 Description: Requires tapping Trash/Delete twice within 4s while warning clearly that main Delete removes both Cloud and local device copies.
-Enabled: true
-Compatible packages:
-	Package name: com.google.android.apps.photos
-	Compatible versions:
-		8.4.0.1038368332
-	Version codes:
-		8.4.0.1038368332: ARM64_V8A=52841733
-
-Index: 290
-Name: Clean share, EXIF scrub, link sanitizer & profiles
-Description: Losslessly auto-scrubs GPS/EXIF/XMP/IPTC & Motion trailers on JPEG Share, strips utm_*/fbclid/gclid/igsh tracking params from shared links, adds 1-tap Share Profiles (Original/Privacy/Compact/Copyright), and bridges Auto-Geo upload stamping.
 Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
