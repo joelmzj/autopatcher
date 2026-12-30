@@ -290,6 +290,25 @@ for table_name in $(toml_get_table_names); do
 	if [ "$table_name" = "Morphe-Desktop" ]; then continue; fi
 	if [ -z "$table_name" ]; then continue; fi
 
+	# 🔧 FIX: si REBUILD_APPS está definido y no es "*", saltar apps que no
+	# estén en la lista ANTES de las comprobaciones caras (CLI list-patches,
+	# hash de parches, resolución de versión). Sin este filtro, un rebuild
+	# específico (ej. "Facebook") hacía la comprobación completa de las 34 apps
+	# antes de procesar Facebook. Ahora solo Facebook se procesa.
+	# Comportamiento:
+	#   REBUILD_APPS=""     → no se filtra (modo normal: comprobación de todas)
+	#   REBUILD_APPS="*"    → no se filtra (rebuild de todas, forzado)
+	#   REBUILD_APPS="X"    → solo X se procesa; resto se omite con log
+	#   REBUILD_APPS="X,Y"  → solo X e Y se procesan (coma-separadas, sin espacios)
+	if [ -n "${REBUILD_APPS:-}" ] && [ "${REBUILD_APPS}" != "*" ]; then
+		_ra_lower=$(echo "${REBUILD_APPS}" | tr '[:upper:]' '[:lower:]')
+		_tn_lower=$(echo "${table_name}" | tr '[:upper:]' '[:lower:]')
+		if ! echo ",${_ra_lower}," | grep -qF ",${_tn_lower},"; then
+			pr "  ⏭️  Omitiendo $table_name (REBUILD_APPS=${REBUILD_APPS} no lo incluye)"
+			continue
+		fi
+	fi
+
 	app_start_ts=$(date +%s)
 
 	was_failed_before=false
