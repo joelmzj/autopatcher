@@ -52,6 +52,7 @@ on:
           - "Waze"
           - "X"
           - "Google-Photos"
+          - "Google-Photos-Alt"
           - "Projectivy-Launcher"
           - "TizenTube-Youtube-original"
           - "Stremio-TV"
