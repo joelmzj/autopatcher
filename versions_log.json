@@ -364,17 +364,17 @@
     "timestamp": "2026-12-29T18:30:15Z"
   },
   "Spotify": {
-    "patches_source": "CasketPizza/MorphePatches",
+    "patches_source": "k4z3x0r/kazexor-patches",
     "channel": "stable",
-    "patches_version": "v1.4.0",
-    "patches_hash": "4c86e8e822c994b68317f026e67a4f6c08276c2fb9a6a995cebd266d4ec5eff6",
-    "apk_version": "9.2.0.2053",
+    "patches_version": "v1.167.0",
+    "patches_hash": "b876c22c651225799bc2a18d395b989e7c3e561115d17491011f6995f5f8e33c",
+    "apk_version": "9.2.8.2987",
     "final_pkg_name": "com.spotify.music",
-    "brand": "CasketPizza",
+    "brand": "k4z3x0r",
     "arch": "arm64-v8a",
-    "stable_file": "Spotify-v9.2.0.2053-CasketPizza-v1.4.0-arm64-v8a.apk",
+    "stable_file": "Spotify-v9.2.8.2987-k4z3x0r-v1.167.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-29T18:39:31Z"
+    "timestamp": "2026-12-30T23:34:49Z"
   },
   "YouTube-lavinhoque33": {
     "patches_source": "lavinhoque33/revanced-patches",

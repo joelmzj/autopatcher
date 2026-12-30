@@ -1,229 +1,657 @@
 
 ═══════════════════════════════════════════════════════════════
   🚀 PROCESANDO: Spotify
-     Repo:    CasketPizza/MorphePatches
+     Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.spotify.music
-     Canal:   stable  |  Brand: CasketPizza  |  Arch: arm64-v8a
-     Inicio:  2026-12-30T22:40:15Z
+     Canal:   stable  |  Brand: k4z3x0r  |  Arch: arm64-v8a
+     Inicio:  2026-12-30T23:33:48Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
-INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/CasketPizza/MorphePatches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v1.4.0 @ https://github.com/CasketPizza/MorphePatches/releases/download/v1.4.0/patches-1.4.0.mpp
-INFO: Latest stable via patches-bundle.json: v1.4.0
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/CasketPizza-MorphePatches/v1.4.0__patches-1.4.0.mpp (12554441 bytes)
-INFO: Resolved patches (v1.4.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/CasketPizza-MorphePatches/v1.4.0__patches-1.4.0.mpp
-INFO: Index: 111
-Name: Android Auto support
-Description: Allows compatible Android Auto hosts to connect to Spotify's native car screen and browse Home, Recently played and Library.
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v1.167.1-dev.1 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.167.1-dev.1/patches-1.167.1-dev.1.mpp
+INFO: Latest stable via patches-bundle.json: v1.167.1-dev.1
+INFO: GitHub: downloading patches-1.167.1-dev.1.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.167.1-dev.1/patches-1.167.1-dev.1.mpp
+INFO: GitHub: wrote 27858174 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.1-dev.1__patches-1.167.1-dev.1.mpp
+INFO: Resolved patches (v1.167.1-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.1-dev.1__patches-1.167.1-dev.1.mpp
+INFO: Index: 695
+Name: Suppress Spotify in-app promo modals
+Description: Stops Spotify's in-app message platform (upsell/promo popups, banners, bottom sheets) from showing.
 Enabled: true
 Compatible packages:
 	Package name: com.spotify.music
 	Compatible versions:
-		9.2.0.2053
-	Version codes:
-		9.2.0.2053: ARM64_V8A=148387875, ARMEABI_V7A=148387875, X86_64=148387875, X86=148387875
+		9.2.8.2987
 
-Index: 112
-Name: Block popup ads
-Description: Blocks fullscreen promotions ("Pendragon" messages) shown when opening the app.
+Index: 696
+Name: Zero-wait Esperanto ad slot interceptor
+Description: Intercepts all 4 Spotify Esperanto ad-slot RPCs (GetAds, CreateSlot, PrepareSlot, TriggerSlot) with clean empty responses (live-toggleable in Aurora Hub).
 Enabled: true
 Compatible packages:
 	Package name: com.spotify.music
 	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+		9.2.8.2987
 
-Index: 113
-Name: Disable ad breaks
-Description: Disables the ad slots that play ads between songs. Experimental.
+Index: 697
+Name: Hide Home/Browse Brand Ads, Promos & Watch Feed
+Description: Filters BrandAds, PromotionV1/V3, Banners, CTAs, WatchFeed, Stories & video carousels out of Home and Browse via zero-reflection ProtobufList filter.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 698
+Name: Suppress Player Upsells & Block Video Ad Pre-Cache
+Description: Turns off Now Playing promo badges, membership/paid-podcast banners, contextual upsells, and background video ad pre-caching — each toggleable inside Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 699
+Name: Block playlist display ads & ad telemetry
+Description: Disables 19 verified Spotify flags for playlist display/HTML/sponsored-video ads, Premium upsell dialogs, and ComScore ad telemetry (live-toggleable in Aurora Hub).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 700
+Name: Smart audio-ad automatic volume mute
+Description: Automatically mutes media volume whenever a server-injected audio ad plays and restores volume immediately when real music resumes (live-toggleable in Aurora Hub).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 701
+Name: Mute heart & UI touch haptics
+Description: Turns off Spotify's heart-button haptic vibration flag for quieter tactile operation (live-toggleable in Aurora Hub).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 702
+Name: Disable Canvas video loops
+Description: Disables Spotify's Canvas background video loops to keep static album art, save battery and cut mobile data usage (live-toggleable in Aurora Hub).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 703
+Name: OLED Bedtime Veil & 120Hz Smooth Scroll Lock
+Description: Combines hardware warm blue-light bedtime veil / extra-dim overlay with 90Hz/120Hz smooth refresh-rate lock — each toggleable inside Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 704
+Name: Per-Device Audio & Day/Night Profile Scheduler
+Description: Saves per-device Bluetooth/wired volume profiles and runs automatic Day/Night audio & bedtime veil scheduling (22:00–06:00).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 705
+Name: Smart Sleep Timer Pro & Fade-In Morning Alarm
+Description: Combines countdown Sleep Timer Pro (20s fade-out + shake extend) with a Gentle Fade-In Morning Wake Alarm — each toggleable inside Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 706
+Name: Ear Health Guard & Low-Battery Eco Mode
+Description: Enforces a configurable safe headphone volume ceiling and activates Low-Battery Eco playback mode below 15% battery.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 707
+Name: Audio Clarity EQ, Sub-Bass Boost & Stereo Balance
+Description: Combines 5-Band Audio Clarity EQ, dedicated Sub-Bass Boost DSP (0–100%), and Stereo Balance / Single-Ear Mono downmix inside Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 708
+Name: Auto-Pause Shield, Multipoint Guard & Focus Recovery
+Description: Pauses on headphone disconnect, suppresses Bluetooth Multipoint pause/resume loops, and recovers playback after transient audio-focus interruptions.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 709
+Name: Force internal audio capture policy (DSP / EQ)
+Description: Clamps Spotify's AudioAttributes capture policy to ALLOW_CAPTURE_BY_ALL so RootlessJamesDSP and external EQ apps can process playback non-root.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 710
+Name: Lyrics .LRC Exporter & Custom Speed Studio
+Description: Combines 1-tap full lyrics copy & timed .lrc file export with live 0.5x–3.0x Music & Podcast Speed Studio inside Aurora Hub. [Off by default]
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 711
+Name: Podcast Sponsor Chapters
+Description: Opt in to skip sponsored sections of matching Spotify podcast episodes via SponsorBlock. Off by default.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 712
+Name: Native Home feed pull-to-refresh
+Description: Turns on Spotify's built-in pull-to-refresh on the Home feed (live-toggleable in Aurora Hub).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 713
+Name: Hide audiobooks upsell & podcast hero shelves
+Description: Hides locked audiobook prompt strings and oversized Podcast Hero carousels from the Home feed (live-toggleable in Aurora Hub).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 714
+Name: Hide concerts, merch & live-event clutter
+Description: Hides concert campaigns, live-event shelves and merch prompts on Home and artist context menus (live-toggleable in Aurora Hub).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 715
+Name: Hide Create (+) navigation entry
+Description: Turns off Spotify's Create (+) navigation entry flags for a cleaner bottom navigation bar (live-toggleable in Aurora Hub).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 716
+Name: Disable Smart Shuffle defaults & upsells
+Description: Prevents Smart Shuffle from being forced as default on Liked Songs and playlists and suppresses shuffle upsells (live-toggleable in Aurora Hub).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 717
+Name: Local Quick-Pins Dock & Double-Back Exit Guard
+Description: Combines the on-device Quick-Pins launcher dock with Double-Back accidental exit guard — each toggleable inside Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 718
+Name: Unlock Library 20-pin capacity
+Description: Lets Your Library show and accept more pinned items than Spotify's default limit.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 719
+Name: Keep Screen Awake on Lyrics & LRCLIB Fetcher
+Description: Keeps screen awake on Lyrics, enables multi-language/car-player lyrics flags, and adds an open LRCLIB.net synced lyrics fetcher inside Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 720
+Name: Driving HUD & Compact Now-Playing Ticker
+Description: Provides a floating big-button high-contrast Driving/Desk HUD with landscape lock plus an optional compact Now-Playing status ticker.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 721
+Name: Track Notes, Podcast Bookmarks & Anki Flashcards
+Description: 100% offline vault inside Aurora Hub for track notes, timestamped podcast/audiobook bookmarks, and Anki-ready language study flashcards (.CSV).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 722
+Name: Listening Stats, Mini Wrapped & Session M3U Backup
+Description: Tracks offline listening time, bedtime curfew, live Top-Artists Mini Wrapped, and 1-tap session .M3U queue backup (zero telemetry).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 723
+Name: Strip Premium tab & upgrade banners
+Description: Turns off Spotify's Premium bottom-navigation tab and Premium marketing entry flags (live-toggleable in Aurora Hub).
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 724
+Name: Zero Advertising ID & telemetry hygiene
+Description: Returns a zeroed UUID and limit-ad-tracking=true from AdvertisingIdClient$Info when toggled on in Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 725
+Name: Biometric PIN Lock, Recents Shield & Per-App Proxy
+Description: Combines PBKDF2-HMAC-SHA256 PIN app lock, Recents FLAG_SECURE thumbnail privacy shield, and per-app HTTP/SOCKS5 proxy router — each toggleable inside Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 726
+Name: Android Auto & Car Head Unit Bridge
+Description: Expands SpotifyMediaBrowserService caller verification so patched and cloned Spotify builds work seamlessly on Android Auto, DHU, and Headunit Reloaded.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 727
+Name: Ultra-Lite Image Blocker & Safe Cache Cleaner
+Description: Combines Coil3 Data Saver image blocking with a 1-tap safe offline cache cleaner (keeps downloaded Premium music intact) — each toggleable inside Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 728
+Name: Now Playing Touch Lock, Scroll Lock & Shake Gestures
+Description: Combines Now Playing Touch Lock & volume-key skip, Vertical Scroll Lock, and pocket-safe Shake-to-Skip accelerometer gestures — each toggleable inside Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 729
+Name: Audiophile DAC, A-B Loop, Shuffle+ & Auto-Skipper
+Description: Bundles Audiophile DAC/BT kHz telemetry, Track A-B Section Repeater, Fisher-Yates Queue Shuffler, Smart Track Auto-Skipper, and 1-tap Instant Blacklist inside Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 730
+Name: Custom Accent Studio, Vinyl DSP & RoundyUI
+Description: Bundles live Custom Accent Color Studio, Vinyl Pitch & Slowed+Reverb DSP, and RoundyUI soft-corner outline polish — each toggleable inside Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 731
+Name: LAN Streamer, Songlink, Pomodoro & HD Saver
+Description: Bundles LAN/NAS personal audio server streaming, Cross-Platform Songlink/YouTube Music converter, Focus Pomodoro timer, and HD track metadata snapshot saver inside Aurora Hub.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 732
+Name: Playback, Karaoke & AutoMix Hidden Lab
+Description: Bundles 4 independent hidden audio labs (Karaoke Vocal Removal, Speed v2/Queue/Fade/EQ, AI AutoMix/Crossfade/Remote EQ, Beat-Matched Repeat & Pro Queue) — each toggleable individually inside Aurora Hub. [Off by default]
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 733
+Name: Video, Lyrics & Transcripts Hidden Lab
+Description: Bundles 3 independent hidden media labs (Podcast Transcripts & Video PiP, Music Videos & Full-Length Switch, Multi-Language Lyrics/Stickers/Car Player) — each toggleable individually inside Aurora Hub. [Off by default]
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 734
+Name: Chat, AI DJ, Jam & Social Hidden Lab
+Description: Bundles 5 independent hidden social/AI labs (AI DJ v2 & Car Lossless, Free Jam Hosting & Listen-Along, Direct Chat & AI MiniChat, DJ Mixing & AI Playlist, Curator Stats/Listening Party/Comments) — each toggleable individually inside Aurora Hub. [Off by default]
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 735
+Name: Visual, Snake Game, Import & Debug Hidden Lab
+Description: Bundles 5 independent hidden power labs (Cover Art Snake & Gestures, Custom Icons/Dynamic Colors/Widget, Import Music/Group Blends/Filters, Smart Glasses & WearOS, Internal Developer & Debug Tools) — each toggleable individually inside Aurora Hub. [Off by default]
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 736
+Name: Spotify Remote Config & Flag Explorer
+Description: Adds a live privacy-guarded Remote Config / Properties in-memory hook bridge, flag scanner, override studio, curated client experiment presets, and internal Activity launcher inside Spotify X0R Hub. [Off by default, toggle live in Aurora X0R]
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 737
+Name: Spotify Aurora Settings Hub
+Description: Installs the in-app Aurora v6.0 Spatial Glass Control Hub, 1-tap Restart Spotify button, draggable floating Aurora pill, CrashGuard Safe Mode, redacted diagnostics, .kxprof backup, and live isApplied feature registry for Spotify.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 738
+Name: Restore Spotify APK Signature & Update Guard
+Description: Restores Spotify's official signing certificate for self-package signature checks on re-signed builds (fixing blank Home & auth errors) and adds update nag guard.
+Enabled: true
+Compatible packages:
+	Package name: com.spotify.music
+	Compatible versions:
+		9.2.8.2987
+
+Index: 739
+Name: Spotify clone package
+Description: Installs the patched Spotify beside the stock app under a different package name.
 Enabled: false
 Compatible packages:
 	Package name: com.spotify.music
 	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+		9.2.8.2987
 
-Index: 114
-Name: Hide ad sections
-Description: Removes brand ad sections from the home and search page.
+Index: 740
+Name: Enable third-party & MIUI launcher widgets
+Description: Forces media-provider widget access and MIUI dynamic widget flags on to fix blank or unresponsive widgets on custom launchers.
 Enabled: true
 Compatible packages:
 	Package name: com.spotify.music
 	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+		9.2.8.2987
 
-Index: 115
-Name: Hide playlist ads
-Description: Removes ads embedded into playlists.
-Enabled: true
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
-
-Index: 116
-Name: Hide video ads
-Description: Disables the video ad plugin of the now playing view.
-Enabled: true
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
-
-Index: 117
-Name: Skip audio ads
-Description: Asks Spotify's own player to skip an audio ad through its media-session next command, and mutes the stream only when the player refuses. Enabling "Device broadcast status" in the Spotify settings improves the ad detection.
-Enabled: true
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
-
-Index: 118
-Name: Hide Premium tab
-Description: Removes the "Premium" tab from the bottom navigation bar.
-Enabled: true
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
-
-Index: 119
-Name: Enable debuggable
-Description: Marks the app debuggable so diagnostic tools (for example shell-mode Frida on a non-rooted device) can attach to the process. Does not change any app behaviour.
+Index: 741
+Name: Custom Spotify app name
+Description: Changes Spotify's launcher display label (e.g. Spotify Aurora) so patched or cloned installs stand out cleanly.
 Enabled: false
 Compatible packages:
 	Package name: com.spotify.music
 	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+		9.2.8.2987
 
-Index: 120
-Name: Sanitize sharing links
-Description: Removes the tracking parameters (si, utm_source) from shared and copied links.
+Index: 742
+Name: Clean Spotify tracking share URLs
+Description: Removes tracking parameters (si, utm_*, context) from Spotify links you share or copy.
 Enabled: true
 Compatible packages:
 	Package name: com.spotify.music
 	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+		9.2.8.2987
 
-Index: 121
-Name: Show Premium in the account row
-Description: Displays Premium instead of Free account/Free plan on the account and plan rows. This is a label change only; the account tier and every entitlement stay unchanged.
-Enabled: true
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
-
-Index: 122
-Name: Android Auto Up next
-Description: Publishes the player's real upcoming tracks to the media session on accounts whose peek-next restriction would otherwise hide the car's Up next list.
+Index: 743
+Name: True Black OLED Audio Surface
+Description: Replaces Spotify's dark grey base, elevated, drawer, settings, and sheet surfaces (#121212–#2a2a2a) with true OLED black (#000000).
 Enabled: false
 Compatible packages:
 	Package name: com.spotify.music
 	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
-
-Index: 123
-Name: Force play order
-Description: Sends shuffle=false in the app's SetShuffleState request so albums and playlists play in order. The native player may still apply a server restriction; shuffle-on is sacrificed while this patch is enabled.
-Enabled: false
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
-
-Index: 124
-Name: Hide download buttons
-Description: Hides the download button on tracks, albums, playlists and podcasts. Downloads, offline cache and account entitlements are unchanged; only the control is removed.
-Enabled: true
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
-
-Index: 125
-Name: Hide premium context-menu rows
-Description: Removes Download and Start a Jam (and the related premium-only Jam rows) from song, album and playlist context menus. Playback, library and sharing actions stay.
-Enabled: true
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
-
-Index: 126
-Name: Hide premium settings sections
-Description: Removes Advertising, Download quality, Downloads and streaming, Offline, Storage and DJ sections from Settings. Playback, account, social and car settings stay.
-Enabled: true
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
-
-Index: 127
-Name: Hide shuffle controls
-Description: Removes the shuffle and Smart Shuffle buttons. Spotify Free still enforces its shuffled queue, so the controls cannot hold an off state; playback, queue and library actions remain.
-Enabled: true
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
-
-Index: 128
-Name: Hide video shelves (safe)
-Description: Drops video/watch sections from Spotify's resolved Home feed, so video podcast and music-video shelves are not shown.
-Enabled: true
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
-
-Index: 129
-Name: Remove shuffle restriction
-Description: Stops the Free 'Want to control how you listen?' upsell and lets the app use normal play order/shuffle controls. The account tier and server-side playback rules are unchanged.
-Enabled: true
-Compatible packages:
-	Package name: com.spotify.music
-	Compatible versions:
-		9.1.94.1929
-	Version codes:
-		9.1.94.1929: ARM64_V8A=147600575, ARMEABI_V7A=147600575, X86_64=147600575, X86=147600575
+		9.2.8.2987
 
 === CLI list-patches (stderr) ===
 === Fin CLI list-patches ===
 
+=== Parcheo: Spotify ===
+Fecha: 2026-12-30T23:33:52Z
+APK version (inicial): 9.2.8.2987
+Versiones candidatas: 9.2.8.2987
+Patches version: v1.167.0
+Patches source: k4z3x0r/kazexor-patches
+Channel: stable
+Brand: k4z3x0r
+Arch: arm64-v8a
+TV version: false
+Build mode: apk
+Force patch: true
+Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: false
+Patches hash: b876c22c651225799bc2a18d395b989e7c3e561115d17491011f6995f5f8e33c
+DL URL: —
+
+
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
+[0;32m[+]   app_slug detectado: spotify-music-podcasts[0m
+[0;32m[+]   Versiones candidatas (1): 9.2.8.2987[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=spotify-music-podcasts[0m
+DEBUG: HTML de uploads = 406059 bytes
+DEBUG: content tras filtro primary = 360921 bytes
+DEBUG: 234 anchors totales
+DEBUG: slugs detectados (top3): spotify-music-podcasts=30, capcut=6, instagram-instagram=3
+DEBUG: slug objetivo: spotify-music-podcasts (fuente: arg)
+DEBUG: anchors descartados por slug distinto = 40
+DEBUG: versiones únicas = 30
+DEBUG   9.2.14.22	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-14-22-release/
+DEBUG   9.2.12.2992	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-2992-release/
+DEBUG   9.2.10.3040	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-10-3040-release/
+DEBUG   9.2.12.2071	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-2071-release/
+DEBUG   9.2.12.1356	https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-12-1356-release/
+[0;32m[+]     [page 1] max=9.2.14.22 min=9.2.2.2593 total=30[0m
+[0;32m[+]     [page 1] cacheado en: temp/Spotify/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 9.2.8.2987[0m
+[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
+[0;32m[+]   → Versión seleccionada: 9.2.8.2987[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-8-2987-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-8-2987-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+]   Whitelist por candidata (9.2.8.2987): 2147483647[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 2 variantes encontradas
+  - BUNDLE arch=universal              dpi=120-640dpi     splits=35 vc=149442989    https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-8-2987-release/spotify-music-and-podcasts-9-2-8-2987-android-apk-download/
+  - APK    arch=universal              dpi=nodpi          splits= 0 vc=149442989    https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-8-2987-release/spotify-music-and-podcasts-9-2-8-2987-2-android-apk-download/
+WARN: whitelist de 1 codes no coincide con ninguna variante
+WARN: vcs presentes en el HTML: 149442989
+WARN: whitelist buscada: 2147483647
+INFO: elegida APK arch=universal dpi=nodpi splits=0 vc=149442989
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-8-2987-release/spotify-music-and-podcasts-9-2-8-2987-2-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-8-2987-release/spotify-music-and-podcasts-9-2-8-2987-2-android-apk-download/download/?key=88989c26542d85f5770f3829c2503acfa566f17b&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/spotify-ab/spotify-music-podcasts/spotify-music-and-podcasts-9-2-8-2987-release/spotify-music-and-podcasts-9-2-8-2987-2-android-apk-download/download/?key=88989c26542d85f5770f3829c2503acfa566f17b&forcebaseapk=true[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17822879&key=3e304f4deefc3f779fb3173c8fed20095439a71e&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17822879&key=3e304f4deefc3f779fb3173c8fed20095439a71e&forcebaseapk=true[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → descarga OK (161356927 bytes)
+[0;32m[+] APK descargada y verificada: temp/Spotify/raw.apk[0m
+
+=== Fin dl_apkmirror ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 9.2.8.2987
+Candidatos (tras filtro): 3
+  - Spotify clone package
+  - Custom Spotify app name
+  - True Black OLED Audio Surface
+=== Fin filtro ===
+
+
+--- Argumentos de parches (3) ---
+  -d=Custom Spotify app name
+  -d=Spotify clone package
+  -e=True Black OLED Audio Surface
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v1.167.1-dev.1 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.167.1-dev.1/patches-1.167.1-dev.1.mpp
+INFO: Latest stable via patches-bundle.json: v1.167.1-dev.1
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.1-dev.1__patches-1.167.1-dev.1.mpp (27858174 bytes)
+INFO: Resolved patches (v1.167.1-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.1-dev.1__patches-1.167.1-dev.1.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.spotify.music v9.2.8.2987...
+INFO: Skipping disabled: Spotify clone package
+INFO: Skipping disabled: Custom Spotify app name
+INFO: Applying 47 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+INFO: Building instruction indexes for 113965 classes...
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 4917 files can be decoded
+INFO: Applied: Android Auto & Car Head Unit Bridge
+INFO: Applied: Audio Clarity EQ, Sub-Bass Boost & Stereo Balance
+INFO: Applied: Audiophile DAC, A-B Loop, Shuffle+ & Auto-Skipper
+INFO: Applied: Auto-Pause Shield, Multipoint Guard & Focus Recovery
+INFO: Applied: Biometric PIN Lock, Recents Shield & Per-App Proxy
+INFO: Applied: Block playlist display ads & ad telemetry
+INFO: Applied: Chat, AI DJ, Jam & Social Hidden Lab
+INFO: Applied: Clean Spotify tracking share URLs
+INFO: Applied: Custom Accent Studio, Vinyl DSP & RoundyUI
+INFO: Applied: Disable Canvas video loops
+INFO: Applied: Disable Smart Shuffle defaults & upsells
+INFO: Applied: Driving HUD & Compact Now-Playing Ticker
+INFO: Applied: Ear Health Guard & Low-Battery Eco Mode
+INFO: Applied: Enable third-party & MIUI launcher widgets
+INFO: Applied: Force internal audio capture policy (DSP / EQ)
+INFO: Applied: Hide Create (+) navigation entry
+INFO: Applied: Hide Home/Browse Brand Ads, Promos & Watch Feed
+INFO: Applied: Hide audiobooks upsell & podcast hero shelves
+INFO: Applied: Hide concerts, merch & live-event clutter
+INFO: Applied: Keep Screen Awake on Lyrics & LRCLIB Fetcher
+INFO: Applied: LAN Streamer, Songlink, Pomodoro & HD Saver
+INFO: Applied: Listening Stats, Mini Wrapped & Session M3U Backup
+INFO: Applied: Local Quick-Pins Dock & Double-Back Exit Guard
+INFO: Applied: Lyrics .LRC Exporter & Custom Speed Studio
+INFO: Applied: Mute heart & UI touch haptics
+INFO: Applied: Native Home feed pull-to-refresh
+INFO: Applied: Now Playing Touch Lock, Scroll Lock & Shake Gestures
+INFO: Applied: OLED Bedtime Veil & 120Hz Smooth Scroll Lock
+INFO: Applied: Per-Device Audio & Day/Night Profile Scheduler
+INFO: Applied: Playback, Karaoke & AutoMix Hidden Lab
+INFO: Applied: Podcast Sponsor Chapters
+INFO: Applied: Restore Spotify APK Signature & Update Guard
+INFO: Applied: Smart Sleep Timer Pro & Fade-In Morning Alarm
+INFO: Applied: Smart audio-ad automatic volume mute
+INFO: Applied: Spotify Aurora Settings Hub
+INFO: Applied: Spotify Remote Config & Flag Explorer
+INFO: Applied: Strip Premium tab & upgrade banners
+INFO: Applied: Suppress Player Upsells & Block Video Ad Pre-Cache
+INFO: Applied: Suppress Spotify in-app promo modals
+INFO: Applied: Track Notes, Podcast Bookmarks & Anki Flashcards
+INFO: Applied: True Black OLED Audio Surface
+INFO: Applied: Ultra-Lite Image Blocker & Safe Cache Cleaner
+INFO: Applied: Unlock Library 20-pin capacity
+INFO: Applied: Video, Lyrics & Transcripts Hidden Lab
+INFO: Applied: Visual, Snake Game, Import & Debug Hidden Lab
+INFO: Applied: Zero Advertising ID & telemetry hygiene
+INFO: Applied: Zero-wait Esperanto ad slot interceptor
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 681 unchanged extension classes to 1 DEX files
+INFO: Changed 563 of 114646 classes to mutable
+INFO: Writing 563 new classes to new DEX files
+INFO: Processing 563 classes in parallel (4 threads)
+INFO: Wrote 2 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798673671198/patcher/patched/newDex
+INFO: Stripped 563 modified and 0 removed classes from 13 original DEX files
+INFO: Carried the baseline profile over to 15 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 36 lib files
+INFO: Decoded 2 of 4917 files on request
+INFO: Unescaping strings
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 903 of 903 values in 2 files, 0 resource files and 0 configurations of patches for com.spotify.music
+INFO: Reusing 4607 unchanged archive entries, rebuilding 2 entries, dropping 36 entries, leaving out 15 replaced entries
+INFO: Resource APK scan: 200ms write: 1.1s
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Spotify-v9.2.8.2987-k4z3x0r-v1.167.0-arm64-v8a.apk
+INFO: Patching took 15.2 seconds
+
+═══════════════════════════════════════════════════════════════
+  ✅ ÉXITO: Spotify  (1m1s)
+     APK:      Spotify-v9.2.8.2987-k4z3x0r-v1.167.0-arm64-v8a.apk
+     APK ver:  9.2.8.2987
+     Parches:  v1.167.0
+     Hash:     b876c22c651225799bc2a18d395b989e...
+═══════════════════════════════════════════════════════════════
+
+
+--- Fin del parcheo ---
+APK final: build/Spotify-v9.2.8.2987-k4z3x0r-v1.167.0-arm64-v8a.apk
+Fecha de fin: 2026-12-30T23:34:49Z
