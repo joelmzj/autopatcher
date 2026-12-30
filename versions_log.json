@@ -196,16 +196,16 @@
   },
   "Google-Photos": {
     "patches_source": "k4z3x0r/kazexor-patches",
-    "channel": "stable",
-    "patches_version": "v1.167.0",
+    "channel": "dev",
+    "patches_version": "v1.167.1-dev.1",
     "patches_hash": "452b48b296047db12e83a242812177373a0b4b2a2ca5135cb6a010f3ce46e4f4",
     "apk_version": "8.4.0.1038368332",
     "final_pkg_name": "com.google.android.apps.photos.x0r",
     "brand": "k4z3x0r",
     "arch": "arm64-v8a",
-    "stable_file": "Google-Photos-v8.4.0.1038368332-k4z3x0r-v1.167.0-arm64-v8a.apk",
+    "stable_file": "Google-Photos-v8.4.0.1038368332-k4z3x0r-v1.167.1-dev.1-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-30T16:28:55Z"
+    "timestamp": "2026-12-30T22:44:58Z"
   },
   "Projectivy-Launcher": {
     "patches_source": "https://gitlab.com/johninnld/nl-morphe-patches",
