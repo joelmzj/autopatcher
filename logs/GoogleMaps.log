@@ -4,18 +4,18 @@
      Repo:    bearinmindcat/morphe-patches
      Pkg:     com.google.android.apps.maps
      Canal:   stable  |  Brand: bearinmindcat  |  Arch: arm64-v8a
-     Inicio:  2026-12-30T16:27:06Z
+     Inicio:  2026-12-30T17:53:44Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/bearinmindcat/morphe-patches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v2.11.0 @ https://github.com/bearinmindcat/morphe-patches/releases/download/v2.11.0/patches-2.11.0.mpp
-INFO: Latest stable via patches-bundle.json: v2.11.0
-INFO: GitHub: downloading patches-2.11.0.mpp from https://github.com/bearinmindcat/morphe-patches/releases/download/v2.11.0/patches-2.11.0.mpp
-INFO: GitHub: wrote 12161918 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.11.0__patches-2.11.0.mpp
-INFO: Resolved patches (v2.11.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.11.0__patches-2.11.0.mpp
+INFO: GitHub: bundle (main) → v2.11.1 @ https://github.com/bearinmindcat/morphe-patches/releases/download/v2.11.1/patches-2.11.1.mpp
+INFO: Latest stable via patches-bundle.json: v2.11.1
+INFO: GitHub: downloading patches-2.11.1.mpp from https://github.com/bearinmindcat/morphe-patches/releases/download/v2.11.1/patches-2.11.1.mpp
+INFO: GitHub: wrote 12162459 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.11.1__patches-2.11.1.mpp
+INFO: Resolved patches (v2.11.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/bearinmindcat-morphe-patches/v2.11.1__patches-2.11.1.mpp
 INFO: Index: 81
 Name: Account sheet cleanup
 Description: Removes the "More from this app" label from the account sheet, and keeps the sheet open when you come back from Settings or Customization or tap "Your profile", instead of dropping back to the map.
