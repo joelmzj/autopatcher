@@ -4,7 +4,7 @@
      Repo:    MorpheApp/morphe-patches
      Pkg:     com.google.android.apps.youtube.music
      Canal:   dev  |  Brand: Morphe  |  Arch: arm64-v8a
-     Inicio:  2026-12-30T09:07:27Z
+     Inicio:  2026-12-30T16:25:34Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -958,7 +958,7 @@ Compatible packages:
 === Fin CLI list-patches ===
 
 === Parcheo: YouTubeMusic-Morphe ===
-Fecha: 2026-12-30T09:07:31Z
+Fecha: 2026-12-30T16:25:39Z
 APK version (inicial): 9.40.51
 Versiones candidatas: 9.40.51,9.35.54,9.15.51
 Patches version: v2.9.0-dev.7
@@ -986,8 +986,8 @@ INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=youtube-mus
 [0;32m[+]   app_slug detectado: youtube-music[0m
 [0;32m[+]   Versiones candidatas (3): 9.40.51 9.35.54 9.15.51[0m
 [0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=youtube-music[0m
-DEBUG: HTML de uploads = 408417 bytes
-DEBUG: content tras filtro primary = 363518 bytes
+DEBUG: HTML de uploads = 408367 bytes
+DEBUG: content tras filtro primary = 363348 bytes
 DEBUG: 253 anchors totales
 DEBUG: slugs detectados (top3): youtube-music=30, capcut=6, instagram-instagram=3
 DEBUG: slug objetivo: youtube-music (fuente: arg)
@@ -1028,230 +1028,177 @@ INFO: elegida APK arch=arm64-v8a dpi=nodpi splits=0 vc=94051240
 [0;32m[+] --- fin diagnóstico ---[0m
 [0;32m[+] Variante elegida: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-40-51-release/youtube-music-9-40-51-4-android-apk-download/[0m
 [0;32m[+] Obteniendo HTML de la variante...[0m
-INFO: botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-40-51-release/youtube-music-9-40-51-4-android-apk-download/download/?key=75b128fe5cdfea3f769b8f866d41a64a061a842d&forcebaseapk=true
-[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-40-51-release/youtube-music-9-40-51-4-android-apk-download/download/?key=75b128fe5cdfea3f769b8f866d41a64a061a842d&forcebaseapk=true[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-40-51-release/youtube-music-9-40-51-4-android-apk-download/download/?key=8f7de3019373498ba3704f1daeebb34b2a6fbfa9&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/google-inc/youtube-music/youtube-music-9-40-51-release/youtube-music-9-40-51-4-android-apk-download/download/?key=8f7de3019373498ba3704f1daeebb34b2a6fbfa9&forcebaseapk=true[0m
 [0;32m[+] Obteniendo HTML intermedio...[0m
-INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16381175&key=53bbc46a72b892869df06098c27938a53963bcad&forcebaseapk=true
-[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16381175&key=53bbc46a72b892869df06098c27938a53963bcad&forcebaseapk=true[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16381175&key=fece81788fae1e06a1585e6dadba986d9a0ee196&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16381175&key=fece81788fae1e06a1585e6dadba986d9a0ee196&forcebaseapk=true[0m
 [0;32m[+] Descargando APK final...[0m
 [0;32m[+]   [descarga] ciclo 1/3[0m
 curl: (22) The requested URL returned error: 403
 [0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
 [cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...[0m
-::warning::utils.sh [!]   Ciclo 1 falló. Refresh COMPLETO de key en 15s...
+[cf_get] chrome → descarga OK (71458416 bytes)
+[0;32m[+] APK descargada y verificada: temp/YouTubeMusic-Morphe/raw.apk[0m
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16381175&k...[0m
-[0;32m[+]   [descarga] ciclo 2/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;33m[!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...[0m
-::warning::utils.sh [!]   Ciclo 2 falló. Refresh COMPLETO de key en 30s...
+=== Fin dl_apkmirror ===
 
-[0;32m[+]   Nueva key obtenida: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16381175&k...[0m
-[0;32m[+]   [descarga] ciclo 3/3[0m
-curl: (22) The requested URL returned error: 403
-[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
-[cf_get] download: probando impersonate=chrome
-[cf_get] chrome → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome154
-[cf_get] chrome154 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome154 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152
-[cf_get] chrome152 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome152_macos
-[cf_get] chrome152_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome152_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151
-[cf_get] chrome151 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome151_macos
-[cf_get] chrome151_macos → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome151_macos → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome150
-[cf_get] chrome150 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome150 → HTTP 403, siguiente target
-[cf_get] download: probando impersonate=chrome146
-[cf_get] chrome146 → HTTP 403, intentando solver
-[cf_get] solver intento: POST /cookies
-[cf_get] POST /cookies → HTTP 400: {"detail":"x-hostname header is required for request mirroring"}
-[cf_get] solver intento: GET /cookies
-[cf_get] GET /cookies → HTTP 500: {"detail":"Failed to bypass Cloudflare protection"}
-[cf_get] solver: todos los intentos fallaron
-[cf_get] chrome146 → HTTP 403, siguiente target
-[cf_get] todos los targets fallaron (8 intentos)
-[0;31m[-] No se pudo descargar la APK tras 3 ciclos (CF/403)[0m
-::error::utils.sh [-] No se pudo descargar la APK tras 3 ciclos (CF/403)
 
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 9.40.51
+Candidatos (tras filtro): 4
+  - Open other music player links
+  - Network proxy
+  - Manual song replacement
+  - Smart loudness control
+=== Fin filtro ===
+
+
+--- Argumentos de parches (4) ---
+  -e=Open other music player links
+  -e=Network proxy
+  -e=Manual song replacement
+  -e=Smart loudness control
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/MorpheApp/morphe-patches/dev/patches-bundle.json
+INFO: GitHub: bundle (dev) → v2.9.0-dev.7 @ https://github.com/MorpheApp/morphe-patches/releases/download/v2.9.0-dev.7/patches-2.9.0-dev.7.mpp
+INFO: Latest dev via patches-bundle.json: v2.9.0-dev.7
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.9.0-dev.7__patches-2.9.0-dev.7.mpp (26032725 bytes)
+INFO: Resolved patches (v2.9.0-dev.7) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/MorpheApp-morphe-patches/v2.9.0-dev.7__patches-2.9.0-dev.7.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.google.android.apps.youtube.music v9.40.51...
+INFO: Skipping disabled: Clone app (default)
+INFO: Skipping disabled: Change installer source (default)
+INFO: Skipping disabled: Override certificate pinning (default)
+INFO: Skipping disabled: Spoof signature (default)
+INFO: Skipping disabled: Disable Play Store updates (default)
+INFO: Applying 83 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+INFO: Building instruction indexes for 38180 classes...
+INFO: Extracting raw resources on request
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 5406 files can be decoded
+INFO: Applied: A-B loop
+INFO: Applied: Android Auto
+INFO: Applied: Android Auto third-party apps
+INFO: Applied: Animated artwork
+INFO: Applied: App refresh rate
+INFO: Applied: Apple Music player
+INFO: Applied: Ask Music
+INFO: Applied: Casting
+INFO: Applied: Change header
+INFO: Applied: Change miniplayer color
+INFO: Applied: Change start page
+INFO: Applied: Check watch history domain name resolution
+INFO: Applied: Crossfade
+INFO: Applied: Custom branding
+INFO: Applied: Custom font
+INFO: Applied: Disable DRC audio
+INFO: Applied: Disable QUIC protocol
+INFO: Applied: Disable audio ducking
+INFO: Applied: Disable auto captions
+INFO: Applied: Disable dislike redirection
+INFO: Applied: Disable swipe to change track
+INFO: Applied: Discord Rich Presence
+INFO: Applied: Downloads
+INFO: Applied: Enable audio/video switch
+INFO: Applied: Enable debugging
+INFO: Applied: Enable exclusive audio playback
+INFO: Applied: Enable forced miniplayer
+INFO: Applied: Enable swipe to dismiss miniplayer
+INFO: Applied: Force original audio
+INFO: Applied: Force portrait orientation
+INFO: Applied: Gemini support for Android Auto
+INFO: Applied: Glass menus
+INFO: Applied: Gradient effects
+INFO: Applied: Hide ads
+INFO: Applied: Hide flyout menu components
+INFO: Applied: Hide layout components
+INFO: Applied: Hide music action buttons
+INFO: Applied: Ignore audio focus
+INFO: Applied: Jam queue sharing
+INFO: Applied: Liquid glass
+INFO: Applied: Manual song replacement
+INFO: Applied: Media notification controls
+INFO: Applied: MicroG support
+INFO: Applied: Miniplayer previous and next buttons
+INFO: Applied: Miniplayer top progress bar
+INFO: Applied: Navigation bar
+INFO: Applied: Network proxy
+INFO: Applied: No automatic mix
+INFO: Applied: Open other music player links
+INFO: Applied: Open system share sheet
+INFO: Applied: Pause when muted
+INFO: Applied: Play album songs
+INFO: Applied: Playback speed
+INFO: Applied: Player view count
+INFO: Applied: Playlist tags
+INFO: Applied: Playlist track tap action
+INFO: Applied: Queue likes filter
+INFO: Applied: Remember repeat state
+INFO: Applied: Remember shuffle state
+INFO: Applied: Remember video quality
+INFO: Applied: Remove background playback restrictions
+INFO: Applied: Remove viewer discretion dialog
+INFO: Applied: Return YouTube Dislike
+INFO: Applied: Sanitize sharing links
+INFO: Applied: Save start time
+INFO: Applied: Scrobbling
+INFO: Applied: Settings assistant
+INFO: Applied: Settings menu filter
+INFO: Applied: Share links of other music services
+INFO: Applied: Show upload date
+INFO: Applied: Shuffle only unplayed album tracks
+INFO: Applied: Skip silence
+INFO: Applied: Smart downloads
+INFO: Applied: Smart loudness control
+INFO: Applied: SoundProof
+INFO: Applied: Spectrogram
+INFO: Applied: SponsorBlock
+INFO: Applied: Spoof app version
+INFO: Applied: Spoof video streams
+INFO: Applied: Theme
+INFO: Applied: Translate comments
+INFO: Applied: Video effects
+INFO: Applied: Third-party lyrics
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 13554 unchanged extension classes to 4 DEX files
+INFO: Changed 856 of 51883 classes to mutable
+INFO: Writing 856 new classes to new DEX files
+INFO: Processing 856 classes in parallel (4 threads)
+INFO: Wrote 3 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798647948128/patcher/patched/newDex
+INFO: Stripped 707 modified and 0 removed classes from 5 original DEX files
+INFO: Carried the baseline profile over to 5 DEX files
+INFO: Compiling modified resources
+INFO: Decoded 0 of 5406 files on request
+INFO: Unescaping strings
+INFO: Post-processing package name change
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 3096 of 3096 values in 83 files, 171 resource files and 271 configurations of patches for com.google.android.apps.youtube.music
+INFO: Reusing 5079 unchanged archive entries, rebuilding 173 entries, dropping 0 entries, leaving out 7 replaced entries
+INFO: Resource APK scan: 500ms write: 600ms
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/YouTubeMusic-Morphe-v9.40.51-Morphe-v2.9.0-dev.7-arm64-v8a.apk
+INFO: Patching took 10.7 seconds
 
 ═══════════════════════════════════════════════════════════════
-  ❌ FALLÓ: YouTubeMusic-Morphe  (13m56s)
-     Revisa logs/YouTubeMusic-Morphe.log para detalles
+  ✅ ÉXITO: YouTubeMusic-Morphe  (26s)
+     APK:      YouTubeMusic-Morphe-v9.40.51-Morphe-v2.9.0-dev.7-arm64-v8a.apk
+     APK ver:  9.40.51
+     Parches:  v2.9.0-dev.7
+     Hash:     ...
 ═══════════════════════════════════════════════════════════════
 
+
+--- Fin del parcheo ---
+APK final: build/YouTubeMusic-Morphe-v9.40.51-Morphe-v2.9.0-dev.7-arm64-v8a.apk
+Fecha de fin: 2026-12-30T16:26:00Z

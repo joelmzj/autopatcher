@@ -4,19 +4,19 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.google.android.apps.photos
      Canal:   stable  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-30T09:49:36Z
+     Inicio:  2026-12-30T16:27:17Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/main/patches-bundle.json
-INFO: GitHub: bundle (main) → v1.166.2 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.166.2/patches-1.166.2.mpp
-INFO: Latest stable via patches-bundle.json: v1.166.2
-INFO: GitHub: downloading patches-1.166.2.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.166.2/patches-1.166.2.mpp
-INFO: GitHub: wrote 16726750 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.166.2__patches-1.166.2.mpp
-INFO: Resolved patches (v1.166.2) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.166.2__patches-1.166.2.mpp
-INFO: Index: 271
+INFO: GitHub: bundle (main) → v1.167.0 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.167.0/patches-1.167.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.167.0
+INFO: GitHub: downloading patches-1.167.0.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.167.0/patches-1.167.0.mpp
+INFO: GitHub: wrote 27861089 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.0__patches-1.167.0.mpp
+INFO: Resolved patches (v1.167.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.0__patches-1.167.0.mpp
+INFO: Index: 648
 Name: Hide AI & Gemini tools
 Description: [6 Features] • Live Toggleable Hiding of Ask Photos • Gemini Integration • Help Me Edit • Magic Editor • Remix & Photo-to-Video • Generative Create Tools
 Enabled: true
@@ -27,7 +27,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 272
+Index: 649
 Name: Hide Google One, storage & print store promos
 Description: Hides Google One upgrade banners, backup nags, winback offers, account storage upsells, and photo-book/print store promotional cards while preserving real storage-full and legal notices.
 Enabled: true
@@ -38,7 +38,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 273
+Index: 650
 Name: Hide Memories nags & top stories carousel
 Description: Suppresses 'Try this' launch cards, Creations promo tips, and optionally hides the top Memories stories carousel on the main photo grid.
 Enabled: true
@@ -49,7 +49,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 274
+Index: 651
 Name: Customize bottom nav, floating dock & Story fonts
 Description: [5 Tabs + Dock + Fonts] • Selectively Hide Ask, Create, Updates, Collections, or Search Tabs • Native FloatingTabBarLayout pill styling & StoryViewActivity custom typography live
 Enabled: true
@@ -60,7 +60,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 275
+Index: 652
 Name: Photos zero-telemetry privacy shield
 Description: [5 Features] • Deregister Clearcut/Primes/Surveys Phenotype • Disable Cronet & Firebase Analytics • Remove AD_ID Permission • Null-Route HaTS Survey Hosts • Neutralize GrowthKit Startup
 Enabled: true
@@ -71,7 +71,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 276
+Index: 653
 Name: Restore Creations & Made-for-You archive
 Description: Re-enables classic Made-for-You Creations cards, saved creations buttons, and raw creation downloads, paired with an offline Creations Archive exporter inside Aurora Hub. [Off by default, toggle live in Aurora X0R]
 Enabled: true
@@ -82,7 +82,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 277
+Index: 654
 Name: Proactive on-device AI & MDD prefetcher
 Description: Enables eager background pre-fetching of on-device AI editor models (Magic Eraser v3, Unblur, HDRify, Audio Eraser, Segmentation) while suppressing MDD schedule delays and low-tier model pruning. [Off by default, toggle live in Aurora X0R]
 Enabled: true
@@ -93,7 +93,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 278
+Index: 655
 Name: Pro AI video boost, stabilization & relighting
 Description: Unlocks hidden Pro editor pipelines including Video Boost, Spotlight HDRNet/Kalman smoothing, Portrait Relighting high-res EPI, Sky native decrypt, Best Take face-count bypass, and cancellable video stabilization. [Off by default, toggle live in Aurora X0R]
 Enabled: true
@@ -104,7 +104,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 279
+Index: 656
 Name: Local face clustering & private album filters
 Description: Enables on-device local face clustering, private & shared album face filtering, union cluster filters, and auto-crop face detection directly on device. [Off by default, toggle live in Aurora X0R]
 Enabled: true
@@ -115,7 +115,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 280
+Index: 657
 Name: RAW retention & Locked Folder readiness
 Description: Preserves local RAW/DNG copies after upload (blocks post-upload RAW deletion & skip-RAW), enforces Locked Folder readiness flags, enables Memory slideshow controls, and stops shortened Trash retention on non-default gallery devices. [Off by default, toggle live in Aurora X0R]
 Enabled: true
@@ -126,7 +126,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 281
+Index: 658
 Name: Immich and WebDAV Configuration Preview
 Description: Checks the saved endpoint format and selects Immich or WebDAV locally. This preview does not upload or back up photos.
 Enabled: true
@@ -137,18 +137,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 282
-Name: Lift 200 MiB media cap to 10 GiB (4K)
-Description: Raises the 200 MiB client-side media size limit of older Photos versions to 10 GiB. Changes nothing in versions without that limit, such as 8.4.
-Enabled: true
-Compatible packages:
-	Package name: com.google.android.apps.photos
-	Compatible versions:
-		8.4.0.1038368332
-	Version codes:
-		8.4.0.1038368332: ARM64_V8A=52841733
-
-Index: 283
+Index: 659
 Name: DCIM Camera roll & per-folder backup control
 Description: Keeps Screenshots and third-party DCIM subfolders out of mandatory Camera backup, unlocks individual cloud backup toggles for every subfolder inside DCIM, and fixes LocalMedia inCameraFolder classification.
 Enabled: true
@@ -159,7 +148,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 284
+Index: 660
 Name: Local, SD card & USB OTG media scanner
 Description: [2 Features] • Relaxes ContentResolverWrapper local read bottlenecks • Unlocks removable SD card & USB OTG StorageVolume checks + read-only MediaStore scan of removable drives
 Enabled: true
@@ -170,7 +159,18 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 285
+Index: 661
+Name: Lift 200 MiB media cap to 10 GiB (4K)
+Description: Raises the 200 MiB client-side media size limit of older Photos versions to 10 GiB. Changes nothing in versions without that limit, such as 8.4.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		8.4.0.1038368332
+	Version codes:
+		8.4.0.1038368332: ARM64_V8A=52841733
+
+Index: 662
 Name: Smart 4K upload cap, grace window & power guard
 Description: Live Smart Video Backup Cap (Unlimited, <50/200/500 MB, Photos-Only), Backup Grace Window (15m/1h/6h/24h hold for culling new shots), plus Charging-Only, Battery & Anti-Roaming backup guard. Optional priority background backup on Android 13+.
 Enabled: true
@@ -181,7 +181,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 286
+Index: 663
 Name: Timeline folder filter & filename EXIF date restorer
 Description: [4 Features] • Live MediaStore Folder Auto-Discovery • Blocklist & Allowlist SQLite Tokenizer Rewriter • Restores EXIF dates from Zalo/Messenger/FB/Pixel/Screenshot filenames
 Enabled: true
@@ -192,18 +192,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 287
-Name: Clean share, EXIF scrub, link sanitizer & profiles
-Description: Losslessly auto-scrubs GPS/EXIF/XMP/IPTC & Motion trailers on JPEG Share, strips utm_*/fbclid/gclid/igsh tracking params from shared links, adds 1-tap Share Profiles (Original/Privacy/Compact/Copyright), and bridges Auto-Geo upload stamping.
-Enabled: true
-Compatible packages:
-	Package name: com.google.android.apps.photos
-	Compatible versions:
-		8.4.0.1038368332
-	Version codes:
-		8.4.0.1038368332: ARM64_V8A=52841733
-
-Index: 288
+Index: 664
 Name: Biometric & PBKDF2 PIN app lock
 Description: Protects Google Photos with fail-closed BiometricPrompt (BIOMETRIC_STRONG) and salted PBKDF2-100k PIN lock with exponential lockout and Predictive Back trap.
 Enabled: true
@@ -214,7 +203,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 289
+Index: 665
 Name: Recents thumbnail & capture privacy shield
 Description: Independently blanks Google Photos previews in Android Recents and guards windows with owned FLAG_SECURE protection.
 Enabled: true
@@ -225,7 +214,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 290
+Index: 666
 Name: Safe Delete & Cloud-Sync 2-tap warning guard
 Description: Requires tapping Trash/Delete twice within 4s while warning clearly that main Delete removes both Cloud and local device copies.
 Enabled: true
@@ -236,7 +225,18 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 291
+Index: 667
+Name: Clean share, EXIF scrub, link sanitizer & profiles
+Description: Losslessly auto-scrubs GPS/EXIF/XMP/IPTC & Motion trailers on JPEG Share, strips utm_*/fbclid/gclid/igsh tracking params from shared links, adds 1-tap Share Profiles (Original/Privacy/Compact/Copyright), and bridges Auto-Geo upload stamping.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		8.4.0.1038368332
+	Version codes:
+		8.4.0.1038368332: ARM64_V8A=52841733
+
+Index: 668
 Name: Photos Phenotype & Dynamic Flag Lab
 Description: Adds a live privacy-guarded Phenotype / GServices / Mendel in-memory hook bridge, flag scanner, override studio, presets for named Photos flags, flag snapshots with compare and restore, and structural internal Activity launcher inside Photos X0R Hub. [Off by default, toggle live in Aurora X0R]
 Enabled: true
@@ -247,7 +247,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 292
+Index: 669
 Name: Storage hygiene, cache & screenshot auto-expiry
 Description: Full-gallery 3-zone SHA-256 duplicate finder, dHash blur/similar & corrupt sweeper, heavy video finder (>= 100 MB), safe cache cleaner & .nomedia shield, aging screenshot/receipt auto-expiry (7/14/30/90d), swipe cleaner, and Android 11+ reversible System Trash.
 Enabled: true
@@ -258,7 +258,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 293
+Index: 670
 Name: Photos Aurora Settings Hub
 Description: [28 Quick Studios] • Aurora v5.1 Spatial Glass Hub (222+ langs/17 RTL, Dual When ON/OFF cards, 1-Tap Smart Scenarios & Undo, Safe Mode, Crash Flight Recorder, Update Radar, .kxprof Backup) • Universal Capture Location Engine (JPEG/MP4/PNG/WebP/GIF) & Real-Time Auto-Geo Upload Interceptor • Hardware Target-MB Video Compressor (MediaCodec + Keep GPS) • Storage Hygiene (3-Zone SHA-256 Duplicates, dHash Blur/Similar, Corrupt Sweeper, Heavy Videos, System Trash) • Privacy Mosaic & CCCD Watermark • RAW .dng Orphan Guard • Photos Wrapped • 4-Corner PDF Doc Scanner • 8x A/B Loupe • Target-KB Compressor & Stitcher • Takeout JSON->EXIF & GPS Home-Leak Auditor • .nomedia Shield & Batch Renamer • Motion & Ultra HDR Lab • Batch EXIF Date Fixer & Film Frames • Local AES-256 .kxv Vault + Decoy PIN • HEIC->JPEG / Mute / .m4a / 4K Frame Grabber • Backup Dry-Run & MicroG Health Monitor
 Enabled: true
@@ -269,7 +269,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 294
+Index: 671
 Name: Fix wallpaper & permission crashes
 Description: [3 Features] • Opens Photos' own cropper when the system wallpaper cropper rejects a picture • Ignores a second permission prompt while one is still on screen instead of closing the app • Creates the missing backup notification channel before a new install starts its first backup
 Enabled: true
@@ -280,7 +280,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 295
+Index: 672
 Name: Custom app name & launcher icons
 Description: [Opt-In • 6 Icons] • Custom Launcher Display Label (default: Photos Aurora) • 6 Vector Adaptive Icons (Stock, Prism, AMOLED Black, Emerald, Cyber Indigo, Stealth) with Material You monochrome & live switching
 Enabled: false
@@ -291,7 +291,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 296
+Index: 673
 Name: Spoof Pixel device profile
 Description: [3 Features] • Generation-Isolated Pixel XL (4K Unlimited Original Quality) default across Build & all 3 PackageManager APIs • Single-App Hybrid 4K + Pixel 10 AI split-identity routing • Strict Media3/ExoPlayer/CameraX/WorkManager exclusion for native 4K speed
 Enabled: true
@@ -302,7 +302,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 297
+Index: 674
 Name: GmsCore / MicroG-RE support
 Description: [2 Features] • Routes Google Play Services accounts, auth, Phenotype/MDD, push actions & signature checks through MicroG-RE / Morphe GmsCore for non-root sign-in • Preserves active MicroG account across cold restarts & guards Android 16–17 Dynamite certificate crashes
 Enabled: true
@@ -313,7 +313,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 298
+Index: 675
 Name: Install beside stock Photos (Clone)
 Description: [Opt-In] • Renames package, all provider authorities (Samsung media-sync, Locked Folder, CleanShare), permissions, task affinities & DEX literals for side-by-side install (requires GmsCore / MicroG-RE support)
 Enabled: false
@@ -324,7 +324,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 299
+Index: 676
 Name: Photos Play Store update shield
 Description: [Opt-In] • Sets versionCode to Int.MAX_VALUE so Google Play never overwrites non-Clone patched Photos Aurora builds
 Enabled: false
@@ -335,29 +335,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 300
-Name: AMOLED pure black dark theme
-Description: Dynamic semantic-luminance pure #000000 dark surfaces, bars, and gallery backdrops while leaving Light Mode untouched.
-Enabled: true
-Compatible packages:
-	Package name: com.google.android.apps.photos
-	Compatible versions:
-		8.4.0.1038368332
-	Version codes:
-		8.4.0.1038368332: ARM64_V8A=52841733
-
-Index: 301
-Name: Viewer brightness, OLED night dimmer & Ultra HDR SDR
-Description: Auto-boosts brightness in full-screen viewer, applies a 0–65% warm amber OLED night dimmer, locks viewer windows to anti-glare SDR (1.0x HDR headroom), plus orientation lock & monochrome viewing.
-Enabled: true
-Compatible packages:
-	Package name: com.google.android.apps.photos
-	Compatible versions:
-		8.4.0.1038368332
-	Version codes:
-		8.4.0.1038368332: ARM64_V8A=52841733
-
-Index: 302
+Index: 677
 Name: 120Hz gallery refresh & keep viewer awake
 Description: Negotiates max 90/120/144Hz gallery refresh rate (with 30s thermal/battery guard) and keeps the screen awake in full-screen photo/video viewer.
 Enabled: true
@@ -368,7 +346,29 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 303
+Index: 678
+Name: TV Cast 2-tap guard & double-back exit
+Description: Hides or requires 2-tap confirmation on the TV Cast button and requires pressing Back twice within 2s on Home and viewer so accidental gestures never cast or exit Photos.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		8.4.0.1038368332
+	Version codes:
+		8.4.0.1038368332: ARM64_V8A=52841733
+
+Index: 679
+Name: Viewer brightness, OLED night dimmer & Ultra HDR SDR
+Description: Auto-boosts brightness in full-screen viewer, applies a 0–65% warm amber OLED night dimmer, locks viewer windows to anti-glare SDR (1.0x HDR headroom), plus orientation lock & monochrome viewing.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		8.4.0.1038368332
+	Version codes:
+		8.4.0.1038368332: ARM64_V8A=52841733
+
+Index: 680
 Name: MX-style edge brightness & volume viewer gestures
 Description: Vertical drag along the outer-left edge adjusts brightness and outer-right edge adjusts volume in full-screen viewer without conflicting with zoom or swipe.
 Enabled: true
@@ -379,7 +379,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 304
+Index: 681
 Name: Live EXIF & camera info viewer HUD
 Description: Adds a compact viewer EXIF chip showing resolution, megapixels, camera lens, aperture, ISO, shutter speed, GPS risk, and 1-tap Clean Share.
 Enabled: true
@@ -390,7 +390,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 305
+Index: 682
 Name: Video speed, loop, autoplay & grid preview guard
 Description: Persistent video speed presets (0.5x–2.0x), outer-edge hold-to-2x boost, auto-loop, start muted, headphone-disconnect auto-pause, loudness normalizer, and stops muted grid video autoplay previews.
 Enabled: true
@@ -401,9 +401,9 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 306
-Name: TV Cast 2-tap guard & double-back exit
-Description: Hides or requires 2-tap confirmation on the TV Cast button and requires pressing Back twice within 2s on Home and viewer so accidental gestures never cast or exit Photos.
+Index: 683
+Name: AMOLED pure black dark theme
+Description: Dynamic semantic-luminance pure #000000 dark surfaces, bars, and gallery backdrops while leaving Light Mode untouched.
 Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
@@ -415,3 +415,189 @@ Compatible packages:
 === CLI list-patches (stderr) ===
 === Fin CLI list-patches ===
 
+=== Parcheo: Google-Photos ===
+Fecha: 2026-12-30T16:27:23Z
+APK version (inicial): 8.4.0.1038368332
+Versiones candidatas: 8.4.0.1038368332
+Patches version: v1.167.0
+Patches source: k4z3x0r/kazexor-patches
+Channel: stable
+Brand: k4z3x0r
+Arch: arm64-v8a
+TV version: false
+Build mode: apk
+Force patch: true
+Inclusive patches: true
+Filter by version: false
+Prefer specific arch: false
+Asset pattern: —
+Single-app bundle: false
+Patches hash: 452b48b296047db12e83a242812177373a0b4b2a2ca5135cb6a010f3ce46e4f4
+DL URL: —
+
+
+=== dl_apkmirror (stdout+stderr combinados) ===
+
+[0;32m[+] Obteniendo página base de la app: https://www.apkmirror.com/apk/google-inc/photos/[0m
+INFO: URL de uploads: https://www.apkmirror.com/uploads/?appcategory=photos
+[0;32m[+] URL de uploads: https://www.apkmirror.com/uploads/?appcategory=photos[0m
+[0;32m[+]   app_slug detectado: photos[0m
+[0;32m[+]   Versiones candidatas (1): 8.4.0.1038368332[0m
+[0;32m[+]     [page 1] fetch: https://www.apkmirror.com/uploads/?appcategory=photos[0m
+DEBUG: HTML de uploads = 408818 bytes
+DEBUG: content tras filtro primary = 363805 bytes
+DEBUG: 253 anchors totales
+DEBUG: slugs detectados (top3): photos=30, capcut=6, instagram-instagram=3
+DEBUG: slug objetivo: photos (fuente: arg)
+DEBUG: anchors descartados por slug distinto = 40
+DEBUG: versiones únicas = 30
+DEBUG   8.4.0.1038368332	https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-4-0-1038368332-release/
+DEBUG   8.3.0.1038276954	https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-3-0-1038276954-release/
+DEBUG   8.2.1.1033886229	https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-2-1-1033886229-release/
+DEBUG   8.3.0.1035852144	https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-3-0-1035852144-release/
+DEBUG   8.2.1.1030356022	https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-2-1-1030356022-release/
+[0;32m[+]     [page 1] max=8.4.0.1038368332 min=7.96.0.998020930 total=30[0m
+[0;32m[+]     [page 1] cacheado en: temp/Google-Photos/pages/page_1.txt[0m
+[0;32m[+]   🔎 Candidata #1: 8.4.0.1038368332[0m
+[0;32m[+]   ✓ Encontrada en página 1 (caché)[0m
+[0;32m[+]   → Versión seleccionada: 8.4.0.1038368332[0m
+[0;32m[+]   → URL de release: https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-4-0-1038368332-release/[0m
+[0;32m[+] URL de release: https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-4-0-1038368332-release/[0m
+[0;32m[+] Obteniendo página de release...[0m
+[0;32m[+]   Whitelist por candidata (8.4.0.1038368332): 52841733[0m
+[0;32m[+] Buscando variante (arch='arm64-v8a', fallback='arm64-v8a', prefer_specific='false')...[0m
+[0;32m[+] --- diagnóstico paso 1 ---[0m
+INFO: 7 variantes encontradas
+  - BUNDLE arch=universal              dpi=120-640dpi     splits=35 vc=52841733     https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-4-0-1038368332-release/google-photos-8-4-0-1038368332-7-android-apk-download/
+  - BUNDLE arch=universal              dpi=160-640dpi     splits=31 vc=52841733     https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-4-0-1038368332-release/google-photos-8-4-0-1038368332-android-apk-download/
+  - BUNDLE arch=arm64-v8a + armeabi-v7a dpi=320-640dpi     splits=27 vc=52841733     https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-4-0-1038368332-release/google-photos-8-4-0-1038368332-2-android-apk-download/
+  - APK    arch=universal              dpi=nodpi          splits= 0 vc=52841733     https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-4-0-1038368332-release/google-photos-8-4-0-1038368332-3-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=320-480dpi     splits=26 vc=52841751     https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-4-0-1038368332-release/google-photos-8-4-0-1038368332-4-android-apk-download/
+  - BUNDLE arch=arm64-v8a              dpi=640dpi         splits=26 vc=52841751     https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-4-0-1038368332-release/google-photos-8-4-0-1038368332-6-android-apk-download/
+  - APK    arch=arm64-v8a              dpi=nodpi          splits= 0 vc=52841751     https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-4-0-1038368332-release/google-photos-8-4-0-1038368332-5-android-apk-download/
+INFO: 4 variantes con vc permitido
+INFO: elegida APK arch=universal dpi=nodpi splits=0 vc=52841733
+[0;32m[+] --- fin diagnóstico ---[0m
+[0;32m[+] Variante elegida: https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-4-0-1038368332-release/google-photos-8-4-0-1038368332-3-android-apk-download/[0m
+[0;32m[+] Obteniendo HTML de la variante...[0m
+INFO: botón de descarga: https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-4-0-1038368332-release/google-photos-8-4-0-1038368332-3-android-apk-download/download/?key=6e71d49c3ec1224bb1299bbe864852a592a4c3fa&forcebaseapk=true
+[0;32m[+] Botón de descarga: https://www.apkmirror.com/apk/google-inc/photos/google-photos-8-4-0-1038368332-release/google-photos-8-4-0-1038368332-3-android-apk-download/download/?key=6e71d49c3ec1224bb1299bbe864852a592a4c3fa&forcebaseapk=true[0m
+[0;32m[+] Obteniendo HTML intermedio...[0m
+INFO: enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17804157&key=50068961d7938f007f1e6cdccfc9e5cd88392216&forcebaseapk=true
+[0;32m[+] Enlace final: https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17804157&key=50068961d7938f007f1e6cdccfc9e5cd88392216&forcebaseapk=true[0m
+[0;32m[+] Descargando APK final...[0m
+[0;32m[+]   [descarga] ciclo 1/3[0m
+curl: (22) The requested URL returned error: 403
+[0;32m[+] Curl falló, reintentando con cf_get.py (multi-target + solver)...[0m
+[cf_get] download: probando impersonate=chrome
+[cf_get] chrome → descarga OK (225441721 bytes)
+[0;32m[+] APK descargada y verificada: temp/Google-Photos/raw.apk[0m
+
+=== Fin dl_apkmirror ===
+
+
+=== Filtro de parches disabled-by-default ===
+filter-by-version: false
+target_apk_ver: 8.4.0.1038368332
+Candidatos (tras filtro): 3
+  - Custom app name & launcher icons
+  - Install beside stock Photos (Clone)
+  - Photos Play Store update shield
+=== Fin filtro ===
+
+
+--- Argumentos de parches (3) ---
+  -d=Custom app name & launcher icons
+  -e=Install beside stock Photos (Clone)
+  -e=Photos Play Store update shield
+
+--- Salida de Morphe CLI (APK principal) ---
+
+INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
+INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/main/patches-bundle.json
+INFO: GitHub: bundle (main) → v1.167.0 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.167.0/patches-1.167.0.mpp
+INFO: Latest stable via patches-bundle.json: v1.167.0
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.0__patches-1.167.0.mpp (27861089 bytes)
+INFO: Resolved patches (v1.167.0) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.0__patches-1.167.0.mpp
+INFO: Initializing patcher...
+INFO: Loading patches from 1 bundle(s)...
+INFO: Filtering patches for com.google.android.apps.photos v8.4.0.1038368332...
+INFO: Skipping disabled: Custom app name & launcher icons
+INFO: Applying 35 patches...
+INFO: Deleting existing temporary files directory
+INFO: Executing patches
+INFO: Building instruction indexes for 74273 classes...
+INFO: Decoding the manifest
+INFO: Decoding resources on request, 8057 files can be decoded
+INFO: Applied: 120Hz gallery refresh & keep viewer awake
+INFO: Applied: AMOLED pure black dark theme
+INFO: Applied: Biometric & PBKDF2 PIN app lock
+INFO: Applied: Clean share, EXIF scrub, link sanitizer & profiles
+INFO: Applied: Customize bottom nav, floating dock & Story fonts
+INFO: Applied: DCIM Camera roll & per-folder backup control
+INFO: Applied: Fix wallpaper & permission crashes
+INFO: Applied: Hide AI & Gemini tools
+INFO: Applied: Hide Google One, storage & print store promos
+INFO: Applied: Hide Memories nags & top stories carousel
+INFO: Applied: Immich and WebDAV Configuration Preview
+INFO: Applied: Lift 200 MiB media cap to 10 GiB (4K)
+INFO: Applied: Live EXIF & camera info viewer HUD
+INFO: Applied: Local face clustering & private album filters
+INFO: Applied: Local, SD card & USB OTG media scanner
+INFO: Applied: MX-style edge brightness & volume viewer gestures
+INFO: Applied: Photos Aurora Settings Hub
+INFO: Applied: Photos Phenotype & Dynamic Flag Lab
+INFO: Applied: Photos Play Store update shield
+INFO: Applied: Photos zero-telemetry privacy shield
+INFO: Applied: Pro AI video boost, stabilization & relighting
+INFO: Applied: Proactive on-device AI & MDD prefetcher
+INFO: Applied: RAW retention & Locked Folder readiness
+INFO: Applied: Recents thumbnail & capture privacy shield
+INFO: Applied: Restore Creations & Made-for-You archive
+INFO: Applied: Safe Delete & Cloud-Sync 2-tap warning guard
+INFO: Applied: Smart 4K upload cap, grace window & power guard
+INFO: Applied: Spoof Pixel device profile
+INFO: Applied: Storage hygiene, cache & screenshot auto-expiry
+INFO: Applied: TV Cast 2-tap guard & double-back exit
+INFO: Applied: Timeline folder filter & filename EXIF date restorer
+INFO: Applied: Video speed, loop, autoplay & grid preview guard
+INFO: Applied: Viewer brightness, OLED night dimmer & Ultra HDR SDR
+INFO: Applied: Install beside stock Photos (Clone)
+INFO: Applied: GmsCore / MicroG-RE support
+INFO: Rebuilding APK...
+INFO: Compiling patched dex files
+INFO: Copied 1430 unchanged extension classes to 1 DEX files
+INFO: Changed 560 of 75706 classes to mutable
+INFO: Writing 560 new classes to new DEX files
+INFO: Processing 560 classes in parallel (4 threads)
+INFO: Wrote 2 dex files to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/tmp/patching-1798648054757/patcher/patched/newDex
+INFO: Stripped 557 modified and 0 removed classes from 8 original DEX files
+INFO: Carried the baseline profile over to 11 DEX files
+INFO: Compiling modified resources
+INFO: Stripping libs (keeping architectures arm64-v8a)
+INFO: Stripped 30 lib files
+INFO: Decoded 11 of 8057 files on request
+INFO: Unescaping strings
+INFO: Post-processing package name change
+INFO: Processing aapt macros
+INFO: Generating new resource IDs
+INFO: Writing resource APK
+INFO: Encoded 2673 of 2673 values in 10 files, 0 resource files and 0 configurations of patches for com.google.android.apps.photos
+INFO: Reusing 7675 unchanged archive entries, rebuilding 2 entries, dropping 33 entries, leaving out 10 replaced entries
+INFO: Resource APK scan: 300ms write: 800ms
+INFO: Signing APK
+INFO: Saved to /home/runner/work/autopatcher/autopatcher/build/Google-Photos-v8.4.0.1038368332-k4z3x0r-v1.167.0-arm64-v8a.apk
+INFO: Patching took 77.4 seconds
+
+═══════════════════════════════════════════════════════════════
+  ✅ ÉXITO: Google-Photos  (1m38s)
+     APK:      Google-Photos-v8.4.0.1038368332-k4z3x0r-v1.167.0-arm64-v8a.apk
+     APK ver:  8.4.0.1038368332
+     Parches:  v1.167.0
+     Hash:     452b48b296047db12e83a24281217737...
+═══════════════════════════════════════════════════════════════
+
+
+--- Fin del parcheo ---
+APK final: build/Google-Photos-v8.4.0.1038368332-k4z3x0r-v1.167.0-arm64-v8a.apk
+Fecha de fin: 2026-12-30T16:28:55Z
