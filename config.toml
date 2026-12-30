@@ -473,7 +473,7 @@ exclude-patches = ["NewX: Clone", "NewX: Restore Twitter branding"]
 apkmirror-dlurl = "https://www.apkmirror.com/apk/x-corp/twitter/"
 
 [Google-Photos]
-enabled = false
+enabled = true
 pkg-name = "com.google.android.apps.photos"
 app-name = "Google Photos"
 patches-source = "k4z3x0r/kazexor-patches"
@@ -488,7 +488,7 @@ enable-patches = []
 exclude-patches = ["Custom app name & launcher icons"]
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
 
-[Google-Photos]
+[Google-Photos-Alt]
 enabled = true
 pkg-name = "com.google.android.apps.photos"
 app-name = "Google Photos"
