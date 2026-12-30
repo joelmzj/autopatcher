@@ -440,5 +440,18 @@
     "stable_file": "CapCut-v20.7.0-durgesh0505-v1.28.0-arm64-v8a.apk",
     "stable_zip": null,
     "timestamp": "2026-12-29T18:02:54Z"
+  },
+  "Google-Photos-Alt": {
+    "patches_source": "mjyoke1111/gphotos-ultimate",
+    "channel": "stable",
+    "patches_version": "v1.3.2",
+    "patches_hash": "655f913e9464b541fd0dcfbfaf3553538059dc9b82e15ab1600a19109bec07a6",
+    "apk_version": "8.4.0.1038368332",
+    "final_pkg_name": "app.morphe.android.apps.photos",
+    "brand": "mjyoke1111",
+    "arch": "arm64-v8a",
+    "stable_file": "Google-Photos-Alt-v8.4.0.1038368332-mjyoke1111-v1.3.2-arm64-v8a.apk",
+    "stable_zip": null,
+    "timestamp": "2026-12-30T22:32:33Z"
   }
 }
