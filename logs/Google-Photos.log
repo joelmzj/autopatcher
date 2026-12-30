@@ -4,7 +4,7 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.google.android.apps.photos
      Canal:   stable  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-30T01:05:33Z
+     Inicio:  2026-12-30T09:49:36Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -138,6 +138,17 @@ Compatible packages:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
 Index: 282
+Name: Lift 200 MiB media cap to 10 GiB (4K)
+Description: Raises the 200 MiB client-side media size limit of older Photos versions to 10 GiB. Changes nothing in versions without that limit, such as 8.4.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		8.4.0.1038368332
+	Version codes:
+		8.4.0.1038368332: ARM64_V8A=52841733
+
+Index: 283
 Name: DCIM Camera roll & per-folder backup control
 Description: Keeps Screenshots and third-party DCIM subfolders out of mandatory Camera backup, unlocks individual cloud backup toggles for every subfolder inside DCIM, and fixes LocalMedia inCameraFolder classification.
 Enabled: true
@@ -148,20 +159,9 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 283
+Index: 284
 Name: Local, SD card & USB OTG media scanner
 Description: [2 Features] • Relaxes ContentResolverWrapper local read bottlenecks • Unlocks removable SD card & USB OTG StorageVolume checks + read-only MediaStore scan of removable drives
-Enabled: true
-Compatible packages:
-	Package name: com.google.android.apps.photos
-	Compatible versions:
-		8.4.0.1038368332
-	Version codes:
-		8.4.0.1038368332: ARM64_V8A=52841733
-
-Index: 284
-Name: Lift 200 MiB media cap to 10 GiB (4K)
-Description: Raises the 200 MiB client-side media size limit of older Photos versions to 10 GiB. Changes nothing in versions without that limit, such as 8.4.
 Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
