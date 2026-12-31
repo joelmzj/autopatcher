@@ -4,7 +4,7 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.google.android.apps.photos
      Canal:   dev  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-31T11:50:41Z
+     Inicio:  2026-12-31T19:19:10Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -72,8 +72,8 @@ Compatible packages:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
 Index: 653
-Name: Proactive on-device AI & MDD prefetcher
-Description: Enables eager background pre-fetching of on-device AI editor models (Magic Eraser v3, Unblur, HDRify, Audio Eraser, Segmentation) while suppressing MDD schedule delays and low-tier model pruning. [Off by default, toggle live in Aurora X0R]
+Name: Restore Creations & Made-for-You archive
+Description: Re-enables classic Made-for-You Creations cards, saved creations buttons, and raw creation downloads, paired with an offline Creations Archive exporter inside Aurora Hub. [Off by default, toggle live in Aurora X0R]
 Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
@@ -83,8 +83,8 @@ Compatible packages:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
 Index: 654
-Name: Restore Creations & Made-for-You archive
-Description: Re-enables classic Made-for-You Creations cards, saved creations buttons, and raw creation downloads, paired with an offline Creations Archive exporter inside Aurora Hub. [Off by default, toggle live in Aurora X0R]
+Name: Proactive on-device AI & MDD prefetcher
+Description: Enables eager background pre-fetching of on-device AI editor models (Magic Eraser v3, Unblur, HDRify, Audio Eraser, Segmentation) while suppressing MDD schedule delays and low-tier model pruning. [Off by default, toggle live in Aurora X0R]
 Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
@@ -336,6 +336,17 @@ Compatible packages:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
 Index: 677
+Name: AMOLED pure black dark theme
+Description: Dynamic semantic-luminance pure #000000 dark surfaces, bars, and gallery backdrops while leaving Light Mode untouched.
+Enabled: true
+Compatible packages:
+	Package name: com.google.android.apps.photos
+	Compatible versions:
+		8.4.0.1038368332
+	Version codes:
+		8.4.0.1038368332: ARM64_V8A=52841733
+
+Index: 678
 Name: 120Hz gallery refresh & keep viewer awake
 Description: Negotiates max 90/120/144Hz gallery refresh rate (with 30s thermal/battery guard) and keeps the screen awake in full-screen photo/video viewer.
 Enabled: true
@@ -346,7 +357,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 678
+Index: 679
 Name: TV Cast 2-tap guard & double-back exit
 Description: Hides or requires 2-tap confirmation on the TV Cast button and requires pressing Back twice within 2s on Home and viewer so accidental gestures never cast or exit Photos.
 Enabled: true
@@ -357,7 +368,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 679
+Index: 680
 Name: Viewer brightness, OLED night dimmer & Ultra HDR SDR
 Description: Auto-boosts brightness in full-screen viewer, applies a 0–65% warm amber OLED night dimmer, locks viewer windows to anti-glare SDR (1.0x HDR headroom), plus orientation lock & monochrome viewing.
 Enabled: true
@@ -368,7 +379,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 680
+Index: 681
 Name: MX-style edge brightness & volume viewer gestures
 Description: Vertical drag along the outer-left edge adjusts brightness and outer-right edge adjusts volume in full-screen viewer without conflicting with zoom or swipe.
 Enabled: true
@@ -379,7 +390,7 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 681
+Index: 682
 Name: Live EXIF & camera info viewer HUD
 Description: Adds a compact viewer EXIF chip showing resolution, megapixels, camera lens, aperture, ISO, shutter speed, GPS risk, and 1-tap Clean Share.
 Enabled: true
@@ -390,20 +401,9 @@ Compatible packages:
 	Version codes:
 		8.4.0.1038368332: ARM64_V8A=52841733
 
-Index: 682
+Index: 683
 Name: Video speed, loop, autoplay & grid preview guard
 Description: Persistent video speed presets (0.5x–2.0x), outer-edge hold-to-2x boost, auto-loop, start muted, headphone-disconnect auto-pause, loudness normalizer, and stops muted grid video autoplay previews.
-Enabled: true
-Compatible packages:
-	Package name: com.google.android.apps.photos
-	Compatible versions:
-		8.4.0.1038368332
-	Version codes:
-		8.4.0.1038368332: ARM64_V8A=52841733
-
-Index: 683
-Name: AMOLED pure black dark theme
-Description: Dynamic semantic-luminance pure #000000 dark surfaces, bars, and gallery backdrops while leaving Light Mode untouched.
 Enabled: true
 Compatible packages:
 	Package name: com.google.android.apps.photos
