@@ -4,7 +4,7 @@
      Repo:    CasketPizza/MorphePatches
      Pkg:     com.waze
      Canal:   stable  |  Brand: CasketPizza  |  Arch: arm64-v8a
-     Inicio:  2026-12-31T03:18:18Z
+     Inicio:  2026-12-31T11:50:35Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -273,9 +273,9 @@ Compatible packages:
 		5.27.0.1
 
 Index: 156
-Name: Bigger alert pins
-Description: Bigger alert pins on the map.
-Enabled: false
+Name: Map skin
+Description: Bigger map labels, a wider arrow and a warm day background.
+Enabled: true
 Compatible packages:
 	Package name: com.waze
 	Compatible versions:
@@ -283,9 +283,9 @@ Compatible packages:
 		5.27.0.1
 
 Index: 157
-Name: Map skin
-Description: Bigger map labels, a wider arrow and a warm day background.
-Enabled: true
+Name: Bigger alert pins
+Description: Bigger alert pins on the map.
+Enabled: false
 Compatible packages:
 	Package name: com.waze
 	Compatible versions:
