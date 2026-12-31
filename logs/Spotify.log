@@ -4,17 +4,17 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.spotify.music
      Canal:   dev  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2026-12-31T19:20:26Z
+     Inicio:  2026-12-31T22:36:25Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.167.1-dev.1 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.167.1-dev.1/patches-1.167.1-dev.1.mpp
-INFO: Latest dev via patches-bundle.json: v1.167.1-dev.1
-INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.1-dev.1__patches-1.167.1-dev.1.mpp (27858174 bytes)
-INFO: Resolved patches (v1.167.1-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.1-dev.1__patches-1.167.1-dev.1.mpp
+INFO: GitHub: bundle (dev) → v1.167.1-dev.2 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.167.1-dev.2/patches-1.167.1-dev.2.mpp
+INFO: Latest dev via patches-bundle.json: v1.167.1-dev.2
+INFO: Using cached patches: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.1-dev.2__patches-1.167.1-dev.2.mpp (27858294 bytes)
+INFO: Resolved patches (v1.167.1-dev.2) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.1-dev.2__patches-1.167.1-dev.2.mpp
 INFO: Index: 695
 Name: Suppress Spotify in-app promo modals
 Description: Stops Spotify's in-app message platform (upsell/promo popups, banners, bottom sheets) from showing.
