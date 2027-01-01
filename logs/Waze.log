@@ -4,7 +4,7 @@
      Repo:    CasketPizza/MorphePatches
      Pkg:     com.waze
      Canal:   stable  |  Brand: CasketPizza  |  Arch: arm64-v8a
-     Inicio:  2027-01-01T01:05:36Z
+     Inicio:  2027-01-01T09:04:44Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -143,16 +143,6 @@ Compatible packages:
 		5.27.0.1
 
 Index: 143
-Name: Report speed limit
-Description: Lets you correct speed limits from the speedometer (unverified).
-Enabled: false
-Compatible packages:
-	Package name: com.waze
-	Compatible versions:
-		5.26.90.901
-		5.27.0.1
-
-Index: 144
 Name: Hide ads
 Description: Removes sponsored pins, stop ads and ad tracking.
 Enabled: true
@@ -162,7 +152,7 @@ Compatible packages:
 		5.26.90.901
 		5.27.0.1
 
-Index: 145
+Index: 144
 Name: No Google Assistant
 Description: Removes Google Assistant from Waze.
 Enabled: false
@@ -172,7 +162,7 @@ Compatible packages:
 		5.26.90.901
 		5.27.0.1
 
-Index: 146
+Index: 145
 Name: No AI reporting
 Description: Turns off Gemini voice reporting.
 Enabled: false
@@ -182,9 +172,19 @@ Compatible packages:
 		5.26.90.901
 		5.27.0.1
 
-Index: 147
+Index: 146
 Name: All moods
 Description: Unlocks all moods, including beta moods, and remembers your selection across launches. You can turn off Remember my mood in Customization.
+Enabled: false
+Compatible packages:
+	Package name: com.waze
+	Compatible versions:
+		5.26.90.901
+		5.27.0.1
+
+Index: 147
+Name: Report speed limit
+Description: Lets you correct speed limits from the speedometer (unverified).
 Enabled: false
 Compatible packages:
 	Package name: com.waze
@@ -273,9 +273,9 @@ Compatible packages:
 		5.27.0.1
 
 Index: 156
-Name: Bigger alert pins
-Description: Bigger alert pins on the map.
-Enabled: false
+Name: Map skin
+Description: Bigger map labels, a wider arrow and a warm day background.
+Enabled: true
 Compatible packages:
 	Package name: com.waze
 	Compatible versions:
@@ -283,9 +283,9 @@ Compatible packages:
 		5.27.0.1
 
 Index: 157
-Name: Map skin
-Description: Bigger map labels, a wider arrow and a warm day background.
-Enabled: true
+Name: Bigger alert pins
+Description: Bigger alert pins on the map.
+Enabled: false
 Compatible packages:
 	Package name: com.waze
 	Compatible versions:
@@ -363,9 +363,9 @@ Compatible packages:
 		5.27.0.1
 
 Index: 165
-Name: Stay awake in the background
-Description: Keeps Waze running without a route so its alerts keep reaching Maps. Uses more battery.
-Enabled: false
+Name: Share Waze Alerts with external applications
+Description: Shares Waze's road alerts with patched apps on this phone, such as Ungoogled Maps and Vela Maps. Waze must be signed in and open.
+Enabled: true
 Compatible packages:
 	Package name: com.waze
 	Compatible versions:
@@ -373,9 +373,9 @@ Compatible packages:
 		5.27.0.1
 
 Index: 166
-Name: Share Waze Alerts with external applications
-Description: Shares Waze's road alerts with patched apps on this phone, such as Ungoogled Maps and Vela Maps. Waze must be signed in and open.
-Enabled: true
+Name: Stay awake in the background
+Description: Keeps Waze running without a route so its alerts keep reaching Maps. Uses more battery.
+Enabled: false
 Compatible packages:
 	Package name: com.waze
 	Compatible versions:

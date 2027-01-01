@@ -365,16 +365,16 @@
   },
   "Spotify": {
     "patches_source": "k4z3x0r/kazexor-patches",
-    "channel": "stable",
-    "patches_version": "v1.167.0",
-    "patches_hash": "b876c22c651225799bc2a18d395b989e7c3e561115d17491011f6995f5f8e33c",
+    "channel": "dev",
+    "patches_version": "v1.167.1-dev.2",
+    "patches_hash": "c16f541cd4531b67996a7ed67a358988b8857e614a1df60781b828c9fa47eda8",
     "apk_version": "9.2.8.2987",
     "final_pkg_name": "com.spotify.music",
     "brand": "k4z3x0r",
     "arch": "arm64-v8a",
-    "stable_file": "Spotify-v9.2.8.2987-k4z3x0r-v1.167.0-arm64-v8a.apk",
+    "stable_file": "Spotify-v9.2.8.2987-k4z3x0r-v1.167.1-dev.2-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-30T23:34:49Z"
+    "timestamp": "2027-01-01T09:06:59Z"
   },
   "YouTube-lavinhoque33": {
     "patches_source": "lavinhoque33/revanced-patches",
@@ -465,6 +465,6 @@
     "arch": "arm64-v8a",
     "stable_file": "VideoPlayer-v2.9.2-XiONDiGiTaL-vunknown-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2027-01-01T01:07:43Z"
+    "timestamp": "2027-01-01T09:07:31Z"
   }
 }
