@@ -389,7 +389,7 @@ https://github.com/joelmzj/autopatcher
 
 - **App:** v2.9.2
 - **Parches:** unknown (stable) · [gitlab.com/XiONDiGiTaL/blazeftl-morphe-patches](https://gitlab.com/XiONDiGiTaL/blazeftl-morphe-patches)
-- **Actualizado:** 2026-12-31 22:37 UTC
+- **Actualizado:** 2027-01-01 01:07 UTC
 - **Enlace directo (móvil):** [Añadir a Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fapp%2F%257B%2522id%2522%253A%2522video.player.videoplayer%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fgithub.com%252Fjoelmzj%252Fautopatcher%2522%252C%2522author%2522%253A%2522joelmzj%2522%252C%2522name%2522%253A%2522VideoPlayer%2522%252C%2522additionalSettings%2522%253A%2522%257B%255C%2522useLatestAssetDateAsReleaseDate%255C%2522%253Atrue%252C%255C%2522releaseDateAsVersion%255C%2522%253Atrue%252C%255C%2522versionDetection%255C%2522%253Afalse%252C%255C%2522autoApkFilterByArch%255C%2522%253Atrue%252C%255C%2522apkFilterRegEx%255C%2522%253A%255C%2522%255EVideoPlayer-%255C%2522%257D%2522%257D)
 - **Cadena regex (manual):**
 ```text
