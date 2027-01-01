@@ -80,15 +80,15 @@
   "YouTubeMusic-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.9.0-dev.8",
+    "patches_version": "v2.9.0-dev.9",
     "patches_hash": "",
     "apk_version": "9.40.51",
     "final_pkg_name": "app.morphe.android.apps.youtube.music",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTubeMusic-Morphe-v9.40.51-Morphe-v2.9.0-dev.8-arm64-v8a.apk",
+    "stable_file": "YouTubeMusic-Morphe-v9.40.51-Morphe-v2.9.0-dev.9-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-31T11:49:22Z"
+    "timestamp": "2027-01-01T17:53:59Z"
   },
   "YouTubeMusic-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -106,15 +106,15 @@
   "YouTube-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.9.0-dev.8",
+    "patches_version": "v2.9.0-dev.9",
     "patches_hash": "",
     "apk_version": "21.40.166",
     "final_pkg_name": "app.morphe.android.youtube",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTube-Morphe-v21.40.166-Morphe-v2.9.0-dev.8-arm64-v8a.apk",
+    "stable_file": "YouTube-Morphe-v21.40.166-Morphe-v2.9.0-dev.9-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-31T11:49:58Z"
+    "timestamp": "2027-01-01T17:54:29Z"
   },
   "YouTube-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -132,15 +132,15 @@
   "YouTube-Tablet-Morphe": {
     "patches_source": "MorpheApp/morphe-patches",
     "channel": "dev",
-    "patches_version": "v2.9.0-dev.8",
+    "patches_version": "v2.9.0-dev.9",
     "patches_hash": "",
     "apk_version": "20.26.46",
     "final_pkg_name": "app.morphe.android.youtube",
     "brand": "Morphe",
     "arch": "arm64-v8a",
-    "stable_file": "YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.9.0-dev.8-arm64-v8a.apk",
+    "stable_file": "YouTube-Tablet-Morphe-v20.26.46-Morphe-v2.9.0-dev.9-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-31T11:50:28Z"
+    "timestamp": "2027-01-01T17:54:54Z"
   },
   "YouTube-Tablet-anddea": {
     "patches_source": "anddea/revanced-patches",
@@ -366,41 +366,41 @@
   "Spotify": {
     "patches_source": "k4z3x0r/kazexor-patches",
     "channel": "dev",
-    "patches_version": "v1.167.1-dev.2",
-    "patches_hash": "c16f541cd4531b67996a7ed67a358988b8857e614a1df60781b828c9fa47eda8",
+    "patches_version": "v1.168.0-dev.1",
+    "patches_hash": "b876c22c651225799bc2a18d395b989e7c3e561115d17491011f6995f5f8e33c",
     "apk_version": "9.2.8.2987",
     "final_pkg_name": "com.spotify.music",
     "brand": "k4z3x0r",
     "arch": "arm64-v8a",
-    "stable_file": "Spotify-v9.2.8.2987-k4z3x0r-v1.167.1-dev.2-arm64-v8a.apk",
+    "stable_file": "Spotify-v9.2.8.2987-k4z3x0r-v1.168.0-dev.1-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2027-01-01T09:06:59Z"
+    "timestamp": "2027-01-01T17:57:09Z"
   },
   "YouTube-lavinhoque33": {
     "patches_source": "lavinhoque33/revanced-patches",
     "channel": "stable",
-    "patches_version": "v1.77.0",
+    "patches_version": "v1.78.0",
     "patches_hash": "",
     "apk_version": "21.49.128",
     "final_pkg_name": "lavinhoque33.youtube",
     "brand": "lavinhoque33",
     "arch": "arm64-v8a",
-    "stable_file": "YouTube-lavinhoque33-v21.49.128-lavinhoque33-v1.77.0-arm64-v8a.apk",
+    "stable_file": "YouTube-lavinhoque33-v21.49.128-lavinhoque33-v1.78.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-29T21:59:49Z"
+    "timestamp": "2027-01-01T17:58:05Z"
   },
   "YouTubeMusic-lavinhoque33": {
     "patches_source": "lavinhoque33/revanced-patches",
     "channel": "stable",
-    "patches_version": "v1.77.0",
+    "patches_version": "v1.78.0",
     "patches_hash": "",
     "apk_version": "9.50.51",
     "final_pkg_name": "lavinhoque33.youtube.music",
     "brand": "lavinhoque33",
     "arch": "arm64-v8a",
-    "stable_file": "YouTubeMusic-lavinhoque33-v9.50.51-lavinhoque33-v1.77.0-arm64-v8a.apk",
+    "stable_file": "YouTubeMusic-lavinhoque33-v9.50.51-lavinhoque33-v1.78.0-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2026-12-29T22:00:37Z"
+    "timestamp": "2027-01-01T17:58:44Z"
   },
   "Vk": {
     "patches_source": "PerfLite/VK-Zen",
@@ -465,6 +465,6 @@
     "arch": "arm64-v8a",
     "stable_file": "VideoPlayer-v2.9.2-XiONDiGiTaL-vunknown-arm64-v8a.apk",
     "stable_zip": null,
-    "timestamp": "2027-01-01T09:07:31Z"
+    "timestamp": "2027-01-01T17:59:14Z"
   }
 }

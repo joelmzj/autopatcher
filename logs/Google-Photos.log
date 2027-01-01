@@ -4,18 +4,18 @@
      Repo:    k4z3x0r/kazexor-patches
      Pkg:     com.google.android.apps.photos
      Canal:   dev  |  Brand: k4z3x0r  |  Arch: arm64-v8a
-     Inicio:  2027-01-01T09:04:48Z
+     Inicio:  2027-01-01T17:55:04Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/k4z3x0r/kazexor-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.167.1-dev.2 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.167.1-dev.2/patches-1.167.1-dev.2.mpp
-INFO: Latest dev via patches-bundle.json: v1.167.1-dev.2
-INFO: GitHub: downloading patches-1.167.1-dev.2.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.167.1-dev.2/patches-1.167.1-dev.2.mpp
-INFO: GitHub: wrote 27858294 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.1-dev.2__patches-1.167.1-dev.2.mpp
-INFO: Resolved patches (v1.167.1-dev.2) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.167.1-dev.2__patches-1.167.1-dev.2.mpp
+INFO: GitHub: bundle (dev) → v1.168.0-dev.1 @ https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.168.0-dev.1/patches-1.168.0-dev.1.mpp
+INFO: Latest dev via patches-bundle.json: v1.168.0-dev.1
+INFO: GitHub: downloading patches-1.168.0-dev.1.mpp from https://github.com/k4z3x0r/kazexor-patches/releases/download/v1.168.0-dev.1/patches-1.168.0-dev.1.mpp
+INFO: GitHub: wrote 27863800 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.168.0-dev.1__patches-1.168.0-dev.1.mpp
+INFO: Resolved patches (v1.168.0-dev.1) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/k4z3x0r-kazexor-patches/v1.168.0-dev.1__patches-1.168.0-dev.1.mpp
 INFO: Index: 648
 Name: Hide AI & Gemini tools
 Description: [6 Features] • Live Toggleable Hiding of Ask Photos • Gemini Integration • Help Me Edit • Magic Editor • Remix & Photo-to-Video • Generative Create Tools

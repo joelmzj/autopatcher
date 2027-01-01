@@ -4,7 +4,7 @@
      Repo:    CasketPizza/MorphePatches
      Pkg:     com.waze
      Canal:   stable  |  Brand: CasketPizza  |  Arch: arm64-v8a
-     Inicio:  2027-01-01T09:04:44Z
+     Inicio:  2027-01-01T17:55:00Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -143,6 +143,16 @@ Compatible packages:
 		5.27.0.1
 
 Index: 143
+Name: Report speed limit
+Description: Lets you correct speed limits from the speedometer (unverified).
+Enabled: false
+Compatible packages:
+	Package name: com.waze
+	Compatible versions:
+		5.26.90.901
+		5.27.0.1
+
+Index: 144
 Name: Hide ads
 Description: Removes sponsored pins, stop ads and ad tracking.
 Enabled: true
@@ -152,7 +162,7 @@ Compatible packages:
 		5.26.90.901
 		5.27.0.1
 
-Index: 144
+Index: 145
 Name: No Google Assistant
 Description: Removes Google Assistant from Waze.
 Enabled: false
@@ -162,7 +172,7 @@ Compatible packages:
 		5.26.90.901
 		5.27.0.1
 
-Index: 145
+Index: 146
 Name: No AI reporting
 Description: Turns off Gemini voice reporting.
 Enabled: false
@@ -172,19 +182,9 @@ Compatible packages:
 		5.26.90.901
 		5.27.0.1
 
-Index: 146
+Index: 147
 Name: All moods
 Description: Unlocks all moods, including beta moods, and remembers your selection across launches. You can turn off Remember my mood in Customization.
-Enabled: false
-Compatible packages:
-	Package name: com.waze
-	Compatible versions:
-		5.26.90.901
-		5.27.0.1
-
-Index: 147
-Name: Report speed limit
-Description: Lets you correct speed limits from the speedometer (unverified).
 Enabled: false
 Compatible packages:
 	Package name: com.waze
