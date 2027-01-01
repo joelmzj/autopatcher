@@ -4,7 +4,7 @@
      Repo:    CasketPizza/MorphePatches
      Pkg:     com.waze
      Canal:   stable  |  Brand: CasketPizza  |  Arch: arm64-v8a
-     Inicio:  2026-12-31T22:34:12Z
+     Inicio:  2027-01-01T01:05:36Z
 ═══════════════════════════════════════════════════════════════
 
 
@@ -273,9 +273,9 @@ Compatible packages:
 		5.27.0.1
 
 Index: 156
-Name: Map skin
-Description: Bigger map labels, a wider arrow and a warm day background.
-Enabled: true
+Name: Bigger alert pins
+Description: Bigger alert pins on the map.
+Enabled: false
 Compatible packages:
 	Package name: com.waze
 	Compatible versions:
@@ -283,9 +283,9 @@ Compatible packages:
 		5.27.0.1
 
 Index: 157
-Name: Bigger alert pins
-Description: Bigger alert pins on the map.
-Enabled: false
+Name: Map skin
+Description: Bigger map labels, a wider arrow and a warm day background.
+Enabled: true
 Compatible packages:
 	Package name: com.waze
 	Compatible versions:
@@ -363,9 +363,9 @@ Compatible packages:
 		5.27.0.1
 
 Index: 165
-Name: Share Waze Alerts with external applications
-Description: Shares Waze's road alerts with patched apps on this phone, such as Ungoogled Maps and Vela Maps. Waze must be signed in and open.
-Enabled: true
+Name: Stay awake in the background
+Description: Keeps Waze running without a route so its alerts keep reaching Maps. Uses more battery.
+Enabled: false
 Compatible packages:
 	Package name: com.waze
 	Compatible versions:
@@ -373,9 +373,9 @@ Compatible packages:
 		5.27.0.1
 
 Index: 166
-Name: Stay awake in the background
-Description: Keeps Waze running without a route so its alerts keep reaching Maps. Uses more battery.
-Enabled: false
+Name: Share Waze Alerts with external applications
+Description: Shares Waze's road alerts with patched apps on this phone, such as Ungoogled Maps and Vela Maps. Waze must be signed in and open.
+Enabled: true
 Compatible packages:
 	Package name: com.waze
 	Compatible versions:
