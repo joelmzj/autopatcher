@@ -4,18 +4,18 @@
      Repo:    semicoloncolonel/tv-morphe-patches
      Pkg:     com.tubi.tv
      Canal:   dev  |  Brand: semicoloncolonel  |  Arch: armeabi-v7a
-     Inicio:  2027-01-01T23:07:25Z
+     Inicio:  2027-01-02T04:15:04Z
 ═══════════════════════════════════════════════════════════════
 
 
 === CLI list-patches (stdout) ===
 INFO: Morphe data root: /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data (JAR-adjacent)
 INFO: GitHub: fetching patches-bundle.json from https://raw.githubusercontent.com/semicoloncolonel/tv-morphe-patches/dev/patches-bundle.json
-INFO: GitHub: bundle (dev) → v1.4.0-dev.7 @ https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.4.0-dev.7/patches-1.4.0-dev.7.mpp
-INFO: Latest dev via patches-bundle.json: v1.4.0-dev.7
-INFO: GitHub: downloading patches-1.4.0-dev.7.mpp from https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.4.0-dev.7/patches-1.4.0-dev.7.mpp
-INFO: GitHub: wrote 1473148 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.4.0-dev.7__patches-1.4.0-dev.7.mpp
-INFO: Resolved patches (v1.4.0-dev.7) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.4.0-dev.7__patches-1.4.0-dev.7.mpp
+INFO: GitHub: bundle (dev) → v1.4.0-dev.9 @ https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.4.0-dev.9/patches-1.4.0-dev.9.mpp
+INFO: Latest dev via patches-bundle.json: v1.4.0-dev.9
+INFO: GitHub: downloading patches-1.4.0-dev.9.mpp from https://github.com/semicoloncolonel/tv-stream-patches/releases/download/v1.4.0-dev.9/patches-1.4.0-dev.9.mpp
+INFO: GitHub: wrote 1486688 bytes to /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.4.0-dev.9__patches-1.4.0-dev.9.mpp
+INFO: Resolved patches (v1.4.0-dev.9) at /home/runner/work/autopatcher/autopatcher/temp/morphe/morphe-data/patches/semicoloncolonel-tv-morphe-patches/v1.4.0-dev.9__patches-1.4.0-dev.9.mpp
 INFO: Index: 99
 Name: Hide device identifiers
 Description: Hides details about your device from the app. Choose which ones in the patch options. Works on any app.
