@@ -1,1 +1,37 @@
-{}
+{
+  "YouTubeMusic-Morphe": {
+    "first_failed_at": "2027-01-02T12:02:18Z",
+    "last_attempt_at": "2027-01-02T12:02:18Z",
+    "attempts": 1
+  },
+  "YouTube-Morphe": {
+    "first_failed_at": "2027-01-02T12:10:17Z",
+    "last_attempt_at": "2027-01-02T12:10:17Z",
+    "attempts": 1
+  },
+  "YouTube-Tablet-Morphe": {
+    "first_failed_at": "2027-01-02T12:17:57Z",
+    "last_attempt_at": "2027-01-02T12:17:57Z",
+    "attempts": 1
+  },
+  "Google-Photos": {
+    "first_failed_at": "2027-01-02T12:26:00Z",
+    "last_attempt_at": "2027-01-02T12:26:00Z",
+    "attempts": 1
+  },
+  "Linkedin": {
+    "first_failed_at": "2027-01-02T12:34:40Z",
+    "last_attempt_at": "2027-01-02T12:34:40Z",
+    "attempts": 1
+  },
+  "Vk": {
+    "first_failed_at": "2027-01-02T12:42:41Z",
+    "last_attempt_at": "2027-01-02T12:42:41Z",
+    "attempts": 1
+  },
+  "VideoPlayer": {
+    "first_failed_at": "2027-01-02T12:50:38Z",
+    "last_attempt_at": "2027-01-02T12:50:38Z",
+    "attempts": 1
+  }
+}
